@@ -1,0 +1,179 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass ImageRotationUtil extends Object
+# jfield ImageRotationUtil imageJ2SERotationUtil
+# jglobal ImageRotationUtil__sinit 0
+# jglobal ImageRotationUtil__sv_instance 0
+# jfn ImageRotationUtil__sget_instance 0
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:ImageRotationUtil__clinit/0}} []
+  JR JG {{g:ImageRotationUtil__sv_instance}}
+  Jret
+)
+# jend
+# jfn ImageRotationUtil__sset_instance 1
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:ImageRotationUtil__clinit/0}} []
+  JGS {{g:ImageRotationUtil__sv_instance}} JL 2
+  JR JL 2
+  Jret
+)
+# jend
+# jfn ImageRotationUtil__clinit 0
+(|2.2
+  ⊂[0 0]
+  ⨬(Jkeep|JR 0) ≠ 0 JG {{g:ImageRotationUtil__sinit}}
+  ⨬(Jkeep|
+    JGS {{g:ImageRotationUtil__sinit}} 1
+    ◌ J {{f:Object__clinit/0}} []
+    JGS {{g:ImageRotationUtil__sv_instance}} J {{f:ImageRotationUtil__new_0/0}} []
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn ImageRotationUtil__initFields 1
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:ImageRotationUtil__uset_imageJ2SERotationUtil/2}} ⊂⊙(J {{f:ImageJ2SERotationUtil__s_getInstance_0/0}} []) ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn ImageRotationUtil__s_getInstance_0 0
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:ImageRotationUtil__clinit/0}} []
+  JR J {{f:ImageRotationUtil__sget_instance/0}} []
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn ImageRotationUtil__init_0 1
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:Object__init_0/1}} ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    ◌ J {{f:ImageRotationUtil__initFields/1}} ¤ JL 2
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn ImageRotationUtil__new_0 0
+(|2.2
+  JLocals 3
+  ◌ J {{f:ImageRotationUtil__clinit/0}} []
+  JS 2 JnewL ˜⊂{{s:ImageRotationUtil}} ¤ {{c:ImageRotationUtil}}
+  ◌ J {{f:ImageRotationUtil__init_0/1}} ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    JR JL 2
+  ) JZ
+  Jret
+)
+# jend
+# jfn ImageRotationUtil__m_rotateImage_3__pOOI 4
+(|2.2
+  JLocals 13
+  JS 6 JL 3
+  JS 7 JL 4
+  JS 8 JL 5
+  ⨬(
+    ◌ J {{f:PreLogUtil__s_putOE_4__hSOSO/4}} ⊂⊙(J {{f:Exception__new_0/0}} []) ˜⊂{{l:jls_930c783b57b5d856}} JAL 2 ¤ {{l:jls_dea9fd9f3fc99b3a}}
+    JX
+  |
+    JS 9 JL 7
+    JS 10 J {{f:jm_getImage_0/1}} ¤ JL 9
+    JX
+    ⨬(Jkeep|
+      JS 11 0
+      ⨬(
+        JS 12 JL 6
+        JS 11 J {{f:jm_getImage_0/1}} ¤ JL 12
+        JX
+      |
+        JS 12 JL 6
+        JS 11 J {{f:jm_getImage_0/1}} ¤ JL 12
+        JX
+      ) ≠0 J {{f:jm_isMutable_0/1}} ¤ JL 6
+    ) JZ
+    ⨬(Jkeep|
+      ◌ J {{f:jm_rotateImage_3__hOOI/4}} JAL 8 JAL 10 JAL 11 ¤ J {{f:ImageRotationUtil__uget_imageJ2SERotationUtil/1}} ¤ JL 2
+      JX
+    ) JZ
+  ) ≠0 J {{f:jm_isMutable_0/1}} ¤ JL 7
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn ImageRotationUtil__m_createRotatedImage_2__pOI 3
+(|2.2
+  JLocals 13
+  JS 5 JL 3
+  JS 6 JL 4
+  JS 7 J {{f:jm_createImageWH_2__hII/3}} ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 5) ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 5) ¤ J {{f:ImageCreationUtil__s_getInstance_0/0}} []
+  JX
+  ⨬(Jkeep|
+    ⨬(
+      ◌ J {{f:jthrow/1}} ¤ J {{f:Exception__new_1/1}} ¤ {{l:jls_dea9fd9f3fc99b3a}}
+      JX
+    |
+      JS 8 0
+      ⨬(
+        JS 9 JL 5
+        JS 8 J {{f:jm_getImage_0/1}} ¤ JL 9
+        JX
+      |
+        JS 9 JL 5
+        JS 8 J {{f:jm_getImage_0/1}} ¤ JL 9
+        JX
+      ) ≠0 J {{f:jm_isMutable_0/1}} ¤ JL 5
+      ⨬(Jkeep|
+        JS 10 JL 7
+        JS 11 J {{f:jm_getImage_0/1}} ¤ JL 10
+        JX
+      ) JZ
+      ⨬(Jkeep|
+        JS 12 J {{f:jm_createRotatedImage_3__hOOI/4}} JAL 6 JAL 11 JAL 8 ¤ J {{f:ImageRotationUtil__uget_imageJ2SERotationUtil/1}} ¤ JL 2
+        JX
+      ) JZ
+      ⨬(Jkeep|
+        JR JL 7
+      ) JZ
+    ) ≠0 J {{f:jm_isMutable_0/1}} ¤ JL 7
+  ) JZ
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# The String literals (UTF-16 code units) of this file
+# jlit jls_dea9fd9f3fc99b3a 78 111 116 32 77 117 116 97 98 108 101
+# jlit jls_930c783b57b5d856 103 101 116 82 111 116 97 116 101 100 73 109 97 103 101
+

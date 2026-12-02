@@ -1,0 +1,174 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.category.properties
+# jclass CategoryPropertiesFactory extends Object implements CategoryPropertiesFactoryInterface
+# jfield CategoryPropertiesFactory logUtil categoryPropertiesInterface
+# jglobal CategoryPropertiesFactory__sinit 0
+# jfn CategoryPropertiesFactory__clinit 0
+(|2.2
+  ⊂[0 0]
+  ⨬(Jkeep|JR 0) ≠ 0 JG {{g:CategoryPropertiesFactory__sinit}}
+  ⨬(Jkeep|
+    JGS {{g:CategoryPropertiesFactory__sinit}} 1
+    ◌ J {{f:Object__clinit/0}} []
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn CategoryPropertiesFactory__initFields 1
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:CategoryPropertiesFactory__uset_logUtil/2}} ⊂⊙(J {{f:LogUtil__s_getInstance_0/0}} []) ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn CategoryPropertiesFactory__init_1 2
+(|2.2
+  JLocals 5
+  JS 4 JL 3
+  ◌ J {{f:Object__init_0/1}} ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    ◌ J {{f:CategoryPropertiesFactory__initFields/1}} ¤ JL 2
+    ◌ J {{f:CategoryPropertiesFactory__uset_categoryPropertiesInterface/2}} ⊂⊙(J {{f:CategoryProperties__new_1/1}} ¤ JL 4) ¤ JL 2
+    JX
+  ) JZ
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn CategoryPropertiesFactory__new_1 1
+(|2.2
+  JLocals 4
+  ◌ J {{f:CategoryPropertiesFactory__clinit/0}} []
+  JS 3 JnewL ˜⊂{{s:CategoryPropertiesFactory}} ¤ {{c:CategoryPropertiesFactory}}
+  ◌ J {{f:CategoryPropertiesFactory__init_1/2}} JAL 2 ¤ JL 3
+  JX
+  ⨬(Jkeep|
+    JR JL 3
+  ) JZ
+  Jret
+)
+# jend
+# jfn CategoryPropertiesFactory__init_b_1 2
+(|2.2
+  JLocals 5
+  JS 4 JL 3
+  ◌ J {{f:Object__init_0/1}} ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    ◌ J {{f:CategoryPropertiesFactory__initFields/1}} ¤ JL 2
+    ◌ J {{f:CategoryPropertiesFactory__uset_categoryPropertiesInterface/2}} ⊂⊙(J {{f:CategoryProperties__new_1/1}} ¤ JL 4) ¤ JL 2
+    JX
+  ) JZ
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn CategoryPropertiesFactory__new_b_1 1
+(|2.2
+  JLocals 4
+  ◌ J {{f:CategoryPropertiesFactory__clinit/0}} []
+  JS 3 JnewL ˜⊂{{s:CategoryPropertiesFactory}} ¤ {{c:CategoryPropertiesFactory}}
+  ◌ J {{f:CategoryPropertiesFactory__init_b_1/2}} JAL 2 ¤ JL 3
+  JX
+  ⨬(Jkeep|
+    JR JL 3
+  ) JZ
+  Jret
+)
+# jend
+# jfn CategoryPropertiesFactory__init_c_1 2
+(|2.2
+  JLocals 5
+  JS 4 JL 3
+  ◌ J {{f:Object__init_0/1}} ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    ◌ J {{f:CategoryPropertiesFactory__initFields/1}} ¤ JL 2
+    ◌ J {{f:CategoryPropertiesFactory__uset_categoryPropertiesInterface/2}} ⊂⊙(J {{f:CategoryProperties__new_1/1}} ¤ JL 4) ¤ JL 2
+    JX
+  ) JZ
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn CategoryPropertiesFactory__new_c_1 1
+(|2.2
+  JLocals 4
+  ◌ J {{f:CategoryPropertiesFactory__clinit/0}} []
+  JS 3 JnewL ˜⊂{{s:CategoryPropertiesFactory}} ¤ {{c:CategoryPropertiesFactory}}
+  ◌ J {{f:CategoryPropertiesFactory__init_c_1/2}} JAL 2 ¤ JL 3
+  JX
+  ⨬(Jkeep|
+    JR JL 3
+  ) JZ
+  Jret
+)
+# jend
+# jfn CategoryPropertiesFactory__m_getInstance_0 1
+(|2.2
+  JLocals 5
+  ⍢(
+    JR J {{f:CategoryPropertiesFactory__uget_categoryPropertiesInterface/1}} ¤ JL 2
+    ⨬(Jkeep|
+      JBK
+    ) JZ
+  | JZ
+  )
+  JCB
+  ⨬(Jkeep|
+    ⨬(
+      Jkeep
+    |
+      JS 3 JG {{g:jexc}}
+      JGS {{g:jexc}} 0
+      JS 4 J {{f:CommonStrings__s_getInstance_0/0}} []
+      JX
+      ⨬(Jkeep|
+        ⨬(
+          Jkeep
+        |
+          ◌ J {{f:jm_put_4__hSOSU/5}} JAL 3 ⊂⊙(J {{f:jgetf_GET_INSTANCE/1}} ¤ JL 4) JAL 2 ⊂⊙(J {{f:jgetf_EXCEPTION/1}} ¤ JL 4) ¤ J {{f:CategoryPropertiesFactory__uget_logUtil/1}} ¤ JL 2
+          JX
+        ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_ENTITYFACTORYERROR/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
+      ) JZ
+      ⨬(Jkeep|
+        JR 0
+      ) JZ
+    ) ⨬(Jno|≠0 J {{f:jr_catch/1}} ¤ {{c:Exception}}) ≠ 0 JG {{g:jexc}}
+  ) JZ
+  ⨬(Jkeep|
+    JX
+  ) JZ
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+

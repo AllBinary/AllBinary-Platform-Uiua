@@ -1,0 +1,186 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass ImageCopyUtil extends Object
+# jfield ImageCopyUtil logUtil imageUtil imageCreationUtil anchor
+# jglobal ImageCopyUtil__sinit 0
+# jglobal ImageCopyUtil__sv_instance 0
+# jfn ImageCopyUtil__sget_instance 0
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:ImageCopyUtil__clinit/0}} []
+  JR JG {{g:ImageCopyUtil__sv_instance}}
+  Jret
+)
+# jend
+# jfn ImageCopyUtil__sset_instance 1
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:ImageCopyUtil__clinit/0}} []
+  JGS {{g:ImageCopyUtil__sv_instance}} JL 2
+  JR JL 2
+  Jret
+)
+# jend
+# jfn ImageCopyUtil__clinit 0
+(|2.2
+  ⊂[0 0]
+  ⨬(Jkeep|JR 0) ≠ 0 JG {{g:ImageCopyUtil__sinit}}
+  ⨬(Jkeep|
+    JGS {{g:ImageCopyUtil__sinit}} 1
+    ◌ J {{f:Object__clinit/0}} []
+    JGS {{g:ImageCopyUtil__sv_instance}} J {{f:ImageCopyUtil__new_0/0}} []
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn ImageCopyUtil__initFields 1
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:ImageCopyUtil__uset_logUtil/2}} ⊂⊙(J {{f:LogUtil__s_getInstance_0/0}} []) ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    ◌ J {{f:ImageCopyUtil__uset_imageUtil/2}} ⊂⊙(J {{f:ImageUtil__s_getInstance_0/0}} []) ¤ JL 2
+    JX
+  ) JZ
+  ⨬(Jkeep|
+    ◌ J {{f:ImageCopyUtil__uset_imageCreationUtil/2}} ⊂⊙(J {{f:ImageCreationUtil__s_getInstance_0/0}} []) ¤ JL 2
+    JX
+  ) JZ
+  ⨬(Jkeep|
+    ◌ J {{f:ImageCopyUtil__uset_anchor/2}} ⊂⊙(J {{f:Anchor__sget_TOP_LEFT/0}} []) ¤ JL 2
+    JX
+  ) JZ
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn ImageCopyUtil__s_getInstance_0 0
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:ImageCopyUtil__clinit/0}} []
+  JR J {{f:ImageCopyUtil__sget_instance/0}} []
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn ImageCopyUtil__init_0 1
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:Object__init_0/1}} ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    ◌ J {{f:ImageCopyUtil__initFields/1}} ¤ JL 2
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn ImageCopyUtil__new_0 0
+(|2.2
+  JLocals 3
+  ◌ J {{f:ImageCopyUtil__clinit/0}} []
+  JS 2 JnewL ˜⊂{{s:ImageCopyUtil}} ¤ {{c:ImageCopyUtil}}
+  ◌ J {{f:ImageCopyUtil__init_0/1}} ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    JR JL 2
+  ) JZ
+  Jret
+)
+# jend
+# jfn ImageCopyUtil__m_createImageForRotation_1__pO 2
+(|2.2
+  JLocals 5
+  JS 4 JL 3
+  JR J {{f:jm_createImage_1__hO/2}} JAL 4 ¤ JL 2
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn ImageCopyUtil__m_createImage_1__pO 2
+(|2.2
+  JLocals 6
+  JS 4 JL 3
+  JS 5 J {{f:jm_createImageWH_2__hII/3}} ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 4) ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 4) ¤ J {{f:ImageCopyUtil__uget_imageCreationUtil/1}} ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    ⨬(
+      ◌ J {{f:jthrow/1}} ¤ J {{f:Exception__new_1/1}} ¤ {{l:jls_dea9fd9f3fc99b3a}}
+      JX
+    |
+      ◌ J {{f:jm_drawImage_4__hOIII/5}} ⊂⊙(J {{f:ImageCopyUtil__uget_anchor/1}} ¤ JL 2) ˜⊂0 ˜⊂0 JAL 4 ¤ J {{f:jm_getGraphics_0/1}} ¤ JL 5
+      JX
+      ⨬(Jkeep|
+        JR JL 5
+      ) JZ
+    ) ≠0 J {{f:jm_isMutable_0/1}} ¤ JL 5
+  ) JZ
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn ImageCopyUtil__m_createImageScale_3__pODZ 4
+(|2.2
+  JLocals 14
+  JS 6 JL 3
+  JS 7 JL 4
+  JS 8 JL 5
+  JS 9 JrDtoi JrFloat × ⊙(JL 7) JrFloat J {{f:jm_getWidth_0/1}} ¤ JL 6
+  JX
+  ⨬(Jkeep|
+    JS 10 JrDtoi JrFloat × ⊙(JL 7) JrFloat J {{f:jm_getHeight_0/1}} ¤ JL 6
+    JX
+  ) JZ
+  ⨬(Jkeep|
+    ⨬(
+      Jkeep
+    |
+      ⨬(Jkeep|JS 9 JL 10) < JLa 10 JL 9
+      ⨬(Jkeep|JS 10 JL 9) < JLa 9 JL 10
+    ) ≠0 JL 8
+    JS 11 J {{f:jm_getBufferedImage_1__hO/2}} JAL 6 ¤ J {{f:ImageCopyUtil__uget_imageUtil/1}} ¤ JL 2
+    JX
+  ) JZ
+  ⨬(Jkeep|
+    JS 12 J {{f:jm_createBufferedImageWithLargerCanvas_3__hOII/4}} JAL 10 JAL 9 JAL 11 ¤ J {{f:ImageCopyUtil__uget_imageUtil/1}} ¤ JL 2
+    JX
+  ) JZ
+  ⨬(Jkeep|
+    JS 13 J {{f:J2SEImmutableImage__new_1/1}} ¤ JL 12
+    JX
+  ) JZ
+  ⨬(Jkeep|
+    JR JL 13
+  ) JZ
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# The String literals (UTF-16 code units) of this file
+# jlit jls_dea9fd9f3fc99b3a 78 111 116 32 77 117 116 97 98 108 101
+

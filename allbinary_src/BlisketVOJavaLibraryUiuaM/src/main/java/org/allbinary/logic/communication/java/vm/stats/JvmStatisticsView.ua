@@ -1,0 +1,82 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.java.vm.stats
+# jclass JvmStatisticsView extends JvmStatisticsMapping implements DomNodeInterface
+# jglobal JvmStatisticsView__sinit 0
+# jfn JvmStatisticsView__clinit 0
+(|2.2
+  ⊂[0 0]
+  ⨬(Jkeep|JR 0) ≠ 0 JG {{g:JvmStatisticsView__sinit}}
+  ⨬(Jkeep|
+    JGS {{g:JvmStatisticsView__sinit}} 1
+    ◌ J {{f:JvmStatisticsMapping__clinit/0}} []
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn JvmStatisticsView__initFields 1
+(|2.2
+  ⊂[0 0]
+  JR 0
+  Jret
+)
+# jend
+# jfn JvmStatisticsView__init_0 1
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:JvmStatisticsMapping__init_0/1}} ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    ◌ J {{f:JvmStatisticsView__initFields/1}} ¤ JL 2
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn JvmStatisticsView__new_0 0
+(|2.2
+  JLocals 3
+  ◌ J {{f:JvmStatisticsView__clinit/0}} []
+  JS 2 JnewL ˜⊂{{s:JvmStatisticsView}} ¤ {{c:JvmStatisticsView}}
+  ◌ J {{f:JvmStatisticsView__init_0/1}} ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    JR JL 2
+  ) JZ
+  Jret
+)
+# jend
+# jfn JvmStatisticsView__m_toXmlNode_1__pO 2
+(|2.2
+  JLocals 7
+  JS 4 JL 3
+  JS 5 J {{f:jm_toHashMap_0/1}} ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    JS 6 J {{f:ModDomHelper__s_createNameValueNodes_3__hOSO/3}} JAL 5 ⊂⊙(J {{f:JvmStatisticsData__sget_NAME/0}} []) ¤ JL 4
+    JX
+  ) JZ
+  ⨬(Jkeep|
+    JR JL 6
+  ) JZ
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+

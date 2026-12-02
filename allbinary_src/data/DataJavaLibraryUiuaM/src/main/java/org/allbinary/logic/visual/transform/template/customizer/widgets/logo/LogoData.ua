@@ -1,0 +1,115 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.template.customizer.widgets.logo
+# jclass LogoData extends Object
+# jfield LogoData NAME IMAGEPATH IMAGEFILENAME IMAGE
+# jglobal LogoData__sinit 0
+# jglobal LogoData__sv_instance 0
+# jfn LogoData__sget_instance 0
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:LogoData__clinit/0}} []
+  JR JG {{g:LogoData__sv_instance}}
+  Jret
+)
+# jend
+# jfn LogoData__sset_instance 1
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:LogoData__clinit/0}} []
+  JGS {{g:LogoData__sv_instance}} JL 2
+  JR JL 2
+  Jret
+)
+# jend
+# jfn LogoData__clinit 0
+(|2.2
+  ⊂[0 0]
+  ⨬(Jkeep|JR 0) ≠ 0 JG {{g:LogoData__sinit}}
+  ⨬(Jkeep|
+    JGS {{g:LogoData__sinit}} 1
+    ◌ J {{f:Object__clinit/0}} []
+    JGS {{g:LogoData__sv_instance}} J {{f:LogoData__new_0/0}} []
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn LogoData__initFields 1
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:LogoData__uset_NAME/2}} ˜⊂{{l:jls_156849e652a4c29e}} ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    ◌ J {{f:LogoData__uset_IMAGEPATH/2}} ˜⊂{{l:jls_b52697de39843d4c}} ¤ JL 2
+    JX
+  ) JZ
+  ⨬(Jkeep|
+    ◌ J {{f:LogoData__uset_IMAGEFILENAME/2}} ˜⊂{{l:jls_bc4ce780b9b919f4}} ¤ JL 2
+    JX
+  ) JZ
+  ⨬(Jkeep|
+    ◌ J {{f:LogoData__uset_IMAGE/2}} ˜⊂{{l:jls_8ea638b8da6502cd}} ¤ JL 2
+    JX
+  ) JZ
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn LogoData__s_getInstance_0 0
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:LogoData__clinit/0}} []
+  JR J {{f:LogoData__sget_instance/0}} []
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn LogoData__init_0 1
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:Object__init_0/1}} ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    ◌ J {{f:LogoData__initFields/1}} ¤ JL 2
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn LogoData__new_0 0
+(|2.2
+  JLocals 3
+  ◌ J {{f:LogoData__clinit/0}} []
+  JS 2 JnewL ˜⊂{{s:LogoData}} ¤ {{c:LogoData}}
+  ◌ J {{f:LogoData__init_0/1}} ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    JR JL 2
+  ) JZ
+  Jret
+)
+# jend
+# The String literals (UTF-16 code units) of this file
+# jlit jls_156849e652a4c29e 76 79 71 79 95 78 65 77 69
+# jlit jls_b52697de39843d4c 76 79 71 79 95 73 77 65 71 69 95 80 65 84 72
+# jlit jls_bc4ce780b9b919f4 76 79 71 79 95 73 77 65 71 69 95 70 73 76 69 95 78 65 77 69
+# jlit jls_8ea638b8da6502cd 76 79 71 79 95 73 77 65 71 69
+

@@ -1,0 +1,48 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.init.db
+# jinterface DatabaseConnectionInfoInterface
+# jabstract DatabaseConnectionInfoInterface getUrl_0
+# jabstract DatabaseConnectionInfoInterface getJdbcDriver_0
+# jabstract DatabaseConnectionInfoInterface getName_0
+# jabstract DatabaseConnectionInfoInterface getUserName_0
+# jabstract DatabaseConnectionInfoInterface getPassword_0
+# jabstract DatabaseConnectionInfoInterface getHost_0
+# jabstract DatabaseConnectionInfoInterface getSchema_0
+# jabstract DatabaseConnectionInfoInterface getServer_0
+# jabstract DatabaseConnectionInfoInterface getPort_0
+# jabstract DatabaseConnectionInfoInterface setJdbcDriver_1
+# jabstract DatabaseConnectionInfoInterface setName_1
+# jabstract DatabaseConnectionInfoInterface setUserName_1
+# jabstract DatabaseConnectionInfoInterface setPassword_1
+# jabstract DatabaseConnectionInfoInterface setSchema_1
+# jabstract DatabaseConnectionInfoInterface setServer_1
+# jabstract DatabaseConnectionInfoInterface setPort_1
+# jabstract DatabaseConnectionInfoInterface getUserNameKey_0
+# jabstract DatabaseConnectionInfoInterface getPasswordKey_0
+# jglobal DatabaseConnectionInfoInterface__sinit 0
+# jfn DatabaseConnectionInfoInterface__clinit 0
+(|2.2
+  ⊂[0 0]
+  ⨬(Jkeep|JR 0) ≠ 0 JG {{g:DatabaseConnectionInfoInterface__sinit}}
+  ⨬(Jkeep|
+    JGS {{g:DatabaseConnectionInfoInterface__sinit}} 1
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+

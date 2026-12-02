@@ -1,0 +1,130 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.terrain
+# jclass TerrainEvent extends AllBinaryEventObject
+# jfield TerrainEvent basicTerrainInfo
+# jglobal TerrainEvent__sinit 0
+# jfn TerrainEvent__clinit 0
+(|2.2
+  ⊂[0 0]
+  ⨬(Jkeep|JR 0) ≠ 0 JG {{g:TerrainEvent__sinit}}
+  ⨬(Jkeep|
+    JGS {{g:TerrainEvent__sinit}} 1
+    ◌ J {{f:AllBinaryEventObject__clinit/0}} []
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn TerrainEvent__initFields 1
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:TerrainEvent__uset_basicTerrainInfo/2}} ⊂⊙(J {{f:BasicTerrainInfo__sget_NULL_BASIC_TERRAIN_INFO/0}} []) ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn TerrainEvent__init_1 2
+(|2.2
+  JLocals 5
+  JS 4 JL 3
+  ◌ J {{f:AllBinaryEventObject__init_1/2}} JAL 4 ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    ◌ J {{f:TerrainEvent__initFields/1}} ¤ JL 2
+    ◌ J {{f:jm_setBasicTerrainInfo_1__hO/2}} ⊂⊙(J {{f:TerrainEvent__uget_basicTerrainInfo/1}} ¤ JL 2) ¤ JL 2
+    JX
+  ) JZ
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn TerrainEvent__new_1 1
+(|2.2
+  JLocals 4
+  ◌ J {{f:TerrainEvent__clinit/0}} []
+  JS 3 JnewL ˜⊂{{s:TerrainEvent}} ¤ {{c:TerrainEvent}}
+  ◌ J {{f:TerrainEvent__init_1/2}} JAL 2 ¤ JL 3
+  JX
+  ⨬(Jkeep|
+    JR JL 3
+  ) JZ
+  Jret
+)
+# jend
+# jfn TerrainEvent__m_toString_0 1
+(|2.2
+  JLocals 4
+  JS 3 J {{f:StringMaker__new_0/0}} []
+  JX
+  ⨬(Jkeep|
+    ◌ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_6262a9557176bbeb}} ¤ JL 3
+    JX
+  ) JZ
+  ⨬(Jkeep|
+    ◌ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_5b15767b3f1437dd}} ¤ JL 3
+    JX
+  ) JZ
+  ⨬(Jkeep|
+    ◌ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:TerrainEvent__uget_basicTerrainInfo/1}} ¤ JL 2) ¤ JL 3
+    JX
+  ) JZ
+  ⨬(Jkeep|
+    JR J {{f:jm_toString_0/1}} ¤ JL 3
+  ) JZ
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn TerrainEvent__m_getBasicTerrainInfo_0 1
+(|2.2
+  ⊂[0 0]
+  JR J {{f:TerrainEvent__uget_basicTerrainInfo/1}} ¤ JL 2
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn TerrainEvent__m_setBasicTerrainInfo_1__pO 2
+(|2.2
+  JLocals 5
+  JS 4 JL 3
+  ◌ J {{f:TerrainEvent__uset_basicTerrainInfo/2}} JAL 4 ¤ JL 2
+  JR 0
+  Jret
+)
+# jend
+# jfn TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO 2
+(|2.2
+  JLocals 5
+  JS 4 JL 3
+  ◌ J {{f:TerrainEvent__uset_basicTerrainInfo/2}} JAL 4 ¤ JL 2
+  JR 0
+  Jret
+)
+# jend
+# The String literals (UTF-16 code units) of this file
+# jlit jls_6262a9557176bbeb 84 101 114 114 97 105 110 69 118 101 110 116 58 32 10
+# jlit jls_5b15767b3f1437dd 76 97 121 101 114 73 110 116 101 114 102 97 99 101 58 32
+

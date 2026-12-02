@@ -1,0 +1,87 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game
+# jclass GameInfoCopyFactory extends Object
+# jglobal GameInfoCopyFactory__sinit 0
+# jfn GameInfoCopyFactory__clinit 0
+(|2.2
+  ⊂[0 0]
+  ⨬(Jkeep|JR 0) ≠ 0 JG {{g:GameInfoCopyFactory__sinit}}
+  ⨬(Jkeep|
+    JGS {{g:GameInfoCopyFactory__sinit}} 1
+    ◌ J {{f:Object__clinit/0}} []
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn GameInfoCopyFactory__initFields 1
+(|2.2
+  ⊂[0 0]
+  JR 0
+  Jret
+)
+# jend
+# jfn GameInfoCopyFactory__init_0 1
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:Object__init_0/1}} ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    JR J {{f:GameInfoCopyFactory__initFields/1}} ¤ JL 2
+  ) JZ
+  Jret
+)
+# jend
+# jfn GameInfoCopyFactory__new_0 0
+(|2.2
+  JLocals 3
+  ◌ J {{f:GameInfoCopyFactory__clinit/0}} []
+  JS 2 JnewL ˜⊂{{s:GameInfoCopyFactory}} ¤ {{c:GameInfoCopyFactory}}
+  ◌ J {{f:GameInfoCopyFactory__init_0/1}} ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    JR JL 2
+  ) JZ
+  Jret
+)
+# jend
+# jfn GameInfoCopyFactory__s_getInstanceMaxLevel_2__pOI 2
+(|2.2
+  JLocals 6
+  ◌ J {{f:GameInfoCopyFactory__clinit/0}} []
+  JS 4 JL 2
+  JS 5 JL 3
+  JR J {{f:GameInfo__new_5/5}} ⊂⊙(J {{f:jm_getCurrentLevel_0/1}} ¤ JL 4) JAL 5 ⊂⊙(J {{f:jm_getPlayerType_0/1}} ¤ JL 4) ⊂⊙(J {{f:jm_getGameMode_0/1}} ¤ JL 4) ¤ J {{f:jm_getGameType_0/1}} ¤ JL 4
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn GameInfoCopyFactory__s_getInstance_1__pO 1
+(|2.2
+  JLocals 4
+  ◌ J {{f:GameInfoCopyFactory__clinit/0}} []
+  JS 3 JL 2
+  JR J {{f:GameInfo__new_5/5}} ⊂⊙(J {{f:jm_getCurrentLevel_0/1}} ¤ JL 3) ⊂⊙(J {{f:jm_getHighestLevel_0/1}} ¤ JL 3) ⊂⊙(J {{f:jm_getPlayerType_0/1}} ¤ JL 3) ⊂⊙(J {{f:jm_getGameMode_0/1}} ¤ JL 3) ¤ J {{f:jm_getGameType_0/1}} ¤ JL 3
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+

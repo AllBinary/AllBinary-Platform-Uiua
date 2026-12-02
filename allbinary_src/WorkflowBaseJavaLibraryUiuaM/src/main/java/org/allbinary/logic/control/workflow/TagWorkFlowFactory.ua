@@ -1,0 +1,242 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.control.workflow
+# jclass TagWorkFlowFactory extends Object
+# jfield TagWorkFlowFactory logUtil
+# jglobal TagWorkFlowFactory__sinit 0
+# jglobal TagWorkFlowFactory__sv_instance 0
+# jfn TagWorkFlowFactory__sget_instance 0
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:TagWorkFlowFactory__clinit/0}} []
+  JR JG {{g:TagWorkFlowFactory__sv_instance}}
+  Jret
+)
+# jend
+# jfn TagWorkFlowFactory__sset_instance 1
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:TagWorkFlowFactory__clinit/0}} []
+  JGS {{g:TagWorkFlowFactory__sv_instance}} JL 2
+  JR JL 2
+  Jret
+)
+# jend
+# jfn TagWorkFlowFactory__clinit 0
+(|2.2
+  ⊂[0 0]
+  ⨬(Jkeep|JR 0) ≠ 0 JG {{g:TagWorkFlowFactory__sinit}}
+  ⨬(Jkeep|
+    JGS {{g:TagWorkFlowFactory__sinit}} 1
+    ◌ J {{f:Object__clinit/0}} []
+    JGS {{g:TagWorkFlowFactory__sv_instance}} J {{f:TagWorkFlowFactory__new_0/0}} []
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn TagWorkFlowFactory__initFields 1
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:TagWorkFlowFactory__uset_logUtil/2}} ⊂⊙(J {{f:LogUtil__s_getInstance_0/0}} []) ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn TagWorkFlowFactory__s_getInstance_0 0
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:TagWorkFlowFactory__clinit/0}} []
+  JR J {{f:TagWorkFlowFactory__sget_instance/0}} []
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn TagWorkFlowFactory__init_0 1
+(|2.2
+  ⊂[0 0]
+  ◌ J {{f:Object__init_0/1}} ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    ◌ J {{f:TagWorkFlowFactory__initFields/1}} ¤ JL 2
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn TagWorkFlowFactory__new_0 0
+(|2.2
+  JLocals 3
+  ◌ J {{f:TagWorkFlowFactory__clinit/0}} []
+  JS 2 JnewL ˜⊂{{s:TagWorkFlowFactory}} ¤ {{c:TagWorkFlowFactory}}
+  ◌ J {{f:TagWorkFlowFactory__init_0/1}} ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    JR JL 2
+  ) JZ
+  Jret
+)
+# jend
+# jfn TagWorkFlowFactory__m_getInstance_3__pOOO 4
+(|2.2
+  JLocals 15
+  JS 6 JL 3
+  JS 7 JL 4
+  JS 8 JL 5
+  ⍢(
+    JS 9 J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:DynamicObjectData__sget_NAME/0}} []) ¤ JL 7
+    ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
+    ⨬(Jkeep|
+      JS 10 J {{f:jr_newArray/1}} ¤ 2
+      ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
+    ) JZ
+    ⨬(Jkeep|
+      JS 11 J {{f:jr_newArray/1}} ¤ 2
+      ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
+    ) JZ
+    ⨬(Jkeep|
+      ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jr_classNameOf/1}} ¤ JL 7) ˜⊂0 ¤ JL 11
+      ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
+    ) JZ
+    ⨬(Jkeep|
+      ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_getClass_2__hOS/3}} ˜⊂{{l:jls_a9d13ba130eb6e27}} JAL 6 ¤ J {{f:AbeFactory__s_getInstance_0/0}} []) ˜⊂1 ¤ JL 11
+      ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
+    ) JZ
+    ⨬(Jkeep|
+      ◌ J {{f:jr_aset/3}} JAL 7 ˜⊂0 ¤ JL 10
+      ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
+    ) JZ
+    ⨬(Jkeep|
+      ◌ J {{f:jr_aset/3}} JAL 8 ˜⊂1 ¤ JL 10
+      ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
+    ) JZ
+    ⨬(Jkeep|
+      JR J {{f:jm_getInstance_4__hOSAA/5}} JAL 10 JAL 11 JAL 9 JAL 6 ¤ J {{f:AbeFactory__s_getInstance_0/0}} []
+    ) JZ
+    ⨬(Jkeep|
+      JBK
+    ) JZ
+  | JZ
+  )
+  JCB
+  ⨬(Jkeep|
+    ⨬(
+      ⨬(
+        Jkeep
+      |
+        JS 12 JG {{g:jexc}}
+        JGS {{g:jexc}} 0
+        ⨬(
+          Jkeep
+        |
+          JS 9 J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:DynamicObjectData__sget_NAME/0}} []) ¤ JL 7
+          JX
+          ⨬(Jkeep|
+            JS 13 J {{f:StringMaker__new_0/0}} []
+            JX
+          ) JZ
+          ⨬(Jkeep|
+            ◌ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_7f2f4d2e94904c14}} ¤ JL 13
+            JX
+          ) JZ
+          ⨬(Jkeep|
+            ◌ J {{f:jm_append_1__hS/2}} JAL 9 ¤ JL 13
+            JX
+          ) JZ
+          ⨬(Jkeep|
+            ◌ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_4046b8e7ea8e484f}} ¤ JL 13
+            JX
+          ) JZ
+          ⨬(Jkeep|
+            ◌ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jr_classNameOf/1}} ¤ J {{f:TagWorkFlowFactory__sget_instance/0}} []) ¤ JL 13
+            JX
+          ) JZ
+          ⨬(Jkeep|
+            JS 14 J {{f:CommonStrings__s_getInstance_0/0}} []
+            JX
+          ) JZ
+          ⨬(Jkeep|
+            ◌ J {{f:jm_put_4__hSOSU/5}} JAL 12 ⊂⊙(J {{f:jgetf_GET_INSTANCE/1}} ¤ JL 14) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 13) ¤ J {{f:TagWorkFlowFactory__uget_logUtil/1}} ¤ JL 2
+            JX
+          ) JZ
+        ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_TAGHELPERFACTORYERROR/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
+        ⨬(Jkeep|
+          ◌ J {{f:jthrow/1}} ¤ JL 12
+          JX
+        ) JZ
+      ) ⨬(Jno|≠0 J {{f:jr_catch/1}} ¤ {{c:Exception}}) ≠ 0 JG {{g:jexc}}
+    |
+      JS 12 JG {{g:jexc}}
+      JGS {{g:jexc}} 0
+      ⨬(
+        Jkeep
+      |
+        JS 9 J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:DynamicObjectData__sget_NAME/0}} []) ¤ JL 7
+        JX
+        ⨬(Jkeep|
+          JS 13 J {{f:StringMaker__new_0/0}} []
+          JX
+        ) JZ
+        ⨬(Jkeep|
+          ◌ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_7f2f4d2e94904c14}} ¤ JL 13
+          JX
+        ) JZ
+        ⨬(Jkeep|
+          ◌ J {{f:jm_append_1__hS/2}} JAL 9 ¤ JL 13
+          JX
+        ) JZ
+        ⨬(Jkeep|
+          ◌ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_4046b8e7ea8e484f}} ¤ JL 13
+          JX
+        ) JZ
+        ⨬(Jkeep|
+          ◌ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jr_classNameOf/1}} ¤ J {{f:TagWorkFlowFactory__sget_instance/0}} []) ¤ JL 13
+          JX
+        ) JZ
+        ⨬(Jkeep|
+          JS 14 J {{f:CommonStrings__s_getInstance_0/0}} []
+          JX
+        ) JZ
+        ⨬(Jkeep|
+          ◌ J {{f:jm_put_4__hSOSU/5}} JAL 12 ⊂⊙(J {{f:jgetf_GET_INSTANCE/1}} ¤ JL 14) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 13) ¤ J {{f:TagWorkFlowFactory__uget_logUtil/1}} ¤ JL 2
+          JX
+        ) JZ
+      ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_TAGHELPERFACTORYERROR/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
+      ⨬(Jkeep|
+        ◌ J {{f:jthrow/1}} ¤ JL 12
+        JX
+      ) JZ
+    ) ⨬(Jno|≠0 J {{f:jr_catch/1}} ¤ {{c:LicensingException}}) ≠ 0 JG {{g:jexc}}
+  ) JZ
+  ⨬(Jkeep|
+    JX
+  ) JZ
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# The String literals (UTF-16 code units) of this file
+# jlit jls_a9d13ba130eb6e27 106 97 118 97 120 46 115 101 114 118 108 101 116 46 106 115 112 46 80 97 103 101 67 111 110 116 101 120 116
+# jlit jls_7f2f4d2e94904c14 70 97 105 108 101 100 32 84 111 32 71 101 116 32 73 110 115 116 97 110 99 101 58 32
+# jlit jls_4046b8e7ea8e484f 45 62
+
