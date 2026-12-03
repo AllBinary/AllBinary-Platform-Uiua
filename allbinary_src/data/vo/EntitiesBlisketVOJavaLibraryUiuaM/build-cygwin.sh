@@ -121,7 +121,10 @@ short_tree="$(mktemp -d /tmp/uiuaXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java -Dfile.encoding=UTF-8 -Xss64m -cp "$classes" org.allbinary.converter.uiua.UiuaProgramGenerator . jprogram.ua)" || { echo "$generated"; exit 1; }
+# -own: this module's sources. Tier 3: a program of more than 5800 functions keeps only the module's own functions and what
+# they reach (rapid type analysis; base and microemu stay whole), and a program of more than 65500 lines (Uiua refuses a
+# file of more than 65535) has each function body joined to one line that runs the same
+generated="$(java -Xmx2g -Dfile.encoding=UTF-8 -Xss64m -cp "$classes" org.allbinary.converter.uiua.UiuaProgramGenerator . jprogram.ua "-own=$(cygpath -m "$source_dir")")" || { echo "$generated"; exit 1; }
 echo "$generated" | grep -v '^Uiua program: same name' | head -100
 # The classes the program has, so an optional dependency adder adds only classes no file defines
 grep -h -o -E "^# j(class|interface) [A-Za-z0-9_\$]+" -r --include='*.ua' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
@@ -138,13 +141,20 @@ errors=$((errors + findings))
 timeout "$run_seconds" "$compiler" run --no-format jprogram.ua < /dev/null > "$object_dir/run.txt" 2>&1
 status=$?
 diagnostics="$(grep -E '^(Error|Warning)' "$object_dir/run.txt" | grep -v -c 'Split this into multiple lines')"
-grep -v -E '^(Style:|Advice:)' "$object_dir/run.txt" | grep -v -E 'Split this into multiple lines' | grep -v -E '^\s*(at |[0-9]+ \||[─ ]+$)' | head -40
+# Tier 3: a static initializer that left a Java exception is reported and reset by the run (not a failure); every reset
+# line and the count line "Uiua static initializers run: N (K left an exception)" are shown, the count line is required
+grep -E '^Uiua static initializer' "$object_dir/run.txt"
+grep -v -E '^(Style:|Advice:)' "$object_dir/run.txt" | grep -v -E '^Uiua static initializer' | grep -v -E 'Split this into multiple lines' | grep -v -E '^\s*(at |[0-9]+ \||[─ ]+$)' | head -40
 grep -A3 -E '^(Error|Warning)' "$object_dir/run.txt" | grep -v -E '^(Style:|Advice:)' | grep -v -B1 -A2 'Split this into multiple lines' | head -40
 if grep -q -E 'has overflowed its stack|panicked' "$object_dir/run.txt"; then
     errors=$((errors + 1))
 fi
 errors=$((errors + diagnostics))
 if [ "$status" != "0" ] || ! grep -q "^Uiua program initialized" "$object_dir/run.txt"; then
+    errors=$((errors + 1))
+fi
+if ! grep -q -E "^Uiua static initializers run: [0-9]+ \([0-9]+ left an exception\)" "$object_dir/run.txt"; then
+    echo "Uiua: no static initializer count line"
     errors=$((errors + 1))
 fi
 if [ "$errors" = "0" ]; then
