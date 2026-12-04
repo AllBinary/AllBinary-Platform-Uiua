@@ -138,6 +138,14 @@ errors=$((errors + findings))
 # The compile and the run (stdin closed). The formatter's line length advice (Style/Advice/"Split this into multiple
 # lines" warnings) is not a finding; every other Error or Warning is (a declared signature that is not the inferred one
 # is only a Warning in Uiua)
+# Tier 3: Uiua's compile time grows faster than the program (a pruned root program of 11000 functions takes more than 10
+# minutes), so the run's cap is the flag or 0.15 s per function of the program, whichever is more (base stays at the flag)
+functions="$(echo "$generated" | sed -n 's/^Uiua program: [0-9]* files, [0-9]* classes, \([0-9]*\) functions.*/\1/p' | tail -1)"
+scaled=$(( ${functions:-0} * 15 / 100 ))
+if [ "$scaled" -gt "$run_seconds" ]; then
+    echo "Uiua run cap: $scaled s for ${functions} functions"
+    run_seconds="$scaled"
+fi
 timeout "$run_seconds" "$compiler" run --no-format jprogram.ua < /dev/null > "$object_dir/run.txt" 2>&1
 status=$?
 diagnostics="$(grep -E '^(Error|Warning)' "$object_dir/run.txt" | grep -v -c 'Split this into multiple lines')"
