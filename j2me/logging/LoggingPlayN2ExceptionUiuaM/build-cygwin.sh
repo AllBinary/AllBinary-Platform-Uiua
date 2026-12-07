@@ -1,8 +1,11 @@
 #!/usr/bin/env bash
 
-# Checks the Uiua files the Uiua converter generated. The Uiua files are the Goose converter's output translated to Uiua
-# 0.19 (GooseToUiuaTranslator), so a project is one program like Goose: the runtime (allbinary_java.ua natives and the
-# translated Goose runtime), the Uiua sources of the dependencies (META-INF/uiua/src of their jars) and this project are
+# Own converter and runtime (2026-12): the Uiua files now come from the Uiua converter's own XSL (converter/uiua),
+# not from the Goose output translated as said below, and the runtime class files in workuiua J2SEForUiuaLibraryUiuaM are
+# Uiua source (the Goose route that first made them is retired: planned_language_build/uiua/retired_goose_route).
+# Checks the Uiua files the Uiua converter generated. The Uiua files were once the Goose converter's output translated to Uiua
+# 0.19 (by the old route translator), so a project is one program like Goose: the runtime (allbinary_java.ua natives,
+# allbinary_uiua.ua and the class files, all Uiua source now), the Uiua sources of the dependencies (META-INF/uiua/src of their jars) and this project are
 # copied to one tree and UiuaProgramGenerator writes jprogram.ua, one Uiua program (the native functions, one self
 # recursive function J with a branch per Java function: every file's functions and the generated method dispatchers and
 # field accessors, the memory with the globals and String literals, and the run). The generator reports missing
@@ -111,9 +114,10 @@ fi
 cp -R "$source_dir/." "$tree/"
 echo "Uiua files: $(find "$source_dir" -type f -name '*.ua' | wc -l)"
 
-# The generator (with the translator: the generated functions are written in Goose and translated)
+# The generator (ownconv b26: the generated functions are written as Uiua directly by UiuaGeneratedCode and UiuaSourceText;
+# the Goose route translator is no longer compiled)
 classes="$(cygpath -m "$object_dir/classes")"
-javac -nowarn -encoding ISO-8859-1 -d "$classes" "$converter/GooseToUiuaTranslator.java" "$converter/UiuaProgramGenerator.java" || { echo "Uiua build failed: the generator does not compile" >&2; exit 1; }
+javac -nowarn -encoding ISO-8859-1 -d "$classes" "$converter/UiuaGeneratedCode.java" "$converter/UiuaSourceText.java" "$converter/UiuaProgramGenerator.java" || { echo "Uiua build failed: the generator does not compile" >&2; exit 1; }
 
 # A deep project folder plus a deep package can pass the Windows 260 character path limit, so the program is made in a
 # short temporary copy of the tree
