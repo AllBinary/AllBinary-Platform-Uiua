@@ -63,7 +63,7 @@
         <module>../../../../workuiua/j2me/media/graphics/FormJSEJavaLibraryUiuaM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryUiuaM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryUiuaM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryUiuaM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryUiuaM</module>-->
 

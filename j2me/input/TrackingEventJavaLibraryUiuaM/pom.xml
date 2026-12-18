@@ -92,7 +92,7 @@
         </dependency>
         -->
 
-        <!-- Uiua: AndroidUtil of J2MEForJ2MEJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the Uiua check of a module requires every file of its dependencies) -->
+        <!-- F*: AndroidUtil of J2MEForJ2MEJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEForJ2MEJavaLibraryUiua</artifactId>
@@ -101,7 +101,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Uiua: Features of GameConfigurationJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the Uiua check of a module requires every file of its dependencies) -->
+        <!-- F*: Features of GameConfigurationJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJavaLibraryUiua</artifactId>
@@ -110,7 +110,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Uiua: HardwareFactory of NoHardwareJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the Uiua check of a module requires every file of its dependencies) -->
+        <!-- F*: HardwareFactory of NoHardwareJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoHardwareJavaLibraryUiua</artifactId>
@@ -119,7 +119,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Uiua: LogFormatUtil of LogJ2MEJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the Uiua check of a module requires every file of its dependencies) -->
+        <!-- F*: LogFormatUtil of LogJ2MEJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>LogJ2MEJavaLibraryUiua</artifactId>
@@ -128,7 +128,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Uiua: Memory of ApplicationStatisticsJ2MELibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the Uiua check of a module requires every file of its dependencies) -->
+        <!-- F*: Memory of ApplicationStatisticsJ2MELibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ApplicationStatisticsJ2MELibraryUiua</artifactId>
@@ -137,7 +137,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Uiua: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the Uiua check of a module requires every file of its dependencies) -->
+        <!-- F*: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>OpenGLNoneOtherJavaLibraryUiua</artifactId>
@@ -146,7 +146,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Uiua: OperatingSystemFactory of NoSystemJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the Uiua check of a module requires every file of its dependencies) -->
+        <!-- F*: OperatingSystemFactory of NoSystemJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoSystemJavaLibraryUiua</artifactId>
@@ -155,7 +155,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Uiua: ThreadObjectUtil of ThreadJ2MELibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the Uiua check of a module requires every file of its dependencies) -->
+        <!-- F*: ThreadObjectUtil of ThreadJ2MELibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ThreadJ2MELibraryUiua</artifactId>
@@ -164,7 +164,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Uiua: ABCustomGaugeItem of NullCustomUIPreJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the Uiua check of a module requires every file of its dependencies) -->
+        <!-- F*: ABCustomGaugeItem of NullCustomUIPreJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NullCustomUIPreJavaLibraryUiua</artifactId>
@@ -173,7 +173,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Uiua: ImageCache of ImageCacheJ2MEJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the Uiua check of a module requires every file of its dependencies) -->
+        <!-- F*: ImageCache of ImageCacheJ2MEJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ImageCacheJ2MEJavaLibraryUiua</artifactId>
@@ -182,7 +182,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Uiua: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the Uiua check of a module requires every file of its dependencies) -->
+        <!-- F*: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJ2MEJavaLibraryUiua</artifactId>
@@ -191,7 +191,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Uiua: MIDPUtil of J2MEOnlyJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the Uiua check of a module requires every file of its dependencies) -->
+        <!-- F*: MIDPUtil of J2MEOnlyJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEOnlyJavaLibraryUiua</artifactId>
@@ -200,7 +200,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Uiua: MultiPlayerGameFeatureFactory of TempJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the Uiua check of a module requires every file of its dependencies) -->
+        <!-- F*: MultiPlayerGameFeatureFactory of TempJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TempJavaLibraryUiua</artifactId>
@@ -209,7 +209,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Uiua: TouchJ2ME of TouchJ2MENoneJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the Uiua check of a module requires every file of its dependencies) -->
+        <!-- F*: TouchJ2ME of TouchJ2MENoneJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TouchJ2MENoneJavaLibraryUiua</artifactId>
@@ -218,7 +218,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Uiua: GDResources of GameResourceNoneJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the Uiua check of a module requires every file of its dependencies) -->
+        <!-- F*: GDResources of GameResourceNoneJavaLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary.game</groupId>
             <artifactId>GameResourceNoneJavaLibraryUiua</artifactId>
@@ -227,7 +227,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- Uiua: ResourceUtil of PCResourceLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the Uiua check of a module requires every file of its dependencies) -->
+        <!-- F*: ResourceUtil of PCResourceLibraryUiua is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>PCResourceLibraryUiua</artifactId>
