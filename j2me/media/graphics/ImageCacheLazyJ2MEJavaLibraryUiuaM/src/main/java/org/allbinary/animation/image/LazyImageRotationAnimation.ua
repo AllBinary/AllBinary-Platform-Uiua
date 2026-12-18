@@ -612,26 +612,26 @@
   Jret
 )
 # jend
-# jfn LazyImageRotationAnimation__init_1 2
+# jfn ActualRotationAnimation__init_1 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:RotationAnimation__init_3/4}} ⊂⊙(J {{f:LazyImageRotationAnimation__uget_animationBehavior/1}} ¤ JL 2) ⊂⊙(J {{f:CircularIndexUtil__s_createInstance_1__hI/1}} ¤ 4) ⊂⊙(J {{f:AngleInfo__s_getInstance_1__hI/1}} ¤ J {{f:jgetf_QUARTER_TOTAL_ANGLE/1}} ¤ J {{f:AngleFactory__s_getInstance_0/0}} []) ¤ JL 2
+  ◌ J {{f:RotationAnimation__init_3/4}} ⊂⊙(J {{f:ActualRotationAnimation__uget_animationBehavior/1}} ¤ JL 2) ⊂⊙(J {{f:CircularIndexUtil__s_createInstance_1__hI/1}} ¤ 4) ⊂⊙(J {{f:AngleInfo__s_getInstance_1__hI/1}} ¤ J {{f:jgetf_QUARTER_TOTAL_ANGLE/1}} ¤ J {{f:AngleFactory__s_getInstance_0/0}} []) ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:LazyImageRotationAnimation__initFields/1}} ¤ JL 2
-    ◌ J {{f:LazyImageRotationAnimation__uset_lazyImageRotationAnimation/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:ActualRotationAnimation__initFields/1}} ¤ JL 2
+    ◌ J {{f:ActualRotationAnimation__uset_lazyImageRotationAnimation/2}} JAL 4 ¤ JL 2
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn LazyImageRotationAnimation__new_1 1
+# jfn ActualRotationAnimation__new_1 1
 (|2.2
   JLocals 4
-  ◌ J {{f:LazyImageRotationAnimation__clinit/0}} []
-  JS 3 JnewL ˜⊂{{s:LazyImageRotationAnimation}} ¤ {{c:LazyImageRotationAnimation}}
-  ◌ J {{f:LazyImageRotationAnimation__init_1/2}} JAL 2 ¤ JL 3
+  ◌ J {{f:ActualRotationAnimation__clinit/0}} []
+  JS 3 JnewL ˜⊂{{s:ActualRotationAnimation}} ¤ {{c:ActualRotationAnimation}}
+  ◌ J {{f:ActualRotationAnimation__init_1/2}} JAL 2 ¤ JL 3
   JX
   ⨬(Jkeep|
     JR JL 3
@@ -639,36 +639,36 @@
   Jret
 )
 # jend
-# jfn LazyImageRotationAnimation__m_setFrame_1__pI 2
+# jfn ActualRotationAnimation__m_setFrame_1__pI 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:LazyImageRotationAnimation__uset_index/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ActualRotationAnimation__uset_index/2}} JAL 4 ¤ JL 2
   JR 0
   Jret
 )
 # jend
-# jfn LazyImageRotationAnimation__m_getFrame_0 1
+# jfn ActualRotationAnimation__m_getFrame_0 1
 (|2.2
   ⊂[0 0]
-  JR J {{f:LazyImageRotationAnimation__uget_index/1}} ¤ JL 2
+  JR J {{f:ActualRotationAnimation__uget_index/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn LazyImageRotationAnimation__m_paintXY_3__pOII 4
+# jfn ActualRotationAnimation__m_paintXY_3__pOII 4
 (|2.2
   JLocals 11
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
   ⍢(
-    ◌ J {{f:jm_insertFirst_1__hO/2}} JAL 2 ¤ J {{f:ImageCacheFactory__s_getInstance_0/0}} []
+    ◌ J {{f:jm_insertFirst_1__hO/2}} ⊂⊙(J {{f:ActualRotationAnimation__uget_jouter/1}} ¤ JL 2) ¤ J {{f:ImageCacheFactory__s_getInstance_0/0}} []
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jsetf_animation/2}} ⊂⊙(J {{f:jgetf_NULL_INDEX_ANIMATION/1}} ¤ J {{f:LazyImageRotationAnimation__uget_lazyImageRotationAnimation/1}} ¤ JL 2) ¤ J {{f:LazyImageRotationAnimation__uget_lazyImageRotationAnimation/1}} ¤ JL 2
+      ◌ J {{f:jsetf_animation/2}} ⊂⊙(J {{f:jgetf_NULL_INDEX_ANIMATION/1}} ¤ J {{f:ActualRotationAnimation__uget_lazyImageRotationAnimation/1}} ¤ JL 2) ¤ J {{f:ActualRotationAnimation__uget_lazyImageRotationAnimation/1}} ¤ JL 2
       JBK
     ) JZ
   | JZ
@@ -682,7 +682,7 @@
     JS 10 J {{f:LogUtil__s_getInstance_0/0}} []
     JX
     ⨬(Jkeep|
-      ◌ J {{f:jm_put_4__hSOSU/5}} JAL 9 ⊂⊙(J {{f:jgetf_PROCESS/1}} ¤ J {{f:LazyImageRotationAnimation__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jgetf_EXCEPTION/1}} ¤ J {{f:LazyImageRotationAnimation__uget_commonStrings/1}} ¤ JL 2) ¤ JL 10
+      ◌ J {{f:jm_put_4__hSOSU/5}} JAL 9 ⊂⊙(J {{f:jgetf_PROCESS/1}} ¤ J {{f:ActualRotationAnimation__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jgetf_EXCEPTION/1}} ¤ J {{f:ActualRotationAnimation__uget_commonStrings/1}} ¤ JL 2) ¤ JL 10
       JX
     ) JZ
   ) ⨬(Jno|≠0 J {{f:jr_catch/1}} ¤ {{c:Exception}}) ≠ 0 JG {{g:jexc}}
@@ -695,7 +695,7 @@
   Jret
 )
 # jend
-# jfn LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII 5
+# jfn ActualRotationAnimation__m_paintThreedXYZ_4__pOIII 5
 (|2.2
   JLocals 13
   JS 7 JL 3
@@ -703,10 +703,10 @@
   JS 9 JL 5
   JS 10 JL 6
   ⍢(
-    ◌ J {{f:jm_insertFirst_1__hO/2}} JAL 2 ¤ J {{f:ImageCacheFactory__s_getInstance_0/0}} []
+    ◌ J {{f:jm_insertFirst_1__hO/2}} ⊂⊙(J {{f:ActualRotationAnimation__uget_jouter/1}} ¤ JL 2) ¤ J {{f:ImageCacheFactory__s_getInstance_0/0}} []
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jsetf_animation/2}} ⊂⊙(J {{f:jgetf_NULL_INDEX_ANIMATION/1}} ¤ J {{f:LazyImageRotationAnimation__uget_lazyImageRotationAnimation/1}} ¤ JL 2) ¤ J {{f:LazyImageRotationAnimation__uget_lazyImageRotationAnimation/1}} ¤ JL 2
+      ◌ J {{f:jsetf_animation/2}} ⊂⊙(J {{f:jgetf_NULL_INDEX_ANIMATION/1}} ¤ J {{f:ActualRotationAnimation__uget_lazyImageRotationAnimation/1}} ¤ JL 2) ¤ J {{f:ActualRotationAnimation__uget_lazyImageRotationAnimation/1}} ¤ JL 2
       JBK
     ) JZ
   | JZ
@@ -720,7 +720,7 @@
     JS 12 J {{f:LogUtil__s_getInstance_0/0}} []
     JX
     ⨬(Jkeep|
-      ◌ J {{f:jm_put_4__hSOSU/5}} JAL 11 ⊂⊙(J {{f:jgetf_PROCESS/1}} ¤ J {{f:LazyImageRotationAnimation__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jgetf_EXCEPTION/1}} ¤ J {{f:LazyImageRotationAnimation__uget_commonStrings/1}} ¤ JL 2) ¤ JL 12
+      ◌ J {{f:jm_put_4__hSOSU/5}} JAL 11 ⊂⊙(J {{f:jgetf_PROCESS/1}} ¤ J {{f:ActualRotationAnimation__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jgetf_EXCEPTION/1}} ¤ J {{f:ActualRotationAnimation__uget_commonStrings/1}} ¤ JL 2) ¤ JL 12
       JX
     ) JZ
   ) ⨬(Jno|≠0 J {{f:jr_catch/1}} ¤ {{c:Exception}}) ≠ 0 JG {{g:jexc}}

@@ -1162,7 +1162,7 @@
   Jret
 )
 # jend
-# jclass BuildingSteeringVisitor extends UnitWaypointBehavior
+# jclass BuildingSteeringVisitor extends SteeringVisitor
 # jfield BuildingSteeringVisitor jouter positionList
 # jouter BuildingSteeringVisitor UnitWaypointBehavior2
 # jglobal BuildingSteeringVisitor__sinit 0
@@ -1172,7 +1172,7 @@
   ⨬(Jkeep|JR 0) ≠ 0 JG {{g:BuildingSteeringVisitor__sinit}}
   ⨬(Jkeep|
     JGS {{g:BuildingSteeringVisitor__sinit}} 1
-    ◌ J {{f:UnitWaypointBehavior__clinit/0}} []
+    ◌ J {{f:SteeringVisitor__clinit/0}} []
     JR 0
   ) JZ
   Jret
@@ -1193,7 +1193,7 @@
 (|2.2
   ⊂[0 0]
   ◌ J {{f:BuildingSteeringVisitor__uset_jouter/2}} JAL 3 ¤ JL 2
-  ◌ J {{f:UnitWaypointBehavior__init_0/1}} ¤ JL 2
+  ◌ J {{f:SteeringVisitor__init_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR J {{f:BuildingSteeringVisitor__initFields/1}} ¤ JL 2
@@ -1214,7 +1214,7 @@
   Jret
 )
 # jend
-# jfn UnitWaypointBehavior2__m_visit_1__pO 2
+# jfn BuildingSteeringVisitor__m_visit_1__pO 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -1232,7 +1232,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          JS 8 J {{f:jm_buildingChase_2__hOO/3}} JAL 7 JAL 6 ¤ JL 2
+          JS 8 J {{f:jm_buildingChase_2__hOO/3}} JAL 7 JAL 6 ¤ J {{f:BuildingSteeringVisitor__uget_jouter/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -1242,7 +1242,7 @@
             ◌ J {{f:jm_clear_0/1}} ¤ J {{f:jm_getList_0/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ⨬(Jkeep|
-              ◌ J {{f:jm_clear_0/1}} ¤ J {{f:UnitWaypointBehavior2__uget_positionList/1}} ¤ JL 2
+              ◌ J {{f:jm_clear_0/1}} ¤ J {{f:BuildingSteeringVisitor__uget_positionList/1}} ¤ JL 2
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
             ⨬(Jkeep|
@@ -1290,10 +1290,10 @@
   Jret
 )
 # jend
-# jfn UnitWaypointBehavior2__m_getPositionList_0 1
+# jfn BuildingSteeringVisitor__m_getPositionList_0 1
 (|2.2
   ⊂[0 0]
-  JR J {{f:UnitWaypointBehavior2__uget_positionList/1}} ¤ JL 2
+  JR J {{f:BuildingSteeringVisitor__uget_positionList/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ

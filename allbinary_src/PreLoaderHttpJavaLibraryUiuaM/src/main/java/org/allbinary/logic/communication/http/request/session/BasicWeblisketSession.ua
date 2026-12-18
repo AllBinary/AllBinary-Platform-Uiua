@@ -168,7 +168,7 @@
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_setAttribute_2__hUS/3}} JAL 4 ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:StoreFrontData__s_getInstance_0/0}} []) ¤ J {{f:BasicWeblisketSession__uget_session/1}} ¤ JL 2
+  ◌ J {{f:jm_setAttribute_2__hSS/3}} JAL 4 ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:StoreFrontData__s_getInstance_0/0}} []) ¤ J {{f:BasicWeblisketSession__uget_session/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -249,7 +249,7 @@
 # jfn BasicWeblisketSession__m_getStoreName_0 1
 (|2.2
   ⊂[0 0]
-  JR J {{f:jm_getAttribute_1__hU/2}} ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:StoreFrontData__s_getInstance_0/0}} []) ¤ J {{f:BasicWeblisketSession__uget_session/1}} ¤ JL 2
+  JR J {{f:jm_getAttribute_1__hS/2}} ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:StoreFrontData__s_getInstance_0/0}} []) ¤ J {{f:BasicWeblisketSession__uget_session/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ

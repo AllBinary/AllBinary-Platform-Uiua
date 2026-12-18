@@ -12,12 +12,20 @@
 # classes, unresolved members, functions, globals and literals, calls with another argument count and names defined
 # twice. Then uiua runs the program (--no-format: the file is never rewritten): Uiua compiles the whole file first, so a
 # syntax error, an unknown name or a function whose stack signature is not the declared |2.2 (a Warning) fails it before
-# anything runs; then the run runs every static initializer, then "Uiua program initialized" (an error, a crash, a
-# timeout or any Error/Warning line other than the formatter's line length advice fails the module).
+# anything runs; then the run runs every static initializer.
+# Uiua integration s2 (2026-12-18, BQN / ReScript s1 / F* / Teal / C3 / Kit / Icon check standard): the generator's output
+# goes to a file and its exit status counts; it must print "Uiua generator findings: 0", "Uiua static initializers to run:
+# N" and a random "Uiua check key:" line (a new key per generation). The run (stdout and stderr) goes to run.out with CRs
+# stripped; it must exit 0 within the run cap, have no Uiua Error/Warning line (other than the formatter's line length
+# advice), no stack overflow or panic, and its last two non-empty lines must be exactly the key line and "Uiua static
+# initializers run: N (K left an exception)" with N = the generator's to-run count and K = the reset lines printed ("Uiua
+# static initializer X left exception E"). A static initializer that prints a count line and exits, a Uiua error, a
+# crash, an exit inside an initializer (System.exit really exits), values left on the stack (Uiua prints them at the end)
+# or a timeout fail the module; only Java exceptions are reported and reset. No retries.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # compiler: uiua.exe (the copy uiua_bigstack.exe beside it, with a 1 GB main thread stack, is used when it is there:
-# every Java call is a Uiua call); flags: the run's timeout in seconds
+# every Java call is a Uiua call); flags: the run's timeout in seconds (at least; see the run cap below)
 
 set -uo pipefail
 
@@ -40,10 +48,19 @@ if [ ! -d "$source_dir" ]; then
     echo "No Uiua sources: $source_dir"
     exit 0
 fi
+
+failed() {
+    echo "Uiua errors: $1"
+    echo "Uiua build failed: $artifact" >&2
+    if [ "$fail_on_error" = "true" ]; then
+        exit 1
+    fi
+    exit 0
+}
+
 if [ ! -x "$compiler" ]; then
     echo "Uiua not found: $compiler"
-    echo "Uiua build failed: $artifact" >&2
-    exit 1
+    failed "no compiler"
 fi
 big="$(dirname "$compiler")/uiua_bigstack.exe"
 if [ -x "$big" ]; then
@@ -117,7 +134,7 @@ echo "Uiua files: $(find "$source_dir" -type f -name '*.ua' | wc -l)"
 # The generator (ownconv b26: the generated functions are written as Uiua directly by UiuaGeneratedCode and UiuaSourceText;
 # the Goose route translator is no longer compiled)
 classes="$(cygpath -m "$object_dir/classes")"
-javac -nowarn -encoding ISO-8859-1 -d "$classes" "$converter/UiuaGeneratedCode.java" "$converter/UiuaSourceText.java" "$converter/UiuaProgramGenerator.java" || { echo "Uiua build failed: the generator does not compile" >&2; exit 1; }
+javac -nowarn -encoding ISO-8859-1 -d "$classes" "$converter/UiuaGeneratedCode.java" "$converter/UiuaSourceText.java" "$converter/UiuaProgramGenerator.java" > "$object_dir/javac.out" 2>&1 || { cat "$object_dir/javac.out"; failed "the generator does not compile"; }
 
 # A deep project folder plus a deep package can pass the Windows 260 character path limit, so the program is made in a
 # short temporary copy of the tree
@@ -126,56 +143,62 @@ trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
 # -own: this module's sources. Tier 3: a program of more than 5800 functions keeps only the module's own functions and what
-# they reach (rapid type analysis; base and microemu stay whole), and a program of more than 65500 lines (Uiua refuses a
+# they reach (rapid type analysis; base and microemu stay whole; it runs the static initializers of the module's own
+# classes, the dependencies' ones ran in their own module checks), and a program of more than 65500 lines (Uiua refuses a
 # file of more than 65535) has each function body joined to one line that runs the same
-generated="$(java -Xmx2g -Dfile.encoding=UTF-8 -Xss64m -cp "$classes" org.allbinary.converter.uiua.UiuaProgramGenerator . jprogram.ua "-own=$(cygpath -m "$source_dir")")" || { echo "$generated"; exit 1; }
-echo "$generated" | grep -v '^Uiua program: same name' | head -100
-# The classes the program has, so an optional dependency adder adds only classes no file defines
-grep -h -o -E "^# j(class|interface) [A-Za-z0-9_\$]+" -r --include='*.ua' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
-cp jprogram.ua "$object_dir/"
-
-errors=0
+java -Xmx2g -Dfile.encoding=UTF-8 -Xss64m -cp "$classes" org.allbinary.converter.uiua.UiuaProgramGenerator . jprogram.ua "-own=$(cygpath -m "$source_dir")" > "$object_dir/generator.raw" 2>&1 < /dev/null
+generator_status=$?
+tr -d '\r' < "$object_dir/generator.raw" > "$object_dir/generator.out"
+grep -v -E '^Uiua (program: same name|check key: )' "$object_dir/generator.out" | head -100
+if [ "$generator_status" != "0" ]; then
+    failed "generator exit $generator_status"
+fi
 # A class no file of the program defines, a member, function, global or literal no file of the program has, a call with
 # another argument count, a name defined twice or a file the translator could not read: the module fails
-findings="$(echo "$generated" | grep -c -E '^Uiua (missing class|unresolved|arity|duplicate|translation failed):')"
-errors=$((errors + findings))
+findings="$(grep -c -E '^Uiua (missing class|unresolved|arity|duplicate|translation failed):' "$object_dir/generator.out")"
+findings_line="$(grep -c -x -E 'Uiua generator findings: 0' "$object_dir/generator.out")"
+to_run="$(grep -x -E 'Uiua static initializers to run: [0-9]+' "$object_dir/generator.out")"
+key_line="$(grep -x -E 'Uiua check key: [0-9a-f]{32}' "$object_dir/generator.out")"
+if [ "$findings" != "0" ] || [ "$findings_line" != "1" ] || [ "$(echo "$to_run" | grep -c .)" != "1" ] || [ "$(echo "$key_line" | grep -c .)" != "1" ] || [ ! -s jprogram.ua ]; then
+    failed "generator findings $findings, findings line $findings_line, to-run line '${to_run}'"
+fi
+to_run="${to_run##* }"
+echo "Uiua static initializers to run: $to_run"
+# The classes the program has, so an optional dependency adder adds only classes no file defines
+grep -h -o -E "^# j(class|interface) [A-Za-z0-9_\$]+" -r --include='*.ua' . | while IFS= read -r line; do echo "${line##* }"; done | sort -u > "$object_dir/defined.txt"
+cp jprogram.ua "$object_dir/"
+
 # The compile and the run (stdin closed). The formatter's line length advice (Style/Advice/"Split this into multiple
 # lines" warnings) is not a finding; every other Error or Warning is (a declared signature that is not the inferred one
 # is only a Warning in Uiua)
 # Tier 3: Uiua's compile time grows faster than the program (a pruned root program of 11000 functions takes more than 10
 # minutes), so the run's cap is the flag or 0.15 s per function of the program, whichever is more (base stays at the flag)
-functions="$(echo "$generated" | sed -n 's/^Uiua program: [0-9]* files, [0-9]* classes, \([0-9]*\) functions.*/\1/p' | tail -1)"
+functions="$(grep -o -E '^Uiua program: [0-9]+ files, [0-9]+ classes, [0-9]+ functions' "$object_dir/generator.out" | tail -1 | grep -o -E '[0-9]+ functions' | grep -o -E '[0-9]+')"
 scaled=$(( ${functions:-0} * 15 / 100 ))
 if [ "$scaled" -gt "$run_seconds" ]; then
     echo "Uiua run cap: $scaled s for ${functions} functions"
     run_seconds="$scaled"
 fi
-timeout "$run_seconds" "$compiler" run --no-format jprogram.ua < /dev/null > "$object_dir/run.txt" 2>&1
-status=$?
-diagnostics="$(grep -E '^(Error|Warning)' "$object_dir/run.txt" | grep -v -c 'Split this into multiple lines')"
-# Tier 3: a static initializer that left a Java exception is reported and reset by the run (not a failure); every reset
-# line and the count line "Uiua static initializers run: N (K left an exception)" are shown, the count line is required
-grep -E '^Uiua static initializer' "$object_dir/run.txt"
-grep -v -E '^(Style:|Advice:)' "$object_dir/run.txt" | grep -v -E '^Uiua static initializer' | grep -v -E 'Split this into multiple lines' | grep -v -E '^\s*(at |[0-9]+ \||[─ ]+$)' | head -40
-grep -A3 -E '^(Error|Warning)' "$object_dir/run.txt" | grep -v -E '^(Style:|Advice:)' | grep -v -B1 -A2 'Split this into multiple lines' | head -40
-if grep -q -E 'has overflowed its stack|panicked' "$object_dir/run.txt"; then
-    errors=$((errors + 1))
+timeout -k 10 "$run_seconds" "$compiler" run --no-format jprogram.ua > "$object_dir/run.raw" 2>&1 < /dev/null
+run_status=$?
+tr -d '\r' < "$object_dir/run.raw" > "$object_dir/run.out"
+cp "$object_dir/run.out" "$object_dir/run.txt"
+diagnostics="$(grep -E '^(Error|Warning)' "$object_dir/run.out" | grep -v -c 'Split this into multiple lines')"
+crashes="$(grep -c -E 'has overflowed its stack|panicked' "$object_dir/run.out")"
+# The lines shown name the module (a parallel Maven build interleaves the output of modules)
+grep -E '^Uiua static initializer [^ ]+ left exception [^ ]+$' "$object_dir/run.out" | head -200 | while IFS= read -r line; do echo "$line [$artifact]"; done
+resets="$(grep -c -E '^Uiua static initializer [^ ]+ left exception [^ ]+$' "$object_dir/run.out")"
+last_two="$(grep -v -x -E '[[:space:]]*' "$object_dir/run.out" | tail -2)"
+second_last="$(echo "$last_two" | head -1)"
+last="$(echo "$last_two" | tail -1)"
+echo "Uiua last run lines: [${second_last:0:60}] [$last] [$artifact]"
+expected="Uiua static initializers run: $to_run ($resets left an exception)"
+if [ "$run_status" != "0" ] || [ "$diagnostics" != "0" ] || [ "$crashes" != "0" ] || [ "$(echo "$last_two" | grep -c .)" != "2" ] || [ "$second_last" != "$key_line" ] || [ "$last" != "$expected" ]; then
+    grep -v -E '^(Style:|Advice:)' "$object_dir/run.out" | grep -v -E '^Uiua static initializer' | grep -v -E 'Split this into multiple lines' | grep -v -E '^\s*(at |[0-9]+ \||[─ ]+$)' | head -40
+    grep -A3 -E '^(Error|Warning)' "$object_dir/run.out" | grep -v -E '^(Style:|Advice:)' | head -40
+    grep -v -x -E '[[:space:]]*' "$object_dir/run.out" | tail -20
+    failed "run error: exit $run_status, Uiua diagnostics $diagnostics, crashes $crashes, expected last lines: key line + '$expected'"
 fi
-errors=$((errors + diagnostics))
-if [ "$status" != "0" ] || ! grep -q "^Uiua program initialized" "$object_dir/run.txt"; then
-    errors=$((errors + 1))
-fi
-if ! grep -q -E "^Uiua static initializers run: [0-9]+ \([0-9]+ left an exception\)" "$object_dir/run.txt"; then
-    echo "Uiua: no static initializer count line"
-    errors=$((errors + 1))
-fi
-if [ "$errors" = "0" ]; then
-    echo "Uiua checked: $artifact"
-    exit 0
-fi
-echo "Uiua errors: $errors (generator findings $findings, Uiua diagnostics $diagnostics, Uiua run exit $status)"
-echo "Uiua build failed: $artifact" >&2
-if [ "$fail_on_error" = "true" ]; then
-    exit 1
-fi
+echo "Uiua run checked: $artifact ($to_run static initializers, $resets left an exception)"
+echo "Uiua checked: $artifact"
 exit 0

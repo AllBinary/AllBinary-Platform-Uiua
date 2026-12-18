@@ -373,54 +373,55 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__init_5 6
+# jfn ImageCopyCallback__init_6 7
 (|2.2
-  JLocals 13
-  JS 8 JL 3
+  JLocals 14
+  ◌ J {{f:ImageCopyCallback__uset_jouter/2}} JAL 3 ¤ JL 2
   JS 9 JL 4
   JS 10 JL 5
   JS 11 JL 6
   JS 12 JL 7
+  JS 13 JL 8
   ◌ J {{f:Object__init_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:ImageModifierUtil__initFields/1}} ¤ JL 2
-    ◌ J {{f:ImageModifierUtil__uset_imageModifierUtil/2}} JAL 8 ¤ JL 2
-    ◌ J {{f:ImageModifierUtil__uset_imageArray/2}} JAL 9 ¤ JL 2
-    ◌ J {{f:ImageModifierUtil__uset_index/2}} JAL 10 ¤ JL 2
-    ◌ J {{f:ImageModifierUtil__uset_image/2}} JAL 11 ¤ JL 2
-    ◌ J {{f:ImageModifierUtil__uset_image3/2}} JAL 12 ¤ JL 2
+    ◌ J {{f:ImageCopyCallback__initFields/1}} ¤ JL 2
+    ◌ J {{f:ImageCopyCallback__uset_imageModifierUtil/2}} JAL 9 ¤ JL 2
+    ◌ J {{f:ImageCopyCallback__uset_imageArray/2}} JAL 10 ¤ JL 2
+    ◌ J {{f:ImageCopyCallback__uset_index/2}} JAL 11 ¤ JL 2
+    ◌ J {{f:ImageCopyCallback__uset_image/2}} JAL 12 ¤ JL 2
+    ◌ J {{f:ImageCopyCallback__uset_image3/2}} JAL 13 ¤ JL 2
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ImageModifierUtil__new_5 5
+# jfn ImageCopyCallback__new_6 6
 (|2.2
-  JLocals 8
-  ◌ J {{f:ImageModifierUtil__clinit/0}} []
-  JS 7 JnewL ˜⊂{{s:ImageModifierUtil}} ¤ {{c:ImageModifierUtil}}
-  ◌ J {{f:ImageModifierUtil__init_5/6}} JAL 6 JAL 5 JAL 4 JAL 3 JAL 2 ¤ JL 7
+  JLocals 9
+  ◌ J {{f:ImageCopyCallback__clinit/0}} []
+  JS 8 JnewL ˜⊂{{s:ImageCopyCallback}} ¤ {{c:ImageCopyCallback}}
+  ◌ J {{f:ImageCopyCallback__init_6/7}} JAL 7 JAL 6 JAL 5 JAL 4 JAL 3 JAL 2 ¤ JL 8
   JX
   ⨬(Jkeep|
-    JR JL 7
+    JR JL 8
   ) JZ
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_onSuccess_1__pO 2
+# jfn ImageCopyCallback__m_onSuccess_1__pO 2
 (|2.2
   JLocals 7
   JS 4 JL 3
   JS 5 J {{f:LogUtil__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    JS 6 J {{f:jgetf_resourceCallbackStrings/1}} ¤ J {{f:ImageModifierUtil__uget_imageModifierUtil/1}} ¤ JL 2
-    ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_HANDLE_IMAGE/1}} ¤ JL 6) JAL 2 ⊂⊙(J {{f:jr_concat/2}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ J {{f:ImageModifierUtil__uget_image/1}} ¤ JL 2) ¤ J {{f:jgetf_DONE/1}} ¤ JL 6) ¤ JL 5
+    JS 6 J {{f:jgetf_resourceCallbackStrings/1}} ¤ J {{f:ImageCopyCallback__uget_imageModifierUtil/1}} ¤ JL 2
+    ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_HANDLE_IMAGE/1}} ¤ JL 6) JAL 2 ⊂⊙(J {{f:jr_concat/2}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ J {{f:ImageCopyCallback__uget_image/1}} ¤ JL 2) ¤ J {{f:jgetf_DONE/1}} ¤ JL 6) ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_copy_4__hAIOO/5}} ⊂⊙(J {{f:ImageModifierUtil__uget_image3/1}} ¤ JL 2) ⊂⊙(J {{f:ImageModifierUtil__uget_image/1}} ¤ JL 2) ⊂⊙(J {{f:ImageModifierUtil__uget_index/1}} ¤ JL 2) ⊂⊙(J {{f:ImageModifierUtil__uget_imageArray/1}} ¤ JL 2) ¤ J {{f:ImageModifierUtil__uget_imageModifierUtil/1}} ¤ JL 2
+    ◌ J {{f:jm_copy_4__hAIOO/5}} ⊂⊙(J {{f:ImageCopyCallback__uget_image3/1}} ¤ JL 2) ⊂⊙(J {{f:ImageCopyCallback__uget_image/1}} ¤ JL 2) ⊂⊙(J {{f:ImageCopyCallback__uget_index/1}} ¤ JL 2) ⊂⊙(J {{f:ImageCopyCallback__uget_imageArray/1}} ¤ JL 2) ¤ J {{f:ImageCopyCallback__uget_imageModifierUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -429,15 +430,15 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_onFailure_1__pO 2
+# jfn ImageCopyCallback__m_onFailure_1__pO 2
 (|2.2
   JLocals 7
   JS 4 JL 3
   JS 5 J {{f:LogUtil__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    JS 6 J {{f:jgetf_resourceCallbackStrings/1}} ¤ J {{f:ImageModifierUtil__uget_imageModifierUtil/1}} ¤ JL 2
-    ◌ J {{f:jm_put_4__hSOSO/5}} JAL 4 ⊂⊙(J {{f:jgetf_HANDLE_IMAGE/1}} ¤ JL 6) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ J {{f:ImageModifierUtil__uget_image/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_ERROR/1}} ¤ JL 6) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_EXCEPTION_LABEL/1}} ¤ J {{f:jgetf_commonStrings/1}} ¤ J {{f:ImageModifierUtil__uget_imageModifierUtil/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []) ¤ JL 5
+    JS 6 J {{f:jgetf_resourceCallbackStrings/1}} ¤ J {{f:ImageCopyCallback__uget_imageModifierUtil/1}} ¤ JL 2
+    ◌ J {{f:jm_put_4__hSOSO/5}} JAL 4 ⊂⊙(J {{f:jgetf_HANDLE_IMAGE/1}} ¤ JL 6) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ J {{f:ImageCopyCallback__uget_image/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_ERROR/1}} ¤ JL 6) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_EXCEPTION_LABEL/1}} ¤ J {{f:jgetf_commonStrings/1}} ¤ J {{f:ImageCopyCallback__uget_imageModifierUtil/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []) ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|

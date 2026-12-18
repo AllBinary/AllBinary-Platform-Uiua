@@ -81,7 +81,7 @@
   ◌ J {{f:HtmlLengthInput__uset_length/2}} ⊂⊙(J {{f:jr_newString1/1}} ¤ J {{f:jm_toString_0/1}} ¤ JL 4) ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:HtmlLengthInput__u_addAttribute_2__hSI/3}} ⊂⊙(J {{f:jr_alen/1}} ¤ JL 2) ⊂⊙(J {{f:HtmlLengthInput__uget_MAXLENGTH/1}} ¤ JL 2) ¤ JL 2
+    ◌ J {{f:HtmlLengthInput__u_addAttribute_2__hSI/3}} ⊂⊙(J {{f:HtmlLengthInput__uget_length/1}} ¤ JL 2) ⊂⊙(J {{f:HtmlLengthInput__uget_MAXLENGTH/1}} ¤ JL 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

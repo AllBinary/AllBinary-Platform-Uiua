@@ -116,37 +116,51 @@
 # jend
 # jfn XmlDocumentHelper__m_createTransformer_2__pIZ 3
 (|2.2
-  JLocals 10
+  JLocals 11
   JS 5 JL 3
   JS 6 JL 4
   JS 7 J {{f:BooleanFactory__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    JS 8 J {{f:TransformerFactory__s_newInstance_0/0}} []
+    JS 8 J {{f:jm_newTransformerFactory_0/1}} ¤ J {{f:XslHelper__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setAttribute_2__hSI/3}} JAL 5 ⊂⊙(J {{f:XmlDocumentHelper__uget_INDENT_NUMBER/1}} ¤ JL 2) ¤ JL 8
+    ⍢(
+      ◌ J {{f:jm_setAttribute_2__hSI/3}} JAL 5 ⊂⊙(J {{f:XmlDocumentHelper__uget_INDENT_NUMBER/1}} ¤ JL 2) ¤ JL 8
+      ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
+      ⨬(Jkeep|
+        JBK
+      ) JZ
+    | JZ
+    )
+    JCB
+    ⨬(
+      Jkeep
+    |
+      JS 9 JG {{g:jexc}}
+      JGS {{g:jexc}} 0
+    ) ⨬(Jno|≠0 J {{f:jr_catch/1}} ¤ {{c:IllegalArgumentException}}) ≠ 0 JG {{g:jexc}}
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 9 J {{f:jm_newTransformer_0/1}} ¤ JL 8
+    JS 10 J {{f:jm_newTransformer_0/1}} ¤ JL 8
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setOutputProperty_2__hUS/3}} ⊂⊙(J {{f:jgetf_UTF_8/1}} ¤ J {{f:CharacterSetData__s_getInstance_0/0}} []) ⊂⊙(J {{f:OutputKeys__sget_ENCODING/0}} []) ¤ JL 9
+    ◌ J {{f:jm_setOutputProperty_2__hUS/3}} ⊂⊙(J {{f:jgetf_UTF_8/1}} ¤ J {{f:CharacterSetData__s_getInstance_0/0}} []) ⊂⊙(J {{f:OutputKeys__sget_ENCODING/0}} []) ¤ JL 10
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setOutputProperty_2__hUU/3}} ⊂⊙(⨬(J {{f:jgetf_NO/1}} ¤ JL 7|J {{f:jgetf_YES/1}} ¤ JL 7) ≠0 JL 6) ⊂⊙(J {{f:OutputKeys__sget_OMIT_XML_DECLARATION/0}} []) ¤ JL 9
+    ◌ J {{f:jm_setOutputProperty_2__hUU/3}} ⊂⊙(⨬(J {{f:jgetf_NO/1}} ¤ JL 7|J {{f:jgetf_YES/1}} ¤ JL 7) ≠0 JL 6) ⊂⊙(J {{f:OutputKeys__sget_OMIT_XML_DECLARATION/0}} []) ¤ JL 10
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setOutputProperty_2__hSS/3}} ⊂⊙(J {{f:jgetf_YES/1}} ¤ JL 7) ⊂⊙(J {{f:OutputKeys__sget_INDENT/0}} []) ¤ JL 9
+    ◌ J {{f:jm_setOutputProperty_2__hSS/3}} ⊂⊙(J {{f:jgetf_YES/1}} ¤ JL 7) ⊂⊙(J {{f:OutputKeys__sget_INDENT/0}} []) ¤ JL 10
     JX
   ) JZ
   ⨬(Jkeep|
-    JR JL 9
+    JR JL 10
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -224,7 +238,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 7 J {{f:TransformerFactory__s_newInstance_0/0}} []
+      JS 7 J {{f:jm_newTransformerFactory_0/1}} ¤ J {{f:XslHelper__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

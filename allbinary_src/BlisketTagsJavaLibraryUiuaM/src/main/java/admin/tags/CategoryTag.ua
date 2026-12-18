@@ -231,7 +231,7 @@
                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                 ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_JSPTAGEXTRAOUTPUT/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
               ) JZ
-            ) ˜= 0 J {{f:jm_compareTo_1__hU/2}} ⊂⊙(J {{f:jgetf_VIEW/1}} ¤ J {{f:CategoryData__s_getInstance_0/0}} []) ¤ J {{f:jm_getCommand_0/1}} ¤ JL 2
+            ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:jgetf_VIEW/1}} ¤ J {{f:CategoryData__s_getInstance_0/0}} []) ¤ J {{f:jm_getCommand_0/1}} ¤ JL 2
           |
             JS 3 J {{f:jm_viewCategory_0/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
@@ -243,7 +243,7 @@
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_JSPTAGEXTRAOUTPUT/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
             ) JZ
-          ) ˜= 0 J {{f:jm_compareTo_1__hU/2}} ⊂⊙(J {{f:jgetf_VIEW/1}} ¤ J {{f:CategoryData__s_getInstance_0/0}} []) ¤ J {{f:jm_getCommand_0/1}} ¤ JL 2
+          ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:jgetf_VIEW/1}} ¤ J {{f:CategoryData__s_getInstance_0/0}} []) ¤ J {{f:jm_getCommand_0/1}} ¤ JL 2
         ) JZ
       ) ≠ 0 J {{f:jm_getCommand_0/1}} ¤ JL 2
     ) ≠0 J {{f:jm_isEnabled_0/1}} ¤ JL 2

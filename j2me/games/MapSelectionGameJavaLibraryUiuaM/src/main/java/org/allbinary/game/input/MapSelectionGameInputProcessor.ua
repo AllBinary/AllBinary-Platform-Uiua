@@ -211,7 +211,7 @@
   Jret
 )
 # jend
-# jclass MapSelectionRunnable extends Processor
+# jclass MapSelectionRunnable extends ABRunnable
 # jfield MapSelectionRunnable jouter inputProcessor
 # jouter MapSelectionRunnable MapSelectionGameInputProcessor
 # jglobal MapSelectionRunnable__sinit 0
@@ -221,7 +221,7 @@
   ⨬(Jkeep|JR 0) ≠ 0 JG {{g:MapSelectionRunnable__sinit}}
   ⨬(Jkeep|
     JGS {{g:MapSelectionRunnable__sinit}} 1
-    ◌ J {{f:Processor__clinit/0}} []
+    ◌ J {{f:ABRunnable__clinit/0}} []
     JR 0
   ) JZ
   Jret
@@ -234,34 +234,35 @@
   Jret
 )
 # jend
-# jfn MapSelectionGameInputProcessor__init_1 2
+# jfn MapSelectionRunnable__init_2 3
 (|2.2
-  JLocals 5
-  JS 4 JL 3
-  ◌ J {{f:Processor__init_0/1}} ¤ JL 2
+  JLocals 6
+  ◌ J {{f:MapSelectionRunnable__uset_jouter/2}} JAL 3 ¤ JL 2
+  JS 5 JL 4
+  ◌ J {{f:ABRunnable__init_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:MapSelectionGameInputProcessor__initFields/1}} ¤ JL 2
-    ◌ J {{f:MapSelectionGameInputProcessor__uset_inputProcessor/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:MapSelectionRunnable__initFields/1}} ¤ JL 2
+    ◌ J {{f:MapSelectionRunnable__uset_inputProcessor/2}} JAL 5 ¤ JL 2
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn MapSelectionGameInputProcessor__new_1 1
+# jfn MapSelectionRunnable__new_2 2
 (|2.2
-  JLocals 4
-  ◌ J {{f:MapSelectionGameInputProcessor__clinit/0}} []
-  JS 3 JnewL ˜⊂{{s:MapSelectionGameInputProcessor}} ¤ {{c:MapSelectionGameInputProcessor}}
-  ◌ J {{f:MapSelectionGameInputProcessor__init_1/2}} JAL 2 ¤ JL 3
+  JLocals 5
+  ◌ J {{f:MapSelectionRunnable__clinit/0}} []
+  JS 4 JnewL ˜⊂{{s:MapSelectionRunnable}} ¤ {{c:MapSelectionRunnable}}
+  ◌ J {{f:MapSelectionRunnable__init_2/3}} JAL 3 JAL 2 ¤ JL 4
   JX
   ⨬(Jkeep|
-    JR JL 3
+    JR JL 4
   ) JZ
   Jret
 )
 # jend
-# jfn MapSelectionGameInputProcessor__m_run_0 1
+# jfn MapSelectionRunnable__m_run_0 1
 (|2.2
   JLocals 8
   ⍢(
@@ -272,23 +273,23 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 3 Ji + 1 J {{f:jm_getSelectedIndex_0/1}} ¤ J {{f:jm_getPreGameSelectionForm_0/1}} ¤ J {{f:jgetf_preGameSelectorPaintable/1}} ¤ J {{f:MapSelectionGameInputProcessor__uget_inputProcessor/1}} ¤ JL 2
+      JS 3 Ji + 1 J {{f:jm_getSelectedIndex_0/1}} ¤ J {{f:jm_getPreGameSelectionForm_0/1}} ¤ J {{f:jgetf_preGameSelectorPaintable/1}} ¤ J {{f:MapSelectionRunnable__uget_inputProcessor/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 4 J {{f:jm_getFirstWaveWithTrack_1__hI/2}} JAL 3 ¤ J {{f:jgetf_raceTrackGeographicMapInterfaceFactoryInterface/1}} ¤ J {{f:MapSelectionGameInputProcessor__uget_inputProcessor/1}} ¤ JL 2
+      JS 4 J {{f:jm_getFirstWaveWithTrack_1__hI/2}} JAL 3 ¤ J {{f:jgetf_raceTrackGeographicMapInterfaceFactoryInterface/1}} ¤ J {{f:MapSelectionRunnable__uget_inputProcessor/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_setCurrentLevel_1__hI/2}} JAL 4 ¤ J {{f:jm_getGameInfo_0/1}} ¤ J {{f:jm_getLayerManager_0/1}} ¤ J {{f:jgetf_gameCanvas/1}} ¤ J {{f:MapSelectionGameInputProcessor__uget_inputProcessor/1}} ¤ JL 2
+      ◌ J {{f:jm_setCurrentLevel_1__hI/2}} JAL 4 ¤ J {{f:jm_getGameInfo_0/1}} ¤ J {{f:jm_getLayerManager_0/1}} ¤ J {{f:jgetf_gameCanvas/1}} ¤ J {{f:MapSelectionRunnable__uget_inputProcessor/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_buildGameInit_1__hZ/2}} ˜⊂0 ¤ J {{f:jgetf_gameCanvas/1}} ¤ J {{f:MapSelectionGameInputProcessor__uget_inputProcessor/1}} ¤ JL 2
+      ◌ J {{f:jm_buildGameInit_1__hZ/2}} ˜⊂0 ¤ J {{f:jgetf_gameCanvas/1}} ¤ J {{f:MapSelectionRunnable__uget_inputProcessor/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_removeListener_1__hU/2}} ⊂⊙(J {{f:jm_getPlayerGameInput_0/1}} ¤ J {{f:MapSelectionGameInputProcessor__uget_inputProcessor/1}} ¤ JL 2) ¤ J {{f:GameKeyEventHandler__s_getInstance_0/0}} []
+      ◌ J {{f:jm_removeListener_1__hU/2}} ⊂⊙(J {{f:jm_getPlayerGameInput_0/1}} ¤ J {{f:MapSelectionRunnable__uget_inputProcessor/1}} ¤ JL 2) ¤ J {{f:GameKeyEventHandler__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

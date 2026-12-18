@@ -431,46 +431,47 @@
   Jret
 )
 # jend
-# jfn MusicManager__init_1 2
+# jfn MusicManagerPlayerListener__init_2 3
 (|2.2
-  JLocals 5
-  JS 4 JL 3
+  JLocals 6
+  ◌ J {{f:MusicManagerPlayerListener__uset_jouter/2}} JAL 3 ¤ JL 2
+  JS 5 JL 4
   ◌ J {{f:Object__init_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:MusicManager__initFields/1}} ¤ JL 2
-    ◌ J {{f:MusicManager__uset_musicManager/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:MusicManagerPlayerListener__initFields/1}} ¤ JL 2
+    ◌ J {{f:MusicManagerPlayerListener__uset_musicManager/2}} JAL 5 ¤ JL 2
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn MusicManager__new_1 1
+# jfn MusicManagerPlayerListener__new_2 2
 (|2.2
-  JLocals 4
-  ◌ J {{f:MusicManager__clinit/0}} []
-  JS 3 JnewL ˜⊂{{s:MusicManager}} ¤ {{c:MusicManager}}
-  ◌ J {{f:MusicManager__init_1/2}} JAL 2 ¤ JL 3
+  JLocals 5
+  ◌ J {{f:MusicManagerPlayerListener__clinit/0}} []
+  JS 4 JnewL ˜⊂{{s:MusicManagerPlayerListener}} ¤ {{c:MusicManagerPlayerListener}}
+  ◌ J {{f:MusicManagerPlayerListener__init_2/3}} JAL 3 JAL 2 ¤ JL 4
   JX
   ⨬(Jkeep|
-    JR JL 3
+    JR JL 4
   ) JZ
   Jret
 )
 # jend
-# jfn MusicManager__m_playerUpdate_3__pOSO 4
+# jfn MusicManagerPlayerListener__m_playerUpdate_3__pOSO 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:PreLogUtil__s_put_3__hSOS/3}} ⊂⊙(J {{f:jgetf_PROCESS/1}} ¤ J {{f:jgetf_commonStrings/1}} ¤ J {{f:MusicManager__uget_musicManager/1}} ¤ JL 2) JAL 2 ¤ JL 7
+  ◌ J {{f:PreLogUtil__s_put_3__hSOS/3}} ⊂⊙(J {{f:jgetf_PROCESS/1}} ¤ J {{f:jgetf_commonStrings/1}} ¤ J {{f:MusicManagerPlayerListener__uget_musicManager/1}} ¤ JL 2) JAL 2 ¤ JL 7
   JX
   ⨬(Jkeep|
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_reset_0/1}} ¤ J {{f:MusicManager__uget_musicManager/1}} ¤ JL 2
+      ◌ J {{f:jm_reset_0/1}} ¤ J {{f:MusicManagerPlayerListener__uget_musicManager/1}} ¤ JL 2
       JX
     ) ⨬(˜= ⊙(J {{f:PlayerListener__sget_CLOSED/0}} []) JL 7|Jyes) ⨬(˜= ⊙(J {{f:PlayerListener__sget_STOPPED/0}} []) JL 7|Jyes) ˜= ⊙(J {{f:PlayerListener__sget_END_OF_MEDIA/0}} []) JL 7
   ) JZ

@@ -301,7 +301,7 @@
   Jret
 )
 # jend
-# jclass BuildingNumberHud extends SelectionHudPaintable
+# jclass BuildingNumberHud extends NumberStringHud
 # jfield BuildingNumberHud baseTextX baseY row prefixLength positionBeforeMeasurement
 # jouter BuildingNumberHud BuildingInfoHudPaintable
 # jglobal BuildingNumberHud__sinit 0
@@ -311,7 +311,7 @@
   ⨬(Jkeep|JR 0) ≠ 0 JG {{g:BuildingNumberHud__sinit}}
   ⨬(Jkeep|
     JGS {{g:BuildingNumberHud__sinit}} 1
-    ◌ J {{f:SelectionHudPaintable__clinit/0}} []
+    ◌ J {{f:NumberStringHud__clinit/0}} []
     JR 0
   ) JZ
   Jret
@@ -324,7 +324,7 @@
   Jret
 )
 # jend
-# jfn BuildingInfoHudPaintable__init_9 10
+# jfn BuildingNumberHud__init_9 10
 (|2.2
   JLocals 21
   JS 12 JL 3
@@ -336,26 +336,26 @@
   JS 18 JL 9
   JS 19 JL 10
   JS 20 JL 11
-  ◌ J {{f:SelectionHudPaintable__init_6/7}} JAL 15 ˜⊂0 ⊂⊙(J {{f:jgetf_HORIZONTAL/1}} ¤ JL 14) ⊂⊙(J {{f:jgetf_ABSOLUTE/1}} ¤ JL 14) JAL 13 JAL 12 ¤ JL 2
+  ◌ J {{f:NumberStringHud__init_6/7}} JAL 15 ˜⊂0 ⊂⊙(J {{f:jgetf_HORIZONTAL/1}} ¤ JL 14) ⊂⊙(J {{f:jgetf_ABSOLUTE/1}} ¤ JL 14) JAL 13 JAL 12 ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:BuildingInfoHudPaintable__initFields/1}} ¤ JL 2
-    ◌ J {{f:BuildingInfoHudPaintable__uset_baseTextX/2}} JAL 16 ¤ JL 2
-    ◌ J {{f:BuildingInfoHudPaintable__uset_baseY/2}} JAL 17 ¤ JL 2
-    ◌ J {{f:BuildingInfoHudPaintable__uset_row/2}} JAL 18 ¤ JL 2
-    ◌ J {{f:BuildingInfoHudPaintable__uset_prefixLength/2}} JAL 19 ¤ JL 2
-    ◌ J {{f:BuildingInfoHudPaintable__uset_positionBeforeMeasurement/2}} JAL 20 ¤ JL 2
+    ◌ J {{f:BuildingNumberHud__initFields/1}} ¤ JL 2
+    ◌ J {{f:BuildingNumberHud__uset_baseTextX/2}} JAL 16 ¤ JL 2
+    ◌ J {{f:BuildingNumberHud__uset_baseY/2}} JAL 17 ¤ JL 2
+    ◌ J {{f:BuildingNumberHud__uset_row/2}} JAL 18 ¤ JL 2
+    ◌ J {{f:BuildingNumberHud__uset_prefixLength/2}} JAL 19 ¤ JL 2
+    ◌ J {{f:BuildingNumberHud__uset_positionBeforeMeasurement/2}} JAL 20 ¤ JL 2
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn BuildingInfoHudPaintable__new_9 9
+# jfn BuildingNumberHud__new_9 9
 (|2.2
   JLocals 12
-  ◌ J {{f:BuildingInfoHudPaintable__clinit/0}} []
-  JS 11 JnewL ˜⊂{{s:BuildingInfoHudPaintable}} ¤ {{c:BuildingInfoHudPaintable}}
-  ◌ J {{f:BuildingInfoHudPaintable__init_9/10}} JAL 10 JAL 9 JAL 8 JAL 7 JAL 6 JAL 5 JAL 4 JAL 3 JAL 2 ¤ JL 11
+  ◌ J {{f:BuildingNumberHud__clinit/0}} []
+  JS 11 JnewL ˜⊂{{s:BuildingNumberHud}} ¤ {{c:BuildingNumberHud}}
+  ◌ J {{f:BuildingNumberHud__init_9/10}} JAL 10 JAL 9 JAL 8 JAL 7 JAL 6 JAL 5 JAL 4 JAL 3 JAL 2 ¤ JL 11
   JX
   ⨬(Jkeep|
     JR JL 11
@@ -363,35 +363,35 @@
   Jret
 )
 # jend
-# jfn BuildingInfoHudPaintable__m_updateMeasurement_1__pO 2
+# jfn BuildingNumberHud__m_updateMeasurement_1__pO 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   ⨬(
     Jkeep
   |
-    ◌ J {{f:SelectionHudPaintable__m_updateMeasurement_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:NumberStringHud__m_updateMeasurement_1__hO/2}} JAL 4 ¤ JL 2
     JX
-  ) ˜=0 J {{f:BuildingInfoHudPaintable__uget_positionBeforeMeasurement/1}} ¤ JL 2
+  ) ˜=0 J {{f:BuildingNumberHud__uget_positionBeforeMeasurement/1}} ¤ JL 2
   ⨬(Jkeep|
     JS 5 J {{f:jm_getFont_0/1}} ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:BuildingInfoHudPaintable__uset_updateMaxWidth/2}} ⊂⊙(Ji + ⊙(Ji JrImul °⊟₂ ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 5) ¤ J {{f:BuildingInfoHudPaintable__uget_prefixLength/1}} ¤ JL 2) J {{f:BuildingInfoHudPaintable__uget_baseTextX/1}} ¤ JL 2) ¤ JL 2
+    ◌ J {{f:BuildingNumberHud__uset_updateMaxWidth/2}} ⊂⊙(Ji + ⊙(Ji JrImul °⊟₂ ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 5) ¤ J {{f:BuildingNumberHud__uget_prefixLength/1}} ¤ JL 2) J {{f:BuildingNumberHud__uget_baseTextX/1}} ¤ JL 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:BuildingInfoHudPaintable__uset_updateMaxHeight/2}} ⊂⊙(Ji + ⊙(Ji JrImul °⊟₂ ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 5) ¤ J {{f:BuildingInfoHudPaintable__uget_row/1}} ¤ JL 2) J {{f:BuildingInfoHudPaintable__uget_baseY/1}} ¤ JL 2) ¤ JL 2
+    ◌ J {{f:BuildingNumberHud__uset_updateMaxHeight/2}} ⊂⊙(Ji + ⊙(Ji JrImul °⊟₂ ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 5) ¤ J {{f:BuildingNumberHud__uget_row/1}} ¤ JL 2) J {{f:BuildingNumberHud__uget_baseY/1}} ¤ JL 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
     ⨬(
       Jkeep
     |
-      ◌ J {{f:SelectionHudPaintable__m_updateMeasurement_1__hO/2}} JAL 4 ¤ JL 2
+      ◌ J {{f:NumberStringHud__m_updateMeasurement_1__hO/2}} JAL 4 ¤ JL 2
       JX
-    ) ≠0 J {{f:BuildingInfoHudPaintable__uget_positionBeforeMeasurement/1}} ¤ JL 2
+    ) ≠0 J {{f:BuildingNumberHud__uget_positionBeforeMeasurement/1}} ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0

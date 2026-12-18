@@ -85,7 +85,7 @@
   Jret
 )
 # jend
-# jclass ImageCacheRunnable extends BaseImageLoadingProcessor
+# jclass ImageCacheRunnable extends ABRunnable
 # jfield ImageCacheRunnable jouter imageCache
 # jouter ImageCacheRunnable ConcurrentImageLoadingProcessor
 # jglobal ImageCacheRunnable__sinit 0
@@ -95,7 +95,7 @@
   ⨬(Jkeep|JR 0) ≠ 0 JG {{g:ImageCacheRunnable__sinit}}
   ⨬(Jkeep|
     JGS {{g:ImageCacheRunnable__sinit}} 1
-    ◌ J {{f:BaseImageLoadingProcessor__clinit/0}} []
+    ◌ J {{f:ABRunnable__clinit/0}} []
     JR 0
   ) JZ
   Jret
@@ -108,34 +108,35 @@
   Jret
 )
 # jend
-# jfn ConcurrentImageLoadingProcessor__init_1 2
+# jfn ImageCacheRunnable__init_2 3
 (|2.2
-  JLocals 5
-  JS 4 JL 3
-  ◌ J {{f:BaseImageLoadingProcessor__init_0/1}} ¤ JL 2
+  JLocals 6
+  ◌ J {{f:ImageCacheRunnable__uset_jouter/2}} JAL 3 ¤ JL 2
+  JS 5 JL 4
+  ◌ J {{f:ABRunnable__init_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:ConcurrentImageLoadingProcessor__initFields/1}} ¤ JL 2
-    ◌ J {{f:ConcurrentImageLoadingProcessor__uset_imageCache/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:ImageCacheRunnable__initFields/1}} ¤ JL 2
+    ◌ J {{f:ImageCacheRunnable__uset_imageCache/2}} JAL 5 ¤ JL 2
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ConcurrentImageLoadingProcessor__new_1 1
+# jfn ImageCacheRunnable__new_2 2
 (|2.2
-  JLocals 4
-  ◌ J {{f:ConcurrentImageLoadingProcessor__clinit/0}} []
-  JS 3 JnewL ˜⊂{{s:ConcurrentImageLoadingProcessor}} ¤ {{c:ConcurrentImageLoadingProcessor}}
-  ◌ J {{f:ConcurrentImageLoadingProcessor__init_1/2}} JAL 2 ¤ JL 3
+  JLocals 5
+  ◌ J {{f:ImageCacheRunnable__clinit/0}} []
+  JS 4 JnewL ˜⊂{{s:ImageCacheRunnable}} ¤ {{c:ImageCacheRunnable}}
+  ◌ J {{f:ImageCacheRunnable__init_2/3}} JAL 3 JAL 2 ¤ JL 4
   JX
   ⨬(Jkeep|
-    JR JL 3
+    JR JL 4
   ) JZ
   Jret
 )
 # jend
-# jfn ConcurrentImageLoadingProcessor__m_run_0 1
+# jfn ImageCacheRunnable__m_run_0 1
 (|2.2
   JLocals 7
   JS 3 J {{f:LogUtil__s_getInstance_0/0}} []
@@ -145,15 +146,15 @@
       ◌ J {{f:jm_setRunning_1__hZ/2}} ˜⊂1 ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
-        ◌ J {{f:jm_waitForLoadNow_0/1}} ¤ J {{f:ConcurrentImageLoadingProcessor__uget_imageCache/1}} ¤ JL 2
+        ◌ J {{f:jm_waitForLoadNow_0/1}} ¤ J {{f:ImageCacheRunnable__uget_imageCache/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_loadImages_0/1}} ¤ J {{f:ConcurrentImageLoadingProcessor__uget_imageCache/1}} ¤ JL 2
+        ◌ J {{f:jm_loadImages_0/1}} ¤ J {{f:ImageCacheRunnable__uget_imageCache/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_loadRemainingAnimations_0/1}} ¤ J {{f:ConcurrentImageLoadingProcessor__uget_imageCache/1}} ¤ JL 2
+        ◌ J {{f:jm_loadRemainingAnimations_0/1}} ¤ J {{f:ImageCacheRunnable__uget_imageCache/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|

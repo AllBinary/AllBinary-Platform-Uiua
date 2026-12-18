@@ -335,7 +335,7 @@
   Jret
 )
 # jend
-# jclass TestableTimeTypeUtil extends Object
+# jclass TestableTimeTypeUtil extends TimeTypeUtil
 # jfield TestableTimeTypeUtil hour
 # jouter TestableTimeTypeUtil TimeTypeTest
 # jglobal TestableTimeTypeUtil__sinit 0
@@ -345,7 +345,7 @@
   ⨬(Jkeep|JR 0) ≠ 0 JG {{g:TestableTimeTypeUtil__sinit}}
   ⨬(Jkeep|
     JGS {{g:TestableTimeTypeUtil__sinit}} 1
-    ◌ J {{f:Object__clinit/0}} []
+    ◌ J {{f:TimeTypeUtil__clinit/0}} []
     JR 0
   ) JZ
   Jret
@@ -358,26 +358,26 @@
   Jret
 )
 # jend
-# jfn TimeTypeTest__init_1 2
+# jfn TestableTimeTypeUtil__init_1 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:Object__init_0/1}} ¤ JL 2
+  ◌ J {{f:TimeTypeUtil__init_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:TimeTypeTest__initFields/1}} ¤ JL 2
-    ◌ J {{f:TimeTypeTest__uset_hour/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:TestableTimeTypeUtil__initFields/1}} ¤ JL 2
+    ◌ J {{f:TestableTimeTypeUtil__uset_hour/2}} JAL 4 ¤ JL 2
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn TimeTypeTest__new_1 1
+# jfn TestableTimeTypeUtil__new_1 1
 (|2.2
   JLocals 4
-  ◌ J {{f:TimeTypeTest__clinit/0}} []
-  JS 3 JnewL ˜⊂{{s:TimeTypeTest}} ¤ {{c:TimeTypeTest}}
-  ◌ J {{f:TimeTypeTest__init_1/2}} JAL 2 ¤ JL 3
+  ◌ J {{f:TestableTimeTypeUtil__clinit/0}} []
+  JS 3 JnewL ˜⊂{{s:TestableTimeTypeUtil}} ¤ {{c:TestableTimeTypeUtil}}
+  ◌ J {{f:TestableTimeTypeUtil__init_1/2}} JAL 2 ¤ JL 3
   JX
   ⨬(Jkeep|
     JR JL 3
@@ -385,10 +385,10 @@
   Jret
 )
 # jend
-# jfn TimeTypeTest__m_getHourOfDay_0 1
+# jfn TestableTimeTypeUtil__m_getHourOfDay_0 1
 (|2.2
   ⊂[0 0]
-  JR J {{f:TimeTypeTest__uget_hour/1}} ¤ JL 2
+  JR J {{f:TestableTimeTypeUtil__uget_hour/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ

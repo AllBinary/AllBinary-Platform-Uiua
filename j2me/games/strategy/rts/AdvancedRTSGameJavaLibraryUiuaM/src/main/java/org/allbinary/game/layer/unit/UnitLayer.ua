@@ -1434,7 +1434,7 @@
   JX
   ⨬(Jkeep|
     ⨬(
-      ◌ J {{f:jm_update_2__hUU/3}} ⊂⊙(J {{f:jgetf_RED/1}} ¤ J {{f:UnitLayer__uget_basicColorFactory/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_FIRE/1}} ¤ J {{f:CommonPhoneStrings__s_getInstance_0/0}} []) ¤ J {{f:UnitLayer__uget_captionAnimationHelper/1}} ¤ JL 2
+      ◌ J {{f:jm_update_2__hSU/3}} ⊂⊙(J {{f:jgetf_RED/1}} ¤ J {{f:UnitLayer__uget_basicColorFactory/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_FIRE/1}} ¤ J {{f:CommonPhoneStrings__s_getInstance_0/0}} []) ¤ J {{f:UnitLayer__uget_captionAnimationHelper/1}} ¤ JL 2
       JX
       ⨬(Jkeep|
         ◌ J {{f:jm_steeringFireOrStop_1__hO/2}} JAL 2 ¤ J {{f:UnitLayer__uget_rtsLayer2LogHelper/1}} ¤ JL 2

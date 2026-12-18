@@ -945,7 +945,7 @@
   Jret
 )
 # jend
-# jclass NotHTMLProcessor extends ImageCacheBase
+# jclass NotHTMLProcessor extends Processor
 # jfield NotHTMLProcessor jouter
 # jouter NotHTMLProcessor ImageCache
 # jglobal NotHTMLProcessor__sinit 0
@@ -955,7 +955,7 @@
   ⨬(Jkeep|JR 0) ≠ 0 JG {{g:NotHTMLProcessor__sinit}}
   ⨬(Jkeep|
     JGS {{g:NotHTMLProcessor__sinit}} 1
-    ◌ J {{f:ImageCacheBase__clinit/0}} []
+    ◌ J {{f:Processor__clinit/0}} []
     JR 0
   ) JZ
   Jret
@@ -972,7 +972,7 @@
 (|2.2
   ⊂[0 0]
   ◌ J {{f:NotHTMLProcessor__uset_jouter/2}} JAL 3 ¤ JL 2
-  ◌ J {{f:ImageCacheBase__init_0/1}} ¤ JL 2
+  ◌ J {{f:Processor__init_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR J {{f:NotHTMLProcessor__initFields/1}} ¤ JL 2
@@ -993,10 +993,10 @@
   Jret
 )
 # jend
-# jfn ImageCache__m_process_0 1
+# jfn NotHTMLProcessor__m_process_0 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:jm_runTask_0/1}} ¤ J {{f:ImageCache__uget_concurrentImageLoadingProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_runTask_0/1}} ¤ J {{f:NotHTMLProcessor__uget_concurrentImageLoadingProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1004,7 +1004,7 @@
   Jret
 )
 # jend
-# jclass NotHTMLEndProcessor extends ImageCacheBase
+# jclass NotHTMLEndProcessor extends Processor
 # jfield NotHTMLEndProcessor jouter
 # jouter NotHTMLEndProcessor ImageCache
 # jglobal NotHTMLEndProcessor__sinit 0
@@ -1014,7 +1014,7 @@
   ⨬(Jkeep|JR 0) ≠ 0 JG {{g:NotHTMLEndProcessor__sinit}}
   ⨬(Jkeep|
     JGS {{g:NotHTMLEndProcessor__sinit}} 1
-    ◌ J {{f:ImageCacheBase__clinit/0}} []
+    ◌ J {{f:Processor__clinit/0}} []
     JR 0
   ) JZ
   Jret
@@ -1031,7 +1031,7 @@
 (|2.2
   ⊂[0 0]
   ◌ J {{f:NotHTMLEndProcessor__uset_jouter/2}} JAL 3 ¤ JL 2
-  ◌ J {{f:ImageCacheBase__init_0/1}} ¤ JL 2
+  ◌ J {{f:Processor__init_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR J {{f:NotHTMLEndProcessor__initFields/1}} ¤ JL 2
@@ -1052,7 +1052,7 @@
   Jret
 )
 # jend
-# jfn ImageCache__m_process_0 1
+# jfn NotHTMLEndProcessor__m_process_0 1
 (|2.2
   JLocals 4
   JS 3 J {{f:ProgressCanvasFactory__s_getInstance_0/0}} []
@@ -1067,7 +1067,7 @@
   Jret
 )
 # jend
-# jclass HTMLEndProcessor extends ImageCacheBase
+# jclass HTMLEndProcessor extends Processor
 # jfield HTMLEndProcessor jouter
 # jouter HTMLEndProcessor ImageCache
 # jglobal HTMLEndProcessor__sinit 0
@@ -1077,7 +1077,7 @@
   ⨬(Jkeep|JR 0) ≠ 0 JG {{g:HTMLEndProcessor__sinit}}
   ⨬(Jkeep|
     JGS {{g:HTMLEndProcessor__sinit}} 1
-    ◌ J {{f:ImageCacheBase__clinit/0}} []
+    ◌ J {{f:Processor__clinit/0}} []
     JR 0
   ) JZ
   Jret
@@ -1094,7 +1094,7 @@
 (|2.2
   ⊂[0 0]
   ◌ J {{f:HTMLEndProcessor__uset_jouter/2}} JAL 3 ¤ JL 2
-  ◌ J {{f:ImageCacheBase__init_0/1}} ¤ JL 2
+  ◌ J {{f:Processor__init_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR J {{f:HTMLEndProcessor__initFields/1}} ¤ JL 2
@@ -1115,10 +1115,10 @@
   Jret
 )
 # jend
-# jfn ImageCache__m_process_0 1
+# jfn HTMLEndProcessor__m_process_0 1
 (|2.2
   JLocals 5
-  JS 3 J {{f:jgetf_currentLayoutRequiredTotal/1}} ¤ J {{f:ImageCache__uget_gdResources/1}} ¤ JL 2
+  JS 3 J {{f:jgetf_currentLayoutRequiredTotal/1}} ¤ J {{f:HTMLEndProcessor__uget_gdResources/1}} ¤ JL 2
   ⨬(
     ⨬(
       Jkeep
@@ -1130,10 +1130,10 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:ImageCache__uset_endProcessor/2}} ⊂⊙(J {{f:NotHTMLEndProcessor__new_1/1}} ¤ JL 2) ¤ JL 2
+        ◌ J {{f:HTMLEndProcessor__uset_endProcessor/2}} ⊂⊙(J {{f:NotHTMLEndProcessor__new_1/1}} ¤ JL 2) ¤ JL 2
         JX
       ) JZ
-    ) < ⊙(J {{f:jidiv/2}} ˜⊂12 ¤ JL 3) J {{f:ImageCache__uget_totalLoaded/1}} ¤ JL 2
+    ) < ⊙(J {{f:jidiv/2}} ˜⊂12 ¤ JL 3) J {{f:HTMLEndProcessor__uget_totalLoaded/1}} ¤ JL 2
   |
     JS 4 J {{f:ProgressCanvasFactory__s_getInstance_0/0}} []
     JX
@@ -1148,7 +1148,7 @@
   Jret
 )
 # jend
-# jclass FirstProcessor extends ImageCacheBase
+# jclass FirstProcessor extends Processor
 # jfield FirstProcessor jouter
 # jouter FirstProcessor ImageCache
 # jglobal FirstProcessor__sinit 0
@@ -1158,7 +1158,7 @@
   ⨬(Jkeep|JR 0) ≠ 0 JG {{g:FirstProcessor__sinit}}
   ⨬(Jkeep|
     JGS {{g:FirstProcessor__sinit}} 1
-    ◌ J {{f:ImageCacheBase__clinit/0}} []
+    ◌ J {{f:Processor__clinit/0}} []
     JR 0
   ) JZ
   Jret
@@ -1175,7 +1175,7 @@
 (|2.2
   ⊂[0 0]
   ◌ J {{f:FirstProcessor__uset_jouter/2}} JAL 3 ¤ JL 2
-  ◌ J {{f:ImageCacheBase__init_0/1}} ¤ JL 2
+  ◌ J {{f:Processor__init_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR J {{f:FirstProcessor__initFields/1}} ¤ JL 2
@@ -1196,10 +1196,10 @@
   Jret
 )
 # jend
-# jfn ImageCache__m_process_0 1
+# jfn FirstProcessor__m_process_0 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:jm_firstProcess_0/1}} ¤ JL 2
+  ◌ J {{f:jm_firstProcess_0/1}} ¤ J {{f:FirstProcessor__uget_jouter/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

@@ -221,7 +221,7 @@
   Jret
 )
 # jend
-# jclass PreGameSelectionRunnable extends Processor
+# jclass PreGameSelectionRunnable extends ABRunnable
 # jfield PreGameSelectionRunnable jouter inputProcessor
 # jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor
 # jglobal PreGameSelectionRunnable__sinit 0
@@ -231,7 +231,7 @@
   ⨬(Jkeep|JR 0) ≠ 0 JG {{g:PreGameSelectionRunnable__sinit}}
   ⨬(Jkeep|
     JGS {{g:PreGameSelectionRunnable__sinit}} 1
-    ◌ J {{f:Processor__clinit/0}} []
+    ◌ J {{f:ABRunnable__clinit/0}} []
     JR 0
   ) JZ
   Jret
@@ -244,34 +244,35 @@
   Jret
 )
 # jend
-# jfn PreGameSelectionGameInputProcessor__init_1 2
+# jfn PreGameSelectionRunnable__init_2 3
 (|2.2
-  JLocals 5
-  JS 4 JL 3
-  ◌ J {{f:Processor__init_0/1}} ¤ JL 2
+  JLocals 6
+  ◌ J {{f:PreGameSelectionRunnable__uset_jouter/2}} JAL 3 ¤ JL 2
+  JS 5 JL 4
+  ◌ J {{f:ABRunnable__init_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:PreGameSelectionGameInputProcessor__initFields/1}} ¤ JL 2
-    ◌ J {{f:PreGameSelectionGameInputProcessor__uset_inputProcessor/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:PreGameSelectionRunnable__initFields/1}} ¤ JL 2
+    ◌ J {{f:PreGameSelectionRunnable__uset_inputProcessor/2}} JAL 5 ¤ JL 2
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn PreGameSelectionGameInputProcessor__new_1 1
+# jfn PreGameSelectionRunnable__new_2 2
 (|2.2
-  JLocals 4
-  ◌ J {{f:PreGameSelectionGameInputProcessor__clinit/0}} []
-  JS 3 JnewL ˜⊂{{s:PreGameSelectionGameInputProcessor}} ¤ {{c:PreGameSelectionGameInputProcessor}}
-  ◌ J {{f:PreGameSelectionGameInputProcessor__init_1/2}} JAL 2 ¤ JL 3
+  JLocals 5
+  ◌ J {{f:PreGameSelectionRunnable__clinit/0}} []
+  JS 4 JnewL ˜⊂{{s:PreGameSelectionRunnable}} ¤ {{c:PreGameSelectionRunnable}}
+  ◌ J {{f:PreGameSelectionRunnable__init_2/3}} JAL 3 JAL 2 ¤ JL 4
   JX
   ⨬(Jkeep|
-    JR JL 3
+    JR JL 4
   ) JZ
   Jret
 )
 # jend
-# jfn PreGameSelectionGameInputProcessor__m_run_0 1
+# jfn PreGameSelectionRunnable__m_run_0 1
 (|2.2
   JLocals 6
   ⍢(
@@ -282,11 +283,11 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_setGameState_1__hU/2}} ⊂⊙(J {{f:jgetf_nextGameState/1}} ¤ J {{f:PreGameSelectionGameInputProcessor__uget_inputProcessor/1}} ¤ JL 2) ¤ J {{f:jgetf_gameCanvas/1}} ¤ J {{f:PreGameSelectionGameInputProcessor__uget_inputProcessor/1}} ¤ JL 2
+      ◌ J {{f:jm_setGameState_1__hU/2}} ⊂⊙(J {{f:jgetf_nextGameState/1}} ¤ J {{f:PreGameSelectionRunnable__uget_inputProcessor/1}} ¤ JL 2) ¤ J {{f:jgetf_gameCanvas/1}} ¤ J {{f:PreGameSelectionRunnable__uget_inputProcessor/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_removeListener_1__hU/2}} ⊂⊙(J {{f:jm_getPlayerGameInput_0/1}} ¤ J {{f:PreGameSelectionGameInputProcessor__uget_inputProcessor/1}} ¤ JL 2) ¤ J {{f:GameKeyEventHandler__s_getInstance_0/0}} []
+      ◌ J {{f:jm_removeListener_1__hU/2}} ⊂⊙(J {{f:jm_getPlayerGameInput_0/1}} ¤ J {{f:PreGameSelectionRunnable__uget_inputProcessor/1}} ¤ JL 2) ¤ J {{f:GameKeyEventHandler__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

@@ -393,7 +393,7 @@
   Jret
 )
 # jend
-# jclass FirstRunnable extends WaypointPathRunnableBase
+# jclass FirstRunnable extends ARunnable
 # jfield FirstRunnable jouter multipassWaypointPathRunnable
 # jouter FirstRunnable MultipassWaypointPathRunnable
 # jglobal FirstRunnable__sinit 0
@@ -403,7 +403,7 @@
   ⨬(Jkeep|JR 0) ≠ 0 JG {{g:FirstRunnable__sinit}}
   ⨬(Jkeep|
     JGS {{g:FirstRunnable__sinit}} 1
-    ◌ J {{f:WaypointPathRunnableBase__clinit/0}} []
+    ◌ J {{f:ARunnable__clinit/0}} []
     JR 0
   ) JZ
   Jret
@@ -416,37 +416,38 @@
   Jret
 )
 # jend
-# jfn MultipassWaypointPathRunnable__init_1 2
+# jfn FirstRunnable__init_2 3
+(|2.2
+  JLocals 6
+  ◌ J {{f:FirstRunnable__uset_jouter/2}} JAL 3 ¤ JL 2
+  JS 5 JL 4
+  ◌ J {{f:ARunnable__init_0/1}} ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    ◌ J {{f:FirstRunnable__initFields/1}} ¤ JL 2
+    ◌ J {{f:FirstRunnable__uset_multipassWaypointPathRunnable/2}} JAL 5 ¤ JL 2
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn FirstRunnable__new_2 2
 (|2.2
   JLocals 5
-  JS 4 JL 3
-  ◌ J {{f:WaypointPathRunnableBase__init_0/1}} ¤ JL 2
+  ◌ J {{f:FirstRunnable__clinit/0}} []
+  JS 4 JnewL ˜⊂{{s:FirstRunnable}} ¤ {{c:FirstRunnable}}
+  ◌ J {{f:FirstRunnable__init_2/3}} JAL 3 JAL 2 ¤ JL 4
   JX
   ⨬(Jkeep|
-    ◌ J {{f:MultipassWaypointPathRunnable__initFields/1}} ¤ JL 2
-    ◌ J {{f:MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable/2}} JAL 4 ¤ JL 2
-    JR 0
+    JR JL 4
   ) JZ
   Jret
 )
 # jend
-# jfn MultipassWaypointPathRunnable__new_1 1
-(|2.2
-  JLocals 4
-  ◌ J {{f:MultipassWaypointPathRunnable__clinit/0}} []
-  JS 3 JnewL ˜⊂{{s:MultipassWaypointPathRunnable}} ¤ {{c:MultipassWaypointPathRunnable}}
-  ◌ J {{f:MultipassWaypointPathRunnable__init_1/2}} JAL 2 ¤ JL 3
-  JX
-  ⨬(Jkeep|
-    JR JL 3
-  ) JZ
-  Jret
-)
-# jend
-# jfn MultipassWaypointPathRunnable__m_run_0 1
+# jfn FirstRunnable__m_run_0 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:jm_processFirstRunnable_0/1}} ¤ J {{f:MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable/1}} ¤ JL 2
+  ◌ J {{f:jm_processFirstRunnable_0/1}} ¤ J {{f:FirstRunnable__uget_multipassWaypointPathRunnable/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -454,7 +455,7 @@
   Jret
 )
 # jend
-# jclass SecondRunnable extends WaypointPathRunnableBase
+# jclass SecondRunnable extends ARunnable
 # jfield SecondRunnable jouter multipassWaypointPathRunnable
 # jouter SecondRunnable MultipassWaypointPathRunnable
 # jglobal SecondRunnable__sinit 0
@@ -464,7 +465,7 @@
   ⨬(Jkeep|JR 0) ≠ 0 JG {{g:SecondRunnable__sinit}}
   ⨬(Jkeep|
     JGS {{g:SecondRunnable__sinit}} 1
-    ◌ J {{f:WaypointPathRunnableBase__clinit/0}} []
+    ◌ J {{f:ARunnable__clinit/0}} []
     JR 0
   ) JZ
   Jret
@@ -477,37 +478,38 @@
   Jret
 )
 # jend
-# jfn MultipassWaypointPathRunnable__init_1 2
+# jfn SecondRunnable__init_2 3
+(|2.2
+  JLocals 6
+  ◌ J {{f:SecondRunnable__uset_jouter/2}} JAL 3 ¤ JL 2
+  JS 5 JL 4
+  ◌ J {{f:ARunnable__init_0/1}} ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    ◌ J {{f:SecondRunnable__initFields/1}} ¤ JL 2
+    ◌ J {{f:SecondRunnable__uset_multipassWaypointPathRunnable/2}} JAL 5 ¤ JL 2
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn SecondRunnable__new_2 2
 (|2.2
   JLocals 5
-  JS 4 JL 3
-  ◌ J {{f:WaypointPathRunnableBase__init_0/1}} ¤ JL 2
+  ◌ J {{f:SecondRunnable__clinit/0}} []
+  JS 4 JnewL ˜⊂{{s:SecondRunnable}} ¤ {{c:SecondRunnable}}
+  ◌ J {{f:SecondRunnable__init_2/3}} JAL 3 JAL 2 ¤ JL 4
   JX
   ⨬(Jkeep|
-    ◌ J {{f:MultipassWaypointPathRunnable__initFields/1}} ¤ JL 2
-    ◌ J {{f:MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable/2}} JAL 4 ¤ JL 2
-    JR 0
+    JR JL 4
   ) JZ
   Jret
 )
 # jend
-# jfn MultipassWaypointPathRunnable__new_1 1
-(|2.2
-  JLocals 4
-  ◌ J {{f:MultipassWaypointPathRunnable__clinit/0}} []
-  JS 3 JnewL ˜⊂{{s:MultipassWaypointPathRunnable}} ¤ {{c:MultipassWaypointPathRunnable}}
-  ◌ J {{f:MultipassWaypointPathRunnable__init_1/2}} JAL 2 ¤ JL 3
-  JX
-  ⨬(Jkeep|
-    JR JL 3
-  ) JZ
-  Jret
-)
-# jend
-# jfn MultipassWaypointPathRunnable__m_run_0 1
+# jfn SecondRunnable__m_run_0 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:jm_processSecondRunnable_0/1}} ¤ J {{f:MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable/1}} ¤ JL 2
+  ◌ J {{f:jm_processSecondRunnable_0/1}} ¤ J {{f:SecondRunnable__uget_multipassWaypointPathRunnable/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -515,7 +517,7 @@
   Jret
 )
 # jend
-# jclass EndRunnable extends WaypointPathRunnableBase
+# jclass EndRunnable extends ARunnable
 # jfield EndRunnable jouter multipassWaypointPathRunnable
 # jouter EndRunnable MultipassWaypointPathRunnable
 # jglobal EndRunnable__sinit 0
@@ -525,7 +527,7 @@
   ⨬(Jkeep|JR 0) ≠ 0 JG {{g:EndRunnable__sinit}}
   ⨬(Jkeep|
     JGS {{g:EndRunnable__sinit}} 1
-    ◌ J {{f:WaypointPathRunnableBase__clinit/0}} []
+    ◌ J {{f:ARunnable__clinit/0}} []
     JR 0
   ) JZ
   Jret
@@ -538,37 +540,38 @@
   Jret
 )
 # jend
-# jfn MultipassWaypointPathRunnable__init_1 2
+# jfn EndRunnable__init_2 3
 (|2.2
-  JLocals 5
-  JS 4 JL 3
-  ◌ J {{f:WaypointPathRunnableBase__init_0/1}} ¤ JL 2
+  JLocals 6
+  ◌ J {{f:EndRunnable__uset_jouter/2}} JAL 3 ¤ JL 2
+  JS 5 JL 4
+  ◌ J {{f:ARunnable__init_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:MultipassWaypointPathRunnable__initFields/1}} ¤ JL 2
-    ◌ J {{f:MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:EndRunnable__initFields/1}} ¤ JL 2
+    ◌ J {{f:EndRunnable__uset_multipassWaypointPathRunnable/2}} JAL 5 ¤ JL 2
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn MultipassWaypointPathRunnable__new_1 1
+# jfn EndRunnable__new_2 2
 (|2.2
-  JLocals 4
-  ◌ J {{f:MultipassWaypointPathRunnable__clinit/0}} []
-  JS 3 JnewL ˜⊂{{s:MultipassWaypointPathRunnable}} ¤ {{c:MultipassWaypointPathRunnable}}
-  ◌ J {{f:MultipassWaypointPathRunnable__init_1/2}} JAL 2 ¤ JL 3
+  JLocals 5
+  ◌ J {{f:EndRunnable__clinit/0}} []
+  JS 4 JnewL ˜⊂{{s:EndRunnable}} ¤ {{c:EndRunnable}}
+  ◌ J {{f:EndRunnable__init_2/3}} JAL 3 JAL 2 ¤ JL 4
   JX
   ⨬(Jkeep|
-    JR JL 3
+    JR JL 4
   ) JZ
   Jret
 )
 # jend
-# jfn MultipassWaypointPathRunnable__m_run_0 1
+# jfn EndRunnable__m_run_0 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:jm_processEndRunnable_0/1}} ¤ J {{f:MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable/1}} ¤ JL 2
+  ◌ J {{f:jm_processEndRunnable_0/1}} ¤ J {{f:EndRunnable__uget_multipassWaypointPathRunnable/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

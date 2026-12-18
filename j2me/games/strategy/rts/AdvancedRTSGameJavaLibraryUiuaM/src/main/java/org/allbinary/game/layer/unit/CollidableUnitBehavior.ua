@@ -329,7 +329,7 @@
   Jret
 )
 # jend
-# jclass SimpleSteeringVisitor extends CollidableRTSBehavior
+# jclass SimpleSteeringVisitor extends SteeringVisitor
 # jfield SimpleSteeringVisitor jouter
 # jouter SimpleSteeringVisitor CollidableUnitBehavior
 # jglobal SimpleSteeringVisitor__sinit 0
@@ -339,7 +339,7 @@
   ⨬(Jkeep|JR 0) ≠ 0 JG {{g:SimpleSteeringVisitor__sinit}}
   ⨬(Jkeep|
     JGS {{g:SimpleSteeringVisitor__sinit}} 1
-    ◌ J {{f:CollidableRTSBehavior__clinit/0}} []
+    ◌ J {{f:SteeringVisitor__clinit/0}} []
     JR 0
   ) JZ
   Jret
@@ -356,7 +356,7 @@
 (|2.2
   ⊂[0 0]
   ◌ J {{f:SimpleSteeringVisitor__uset_jouter/2}} JAL 3 ¤ JL 2
-  ◌ J {{f:CollidableRTSBehavior__init_0/1}} ¤ JL 2
+  ◌ J {{f:SteeringVisitor__init_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR J {{f:SimpleSteeringVisitor__initFields/1}} ¤ JL 2
@@ -377,7 +377,7 @@
   Jret
 )
 # jend
-# jfn CollidableUnitBehavior__m_visit_1__pO 2
+# jfn SimpleSteeringVisitor__m_visit_1__pO 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -392,7 +392,7 @@
         JS 7 J {{f:jm_get_1__hI/2}} ˜⊂0 ¤ J {{f:jm_getList_0/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
-          JS 8 J {{f:jm_steer_2__hOO/3}} JAL 7 JAL 6 ¤ JL 2
+          JS 8 J {{f:jm_steer_2__hOO/3}} JAL 7 JAL 6 ¤ J {{f:SimpleSteeringVisitor__uget_jouter/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|

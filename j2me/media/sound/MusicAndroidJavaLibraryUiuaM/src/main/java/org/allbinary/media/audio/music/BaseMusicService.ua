@@ -327,7 +327,7 @@
   Jret
 )
 # jend
-# jclass MusicRunnable extends Service
+# jclass MusicRunnable extends ARunnable
 # jfield MusicRunnable baseMusicService player intent
 # jouter MusicRunnable BaseMusicService
 # jglobal MusicRunnable__sinit 0
@@ -337,7 +337,7 @@
   ⨬(Jkeep|JR 0) ≠ 0 JG {{g:MusicRunnable__sinit}}
   ⨬(Jkeep|
     JGS {{g:MusicRunnable__sinit}} 1
-    ◌ J {{f:Service__clinit/0}} []
+    ◌ J {{f:ARunnable__clinit/0}} []
     JR 0
   ) JZ
   Jret
@@ -350,30 +350,30 @@
   Jret
 )
 # jend
-# jfn BaseMusicService__init_3 4
+# jfn MusicRunnable__init_3 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:Service__init_0/1}} ¤ JL 2
+  ◌ J {{f:ARunnable__init_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:BaseMusicService__initFields/1}} ¤ JL 2
-    ◌ J {{f:BaseMusicService__uset_baseMusicService/2}} JAL 6 ¤ JL 2
-    ◌ J {{f:BaseMusicService__uset_player/2}} JAL 7 ¤ JL 2
-    ◌ J {{f:BaseMusicService__uset_intent/2}} JAL 8 ¤ JL 2
+    ◌ J {{f:MusicRunnable__initFields/1}} ¤ JL 2
+    ◌ J {{f:MusicRunnable__uset_baseMusicService/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:MusicRunnable__uset_player/2}} JAL 7 ¤ JL 2
+    ◌ J {{f:MusicRunnable__uset_intent/2}} JAL 8 ¤ JL 2
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn BaseMusicService__new_3 3
+# jfn MusicRunnable__new_3 3
 (|2.2
   JLocals 6
-  ◌ J {{f:BaseMusicService__clinit/0}} []
-  JS 5 JnewL ˜⊂{{s:BaseMusicService}} ¤ {{c:BaseMusicService}}
-  ◌ J {{f:BaseMusicService__init_3/4}} JAL 4 JAL 3 JAL 2 ¤ JL 5
+  ◌ J {{f:MusicRunnable__clinit/0}} []
+  JS 5 JnewL ˜⊂{{s:MusicRunnable}} ¤ {{c:MusicRunnable}}
+  ◌ J {{f:MusicRunnable__init_3/4}} JAL 4 JAL 3 JAL 2 ¤ JL 5
   JX
   ⨬(Jkeep|
     JR JL 5
@@ -381,7 +381,7 @@
   Jret
 )
 # jend
-# jfn BaseMusicService__m_run_0 1
+# jfn MusicRunnable__m_run_0 1
 (|2.2
   JLocals 7
   JS 3 J {{f:LogUtil__s_getInstance_0/0}} []
@@ -397,18 +397,18 @@
   ⨬(Jkeep|
     ⍢(
       ⍢(
-        ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_ON_START_COMMAND/1}} ¤ JL 5) JAL 2 ⊂⊙(J {{f:jgetf_WAITING_FOR_MUSIC_TO_END/1}} ¤ J {{f:BaseMusicService__uget_baseMusicService/1}} ¤ JL 2) ¤ JL 3
+        ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_ON_START_COMMAND/1}} ¤ JL 5) JAL 2 ⊂⊙(J {{f:jgetf_WAITING_FOR_MUSIC_TO_END/1}} ¤ J {{f:MusicRunnable__uget_baseMusicService/1}} ¤ JL 2) ¤ JL 3
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
           ◌ J {{f:Thread__s_sleep_1__hI/1}} ¤ 1200
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
-      | ⨬(≠0 J {{f:jm_isPlaying_0/1}} ¤ J {{f:BaseMusicService__uget_player/1}} ¤ JL 2|Jno) JNZ
+      | ⨬(≠0 J {{f:jm_isPlaying_0/1}} ¤ J {{f:MusicRunnable__uget_player/1}} ¤ JL 2|Jno) JNZ
       )
       JCB
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
-        ◌ J {{f:jm_onStartCommandIntent_1__hO/2}} ⊂⊙(J {{f:BaseMusicService__uget_intent/1}} ¤ JL 2) ¤ J {{f:BaseMusicService__uget_baseMusicService/1}} ¤ JL 2
+        ◌ J {{f:jm_onStartCommandIntent_1__hO/2}} ⊂⊙(J {{f:MusicRunnable__uget_intent/1}} ¤ JL 2) ¤ J {{f:MusicRunnable__uget_baseMusicService/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
