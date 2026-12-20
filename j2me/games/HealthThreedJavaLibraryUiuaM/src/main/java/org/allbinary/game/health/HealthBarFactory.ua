@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn HealthBarFactory__m_getInstance_4__pOOII 5
+# jfn HealthBarFactory__m_getInstance_4__pOOII__xAllBinaryLayer_Health_int_int 5
 (|2.2
   JLocals 13
   JS 7 JL 3
@@ -76,7 +76,7 @@
       JX
     ) JZ
     ⨬(Jkeep|
-      JR J {{f:HealthBar__new_4/4}} JAL 10 ⊂⊙(J {{f:jm_getInstanceByLocation_2__hOI/3}} JAL 9 JAL 7 ¤ JL 12) JAL 8 ¤ JL 7
+      JR J {{f:HealthBar__new_4/4}} JAL 10 ⊂⊙(J {{f:jm_getInstanceByLocation_2__hOI__xAllBinaryLayer_int/3}} JAL 9 JAL 7 ¤ JL 12) JAL 8 ¤ JL 7
     ) JZ
   ) ≠0 J {{f:jm_isAnyThreed_0/1}} ¤ J {{f:OpenGLFeatureUtil__s_getInstance_0/0}} []
   ⨬(Jkeep|

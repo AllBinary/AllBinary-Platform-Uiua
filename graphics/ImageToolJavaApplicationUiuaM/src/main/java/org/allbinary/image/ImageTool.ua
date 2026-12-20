@@ -70,7 +70,7 @@
   JLocals 4
   ◌ J {{f:ImageTool__clinit/0}} []
   JS 3 JL 2
-  ◌ J {{f:EventQueue__s_invokeLater_1__hO/1}} ¤ J {{f:ImageTool_1__new_1/1}} ¤ 0
+  ◌ J {{f:EventQueue__s_invokeLater_1__hO__xARunnable/1}} ¤ J {{f:ImageTool_1__new_1/1}} ¤ 0
   JX
   ⨬(Jkeep|
     JR 0

@@ -130,7 +130,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_addAllList_1__hO/2}} JAL 3 ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
+      ◌ J {{f:jm_addAllList_1__hO__xBasicArrayList/2}} JAL 3 ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -168,7 +168,7 @@
   JS 4 J {{f:DomSearchHelper__s_getNode_2__hSU/2}} ⊂⊙(J {{f:jm_getChildNodes_0/1}} ¤ JL 3) ¤ J {{f:jgetf_NAME/1}} ¤ J {{f:LogConfigTypeData__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    JS 5 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 4
+    JS 5 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
@@ -179,7 +179,7 @@
     ⨬(
       Jkeep
     |
-      JS 7 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 6
+      JS 7 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 6
       JX
     ) ≠ 0 JL 6
   ) JZ

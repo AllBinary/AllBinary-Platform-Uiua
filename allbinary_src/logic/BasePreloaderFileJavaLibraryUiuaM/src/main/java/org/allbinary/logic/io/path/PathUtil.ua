@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn PathUtil__m_getExtensionWithAbFilePath_1__pO 2
+# jfn PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -110,7 +110,7 @@
   Jret
 )
 # jend
-# jfn PathUtil__m_getExtensionWithAbPath_1__pO 2
+# jfn PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -121,7 +121,7 @@
   Jret
 )
 # jend
-# jfn PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO 2
+# jfn PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -132,7 +132,7 @@
   Jret
 )
 # jend
-# jfn PathUtil__m_getWithoutExtensionWithAbPath_1__pO 2
+# jfn PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath 2
 (|2.2
   JLocals 5
   JS 4 JL 3

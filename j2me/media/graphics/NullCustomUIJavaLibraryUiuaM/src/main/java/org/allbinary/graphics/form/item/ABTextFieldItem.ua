@@ -112,7 +112,7 @@
   Jret
 )
 # jend
-# jfn ABTextFieldItem__m_setBackgroundBasicColorP_1__pO 2
+# jfn ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -120,7 +120,7 @@
   Jret
 )
 # jend
-# jfn ABTextFieldItem__m_setForegroundBasicColorP_1__pO 2
+# jfn ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3

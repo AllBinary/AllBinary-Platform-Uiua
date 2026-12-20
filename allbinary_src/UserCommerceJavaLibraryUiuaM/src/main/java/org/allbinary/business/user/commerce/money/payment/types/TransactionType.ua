@@ -63,7 +63,7 @@
   Jret
 )
 # jend
-# jfn TransactionType__m_isEqual_1__pO 2
+# jfn TransactionType__m_isEqual_1__pO__xTransactionType 2
 (|2.2
   JLocals 5
   JS 4 JL 3

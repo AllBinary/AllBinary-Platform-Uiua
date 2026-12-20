@@ -140,7 +140,7 @@
   Jret
 )
 # jend
-# jfn FrameLog__m_addActions_1__pO 2
+# jfn FrameLog__m_addActions_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -154,7 +154,7 @@
       JS 7 0
       ⨬(Jkeep|JBK) ¬ < JLa 5 JL 6
       ⨬(Jkeep|
-        ◌ J {{f:jm_addAction_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} JAL 6 ¤ JL 4) ¤ JL 2
+        ◌ J {{f:jm_addAction_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} JAL 6 ¤ JL 4) ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

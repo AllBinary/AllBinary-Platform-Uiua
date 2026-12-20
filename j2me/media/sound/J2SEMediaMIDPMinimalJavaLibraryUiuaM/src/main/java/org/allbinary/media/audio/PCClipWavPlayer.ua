@@ -57,10 +57,10 @@
   ) JZ
   ⨬(Jkeep|
     ⍢(
-      JS 5 J {{f:AudioSystem__s_getAudioInputStream_1__hO/1}} ¤ JL 4
+      JS 5 J {{f:AudioSystem__s_getAudioInputStream_1__hO__xInputStream/1}} ¤ JL 4
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
-        JS 6 J {{f:jm_create_1__hO/2}} JAL 5 ¤ JL 2
+        JS 6 J {{f:jm_create_1__hO__xAudioInputStream/2}} JAL 5 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -117,7 +117,7 @@
 # jfn PCClipWavPlayer__m_close_0 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:jm_runTask_1__hO/2}} ⊂⊙(J {{f:PCClipWavPlayer_1__new_1/1}} ¤ JL 2) ¤ J {{f:MusicThreadPool__s_getInstance_0/0}} []
+  ◌ J {{f:jm_runTask_1__hO__xARunnable/2}} ⊂⊙(J {{f:PCClipWavPlayer_1__new_1/1}} ¤ JL 2) ¤ J {{f:MusicThreadPool__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
     JR 0
@@ -157,7 +157,7 @@
 # jfn PCClipWavPlayer__m_start_0 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:jm_runTask_1__hO/2}} ⊂⊙(J {{f:PCClipWavPlayer_2__new_1/1}} ¤ JL 2) ¤ J {{f:MusicThreadPool__s_getInstance_0/0}} []
+  ◌ J {{f:jm_runTask_1__hO__xARunnable/2}} ⊂⊙(J {{f:PCClipWavPlayer_2__new_1/1}} ¤ JL 2) ¤ J {{f:MusicThreadPool__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
     JR 0
@@ -188,7 +188,7 @@
   Jret
 )
 # jend
-# jfn PCClipWavPlayer__m_create_1__pO 2
+# jfn PCClipWavPlayer__m_create_1__pO__xAudioInputStream 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -199,7 +199,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_open_1__hO/2}} JAL 4 ¤ JL 5
+    ◌ J {{f:jm_open_1__hO__xAudioInputStream/2}} JAL 4 ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
@@ -214,7 +214,7 @@
 # jfn PCClipWavPlayer__m_stop_0 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:jm_runTask_1__hO/2}} ⊂⊙(J {{f:PCClipWavPlayer_3__new_1/1}} ¤ JL 2) ¤ J {{f:MusicThreadPool__s_getInstance_0/0}} []
+  ◌ J {{f:jm_runTask_1__hO__xARunnable/2}} ⊂⊙(J {{f:PCClipWavPlayer_3__new_1/1}} ¤ JL 2) ¤ J {{f:MusicThreadPool__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
     JR 0
@@ -319,7 +319,7 @@
   Jret
 )
 # jend
-# jfn PCClipWavPlayer__m_update_1__pO 2
+# jfn PCClipWavPlayer__m_update_1__pO__xLineEvent 2
 (|2.2
   JLocals 9
   JS 4 JL 3

@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn OrderedIntArrayPermutationUtil__m_getNext_1__pA 2
+# jfn OrderedIntArrayPermutationUtil__m_getNext_1__pA__xintA 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -119,14 +119,14 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_swap_3__hAII/4}} ⊂⊙(Ji - 1 JL 7) ⊂⊙(Ji - 1 JL 6) JAL 4 ¤ JL 2
+    ◌ J {{f:jm_swap_3__hAII__xintA_int_int/4}} ⊂⊙(Ji - 1 JL 7) ⊂⊙(Ji - 1 JL 6) JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
     JS 6 Ji + 1 JL 6
     JS 7 JL 5
     ⍢(
-      ◌ J {{f:jm_swap_3__hAII/4}} ⊂⊙(Ji - 1 JL 7) ⊂⊙(Ji - 1 JL 6) JAL 4 ¤ JL 2
+      ◌ J {{f:jm_swap_3__hAII__xintA_int_int/4}} ⊂⊙(Ji - 1 JL 7) ⊂⊙(Ji - 1 JL 6) JAL 4 ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
         JS 6 Ji + 1 JL 6
@@ -143,7 +143,7 @@
   Jret
 )
 # jend
-# jfn OrderedIntArrayPermutationUtil__m_swap_3__pAII 4
+# jfn OrderedIntArrayPermutationUtil__m_swap_3__pAII__xintA_int_int 4
 (|2.2
   JLocals 10
   JS 6 JL 3
@@ -195,7 +195,7 @@
   Jret
 )
 # jend
-# jfn OrderedIntArrayPermutationUtil__m_generate_2__pAO 3
+# jfn OrderedIntArrayPermutationUtil__m_generate_2__pAO__xintA_Visitor 3
 (|2.2
   JLocals 10
   JS 5 JL 3
@@ -218,7 +218,7 @@
       JS 9 0
       ⨬(Jkeep|JBK) ¬ > ⊙(˜Jlsub 1 JL 7) JL 8
       ⨬(Jkeep|
-        ◌ J {{f:jm_getNext_1__hA/2}} JAL 5 ¤ JL 2
+        ◌ J {{f:jm_getNext_1__hA__xintA/2}} JAL 5 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -274,11 +274,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_print_2__hAO/3}} ⊂⊙(J {{f:StringMaker__new_0/0}} []) JAL 5 ¤ JL 8
+    ◌ J {{f:jm_print_2__hAO__xintA_StringMaker/3}} ⊂⊙(J {{f:StringMaker__new_0/0}} []) JAL 5 ¤ JL 8
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_generate_2__hAO/3}} JAL 8 JAL 5 ¤ J {{f:OrderedIntArrayPermutationUtil__s_getInstance_0/0}} []
+    ◌ J {{f:jm_generate_2__hAO__xintA_IntPermutationVisitor/3}} JAL 8 JAL 5 ¤ J {{f:OrderedIntArrayPermutationUtil__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|

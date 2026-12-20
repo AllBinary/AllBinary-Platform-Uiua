@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn ImageRotationUtil__m_createRotatedImage_2__pOI 3
+# jfn ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int 3
 (|2.2
   JLocals 12
   JS 5 JL 3
@@ -134,7 +134,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_drawImage_4__hOIII/5}} ⊂⊙(J {{f:ImageRotationUtil__uget_anchor/1}} ¤ JL 2) ˜⊂0 ˜⊂0 JAL 5 ¤ J {{f:jm_getGraphics_0/1}} ¤ JL 7
+        ◌ J {{f:jm_drawImage_4__hOIII__xImage_int_int_int/5}} ⊂⊙(J {{f:ImageRotationUtil__uget_anchor/1}} ¤ JL 2) ˜⊂0 ˜⊂0 JAL 5 ¤ J {{f:jm_getGraphics_0/1}} ¤ JL 7
         JX
       ) JZ
       ⨬(Jkeep|

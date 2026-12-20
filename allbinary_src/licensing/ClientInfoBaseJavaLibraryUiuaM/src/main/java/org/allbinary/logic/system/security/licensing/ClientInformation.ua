@@ -230,7 +230,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 6 J {{f:jm_getInstance_1__hO/2}} JAL 4 ¤ J {{f:SystemHardwareFactory__s_getInstance_0/0}} []
+    JS 6 J {{f:jm_getInstance_1__hO__xGenericOperatingSystem/2}} JAL 4 ¤ J {{f:SystemHardwareFactory__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -261,7 +261,7 @@
   Jret
 )
 # jend
-# jfn ClientInformation__m_isLargerOrDifferentServerList_1__pO 2
+# jfn ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 13
   JS 4 JL 3
@@ -341,7 +341,7 @@
   Jret
 )
 # jend
-# jfn ClientInformation__m_setOperatingSystemInterface_1__pO 2
+# jfn ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -359,7 +359,7 @@
   Jret
 )
 # jend
-# jfn ClientInformation__m_setLicenseServers_1__pO 2
+# jfn ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 5
   JS 4 JL 3

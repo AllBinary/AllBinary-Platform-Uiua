@@ -127,7 +127,7 @@
   JS 11 JL 5
   JS 12 JL 6
   JS 13 JL 7
-  JS 14 J {{f:jm_get_1__hO/2}} JAL 10 ¤ J {{f:RecordStoreHighScores__sget_hashTable/0}} []
+  JS 14 J {{f:jm_get_1__hO__xAny/2}} JAL 10 ¤ J {{f:RecordStoreHighScores__sget_hashTable/0}} []
   JX
   ⨬(Jkeep|
     ⨬(
@@ -136,7 +136,7 @@
       JS 15 J {{f:RecordStoreHighScores__new_6/6}} JAL 13 JAL 12 JAL 11 JAL 10 JAL 9 ¤ JL 8
       JX
       ⨬(Jkeep|
-        ◌ J {{f:jm_put_2__hSO/3}} JAL 15 ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 15) ¤ J {{f:RecordStoreHighScores__sget_hashTable/0}} []
+        ◌ J {{f:jm_put_2__hSO__xString_HighScores/3}} JAL 15 ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 15) ¤ J {{f:RecordStoreHighScores__sget_hashTable/0}} []
         JX
       ) JZ
       ⨬(Jkeep|
@@ -153,18 +153,18 @@
   Jret
 )
 # jend
-# jfn RecordStoreHighScores__m_getRecordId_1__pO 2
+# jfn RecordStoreHighScores__m_getRecordId_1__pO__xAbeClientInformationInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_getRecordId_2__hOS/3}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:RecordStoreHighScores__uget_RECORD_ID/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_UNDERSCORE/1}} ¤ J {{f:CommonSeps__s_getInstance_0/0}} []) ¤ J {{f:StringMaker__new_0/0}} []) JAL 4 ¤ J {{f:RecordStoreHighScores__uget_platformRecordIdUtil/1}} ¤ JL 2
+  JR J {{f:jm_getRecordId_2__hOS__xAbeClientInformationInterface_String/3}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:RecordStoreHighScores__uget_RECORD_ID/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_UNDERSCORE/1}} ¤ J {{f:CommonSeps__s_getInstance_0/0}} []) ¤ J {{f:StringMaker__new_0/0}} []) JAL 4 ¤ J {{f:RecordStoreHighScores__uget_platformRecordIdUtil/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn RecordStoreHighScores__m_addHighScore_1__pO 2
+# jfn RecordStoreHighScores__m_addHighScore_1__pO__xHighScore 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -193,7 +193,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 7 J {{f:jm_addRecord_3__hAII/4}} ⊂⊙(J {{f:jr_alen/1}} ¤ JL 6) ˜⊂0 JAL 6 ¤ JL 5
+      JS 7 J {{f:jm_addRecord_3__hAII__xbyteA_int_int/4}} ⊂⊙(J {{f:jr_alen/1}} ¤ JL 6) ˜⊂0 JAL 6 ¤ JL 5
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -294,7 +294,7 @@
         JS 10 J {{f:jm_nextRecordId_0/1}} ¤ JL 4
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
-          JS 7 J {{f:jm_getRecord_2__hOI/3}} JAL 10 JAL 3 ¤ J {{f:RecordStoreHighScores__uget_tsUtil/1}} ¤ JL 2
+          JS 7 J {{f:jm_getRecord_2__hOI__xRecordStore_int/3}} JAL 10 JAL 3 ¤ J {{f:RecordStoreHighScores__uget_tsUtil/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -412,7 +412,7 @@
     JS 3 J {{f:RecordStore__s_openRecordStore_2__hOZ/2}} ˜⊂1 ¤ J {{f:jm_getRecordId_1__hO/2}} ⊂⊙(J {{f:RecordStoreHighScores__uget_abeClientInformation/1}} ¤ JL 2) ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jm_setList_1__hO/2}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) ¤ JL 2
+      ◌ J {{f:jm_setList_1__hO__xBasicArrayListD/2}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -427,7 +427,7 @@
         JS 8 J {{f:jm_nextRecordId_0/1}} ¤ JL 4
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
-          JS 5 J {{f:jm_getRecord_2__hOI/3}} JAL 8 JAL 3 ¤ J {{f:RecordStoreHighScores__uget_tsUtil/1}} ¤ JL 2
+          JS 5 J {{f:jm_getRecord_2__hOI__xRecordStore_int/3}} JAL 8 JAL 3 ¤ J {{f:RecordStoreHighScores__uget_tsUtil/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -486,7 +486,7 @@
                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                 ) JZ
                 ⨬(Jkeep|
-                  ◌ J {{f:jm_addAt_2__hIO/3}} JAL 11 JAL 14 ¤ JL 12
+                  ◌ J {{f:jm_addAt_2__hIO__xint_HighScore/3}} JAL 11 JAL 14 ¤ JL 12
                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                 ) JZ
                 ⨬(Jkeep|
@@ -613,7 +613,7 @@
   Jret
 )
 # jend
-# jfn RecordStoreHighScores__m_isBestScore_1__pO 2
+# jfn RecordStoreHighScores__m_isBestScore_1__pO__xHighScore 2
 (|2.2
   JLocals 11
   JS 4 JL 3

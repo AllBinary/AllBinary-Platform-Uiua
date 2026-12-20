@@ -105,7 +105,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:TitleView__uset_title/2}} ⊂⊙(J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 6) ¤ JL 2
+    ◌ J {{f:TitleView__uset_title/2}} ⊂⊙(J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 6) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -152,7 +152,7 @@
     ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_VIEW/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_getFormData_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_getFormData_1__hO__xHashMap/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -184,7 +184,7 @@
   Jret
 )
 # jend
-# jfn TitleView__m_getFormData_1__pO 2
+# jfn TitleView__m_getFormData_1__pO__xHashMap 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -215,7 +215,7 @@
   Jret
 )
 # jend
-# jfn TitleView__m_toXmlNode_1__pO 2
+# jfn TitleView__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -230,7 +230,7 @@
     ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_VIEW/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
   ) JZ
   ⨬(Jkeep|
-    JR J {{f:ModDomHelper__s_createNameValueNodes_3__hOSO/3}} JAL 5 ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:TitleData__s_getInstance_0/0}} []) ¤ JL 4
+    JR J {{f:ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap/3}} JAL 5 ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:TitleData__s_getInstance_0/0}} []) ¤ JL 4
   ) JZ
   ⨬(Jkeep|
     JR 0

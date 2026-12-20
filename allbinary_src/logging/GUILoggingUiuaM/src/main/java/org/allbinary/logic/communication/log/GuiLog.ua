@@ -112,7 +112,7 @@
   ⨬(Jkeep|
     JS 7 JL 6
     ⨬(Jkeep|JS 7 550) > 550 JL 7
-    ◌ J {{f:jm_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂1 ¤ 1) ¤ J {{f:jm_getContentPane_0/1}} ¤ JL 5
+    ◌ J {{f:jm_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂1 ¤ 1) ¤ J {{f:jm_getContentPane_0/1}} ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
@@ -124,7 +124,7 @@
         ◌ J {{f:jm_setSize_2__hII/3}} JAL 8 JAL 7 ¤ JL 5
         JX
         ⨬(Jkeep|
-          ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:JScrollPane__new_1/1}} ¤ J {{f:JLabel__new_1/1}} ¤ JL 4) ¤ J {{f:jm_getContentPane_0/1}} ¤ JL 5
+          ◌ J {{f:jm_add_1__hO__xJScrollPane/2}} ⊂⊙(J {{f:JScrollPane__new_1/1}} ¤ J {{f:JLabel__new_1/1}} ¤ JL 4) ¤ J {{f:jm_getContentPane_0/1}} ¤ JL 5
           JX
         ) JZ
       ) > 0 JL 6
@@ -133,7 +133,7 @@
       ◌ J {{f:jm_setSize_2__hII/3}} JAL 8 JAL 7 ¤ JL 5
       JX
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:JScrollPane__new_1/1}} ¤ J {{f:JTextArea__new_1/1}} ¤ JL 4) ¤ J {{f:jm_getContentPane_0/1}} ¤ JL 5
+        ◌ J {{f:jm_add_1__hO__xJScrollPane/2}} ⊂⊙(J {{f:JScrollPane__new_1/1}} ¤ J {{f:JTextArea__new_1/1}} ¤ JL 4) ¤ J {{f:jm_getContentPane_0/1}} ¤ JL 5
         JX
       ) JZ
     ) > 255 JL 6
@@ -148,7 +148,7 @@
   Jret
 )
 # jend
-# jfn GuiLog__m_put_3__pSOS 4
+# jfn GuiLog__m_put_3__pSOS__xString_Any_String 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -161,7 +161,7 @@
   Jret
 )
 # jend
-# jfn GuiLog__m_put_4__pSOSO 5
+# jfn GuiLog__m_put_4__pSOSO__xString_Any_String_Exception 5
 (|2.2
   JLocals 13
   JS 7 JL 3
@@ -169,7 +169,7 @@
   JS 9 JL 5
   JS 10 JL 6
   ⍢(
-    JS 11 J {{f:jm_get_4__hSSSO/5}} JAL 10 JAL 9 ⊂⊙(J {{f:jr_classNameOf/1}} ¤ JL 8) JAL 7 ¤ J {{f:GuiLog__uget_logFormatUtil/1}} ¤ JL 2
+    JS 11 J {{f:jm_get_4__hSSSO__xString_String_String_Exception/5}} JAL 10 JAL 9 ⊂⊙(J {{f:jr_classNameOf/1}} ¤ JL 8) JAL 7 ¤ J {{f:GuiLog__uget_logFormatUtil/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       ◌ J {{f:jm_showDialog_1__hS/2}} JAL 11 ¤ JL 2
@@ -223,7 +223,7 @@
   Jret
 )
 # jend
-# jfn GuiLog__m_put_4__pSSSO 5
+# jfn GuiLog__m_put_4__pSSSO__xString_String_String_Exception 5
 (|2.2
   JLocals 13
   JS 7 JL 3
@@ -231,7 +231,7 @@
   JS 9 JL 5
   JS 10 JL 6
   ⍢(
-    JS 11 J {{f:jm_get_4__hSSSO/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:GuiLog__uget_logFormatUtil/1}} ¤ JL 2
+    JS 11 J {{f:jm_get_4__hSSSO__xString_String_String_Exception/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:GuiLog__uget_logFormatUtil/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       ◌ J {{f:jm_showDialog_1__hS/2}} JAL 11 ¤ JL 2

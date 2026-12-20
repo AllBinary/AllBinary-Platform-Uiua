@@ -259,7 +259,7 @@
   ⨬(Jkeep|
     ◌ J {{f:DemoCanvas__uset_overlayPaintable/2}} JAL 14 ¤ JL 2
     ◌ J {{f:DemoCanvas__uset_highScoresFactoryInterface/2}} JAL 12 ¤ JL 2
-    ◌ J {{f:jm_setDefaultPaintableInterface_1__hO/2}} JAL 13 ¤ JL 2
+    ◌ J {{f:jm_setDefaultPaintableInterface_1__hO__xPaintable/2}} JAL 13 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -309,7 +309,7 @@
   Jret
 )
 # jend
-# jfn DemoCanvas__m_onEvent_1__pO 2
+# jfn DemoCanvas__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -321,7 +321,7 @@
   Jret
 )
 # jend
-# jfn DemoCanvas__m_onDisplayChangeEvent_1__pO 2
+# jfn DemoCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -343,7 +343,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_init_2__hOO/3}} JAL 6 JAL 7 ¤ JL 5
+          ◌ J {{f:jm_init_2__hOO__xRectangle_FormType/3}} JAL 6 JAL 7 ¤ JL 5
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
       ) ≠ 0 JL 5
@@ -404,7 +404,7 @@
             |
               ◌ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jgetf_BUY_COMMAND/1}} ¤ JL 3) ¤ JL 5
               JX
-            ) ⨬(Jno|˜=0 J {{f:jm_isPurchased_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} ˜⊂0 ¤ JL 7) ¤ JL 6) > 0 J {{f:jm_size_0/1}} ¤ JL 7
+            ) ⨬(Jno|˜=0 J {{f:jm_isPurchased_1__hO__xLockableFeature/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} ˜⊂0 ¤ JL 7) ¤ JL 6) > 0 J {{f:jm_size_0/1}} ¤ JL 7
           ) JZ
         ) ≠0 J {{f:jm_isEnabled_0/1}} ¤ JL 6
       ) JZ
@@ -476,7 +476,7 @@
   Jret
 )
 # jend
-# jfn DemoCanvas__m_initCommands_1__pO 2
+# jfn DemoCanvas__m_initCommands_1__pO__xCommandListener 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -495,7 +495,7 @@
       JS 8 0
       ⨬(Jkeep|JBK) ¬ < JLa 6 JL 7
       ⨬(Jkeep|
-        ◌ J {{f:jm_addCommand_1__hO/2}} ⊂⊙(J {{f:jr_aget/2}} JAL 7 ¤ JL 5) ¤ JL 2
+        ◌ J {{f:jm_addCommand_1__hO__xCommand/2}} ⊂⊙(J {{f:jr_aget/2}} JAL 7 ¤ JL 5) ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -508,7 +508,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setCommandListener_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setCommandListener_1__hO__xCommandListener/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -535,7 +535,7 @@
   Jret
 )
 # jend
-# jfn DemoCanvas__m_itemStateChanged_1__pO 2
+# jfn DemoCanvas__m_itemStateChanged_1__pO__xLcduiItem 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -577,7 +577,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMenuForm_1__hO/2}} JAL 7 ¤ JL 2
+    ◌ J {{f:jm_setMenuForm_1__hO__xScrollSelectionForm/2}} JAL 7 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -589,14 +589,14 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_init_2__hOO/3}} JAL 8 JAL 9 ¤ JL 7
+    ◌ J {{f:jm_init_2__hOO__xRectangle_FormType/3}} JAL 8 JAL 9 ¤ JL 7
     JX
   ) JZ
   ⨬(Jkeep|
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_setMenuInputProcessor_1__hO/2}} ⊂⊙(J {{f:CommandFormInputProcessor__new_4/4}} ⊂⊙(J {{f:jm_getMenuForm_0/1}} ¤ JL 2) JAL 2 ˜⊂¯1 ¤ J {{f:BasicArrayListD__new_0/0}} []) ¤ JL 2
+      ◌ J {{f:jm_setMenuInputProcessor_1__hO__xCommandFormInputProcessor/2}} ⊂⊙(J {{f:CommandFormInputProcessor__new_4/4}} ⊂⊙(J {{f:jm_getMenuForm_0/1}} ¤ JL 2) JAL 2 ˜⊂¯1 ¤ J {{f:BasicArrayListD__new_0/0}} []) ¤ JL 2
       JX
     ) ≠ ⊙(J {{f:ScrollSelectionFormNoneFactory__s_getInstance_0/0}} []) J {{f:jm_getMenuForm_0/1}} ¤ JL 2
   ) JZ
@@ -750,7 +750,7 @@
         JS 8 J {{f:jm_getInstanceForInput_2__hOO/3}} JAL 7 JAL 2 ¤ J {{f:DemoCanvas__uget_gameKeyEventFactory/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
-          ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 8 ¤ J {{f:DownGameKeyEventHandler__s_getInstance_0/0}} []
+          ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 8 ¤ J {{f:DownGameKeyEventHandler__s_getInstance_0/0}} []
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
       ) ≠ ⊙(J {{f:DemoCanvas__uget_NONE/1}} ¤ JL 2) JL 7
@@ -794,7 +794,7 @@
         JS 8 J {{f:jm_getInstanceForInput_2__hOO/3}} JAL 7 JAL 2 ¤ J {{f:DemoCanvas__uget_gameKeyEventFactory/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
-          ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 8 ¤ J {{f:UpGameKeyEventHandler__s_getInstance_0/0}} []
+          ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 8 ¤ J {{f:UpGameKeyEventHandler__s_getInstance_0/0}} []
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
       ) ≠ ⊙(J {{f:DemoCanvas__uget_NONE/1}} ¤ JL 2) JL 7
@@ -889,7 +889,7 @@
   Jret
 )
 # jend
-# jfn DemoCanvas__m_setLoadStateHashtable_1__pO 2
+# jfn DemoCanvas__m_setLoadStateHashtable_1__pO__xABHashtable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -937,34 +937,34 @@
   Jret
 )
 # jend
-# jfn DemoCanvas__m_paint_1__pO 2
+# jfn DemoCanvas__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:DemoCanvas__uget_paintableInterface/1}} ¤ JL 2
+  ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:DemoCanvas__uget_paintableInterface/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_paintXY_3__hOII/4}} ˜⊂0 ˜⊂0 JAL 4 ¤ J {{f:DemoCanvas__uget_paintedSpecialAnimationInterface/1}} ¤ JL 2
+    ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} ˜⊂0 ˜⊂0 JAL 4 ¤ J {{f:DemoCanvas__uget_paintedSpecialAnimationInterface/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:DemoCanvas__uget_highScoresPaintable/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:DemoCanvas__uget_highScoresPaintable/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:jm_getBasicGameDemoPaintable_0/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:jm_getBasicGameDemoPaintable_0/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:DemoCanvas__uget_overlayPaintable/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:DemoCanvas__uget_overlayPaintable/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:DemoCanvas__uget_fullscreenPaintable/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:DemoCanvas__uget_fullscreenPaintable/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:DemoCanvas__uget_progressPaintable/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:DemoCanvas__uget_progressPaintable/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -973,14 +973,14 @@
   Jret
 )
 # jend
-# jfn DemoCanvas__m_paintThreed_1__pO 2
+# jfn DemoCanvas__m_paintThreed_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_paintThreed_1__hO/2}} JAL 4 ¤ J {{f:DemoCanvas__uget_paintableInterface/1}} ¤ JL 2
+  ◌ J {{f:jm_paintThreed_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:DemoCanvas__uget_paintableInterface/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_paintThreedXYZ_4__hOIII/5}} ˜⊂0 ˜⊂0 ˜⊂0 JAL 4 ¤ J {{f:DemoCanvas__uget_paintedSpecialAnimationInterface/1}} ¤ JL 2
+    ◌ J {{f:jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int/5}} ˜⊂0 ˜⊂0 ˜⊂0 JAL 4 ¤ J {{f:DemoCanvas__uget_paintedSpecialAnimationInterface/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -1013,7 +1013,7 @@
         JX
         ⨬(Jkeep|
           ⨬(
-            ◌ J {{f:jm_setHighScores_1__hO/2}} JAL 4 ¤ J {{f:jm_getRealHighScoresPaintable_0/1}} ¤ JL 2
+            ◌ J {{f:jm_setHighScores_1__hO__xHighScores/2}} JAL 4 ¤ J {{f:jm_getRealHighScoresPaintable_0/1}} ¤ JL 2
             JX
           |
             JS 3 0
@@ -1175,10 +1175,10 @@
 (|2.2
   JLocals 4
   JS 3 J {{f:DemoCanvas__uget_gameCanvas/1}} ¤ JL 2
-  ◌ J {{f:PreLogUtil__s_put_3__hSOS/3}} ⊂⊙(J {{f:jgetf_START/1}} ¤ J {{f:DemoCanvas__uget_commonStrings/1}} ¤ JL 2) JAL 2 ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 3 ¤ J {{f:DemoCanvas__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_08db6608c310a9f8}} ¤ J {{f:StringMaker__new_0/0}} []
+  ◌ J {{f:PreLogUtil__s_put_3__hSOS/3}} ⊂⊙(J {{f:jgetf_START/1}} ¤ J {{f:DemoCanvas__uget_commonStrings/1}} ¤ JL 2) JAL 2 ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xAllBinaryGameCanvas/2}} JAL 3 ¤ J {{f:DemoCanvas__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_08db6608c310a9f8}} ¤ J {{f:StringMaker__new_0/0}} []
   JX
   ⨬(Jkeep|
-    ◌ J {{f:DemoCanvas__uset_canvasThread/2}} ⊂⊙(J {{f:jm_getInstanceGameCanvasRunnable_1__hO/2}} JAL 3 ¤ J {{f:DemoCanvas__uget_threadFactoryUtil/1}} ¤ JL 2) ¤ JL 2
+    ◌ J {{f:DemoCanvas__uset_canvasThread/2}} ⊂⊙(J {{f:jm_getInstanceGameCanvasRunnable_1__hO__xAllBinaryGameCanvas/2}} JAL 3 ¤ J {{f:DemoCanvas__uget_threadFactoryUtil/1}} ¤ JL 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -1280,11 +1280,11 @@
                 JX
               ) JZ
               ⨬(Jkeep|
-                ◌ J {{f:jm_setThread_1__hO/2}} JAL 7 ¤ J {{f:DemoCanvas__uget_demoGameRunnable/1}} ¤ JL 2
+                ◌ J {{f:jm_setThread_1__hO__xThread/2}} JAL 7 ¤ J {{f:DemoCanvas__uget_demoGameRunnable/1}} ¤ JL 2
                 JX
               ) JZ
               ⨬(Jkeep|
-                ◌ J {{f:jm_start_1__hO/2}} JAL 7 ¤ J {{f:DemoCanvas__uget_threadFactoryUtil/1}} ¤ JL 2
+                ◌ J {{f:jm_start_1__hO__xThread/2}} JAL 7 ¤ J {{f:DemoCanvas__uget_threadFactoryUtil/1}} ¤ JL 2
                 JX
               ) JZ
             ) ˜=0 J {{f:jm_isRunning_0/1}} ¤ J {{f:DemoCanvas__uget_demoGameRunnable/1}} ¤ JL 2
@@ -1514,7 +1514,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_setRunnable_1__hO/2}} JAL 6 ¤ JL 7
+            ◌ J {{f:jm_setRunnable_1__hO__xDemoGameRunnable/2}} JAL 6 ¤ JL 7
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
@@ -1539,7 +1539,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_setRunnable_1__hO/2}} JAL 6 ¤ JL 7
+            ◌ J {{f:jm_setRunnable_1__hO__xDemoGameRunnable/2}} JAL 6 ¤ JL 7
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
@@ -1720,7 +1720,7 @@
   Jret
 )
 # jend
-# jfn DemoCanvas__m_setGameState_1__pO 2
+# jfn DemoCanvas__m_setGameState_1__pO__xGameState 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1805,7 +1805,7 @@
   Jret
 )
 # jend
-# jfn DemoCanvas__m_setSpecialAnimationInterface_1__pO 2
+# jfn DemoCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1828,7 +1828,7 @@
   Jret
 )
 # jend
-# jfn DemoCanvas__m_setPaintableInterface_1__pO 2
+# jfn DemoCanvas__m_setPaintableInterface_1__pO__xPaintableInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1847,7 +1847,7 @@
   Jret
 )
 # jend
-# jfn DemoCanvas__m_setDefaultPaintableInterface_1__pO 2
+# jfn DemoCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1876,7 +1876,7 @@
   Jret
 )
 # jend
-# jfn DemoCanvas__m_setMenuInputProcessor_1__pO 2
+# jfn DemoCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1905,7 +1905,7 @@
   Jret
 )
 # jend
-# jfn DemoCanvas__m_setMenuForm_1__pO 2
+# jfn DemoCanvas__m_setMenuForm_1__pO__xScrollSelectionForm 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1934,7 +1934,7 @@
   Jret
 )
 # jend
-# jfn DemoCanvas__m_setBasicGameDemoPaintable_1__pO 2
+# jfn DemoCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable 2
 (|2.2
   JLocals 5
   JS 4 JL 3

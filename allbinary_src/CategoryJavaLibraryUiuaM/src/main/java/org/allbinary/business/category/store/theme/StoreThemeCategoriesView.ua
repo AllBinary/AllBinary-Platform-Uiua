@@ -63,11 +63,11 @@
   Jret
 )
 # jend
-# jfn StoreThemeCategoriesView__m_toXmlNode_1__pO 2
+# jfn StoreThemeCategoriesView__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 12
   JS 4 JL 3
-  JS 5 J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ J {{f:StoreThemeCategoryView__new_1/1}} ¤ J {{f:StoreThemeCategoriesView__uget_categoryInterface/1}} ¤ JL 2
+  JS 5 J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ J {{f:StoreThemeCategoryView__new_1/1}} ¤ J {{f:StoreThemeCategoriesView__uget_categoryInterface/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 6 J {{f:jm_toArray_0/1}} ¤ J {{f:jm_getChildNodes_0/1}} ¤ J {{f:StoreThemeCategoriesView__uget_categoryInterface/1}} ¤ JL 2
@@ -86,11 +86,11 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 11 J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ J {{f:StoreThemeCategoriesView__new_1/1}} ¤ JL 10
+        JS 11 J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ J {{f:StoreThemeCategoriesView__new_1/1}} ¤ JL 10
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendChild_1__hO/2}} JAL 11 ¤ JL 5
+        ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 11 ¤ JL 5
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

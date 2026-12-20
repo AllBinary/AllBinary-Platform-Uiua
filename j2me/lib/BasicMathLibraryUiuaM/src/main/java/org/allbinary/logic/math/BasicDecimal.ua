@@ -132,7 +132,7 @@
   Jret
 )
 # jend
-# jfn BasicDecimal__m_set_1__pO 2
+# jfn BasicDecimal__m_set_1__pO__xBasicDecimal 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -174,7 +174,7 @@
   Jret
 )
 # jend
-# jfn BasicDecimal__m_add_1__pO 2
+# jfn BasicDecimal__m_add_1__pO__xBasicDecimal 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -216,7 +216,7 @@
   Jret
 )
 # jend
-# jfn BasicDecimal__m_subtract_1__pO 2
+# jfn BasicDecimal__m_subtract_1__pO__xBasicDecimal 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -258,7 +258,7 @@
   Jret
 )
 # jend
-# jfn BasicDecimal__m_multiply_1__pO 2
+# jfn BasicDecimal__m_multiply_1__pO__xBasicDecimal 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -300,7 +300,7 @@
   Jret
 )
 # jend
-# jfn BasicDecimal__m_divide_1__pO 2
+# jfn BasicDecimal__m_divide_1__pO__xBasicDecimal 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -87,11 +87,11 @@
   Jret
 )
 # jend
-# jfn BasicPersitance__m_deleteRecoreStore_1__pO 2
+# jfn BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:RecordStore__s_deleteRecordStore_1__hO/1}} ¤ J {{f:jm_getRecordId_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:RecordStore__s_deleteRecordStore_1__hO/1}} ¤ J {{f:jm_getRecordId_1__hO__xAbeClientInformationInterface/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn BasicPersitance__m_deleteAll_1__pO 2
+# jfn BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -117,7 +117,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_delete_2__hOI/3}} ⊂⊙(J {{f:jm_intValue_0/1}} ¤ JL 8) JAL 4 ¤ JL 2
+        ◌ J {{f:jm_delete_2__hOI__xAbeClientInformationInterface_int/3}} ⊂⊙(J {{f:jm_intValue_0/1}} ¤ JL 8) JAL 4 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -135,7 +135,7 @@
   Jret
 )
 # jend
-# jfn BasicPersitance__m_delete_2__pOI 3
+# jfn BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int 3
 (|2.2
   JLocals 10
   JS 5 JL 3
@@ -145,7 +145,7 @@
     ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_delete/1}} ¤ J {{f:BasicPersitance__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_appendint_1__hI/2}} JAL 6 ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_DELETING_WITH_ID/1}} ¤ J {{f:BasicPersitance__uget_persistanceStrings/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:BasicPersitance__uget_logUtil/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      JS 7 J {{f:RecordStore__s_openRecordStore_2__hOZ/2}} ˜⊂1 ¤ J {{f:jm_getRecordId_1__hO/2}} JAL 5 ¤ JL 2
+      JS 7 J {{f:RecordStore__s_openRecordStore_2__hOZ/2}} ˜⊂1 ¤ J {{f:jm_getRecordId_1__hO__xAbeClientInformationInterface/2}} JAL 5 ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -190,11 +190,11 @@
   Jret
 )
 # jend
-# jfn BasicPersitance__m_getRecordId_1__pO 2
+# jfn BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_getRecordId_2__hOS/3}} ⊂⊙(J {{f:BasicPersitance__uget_recordId/1}} ¤ JL 2) JAL 4 ¤ J {{f:BasicPersitance__uget_platformRecordIdUtil/1}} ¤ JL 2
+  JR J {{f:jm_getRecordId_2__hOS__xAbeClientInformationInterface_String/3}} ⊂⊙(J {{f:BasicPersitance__uget_recordId/1}} ¤ JL 2) JAL 4 ¤ J {{f:BasicPersitance__uget_platformRecordIdUtil/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ

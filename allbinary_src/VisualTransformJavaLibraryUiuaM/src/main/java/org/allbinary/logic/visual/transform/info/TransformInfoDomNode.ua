@@ -143,35 +143,35 @@
         ) JZ
       ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_VIEW/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
       ⨬(Jkeep|
-        JS 11 J {{f:DomSearchHelper__s_getNode_2__hSO/2}} JAL 9 ¤ J {{f:jgetf_OBJECTFILENAME/1}} ¤ JL 5
+        JS 11 J {{f:DomSearchHelper__s_getNode_2__hSO__xString_NodeList/2}} JAL 9 ¤ J {{f:jgetf_OBJECTFILENAME/1}} ¤ JL 5
         JX
       ) JZ
       ⨬(Jkeep|
-        JS 12 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 11
+        JS 12 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 11
         JX
       ) JZ
       ⨬(Jkeep|
-        JS 13 J {{f:DomSearchHelper__s_getNode_2__hSO/2}} JAL 9 ¤ J {{f:jgetf_OBJECTCONFIGFILENAME/1}} ¤ JL 5
+        JS 13 J {{f:DomSearchHelper__s_getNode_2__hSO__xString_NodeList/2}} JAL 9 ¤ J {{f:jgetf_OBJECTCONFIGFILENAME/1}} ¤ JL 5
         JX
       ) JZ
       ⨬(Jkeep|
-        JS 14 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 13
+        JS 14 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 13
         JX
       ) JZ
       ⨬(Jkeep|
-        JS 15 J {{f:DomSearchHelper__s_getNode_2__hSO/2}} JAL 9 ¤ J {{f:jgetf_TEMPLATEFILENAME/1}} ¤ JL 5
+        JS 15 J {{f:DomSearchHelper__s_getNode_2__hSO__xString_NodeList/2}} JAL 9 ¤ J {{f:jgetf_TEMPLATEFILENAME/1}} ¤ JL 5
         JX
       ) JZ
       ⨬(Jkeep|
-        JS 16 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 15
+        JS 16 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 15
         JX
       ) JZ
       ⨬(Jkeep|
-        JS 17 J {{f:DomSearchHelper__s_getNode_2__hSO/2}} JAL 9 ¤ J {{f:jgetf_DATAFILENAME/1}} ¤ JL 5
+        JS 17 J {{f:DomSearchHelper__s_getNode_2__hSO__xString_NodeList/2}} JAL 9 ¤ J {{f:jgetf_DATAFILENAME/1}} ¤ JL 5
         JX
       ) JZ
       ⨬(Jkeep|
-        JS 18 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 17
+        JS 18 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 17
         JX
       ) JZ
       ⨬(Jkeep|

@@ -85,7 +85,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:LogConfigTypeFactory__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:LogConfigTypeFactory__uget_OS/1}} ¤ JL 2) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
+    ◌ J {{f:jm_add_1__hO__xLogConfigType/2}} ⊂⊙(J {{f:LogConfigTypeFactory__uget_OS/1}} ¤ JL 2) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
     JX
   ) JZ
   ⨬(Jkeep|

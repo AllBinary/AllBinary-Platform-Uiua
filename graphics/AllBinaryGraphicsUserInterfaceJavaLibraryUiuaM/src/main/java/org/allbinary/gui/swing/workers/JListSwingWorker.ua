@@ -45,11 +45,11 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:JListSwingWorker__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setJList_1__hO/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_setJList_1__hO__xJList/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setListModel_1__hO/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:jm_setListModel_1__hO__xListModel/2}} JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -102,7 +102,7 @@
   Jret
 )
 # jend
-# jfn JListSwingWorker__m_setJList_1__pO 2
+# jfn JListSwingWorker__m_setJList_1__pO__xJList 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -121,7 +121,7 @@
   Jret
 )
 # jend
-# jfn JListSwingWorker__m_setListModel_1__pO 2
+# jfn JListSwingWorker__m_setListModel_1__pO__xListModel 2
 (|2.2
   JLocals 5
   JS 4 JL 3

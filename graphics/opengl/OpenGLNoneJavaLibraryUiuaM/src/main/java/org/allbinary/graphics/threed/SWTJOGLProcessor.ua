@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn SWTJOGLProcessor__m_init_2__pOO 3
+# jfn SWTJOGLProcessor__m_init_2__pOO__xAny_Any 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -108,7 +108,7 @@
   Jret
 )
 # jend
-# jfn SWTJOGLProcessor__m_setRenderer_1__pO 2
+# jfn SWTJOGLProcessor__m_setRenderer_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -140,7 +140,7 @@
   Jret
 )
 # jend
-# jfn SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO 2
+# jfn SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -171,7 +171,7 @@
   Jret
 )
 # jend
-# jfn SWTJOGLProcessor__m_addListeners_1__pO 2
+# jfn SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -203,7 +203,7 @@
   Jret
 )
 # jend
-# jfn SWTJOGLProcessor__m_setRatioProcessor_1__pO 2
+# jfn SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -221,7 +221,7 @@
   Jret
 )
 # jend
-# jfn SWTJOGLProcessor__m_charWidth_2__pOC 3
+# jfn SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -234,7 +234,7 @@
   Jret
 )
 # jend
-# jfn SWTJOGLProcessor__m_charsWidth_4__pOAII 5
+# jfn SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -249,7 +249,7 @@
   Jret
 )
 # jend
-# jfn SWTJOGLProcessor__m_stringWidth_2__pOS 3
+# jfn SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -262,7 +262,7 @@
   Jret
 )
 # jend
-# jfn SWTJOGLProcessor__m_substringWidth_4__pOSII 5
+# jfn SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3

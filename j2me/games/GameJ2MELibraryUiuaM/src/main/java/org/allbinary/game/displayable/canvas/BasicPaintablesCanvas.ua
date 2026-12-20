@@ -70,11 +70,11 @@
   Jret
 )
 # jend
-# jfn BasicPaintablesCanvas__m_paint_1__pO 2
+# jfn BasicPaintablesCanvas__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 7
   JS 4 JL 3
-  ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:BasicPaintablesCanvas__uget_colorFillPaintable/1}} ¤ JL 2
+  ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:BasicPaintablesCanvas__uget_colorFillPaintable/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_setColor_1__hU/2}} ⊂⊙(J {{f:BasicPaintablesCanvas__uget_foregroundColor/1}} ¤ JL 2) ¤ JL 4
@@ -88,7 +88,7 @@
       JS 6 0
       ⨬(Jkeep|JBK) ¬ ≥ 0 JL 5
       ⨬(Jkeep|
-        ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:jr_aget/2}} JAL 5 ¤ J {{f:BasicPaintablesCanvas__uget_paintableArray/1}} ¤ JL 2
+        ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:jr_aget/2}} JAL 5 ¤ J {{f:BasicPaintablesCanvas__uget_paintableArray/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -97,7 +97,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:GameCommandCanvas__m_paint_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:GameCommandCanvas__m_paint_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

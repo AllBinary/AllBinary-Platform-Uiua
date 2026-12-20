@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn DamageUtil__m_process_2__pOO 3
+# jfn DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -112,7 +112,7 @@
   Jret
 )
 # jend
-# jfn DamageUtil__m_debugDamage_2__pOO 3
+# jfn DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
 (|2.2
   JLocals 10
   JS 5 JL 3
@@ -151,7 +151,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:DamageUtil__uget_COLLIDE/1}} ¤ JL 2) JAL 5 ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 9) ¤ J {{f:DamageUtil__uget_logUtil/1}} ¤ JL 2
+        ◌ J {{f:jm_putF_3__hSOS__xString_CollidableCompositeLayer_String/4}} ⊂⊙(J {{f:DamageUtil__uget_COLLIDE/1}} ¤ JL 2) JAL 5 ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 9) ¤ J {{f:DamageUtil__uget_logUtil/1}} ¤ JL 2
         JX
       ) JZ
     ) > 20000 JL 8

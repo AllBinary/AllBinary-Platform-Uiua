@@ -119,7 +119,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_initCommands_1__hO/2}} JAL 7 ¤ JL 2
+    ◌ J {{f:jm_initCommands_1__hO__xCommandListener/2}} JAL 7 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -141,7 +141,7 @@
   Jret
 )
 # jend
-# jfn InGameOptionsForm__m_initCommands_1__pO 2
+# jfn InGameOptionsForm__m_initCommands_1__pO__xCommandListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -156,7 +156,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setCommandListener_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setCommandListener_1__hO__xCommandListener/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

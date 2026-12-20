@@ -113,7 +113,7 @@
   Jret
 )
 # jend
-# jfn AnimationDamageFloaters__m_paint_1__pO 2
+# jfn AnimationDamageFloaters__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 15
   JS 4 JL 3
@@ -146,7 +146,7 @@
             JS 11 Ji ˜JrImul 20 J {{f:jm_getFrame_0/1}} ¤ JL 10
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ⨬(Jkeep|
-              ◌ J {{f:jm_paintXY_3__hOII/4}} ⊂⊙(Ji + ⊙(J {{f:AnimationDamageFloaters__uget_dy/1}} ¤ JL 2) Ji - JLa 11 JL 7) ⊂⊙(Ji + ⊙(J {{f:AnimationDamageFloaters__uget_dx/1}} ¤ JL 2) JL 6) JAL 4 ¤ JL 10
+              ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} ⊂⊙(Ji + ⊙(J {{f:AnimationDamageFloaters__uget_dy/1}} ¤ JL 2) Ji - JLa 11 JL 7) ⊂⊙(Ji + ⊙(J {{f:AnimationDamageFloaters__uget_dx/1}} ¤ JL 2) JL 6) JAL 4 ¤ JL 10
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
             ⨬(Jkeep|

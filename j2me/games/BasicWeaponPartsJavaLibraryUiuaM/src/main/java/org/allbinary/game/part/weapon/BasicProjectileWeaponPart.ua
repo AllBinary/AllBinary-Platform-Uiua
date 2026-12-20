@@ -81,7 +81,7 @@
   Jret
 )
 # jend
-# jfn BasicProjectileWeaponPart__m_processScore_5__pOIIOO 6
+# jfn BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface 6
 (|2.2
   JLocals 14
   JS 8 JL 3

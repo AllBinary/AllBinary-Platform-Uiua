@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO 4
+# jfn OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory 4
 (|2.2
   JLocals 9
   JS 6 JL 3

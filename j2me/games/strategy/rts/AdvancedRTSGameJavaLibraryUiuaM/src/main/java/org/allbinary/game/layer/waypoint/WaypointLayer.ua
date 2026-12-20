@@ -52,11 +52,11 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:WaypointLayer__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setCollidableInferface_1__hO/2}} ⊂⊙(J {{f:CollidableWaypointBehavior__new_1/1}} ¤ 1) ¤ JL 2
+    ◌ J {{f:jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior/2}} ⊂⊙(J {{f:CollidableWaypointBehavior__new_1/1}} ¤ 1) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setWaypoint_1__hO/2}} ⊂⊙(J {{f:Waypoint__new_2/2}} ⊂⊙(J {{f:AttackSound__s_getInstance_0/0}} []) ¤ JL 2) ¤ J {{f:jm_getWaypointBehavior_0/1}} ¤ JL 2
+    ◌ J {{f:jm_setWaypoint_1__hO__xWaypoint/2}} ⊂⊙(J {{f:Waypoint__new_2/2}} ⊂⊙(J {{f:AttackSound__s_getInstance_0/0}} []) ¤ JL 2) ¤ J {{f:jm_getWaypointBehavior_0/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -82,12 +82,12 @@
   Jret
 )
 # jend
-# jfn WaypointLayer__m_construct_1__pO 2
+# jfn WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ◌ J {{f:WaypointLayer__uset_percentCompleteP/2}} ˜⊂100 ¤ JL 2
-  ◌ J {{f:jm_initVisibility_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_initVisibility_1__hO__xRTSPlayerLayerInterface/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -95,14 +95,14 @@
   Jret
 )
 # jend
-# jfn WaypointLayer__m_paint_1__pO 2
+# jfn WaypointLayer__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ⨬(
     Jkeep
   |
-    ◌ J {{f:AdvancedRTSGameLayer__m_paint_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:AdvancedRTSGameLayer__m_paint_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
     JX
   ) ≠0 J {{f:jm_isVisible_0/1}} ¤ JL 2
   ⨬(Jkeep|
@@ -111,7 +111,7 @@
   Jret
 )
 # jend
-# jfn WaypointLayer__m_processTick_1__pO 2
+# jfn WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager 2
 (|2.2
   JLocals 6
   JS 4 JL 3

@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn BasicColorSetUtil__m_setBasicColorP_2__pOO 3
+# jfn BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -103,7 +103,7 @@
   Jret
 )
 # jend
-# jfn BasicColorSetUtil__m_setBasicColorP3_3__pOOI 4
+# jfn BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3

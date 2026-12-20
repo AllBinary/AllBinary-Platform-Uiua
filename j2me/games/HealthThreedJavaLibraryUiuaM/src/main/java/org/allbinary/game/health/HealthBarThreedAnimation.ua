@@ -192,7 +192,7 @@
   Jret
 )
 # jend
-# jfn HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII 5
+# jfn HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int 5
 (|2.2
   JLocals 15
   JS 7 JL 3

@@ -87,7 +87,7 @@
   Jret
 )
 # jend
-# jfn ImageJPanel__m_paint_1__pO 2
+# jfn ImageJPanel__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -116,7 +116,7 @@
   JS 3 J {{f:GroupLayout__new_1/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} JAL 3 ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGroupLayout/2}} JAL 3 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

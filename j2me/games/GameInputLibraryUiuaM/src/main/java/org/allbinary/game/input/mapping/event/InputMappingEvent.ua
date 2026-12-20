@@ -66,7 +66,7 @@
   Jret
 )
 # jend
-# jfn InputMappingEvent__m_setInputToGameKeyMapping_1__pO 2
+# jfn InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping 2
 (|2.2
   JLocals 5
   JS 4 JL 3

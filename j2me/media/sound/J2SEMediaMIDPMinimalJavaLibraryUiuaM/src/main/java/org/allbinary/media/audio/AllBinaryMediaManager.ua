@@ -230,7 +230,7 @@
       ) JZ
     ) ≠0 J {{f:jm_isFeature_1__hU/2}} ⊂⊙(J {{f:jgetf_SOUND/1}} ¤ J {{f:GameFeatureFactory__s_getInstance_0/0}} []) ¤ J {{f:Features__s_getInstance_0/0}} []
   |
-    JR J {{f:AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS/2}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ J {{f:jgetf_MIME_AUDIO_TONE/1}} ¤ J {{f:AudioContentTypeDataFactory__s_getInstance_0/0}} []) ¤ J {{f:ByteArrayInputStream__new_1/1}} ¤ J {{f:jgetf_NULL_BYTE_ARRAY/1}} ¤ J {{f:NullUtil__s_getInstance_0/0}} []
+    JR J {{f:AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String/2}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ J {{f:jgetf_MIME_AUDIO_TONE/1}} ¤ J {{f:AudioContentTypeDataFactory__s_getInstance_0/0}} []) ¤ J {{f:ByteArrayInputStream__new_1/1}} ¤ J {{f:jgetf_NULL_BYTE_ARRAY/1}} ¤ J {{f:NullUtil__s_getInstance_0/0}} []
   ) ⨬(Jno|≠0 J {{f:jm_startsWith_1__hS/2}} ⊂⊙(J {{f:Manager__sget_TONE_DEVICE_LOCATOR/0}} []) ¤ JL 3) ⨬(Jno|≠ 0 J {{f:Manager__sget_TONE_DEVICE_LOCATOR/0}} []) ≠ 0 JL 3
   ⨬(Jkeep|
     JR 0

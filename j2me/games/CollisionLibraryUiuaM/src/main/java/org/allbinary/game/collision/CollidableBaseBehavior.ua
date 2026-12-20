@@ -105,7 +105,7 @@
   Jret
 )
 # jend
-# jfn CollidableBaseBehavior__m_isCollidable_1__pO 2
+# jfn CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -116,7 +116,7 @@
   Jret
 )
 # jend
-# jfn CollidableBaseBehavior__m_collide_2__pOO 3
+# jfn CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -129,31 +129,31 @@
   Jret
 )
 # jend
-# jfn CollidableBaseBehavior__m_isCollision_2__pOO 3
+# jfn CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  JR J {{f:jm_isCollision_2__hOO/3}} JAL 6 JAL 5 ¤ J {{f:CollidableBaseBehavior__uget_layerCollisionUtil/1}} ¤ JL 2
+  JR J {{f:jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer/3}} JAL 6 JAL 5 ¤ J {{f:CollidableBaseBehavior__uget_layerCollisionUtil/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn CollidableBaseBehavior__m_isCollisionInterface_2__pOO 3
+# jfn CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  JR J {{f:jm_isCollision_2__hOO/3}} JAL 6 JAL 5 ¤ J {{f:CollidableBaseBehavior__uget_layerCollisionUtil/1}} ¤ JL 2
+  JR J {{f:jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer/3}} JAL 6 JAL 5 ¤ J {{f:CollidableBaseBehavior__uget_layerCollisionUtil/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn CollidableBaseBehavior__m_collideInterface_2__pOO 3
+# jfn CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -166,7 +166,7 @@
   Jret
 )
 # jend
-# jfn CollidableBaseBehavior__m_paint_2__pOO 3
+# jfn CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -175,7 +175,7 @@
   Jret
 )
 # jend
-# jfn CollidableBaseBehavior__m_getCollisionTypeWith_1__pO 2
+# jfn CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3

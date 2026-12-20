@@ -75,7 +75,7 @@
   Jret
 )
 # jend
-# jfn OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD 11
+# jfn OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD__xGL10_float_float_float_float_float_float_float_float_float 11
 (|2.2
   JLocals 23
   JS 13 JL 3
@@ -96,7 +96,7 @@
   Jret
 )
 # jend
-# jfn OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI 13
+# jfn OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int 13
 (|2.2
   JLocals 27
   JS 15 JL 3
@@ -119,7 +119,7 @@
   Jret
 )
 # jend
-# jfn OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI 13
+# jfn OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int 13
 (|2.2
   JLocals 27
   JS 15 JL 3
@@ -142,7 +142,7 @@
   Jret
 )
 # jend
-# jfn OpenGLGLU__m_glFrustumf_7__pODDDDDD 8
+# jfn OpenGLGLU__m_glFrustumf_7__pODDDDDD__xGL10_float_float_float_float_float_float 8
 (|2.2
   JLocals 17
   JS 10 JL 3

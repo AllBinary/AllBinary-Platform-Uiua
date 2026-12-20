@@ -73,7 +73,7 @@
   Jret
 )
 # jend
-# jfn EmailsNotUsed__m_toXmlNode_1__pO 2
+# jfn EmailsNotUsed__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 13
   JS 4 JL 3
@@ -104,14 +104,14 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          JS 10 J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ JL 9
+          JS 10 J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ JL 9
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
           ⨬(
             Jkeep
           |
-            ◌ J {{f:jm_appendChild_1__hO/2}} JAL 10 ¤ JL 5
+            ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 10 ¤ JL 5
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) ≠ 0 JL 10
         ) JZ
@@ -151,7 +151,7 @@
       ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_EMAILLOGGINGERROR/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
       ⨬(Jkeep|
         JS 12 {{l:jls_35e801f25e335d1d}}
-        JR J {{f:BasicErrorNodeUtil__s_get_2__hOS/2}} JAL 12 ¤ JL 4
+        JR J {{f:BasicErrorNodeUtil__s_get_2__hOS__xDocument_String/2}} JAL 12 ¤ JL 4
       ) JZ
     ) ⨬(Jno|≠0 J {{f:jr_catch/1}} ¤ {{c:Exception}}) ≠ 0 JG {{g:jexc}}
   ) JZ

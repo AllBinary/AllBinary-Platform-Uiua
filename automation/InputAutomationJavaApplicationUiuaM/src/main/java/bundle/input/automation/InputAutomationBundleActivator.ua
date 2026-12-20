@@ -115,7 +115,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationBundleActivator__m_start_1__pO 2
+# jfn InputAutomationBundleActivator__m_start_1__pO__xBundleContext 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -192,7 +192,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationBundleActivator__m_stop_1__pO 2
+# jfn InputAutomationBundleActivator__m_stop_1__pO__xBundleContext 2
 (|2.2
   JLocals 5
   JS 4 JL 3

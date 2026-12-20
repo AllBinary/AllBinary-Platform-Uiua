@@ -80,7 +80,7 @@
   Jret
 )
 # jend
-# jfn FallingPickupLayer__m_processTick_1__pO 2
+# jfn FallingPickupLayer__m_processTick_1__pO__xAllBinaryLayerManager 2
 (|2.2
   JLocals 5
   JS 4 JL 3

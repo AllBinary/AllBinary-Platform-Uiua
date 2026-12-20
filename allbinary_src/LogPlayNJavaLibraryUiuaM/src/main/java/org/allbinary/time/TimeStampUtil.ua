@@ -100,7 +100,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JR J {{f:jm_format_1__hO/2}} JAL 4 ¤ JL 3
+    JR J {{f:jm_format_1__hO__xDate/2}} JAL 4 ¤ JL 3
   ) JZ
   ⨬(Jkeep|
     JR 0

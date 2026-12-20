@@ -67,7 +67,7 @@
   Jret
 )
 # jend
-# jfn OnDemandLoader__m_init_3__pOIS 4
+# jfn OnDemandLoader__m_init_3__pOIS__xImageCache_int_String 4
 (|2.2
   JLocals 11
   JS 6 JL 3
@@ -83,14 +83,14 @@
         JS 10 J {{f:jm_getInstance_1__hI/2}} JAL 7 ¤ J {{f:OnDemandLoader__uget_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory/1}} ¤ JL 2
         JX
         ⨬(Jkeep|
-          ◌ J {{f:jm_initLevel_4__hOOIS/5}} JAL 8 JAL 7 JAL 6 JAL 10 ¤ JL 2
+          ◌ J {{f:jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String/5}} JAL 8 JAL 7 JAL 6 JAL 10 ¤ JL 2
           JX
         ) JZ
       ) ≠ ⊙(J {{f:jm_getLevel_0/1}} ¤ J {{f:jgetf_LOAD_ALL/1}} ¤ JL 9) JL 7
     |
       ⨬(Jkeep|JR 0) ≠0 J {{f:jm_isInitialized_0/1}} ¤ J {{f:OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory/1}} ¤ JL 2
       ⨬(Jkeep|
-        ◌ J {{f:jm_initAll_2__hOS/3}} JAL 8 JAL 6 ¤ JL 2
+        ◌ J {{f:jm_initAll_2__hOS__xImageCache_String/3}} JAL 8 JAL 6 ¤ JL 2
         JX
       ) JZ
     ) ≠0 J {{f:jm_isFeature_1__hU/2}} ⊂⊙(J {{f:jgetf_LOAD_ALL/1}} ¤ J {{f:MainFeatureFactory__s_getInstance_0/0}} []) ¤ J {{f:Features__s_getInstance_0/0}} []
@@ -101,7 +101,7 @@
   Jret
 )
 # jend
-# jfn OnDemandLoader__m_initAll_2__pOS 3
+# jfn OnDemandLoader__m_initAll_2__pOS__xImageCache_String 3
 (|2.2
   JLocals 12
   JS 5 JL 3
@@ -136,7 +136,7 @@
   Jret
 )
 # jend
-# jfn OnDemandLoader__m_initLevel_4__pOOIS 5
+# jfn OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String 5
 (|2.2
   JLocals 18
   JS 7 JL 3

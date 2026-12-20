@@ -80,11 +80,11 @@
   Jret
 )
 # jend
-# jfn LivesHudWidget__m_updateMeasurement_1__pO 2
+# jfn LivesHudWidget__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 8
   JS 4 JL 3
-  ◌ J {{f:BasicHud__m_updateMeasurement_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:BasicHud__m_updateMeasurement_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 5 J {{f:jm_getMaxlives_0/1}} ¤ J {{f:jm_getLifeInterface_0/1}} ¤ JL 2
@@ -112,11 +112,11 @@
   Jret
 )
 # jend
-# jfn LivesHudWidget__m_onDisplayChangeEvent_1__pO 2
+# jfn LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:BasicHud__m_onDisplayChangeEvent_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:LivesHudWidget__uset_myFontProcessor/2}} ⊂⊙(J {{f:LivesHudWidget__uget_updateMyFontProcessor/1}} ¤ JL 2) ¤ JL 2
@@ -138,11 +138,11 @@
   Jret
 )
 # jend
-# jfn LivesHudWidget__m_paint_1__pO 2
+# jfn LivesHudWidget__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 7
   JS 4 JL 3
-  ◌ J {{f:jm_process_1__hO/2}} JAL 4 ¤ J {{f:LivesHudWidget__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:LivesHudWidget__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 5 J {{f:jm_get_0/1}} ¤ J {{f:jm_getLifeInterface_0/1}} ¤ JL 2
@@ -151,7 +151,7 @@
       JS 6 0
       ⨬(Jkeep|JBK) ¬ ≥ 0 JPreDecI 5
       ⨬(Jkeep|
-        ◌ J {{f:jm_paintXY_3__hOII/4}} ⊂⊙(J {{f:jm_getY_0/1}} ¤ JL 2) ⊂⊙(J {{f:jr_aget/2}} JAL 5 ¤ J {{f:LivesHudWidget__uget_xArray/1}} ¤ JL 2) JAL 4 ¤ J {{f:LivesHudWidget__uget_animationInterface/1}} ¤ JL 2
+        ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} ⊂⊙(J {{f:jm_getY_0/1}} ¤ JL 2) ⊂⊙(J {{f:jr_aget/2}} JAL 5 ¤ J {{f:LivesHudWidget__uget_xArray/1}} ¤ JL 2) JAL 4 ¤ J {{f:LivesHudWidget__uget_animationInterface/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -165,7 +165,7 @@
   Jret
 )
 # jend
-# jfn LivesHudWidget__m_paintThreed_1__pO 2
+# jfn LivesHudWidget__m_paintThreed_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3

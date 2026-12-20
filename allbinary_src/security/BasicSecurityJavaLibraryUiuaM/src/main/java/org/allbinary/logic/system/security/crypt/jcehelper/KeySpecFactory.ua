@@ -103,7 +103,7 @@
   Jret
 )
 # jend
-# jfn KeySpecFactory__m_getInstance_2__pSA 3
+# jfn KeySpecFactory__m_getInstance_2__pSA__xString_byteA 3
 (|2.2
   JLocals 10
   JS 5 JL 3

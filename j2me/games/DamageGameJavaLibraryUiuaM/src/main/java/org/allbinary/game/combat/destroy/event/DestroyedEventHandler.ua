@@ -95,16 +95,16 @@
   Jret
 )
 # jend
-# jfn DestroyedEventHandler__m_addListener_1__pO 2
+# jfn DestroyedEventHandler__m_addListener_1__pO__xCollidableDestroyableDamageableLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ⨬(
     Jkeep
   |
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:DestroyedEventHandler__uget_list/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xCollidableDestroyableDamageableLayer/2}} JAL 4 ¤ J {{f:DestroyedEventHandler__uget_list/1}} ¤ JL 2
     JX
-  ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:DestroyedEventHandler__uget_list/1}} ¤ JL 2
+  ) ˜=0 J {{f:jm_contains_1__hO__xCollidableDestroyableDamageableLayer/2}} JAL 4 ¤ J {{f:DestroyedEventHandler__uget_list/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -126,14 +126,14 @@
   Jret
 )
 # jend
-# jfn DestroyedEventHandler__m_removeListener_1__pO 2
+# jfn DestroyedEventHandler__m_removeListener_1__pO__xEventListenerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:DestroyedEventHandler__uget_list/1}} ¤ JL 2
+  ◌ J {{f:jm_remove_1__hO__xEventListenerInterface/2}} JAL 4 ¤ J {{f:DestroyedEventHandler__uget_list/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:BasicEventHandler__m_removeListener_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -142,7 +142,7 @@
   Jret
 )
 # jend
-# jfn DestroyedEventHandler__m_fireEvent_1__pO 2
+# jfn DestroyedEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -156,7 +156,7 @@
         JS 7 J {{f:jr_aget/2}} JAL 5 ¤ J {{f:jgetf_objectArray/1}} ¤ J {{f:DestroyedEventHandler__uget_list/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
-          ◌ J {{f:jm_onDestroyed_1__hO/2}} JAL 4 ¤ JL 7
+          ◌ J {{f:jm_onDestroyed_1__hO__xDestroyedEvent/2}} JAL 4 ¤ JL 7
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -182,7 +182,7 @@
   JCB
   JX
   ⨬(Jkeep|
-    ◌ J {{f:BasicEventHandler__m_fireEvent_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -191,13 +191,13 @@
   Jret
 )
 # jend
-# jfn DestroyedEventHandler__m_process_2__pOO 3
+# jfn DestroyedEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface 3
 (|2.2
   JLocals 8
   JS 5 JL 3
   JS 6 JL 4
   JS 7 JL 6
-  ◌ J {{f:jm_onDestroyed_1__hO/2}} JAL 5 ¤ JL 7
+  ◌ J {{f:jm_onDestroyed_1__hO__xDestroyedEvent/2}} JAL 5 ¤ JL 7
   JX
   ⨬(Jkeep|
     JR 0

@@ -102,7 +102,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_setBasicColorP_1__pO 2
+# jfn ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -110,7 +110,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_setColor_4__pOOIO 5
+# jfn ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor 5
 (|2.2
   JLocals 27
   JS 7 JL 3
@@ -209,7 +209,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_changeColor_4__pOOIO 5
+# jfn ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor 5
 (|2.2
   JLocals 25
   JS 7 JL 3
@@ -222,7 +222,7 @@
     ⨬(
       Jkeep
     |
-      JS 11 J {{f:SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO/1}} ¤ JL 8
+      JS 11 J {{f:SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage/1}} ¤ JL 8
       JX
       ⨬(Jkeep|
         ◌ J {{f:jsetf_imageProcessor/2}} ⊂⊙(J {{f:ModifierOpenGLESImageProcessor__s_getInstance_0/0}} []) ¤ JL 11
@@ -318,7 +318,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_setAlpha_4__pOOII 5
+# jfn ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int 5
 (|2.2
   JLocals 12
   JS 7 JL 3
@@ -331,7 +331,7 @@
     ⨬(
       Jkeep
     |
-      JS 11 J {{f:SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO/1}} ¤ JL 8
+      JS 11 J {{f:SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage/1}} ¤ JL 8
       JX
       ⨬(Jkeep|
         ◌ J {{f:jsetf_imageProcessor/2}} ⊂⊙(J {{f:ModifierOpenGLESImageProcessor__s_getInstance_0/0}} []) ¤ JL 11
@@ -344,7 +344,7 @@
     ) ≤ ⊙(J {{f:OpenGLESImage__sget_TYPE/0}} []) J {{f:jm_getType_0/1}} ¤ JL 8
   ) ≠0 J {{f:jm_isFeature_1__hU/2}} ⊂⊙(J {{f:jgetf_OPENGL/1}} ¤ J {{f:OpenGLFeatureFactory__s_getInstance_0/0}} []) ¤ J {{f:ImageModifierUtil__uget_features/1}} ¤ JL 2
   ⨬(Jkeep|
-    ◌ J {{f:jm_setAlphaSWT_2__hOI/3}} JAL 10 JAL 8 ¤ JL 2
+    ◌ J {{f:jm_setAlphaSWT_2__hOI__xImage_int/3}} JAL 10 JAL 8 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -353,7 +353,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_setAlphaSWT_2__pOI 3
+# jfn ImageModifierUtil__m_setAlphaSWT_2__pOI__xImage_int 3
 (|2.2
   JLocals 10
   JS 5 JL 3
@@ -379,7 +379,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_getImageArray_1__pA 2
+# jfn ImageModifierUtil__m_getImageArray_1__pA__xImageA 2
 (|2.2
   JLocals 13
   JS 4 JL 3
@@ -400,7 +400,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          JS 10 J {{f:jm_createImage_1__hO/2}} JAL 7 ¤ J {{f:ImageModifierUtil__uget_imageCopyUtil/1}} ¤ JL 2
+          JS 10 J {{f:jm_createImage_1__hO__xImage/2}} JAL 7 ¤ J {{f:ImageModifierUtil__uget_imageCopyUtil/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -447,7 +447,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_handleImage_3__pAIO 4
+# jfn ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image 4
 (|2.2
   JLocals 9
   JS 6 JL 3

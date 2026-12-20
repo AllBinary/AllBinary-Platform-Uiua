@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn LogFormatUtil__m_get_4__pSSSO 5
+# jfn LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -119,7 +119,7 @@
   Jret
 )
 # jend
-# jfn LogFormatUtil__m_getO_1__pO 2
+# jfn LogFormatUtil__m_getO_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3

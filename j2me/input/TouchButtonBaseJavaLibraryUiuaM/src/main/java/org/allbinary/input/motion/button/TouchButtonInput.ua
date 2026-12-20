@@ -87,7 +87,7 @@
   Jret
 )
 # jend
-# jfn TouchButtonInput__m_update_1__pO 2
+# jfn TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping 2
 (|2.2
   JLocals 8
   JS 4 JL 3

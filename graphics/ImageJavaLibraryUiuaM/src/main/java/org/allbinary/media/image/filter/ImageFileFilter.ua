@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn ImageFileFilter__m_accept_1__pO 2
+# jfn ImageFileFilter__m_accept_1__pO__xFile 2
 (|2.2
   JLocals 8
   JS 4 JL 3

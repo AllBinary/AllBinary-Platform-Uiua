@@ -91,11 +91,11 @@
   Jret
 )
 # jend
-# jfn HtmlRow__m_addCell_1__pO 2
+# jfn HtmlRow__m_addCell_1__pO__xHtmlCell 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:HtmlRow__uget_htmlCellsVector/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xHtmlCell/2}} JAL 4 ¤ J {{f:HtmlRow__uget_htmlCellsVector/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:HtmlRow__uset_numberOfColumns/2}} ⊂⊙(Ji + 1 J {{f:HtmlRow__uget_numberOfColumns/1}} ¤ JL 2) ¤ JL 2

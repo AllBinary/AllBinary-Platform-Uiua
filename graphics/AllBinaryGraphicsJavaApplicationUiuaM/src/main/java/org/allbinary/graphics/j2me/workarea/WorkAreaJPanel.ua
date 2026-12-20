@@ -78,7 +78,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
         ◌ J {{f:WorkAreaJPanel__uset_name/2}} JAL 7 ¤ JL 2
-        ◌ J {{f:jm_initMyComponents_1__hO/2}} JAL 8 ¤ JL 2
+        ◌ J {{f:jm_initMyComponents_1__hO__xDimension/2}} JAL 8 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -90,7 +90,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} JAL 11 ¤ J {{f:WorkAreaJPanel__uget_canvasJPanelList/1}} ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xCanvasJPanel/2}} JAL 11 ¤ J {{f:WorkAreaJPanel__uget_canvasJPanelList/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -99,7 +99,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} JAL 11 ¤ J {{f:WorkAreaJPanel__uget_canvasHolderJPanel/1}} ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xComponent/2}} JAL 11 ¤ J {{f:WorkAreaJPanel__uget_canvasHolderJPanel/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -156,7 +156,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_initMyComponents_1__hO/2}} JAL 6 ¤ JL 2
+        ◌ J {{f:jm_initMyComponents_1__hO__xDimension/2}} JAL 6 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -183,7 +183,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_add_1__hO/2}} JAL 12 ¤ J {{f:WorkAreaJPanel__uget_canvasJPanelList/1}} ¤ JL 2
+            ◌ J {{f:jm_add_1__hO__xCanvasJPanel/2}} JAL 12 ¤ J {{f:WorkAreaJPanel__uget_canvasJPanelList/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         | JZ
@@ -193,7 +193,7 @@
       ) JZ
       ⨬(Jkeep|
         ◌ J {{f:WorkAreaJPanel__uset_selectedFrame/2}} ˜⊂0 ¤ JL 2
-        ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:jm_getCurrentFrame_0/1}} ¤ JL 2) ¤ J {{f:WorkAreaJPanel__uget_canvasHolderJPanel/1}} ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xComponent/2}} ⊂⊙(J {{f:jm_getCurrentFrame_0/1}} ¤ JL 2) ¤ J {{f:WorkAreaJPanel__uget_canvasHolderJPanel/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -245,7 +245,7 @@
   Jret
 )
 # jend
-# jfn WorkAreaJPanel__m_initMyComponents_1__pO 2
+# jfn WorkAreaJPanel__m_initMyComponents_1__pO__xDimension 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -256,15 +256,15 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setSize_1__hO/2}} JAL 4 ¤ J {{f:WorkAreaJPanel__uget_canvasHolderJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_setSize_1__hO__xDimension/2}} JAL 4 ¤ J {{f:WorkAreaJPanel__uget_canvasHolderJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂1 ¤ 1) ¤ J {{f:WorkAreaJPanel__uget_canvasHolderJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂1 ¤ 1) ¤ J {{f:WorkAreaJPanel__uget_canvasHolderJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setSize_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setSize_1__hO__xDimension/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -280,7 +280,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} JAL 5 ¤ J {{f:WorkAreaJPanel__uget_innerJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGridBagLayout/2}} JAL 5 ¤ J {{f:WorkAreaJPanel__uget_innerJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -294,11 +294,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setConstraints_2__hOO/3}} JAL 6 JAL 7 ¤ JL 5
+    ◌ J {{f:jm_setConstraints_2__hOO__xToolJPanel_GridBagConstraints/3}} JAL 6 JAL 7 ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 7 ¤ J {{f:WorkAreaJPanel__uget_innerJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xToolJPanel/2}} JAL 7 ¤ J {{f:WorkAreaJPanel__uget_innerJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -342,7 +342,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:MyCanvasEventService__s_addListener_1__hO/1}} ¤ JL 2
+    ◌ J {{f:MyCanvasEventService__s_addListener_1__hO__xMyCanvasEventListener/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -448,7 +448,7 @@
 # jfn WorkAreaJPanel__m_enableCanvas_0 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:jm_getCurrentFrame_0/1}} ¤ JL 2) ¤ J {{f:WorkAreaJPanel__uget_canvasHolderJPanel/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xComponent/2}} ⊂⊙(J {{f:jm_getCurrentFrame_0/1}} ¤ JL 2) ¤ J {{f:WorkAreaJPanel__uget_canvasHolderJPanel/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -536,14 +536,14 @@
   Jret
 )
 # jend
-# jfn WorkAreaJPanel__m_initDuplicate_1__pO 2
+# jfn WorkAreaJPanel__m_initDuplicate_1__pO__xCanvasJPanel 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ⨬(
     Jkeep
   |
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:WorkAreaJPanel__uget_canvasJPanelList/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xCanvasJPanel/2}} JAL 4 ¤ J {{f:WorkAreaJPanel__uget_canvasJPanelList/1}} ¤ JL 2
     JX
     ⨬(Jkeep|
       ◌ J {{f:jm_select_1__hI/2}} ⊂⊙(Ji - 1 J {{f:jm_size_0/1}} ¤ J {{f:WorkAreaJPanel__uget_canvasJPanelList/1}} ¤ JL 2) ¤ JL 2
@@ -556,7 +556,7 @@
   Jret
 )
 # jend
-# jfn WorkAreaJPanel__m_duplicate_1__pO 2
+# jfn WorkAreaJPanel__m_duplicate_1__pO__xMutableTreeNode 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -566,7 +566,7 @@
     ⨬(
       Jkeep
     |
-      JS 6 J {{f:jm_get_1__hO/2}} JAL 4 ¤ JL 5
+      JS 6 J {{f:jm_get_1__hO__xMutableTreeNode/2}} JAL 4 ¤ JL 5
       JX
       ⨬(Jkeep|
         JS 7 J {{f:jm_get_1__hI/2}} ⊂⊙(J {{f:jm_intValue_0/1}} ¤ JL 6) ¤ J {{f:WorkAreaJPanel__uget_canvasJPanelList/1}} ¤ JL 2
@@ -576,7 +576,7 @@
         ◌ J {{f:jm_initDuplicate_1__hU/2}} ⊂⊙(J {{f:jm_duplicate_0/1}} ¤ JL 7) ¤ JL 2
         JX
       ) JZ
-    ) ≠0 J {{f:jm_containsKey_1__hO/2}} JAL 4 ¤ JL 5
+    ) ≠0 J {{f:jm_containsKey_1__hO__xMutableTreeNode/2}} JAL 4 ¤ JL 5
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -609,7 +609,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_initDuplicate_1__hO/2}} JAL 11 ¤ JL 2
+      ◌ J {{f:jm_initDuplicate_1__hO__xCanvasJPanel/2}} JAL 11 ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
   | JZ
@@ -661,7 +661,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_initDuplicate_1__hO/2}} JAL 10 ¤ JL 2
+      ◌ J {{f:jm_initDuplicate_1__hO__xCanvasJPanel/2}} JAL 10 ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
   | JZ
@@ -688,7 +688,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_initDuplicate_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_initDuplicate_1__hO__xCanvasJPanel/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -713,7 +713,7 @@
         ◌ J {{f:jm_removeAll_0/1}} ¤ J {{f:WorkAreaJPanel__uget_canvasHolderJPanel/1}} ¤ JL 2
         JX
         ⨬(Jkeep|
-          ◌ J {{f:jm_add_1__hO/2}} JAL 5 ¤ J {{f:WorkAreaJPanel__uget_canvasHolderJPanel/1}} ¤ JL 2
+          ◌ J {{f:jm_add_1__hO__xCanvasJPanel/2}} JAL 5 ¤ J {{f:WorkAreaJPanel__uget_canvasHolderJPanel/1}} ¤ JL 2
           JX
         ) JZ
         ⨬(Jkeep|
@@ -738,14 +738,14 @@
   Jret
 )
 # jend
-# jfn WorkAreaJPanel__m_select_1__pO 2
+# jfn WorkAreaJPanel__m_select_1__pO__xMutableTreeNode 2
 (|2.2
   JLocals 7
   JS 4 JL 3
   JS 5 J {{f:jm_getCanvasHashMap_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JS 6 J {{f:jm_get_1__hO/2}} JAL 4 ¤ JL 5
+    JS 6 J {{f:jm_get_1__hO__xMutableTreeNode/2}} JAL 4 ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
@@ -791,7 +791,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 5 ¤ JL 4
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 5 ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
@@ -823,15 +823,15 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 4 ¤ JL 3
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 4 ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 6 ¤ JL 3
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 6 ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 3 ¤ J {{f:WorkAreaJPanel__sget_document/0}} []
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 3 ¤ J {{f:WorkAreaJPanel__sget_document/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -849,11 +849,11 @@
   ◌ J {{f:WorkAreaJPanel__uset_innerJPanel/2}} ⊂⊙(J {{f:JPanel__new_0/0}} []) ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:WorkAreaJPanel__u_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂1 ¤ 1) ¤ JL 2
+    ◌ J {{f:WorkAreaJPanel__u_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂1 ¤ 1) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addKeyListener_1__hO/2}} ⊂⊙(J {{f:WorkAreaJPanel_1__new_1/1}} ¤ JL 2) ¤ J {{f:WorkAreaJPanel__uget_innerJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_addKeyListener_1__hO__xKeyAdapter/2}} ⊂⊙(J {{f:WorkAreaJPanel_1__new_1/1}} ¤ JL 2) ¤ J {{f:WorkAreaJPanel__uget_innerJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -866,7 +866,7 @@
   Jret
 )
 # jend
-# jfn WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO 2
+# jfn WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO__xAwtKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -878,7 +878,7 @@
   Jret
 )
 # jend
-# jfn WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO 2
+# jfn WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO__xAwtKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -890,7 +890,7 @@
   Jret
 )
 # jend
-# jfn WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO 2
+# jfn WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO__xAwtKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -902,11 +902,11 @@
   Jret
 )
 # jend
-# jfn WorkAreaJPanel__m_keyPressed_1__pO 2
+# jfn WorkAreaJPanel__m_keyPressed_1__pO__xAwtKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_keyPressed_1__hO/2}} JAL 4 ¤ J {{f:jm_getCurrentFrame_0/1}} ¤ JL 2
+  ◌ J {{f:jm_keyPressed_1__hO__xAwtKeyEvent/2}} JAL 4 ¤ J {{f:jm_getCurrentFrame_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -914,7 +914,7 @@
   Jret
 )
 # jend
-# jfn WorkAreaJPanel__m_keyReleased_1__pO 2
+# jfn WorkAreaJPanel__m_keyReleased_1__pO__xAwtKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -922,7 +922,7 @@
   Jret
 )
 # jend
-# jfn WorkAreaJPanel__m_keyTyped_1__pO 2
+# jfn WorkAreaJPanel__m_keyTyped_1__pO__xAwtKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -930,7 +930,7 @@
   Jret
 )
 # jend
-# jfn WorkAreaJPanel__m_delete_1__pO 2
+# jfn WorkAreaJPanel__m_delete_1__pO__xMyCanvasEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -962,7 +962,7 @@
   Jret
 )
 # jend
-# jfn WorkAreaJPanel__m_duplicate_1__pO 2
+# jfn WorkAreaJPanel__m_duplicate_1__pO__xMyCanvasEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -974,7 +974,7 @@
   Jret
 )
 # jend
-# jfn WorkAreaJPanel__m_select_1__pO 2
+# jfn WorkAreaJPanel__m_select_1__pO__xMyCanvasEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -990,7 +990,7 @@
   Jret
 )
 # jend
-# jfn WorkAreaJPanel__m_rotate_1__pO 2
+# jfn WorkAreaJPanel__m_rotate_1__pO__xMyCanvasEvent 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -1030,7 +1030,7 @@
   Jret
 )
 # jend
-# jfn WorkAreaJPanel__m_explode_1__pO 2
+# jfn WorkAreaJPanel__m_explode_1__pO__xMyCanvasEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1042,7 +1042,7 @@
   Jret
 )
 # jend
-# jfn WorkAreaJPanel__m_autoExplode_1__pO 2
+# jfn WorkAreaJPanel__m_autoExplode_1__pO__xMyCanvasEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1069,7 +1069,7 @@
   Jret
 )
 # jend
-# jfn WorkAreaJPanel__m_center_1__pO 2
+# jfn WorkAreaJPanel__m_center_1__pO__xMyCanvasEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1177,11 +1177,11 @@
   Jret
 )
 # jend
-# jfn WorkAreaJPanel_1__m_keyTyped_1__pO 2
+# jfn WorkAreaJPanel_1__m_keyTyped_1__pO__xAwtKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU__xAwtKeyEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1189,11 +1189,11 @@
   Jret
 )
 # jend
-# jfn WorkAreaJPanel_1__m_keyPressed_1__pO 2
+# jfn WorkAreaJPanel_1__m_keyPressed_1__pO__xAwtKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU__xAwtKeyEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1201,11 +1201,11 @@
   Jret
 )
 # jend
-# jfn WorkAreaJPanel_1__m_keyReleased_1__pO 2
+# jfn WorkAreaJPanel_1__m_keyReleased_1__pO__xAwtKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU__xAwtKeyEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

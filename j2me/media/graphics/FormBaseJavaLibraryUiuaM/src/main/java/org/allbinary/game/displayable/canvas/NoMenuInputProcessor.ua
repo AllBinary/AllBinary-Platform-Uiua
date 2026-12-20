@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO 2
+# jfn NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO 2
+# jfn NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -106,7 +106,7 @@
   Jret
 )
 # jend
-# jfn NoMenuInputProcessor__m_onMotionGestureEvent_1__pO 2
+# jfn NoMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3

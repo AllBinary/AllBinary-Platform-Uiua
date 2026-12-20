@@ -78,7 +78,7 @@
   Jret
 )
 # jend
-# jfn NullRecordFilter__m_matches_1__pA 2
+# jfn NullRecordFilter__m_matches_1__pA__xbyteA 2
 (|2.2
   JLocals 5
   JS 4 JL 3

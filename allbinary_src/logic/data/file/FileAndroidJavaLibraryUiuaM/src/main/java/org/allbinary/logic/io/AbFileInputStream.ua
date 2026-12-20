@@ -137,24 +137,24 @@
   Jret
 )
 # jend
-# jfn AbFileInputStream__m_read_1__pA 2
+# jfn AbFileInputStream__m_read_1__pA__xbyteA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_read_1__hA/2}} JAL 4 ¤ J {{f:AbFileInputStream__uget_fileInputStream/1}} ¤ JL 2
+  JR J {{f:jm_read_1__hA__xbyteA/2}} JAL 4 ¤ J {{f:AbFileInputStream__uget_fileInputStream/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn AbFileInputStream__m_read_3__pAII 4
+# jfn AbFileInputStream__m_read_3__pAII__xbyteA_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  JR J {{f:jm_read_3__hAII/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:AbFileInputStream__uget_fileInputStream/1}} ¤ JL 2
+  JR J {{f:jm_read_3__hAII__xbyteA_int_int/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:AbFileInputStream__uget_fileInputStream/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ

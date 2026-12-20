@@ -63,7 +63,7 @@
   Jret
 )
 # jend
-# jfn PaintableComposite__m_paint_1__pO 2
+# jfn PaintableComposite__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -74,7 +74,7 @@
     JS 6 0
     ⨬(Jkeep|JBK) ¬ ≥ 0 JL 5
     ⨬(Jkeep|
-      ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:jr_aget/2}} JAL 5 ¤ J {{f:PaintableComposite__uget_paintableArray/1}} ¤ JL 2
+      ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:jr_aget/2}} JAL 5 ¤ J {{f:PaintableComposite__uget_paintableArray/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
   | JZ
@@ -87,7 +87,7 @@
   Jret
 )
 # jend
-# jfn PaintableComposite__m_paintThreed_1__pO 2
+# jfn PaintableComposite__m_paintThreed_1__pO__xGraphics 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -98,7 +98,7 @@
     JS 6 0
     ⨬(Jkeep|JBK) ¬ ≥ 0 JL 5
     ⨬(Jkeep|
-      ◌ J {{f:jm_paintThreed_1__hO/2}} JAL 4 ¤ J {{f:jr_aget/2}} JAL 5 ¤ J {{f:PaintableComposite__uget_paintableArray/1}} ¤ JL 2
+      ◌ J {{f:jm_paintThreed_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:jr_aget/2}} JAL 5 ¤ J {{f:PaintableComposite__uget_paintableArray/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
   | JZ

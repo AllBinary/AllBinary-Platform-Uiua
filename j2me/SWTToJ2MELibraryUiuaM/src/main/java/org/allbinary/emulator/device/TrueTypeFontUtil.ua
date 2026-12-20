@@ -109,7 +109,7 @@
   Jret
 )
 # jend
-# jfn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO 5
+# jfn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor 5
 (|2.2
   JLocals 18
   JS 7 JL 3
@@ -137,7 +137,7 @@
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
             ⨬(Jkeep|
-              ◌ J {{f:TrueTypeFontUtil__uset_fontImage/2}} ⊂⊙(J {{f:jm_encapsulate_1__hO/2}} JAL 14 ¤ J {{f:TrueTypeFontUtil__uget_preResourceImageUtil/1}} ¤ JL 2) ¤ JL 2
+              ◌ J {{f:TrueTypeFontUtil__uset_fontImage/2}} ⊂⊙(J {{f:jm_encapsulate_1__hO__xImage/2}} JAL 14 ¤ J {{f:TrueTypeFontUtil__uget_preResourceImageUtil/1}} ¤ JL 2) ¤ JL 2
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
           |
@@ -149,7 +149,7 @@
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
             ⨬(Jkeep|
-              ◌ J {{f:TrueTypeFontUtil__uset_fontImage/2}} ⊂⊙(J {{f:jm_encapsulate_1__hO/2}} JAL 14 ¤ J {{f:TrueTypeFontUtil__uget_preResourceImageUtil/1}} ¤ JL 2) ¤ JL 2
+              ◌ J {{f:TrueTypeFontUtil__uset_fontImage/2}} ⊂⊙(J {{f:jm_encapsulate_1__hO__xImage/2}} JAL 14 ¤ J {{f:TrueTypeFontUtil__uget_preResourceImageUtil/1}} ¤ JL 2) ¤ JL 2
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
           ) ≠0 J {{f:jm_isTextureSizeValid_1__hI/2}} ˜⊂512 ¤ JL 12
@@ -162,7 +162,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:TrueTypeFontUtil__uset_fontImage/2}} ⊂⊙(J {{f:jm_encapsulate_1__hO/2}} JAL 14 ¤ J {{f:TrueTypeFontUtil__uget_preResourceImageUtil/1}} ¤ JL 2) ¤ JL 2
+            ◌ J {{f:TrueTypeFontUtil__uset_fontImage/2}} ⊂⊙(J {{f:jm_encapsulate_1__hO__xImage/2}} JAL 14 ¤ J {{f:TrueTypeFontUtil__uget_preResourceImageUtil/1}} ¤ JL 2) ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         ) ⨬(Jno|˜= 2 J {{f:TrueTypeFontUtil__uget_scale/1}} ¤ JL 2) ≠0 J {{f:jm_isTextureSizeValid_1__hI/2}} ˜⊂1024 ¤ JL 12
@@ -226,7 +226,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_getRGB_7__hAIIIIII/8}} JAL 6 JAL 5 ˜⊂0 ˜⊂0 JAL 5 ˜⊂0 JAL 7 ¤ JL 3
+    ◌ J {{f:jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int/8}} JAL 6 JAL 5 ˜⊂0 ˜⊂0 JAL 5 ˜⊂0 JAL 7 ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|
@@ -257,7 +257,7 @@
       JS 12 0
       ⨬(Jkeep|JBK) ¬ < JLa 6 JL 11
       ⨬(Jkeep|
-        ◌ J {{f:jm_setPixels_5__hIIIAI/6}} ⊂⊙(Ji ˜JrImul JLa 5 JL 11) JAL 7 JAL 5 JAL 11 ˜⊂0 ¤ JL 8
+        ◌ J {{f:jm_setPixels_5__hIIIAI__xint_int_int_intA_int/6}} ⊂⊙(Ji ˜JrImul JLa 5 JL 11) JAL 7 JAL 5 JAL 11 ˜⊂0 ¤ JL 8
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -283,7 +283,7 @@
   Jret
 )
 # jend
-# jfn TrueTypeFontUtil__m_getFontBitmap_3__pSIO 4
+# jfn TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor 4
 (|2.2
   JLocals 23
   JS 6 JL 3

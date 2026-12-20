@@ -91,7 +91,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO 2
+# jfn AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -106,7 +106,7 @@
     ) JZ
   ) ⨬(≠ ⊙(J {{f:jm_intValue_0/1}} ¤ JL 4) J {{f:jm_intValue_0/1}} ¤ J {{f:jm_getBasicColorP_0/1}} ¤ JL 2|Jyes) ˜= 0 J {{f:jm_getBasicColorP_0/1}} ¤ JL 2
   ⨬(Jkeep|
-    ◌ J {{f:ImageBaseRotationAnimation__m_setBasicColorP_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -127,11 +127,11 @@
   Jret
 )
 # jend
-# jfn AllBinaryFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO 2
+# jfn AllBinaryFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

@@ -144,7 +144,7 @@
   Jret
 )
 # jend
-# jfn GameInputMappingInstructionsCanvas__m_initCommands_1__pO 2
+# jfn GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -155,7 +155,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setCommandListener_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setCommandListener_1__hO__xCommandListener/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -164,14 +164,14 @@
   Jret
 )
 # jend
-# jfn GameInputMappingInstructionsCanvas__m_paint_1__pO 2
+# jfn GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 7
   JS 4 JL 3
-  ◌ J {{f:jm_process_1__hO/2}} JAL 4 ¤ J {{f:GameInputMappingInstructionsCanvas__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:GameInputMappingInstructionsCanvas__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:GameInputMappingInstructionsCanvas__uget_colorFillPaintable/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:GameInputMappingInstructionsCanvas__uget_colorFillPaintable/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -195,7 +195,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:GameCommandCanvas__m_paint_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:GameCommandCanvas__m_paint_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

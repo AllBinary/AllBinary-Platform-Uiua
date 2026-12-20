@@ -94,29 +94,29 @@
   Jret
 )
 # jend
-# jfn ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO 2
+# jfn ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_getInstanceType_2__hOI/3}} ⊂⊙(J {{f:jm_getType_0/1}} ¤ JL 4) JAL 4 ¤ JL 2
+  JR J {{f:jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int/3}} ⊂⊙(J {{f:jm_getType_0/1}} ¤ JL 4) JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ThreadFactoryUtil__m_getInstanceForRunnable_1__pO 2
+# jfn ThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_getInstanceType_2__hOI/3}} ⊂⊙(J {{f:jm_getType_0/1}} ¤ JL 4) JAL 4 ¤ JL 2
+  JR J {{f:jm_getInstanceType_2__hOI__xABRunnable_int/3}} ⊂⊙(J {{f:jm_getType_0/1}} ¤ JL 4) JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ThreadFactoryUtil__m_getInstanceType_2__pOI 3
+# jfn ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int 3
 (|2.2
   JLocals 11
   JS 5 JL 3
@@ -128,21 +128,21 @@
       Jkeep
     |
       ⨬(
-        ◌ J {{f:PreLogUtil__s_put_3__hSOS/3}} ⊂⊙(J {{f:jgetf_CONSTRUCTOR/1}} ¤ JL 7) JAL 2 ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 5 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_5d7dbc3ff0239ef0}} ¤ J {{f:StringMaker__new_0/0}} []
+        ◌ J {{f:PreLogUtil__s_put_3__hSOS/3}} ⊂⊙(J {{f:jgetf_CONSTRUCTOR/1}} ¤ JL 7) JAL 2 ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xRunnable/2}} JAL 5 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_5d7dbc3ff0239ef0}} ¤ J {{f:StringMaker__new_0/0}} []
         JX
         ⨬(Jkeep|
           JS 9 J {{f:PrimaryThreadPool__s_getInstance_0/0}} []
           JX
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_runTask_1__hO/2}} JAL 5 ¤ JL 9
+          ◌ J {{f:jm_runTask_1__hO__xRunnable/2}} JAL 5 ¤ JL 9
           JX
         ) JZ
       |
         JS 8 J {{f:RunnableCanvasSingleThreadStartRunnable__new_1/1}} ¤ JL 5
         JX
         ⨬(Jkeep|
-          ◌ J {{f:PreLogUtil__s_put_3__hSOS/3}} ⊂⊙(J {{f:jgetf_CONSTRUCTOR/1}} ¤ JL 7) JAL 2 ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 5 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_f3b8e0761c17e851}} ¤ J {{f:StringMaker__new_0/0}} []
+          ◌ J {{f:PreLogUtil__s_put_3__hSOS/3}} ⊂⊙(J {{f:jgetf_CONSTRUCTOR/1}} ¤ JL 7) JAL 2 ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xRunnable/2}} JAL 5 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_f3b8e0761c17e851}} ¤ J {{f:StringMaker__new_0/0}} []
           JX
         ) JZ
         ⨬(Jkeep|
@@ -150,7 +150,7 @@
           JX
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_runTask_1__hO/2}} JAL 8 ¤ JL 9
+          ◌ J {{f:jm_runTask_1__hO__xRunnableCanvasSingleThreadStartRunnable/2}} JAL 8 ¤ JL 9
           JX
         ) JZ
       ) ⨬(˜= ⊙(J {{f:AllBinaryGameCanvas__sget_TYPE/0}} []) JL 6|Jyes) ˜= ⊙(J {{f:DemoCanvas__sget_TYPE/0}} []) JL 6
@@ -173,7 +173,7 @@
   Jret
 )
 # jend
-# jfn ThreadFactoryUtil__m_start_1__pO 2
+# jfn ThreadFactoryUtil__m_start_1__pO__xThread 2
 (|2.2
   JLocals 5
   JS 4 JL 3

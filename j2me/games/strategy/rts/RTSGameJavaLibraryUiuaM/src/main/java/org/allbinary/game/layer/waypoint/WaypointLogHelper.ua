@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn WaypointLogHelper__m_onWaypointEvent_2__pOO 3
+# jfn WaypointLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn WaypointLogHelper__m_addWaypointFromBuilding_2__pOO 3
+# jfn WaypointLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -107,7 +107,7 @@
   Jret
 )
 # jend
-# jfn WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO 4
+# jfn WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -117,7 +117,7 @@
   Jret
 )
 # jend
-# jfn WaypointLogHelper__m_insertWaypoint_4__pOIOS 5
+# jfn WaypointLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -128,7 +128,7 @@
   Jret
 )
 # jend
-# jfn WaypointLogHelper__m_insertWaypointList_5__pOIOSO 6
+# jfn WaypointLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList 6
 (|2.2
   JLocals 13
   JS 8 JL 3
@@ -140,7 +140,7 @@
   Jret
 )
 # jend
-# jfn WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO 3
+# jfn WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -149,7 +149,7 @@
   Jret
 )
 # jend
-# jfn WaypointLogHelper__m_moveAwayFromBuilding_1__pO 2
+# jfn WaypointLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -157,7 +157,7 @@
   Jret
 )
 # jend
-# jfn WaypointLogHelper__m_needToMove_2__pOO 3
+# jfn WaypointLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -166,7 +166,7 @@
   Jret
 )
 # jend
-# jfn WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO 2
+# jfn WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -174,7 +174,7 @@
   Jret
 )
 # jend
-# jfn WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO 4
+# jfn WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -184,7 +184,7 @@
   Jret
 )
 # jend
-# jfn WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO 4
+# jfn WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition 4
 (|2.2
   JLocals 9
   JS 6 JL 3

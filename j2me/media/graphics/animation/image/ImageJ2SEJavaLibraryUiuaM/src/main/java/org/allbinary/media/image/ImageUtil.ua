@@ -141,7 +141,7 @@
   Jret
 )
 # jend
-# jfn ImageUtil__m_createBufferedImageForResize_3__pAIZ 4
+# jfn ImageUtil__m_createBufferedImageForResize_3__pAIZ__xBufferedImageA_int_boolean 4
 (|2.2
   JLocals 16
   JS 6 JL 3
@@ -171,7 +171,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createBufferedImage_4__hOIIZ/5}} JAL 8 JAL 15 JAL 14 JAL 11 ¤ JL 2) JAL 12 ¤ JL 10
+        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean/5}} JAL 8 JAL 15 JAL 14 JAL 11 ¤ JL 2) JAL 12 ¤ JL 10
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -188,7 +188,7 @@
   Jret
 )
 # jend
-# jfn ImageUtil__m_createBufferedImage2_3__pADZ 4
+# jfn ImageUtil__m_createBufferedImage2_3__pADZ__xBufferedImageA_float_boolean 4
 (|2.2
   JLocals 16
   JS 6 JL 3
@@ -218,7 +218,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createBufferedImage_4__hOIIZ/5}} JAL 8 JAL 15 JAL 14 JAL 11 ¤ JL 2) JAL 12 ¤ JL 10
+        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean/5}} JAL 8 JAL 15 JAL 14 JAL 11 ¤ JL 2) JAL 12 ¤ JL 10
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -235,7 +235,7 @@
   Jret
 )
 # jend
-# jfn ImageUtil__m_createBufferedImage3_4__pAIIZ 5
+# jfn ImageUtil__m_createBufferedImage3_4__pAIIZ__xBufferedImageA_int_int_boolean 5
 (|2.2
   JLocals 15
   JS 7 JL 3
@@ -270,34 +270,34 @@
   Jret
 )
 # jend
-# jfn ImageUtil__m_createBufferedImageForSave_3__pOII 4
+# jfn ImageUtil__m_createBufferedImageForSave_3__pOII__xBufferedImage_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  JR J {{f:jm_createBufferedImage_4__hOIIZ/5}} ˜⊂1 JAL 8 JAL 7 JAL 6 ¤ JL 2
+  JR J {{f:jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean/5}} ˜⊂1 JAL 8 JAL 7 JAL 6 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ImageUtil__m_createBufferedImage_4__pOIIZ 5
+# jfn ImageUtil__m_createBufferedImage_4__pOIIZ__xBufferedImage_int_int_boolean 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  JR J {{f:jm_createBufferedImageAllowTranslate_5__hOIIZZ/6}} ˜⊂0 JAL 10 JAL 9 JAL 8 JAL 7 ¤ JL 2
+  JR J {{f:jm_createBufferedImageAllowTranslate_5__hOIIZZ__xBufferedImage_int_int_boolean_boolean/6}} ˜⊂0 JAL 10 JAL 9 JAL 8 JAL 7 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ 6
+# jfn ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ__xBufferedImage_int_int_boolean_boolean 6
 (|2.2
   JLocals 26
   JS 8 JL 3
@@ -346,7 +346,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_drawRenderedImage_2__hOO/3}} JAL 21 JAL 8 ¤ JL 25
+    ◌ J {{f:jm_drawRenderedImage_2__hOO__xBufferedImage_AffineTransform/3}} JAL 21 JAL 8 ¤ JL 25
     JX
   ) JZ
   ⨬(Jkeep|
@@ -358,7 +358,7 @@
   Jret
 )
 # jend
-# jfn ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII 4
+# jfn ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII__xBufferedImage_int_int 4
 (|2.2
   JLocals 23
   JS 6 JL 3
@@ -401,7 +401,7 @@
   Jret
 )
 # jend
-# jfn ImageUtil__m_convertToBufferedImage_1__pO 2
+# jfn ImageUtil__m_convertToBufferedImage_1__pO__xjava_awt_Image 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -431,7 +431,7 @@
   Jret
 )
 # jend
-# jfn ImageUtil__m_getBufferedImage_1__pO 2
+# jfn ImageUtil__m_getBufferedImage_1__pO__xImage 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -454,7 +454,7 @@
   Jret
 )
 # jend
-# jfn ImageUtil__m_toString_1__pO 2
+# jfn ImageUtil__m_toString_1__pO__xBufferedImage 2
 (|2.2
   JLocals 7
   JS 4 JL 3

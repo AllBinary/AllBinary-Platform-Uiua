@@ -492,7 +492,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_putF_3__hOOS/4}} ⊂⊙(J {{f:DisplayInfoSingleton__uget_FIRE_METHOD_NAME/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toStringAppend_1__hO/2}} JAL 5 ¤ JL 2) ¤ J {{f:DisplayInfoSingleton__uget_logUtil/1}} ¤ JL 2
+    ◌ J {{f:jm_putF_3__hOOS/4}} ⊂⊙(J {{f:DisplayInfoSingleton__uget_FIRE_METHOD_NAME/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toStringAppend_1__hO__xStringMaker/2}} JAL 5 ¤ JL 2) ¤ J {{f:DisplayInfoSingleton__uget_logUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -587,7 +587,7 @@
   Jret
 )
 # jend
-# jfn DisplayInfoSingleton__m_update_2__pOS 3
+# jfn DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String 3
 (|2.2
   JLocals 15
   JS 5 JL 3
@@ -759,7 +759,7 @@
   JS 3 J {{f:StringMaker__new_0/0}} []
   JX
   ⨬(Jkeep|
-    JR J {{f:jm_toStringAppend_1__hO/2}} JAL 3 ¤ JL 2
+    JR J {{f:jm_toStringAppend_1__hO__xStringMaker/2}} JAL 3 ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -767,7 +767,7 @@
   Jret
 )
 # jend
-# jfn DisplayInfoSingleton__m_toStringAppend_1__pO 2
+# jfn DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1007,7 +1007,7 @@
   Jret
 )
 # jend
-# jfn DisplayInfoSingleton__m_setScalableListener_1__pO 2
+# jfn DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable 2
 (|2.2
   JLocals 5
   JS 4 JL 3

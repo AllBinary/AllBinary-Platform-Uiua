@@ -63,7 +63,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 3 ¤ J {{f:BasicWorkFlow__uget_workFlowDoc/1}} ¤ JL 2
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 3 ¤ J {{f:BasicWorkFlow__uget_workFlowDoc/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -110,7 +110,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:BasicWorkFlow__uset_workFlowDoc/2}} ⊂⊙(J {{f:DomDocumentHelper__s_create_1__hO/1}} ¤ J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_DATA/1}} ¤ J {{f:WorkFlowData__s_getInstance_0/0}} []) ¤ JL 8) ¤ JL 2
+    ◌ J {{f:BasicWorkFlow__uset_workFlowDoc/2}} ⊂⊙(J {{f:DomDocumentHelper__s_create_1__hO__xString/1}} ¤ J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_DATA/1}} ¤ J {{f:WorkFlowData__s_getInstance_0/0}} []) ¤ JL 8) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -148,7 +148,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:BasicWorkFlow__uset_workFlowDoc/2}} ⊂⊙(J {{f:DomDocumentHelper__s_create_1__hO/1}} ¤ J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_DATA/1}} ¤ J {{f:WorkFlowData__s_getInstance_0/0}} []) ¤ JL 4) ¤ JL 2
+    ◌ J {{f:BasicWorkFlow__uset_workFlowDoc/2}} ⊂⊙(J {{f:DomDocumentHelper__s_create_1__hO__xString/1}} ¤ J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_DATA/1}} ¤ J {{f:WorkFlowData__s_getInstance_0/0}} []) ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -280,7 +280,7 @@
   Jret
 )
 # jend
-# jfn BasicWorkFlow__m_toXmlNode_1__pO 2
+# jfn BasicWorkFlow__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 15
   JS 4 JL 3
@@ -316,7 +316,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS/3}} JAL 13 JAL 12 ¤ JL 4) ¤ JL 7
+          ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String/3}} JAL 13 JAL 12 ¤ JL 4) ¤ JL 7
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
       | JZ
@@ -494,7 +494,7 @@
   Jret
 )
 # jend
-# jfn BasicWorkFlow__m_toValidationInfoNode_1__pO 2
+# jfn BasicWorkFlow__m_toValidationInfoNode_1__pO__xDocument 2
 (|2.2
   JLocals 5
   JS 4 JL 3

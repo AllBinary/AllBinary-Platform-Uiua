@@ -73,7 +73,7 @@
   Jret
 )
 # jend
-# jfn CryptServiceFactory__m_getService_2__pOO 3
+# jfn CryptServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn CryptServiceFactory__m_ungetService_3__pOOO 4
+# jfn CryptServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any 4
 (|2.2
   JLocals 9
   JS 6 JL 3

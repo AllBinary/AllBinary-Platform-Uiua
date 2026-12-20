@@ -68,7 +68,7 @@
   Jret
 )
 # jend
-# jfn AnyRandomDropCellPositionGenerator__m_update_2__pOO 3
+# jfn AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap 3
 (|2.2
   JLocals 16
   JS 5 JL 3
@@ -113,9 +113,9 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_add_1__hO/2}} JAL 13 ¤ J {{f:AnyRandomDropCellPositionGenerator__uget_list/1}} ¤ JL 2
+          ◌ J {{f:jm_add_1__hO__xGeographicMapCellPosition/2}} JAL 13 ¤ J {{f:AnyRandomDropCellPositionGenerator__uget_list/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
-        ) ≠0 J {{f:jm_isDropAllowedAt_1__hO/2}} JAL 13 ¤ JL 2
+        ) ≠0 J {{f:jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition/2}} JAL 13 ¤ JL 2
       ) JZ
     | JZ
     )
@@ -128,7 +128,7 @@
   Jret
 )
 # jend
-# jfn AnyRandomDropCellPositionGenerator__m_processTick_1__pO 2
+# jfn AnyRandomDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager 2
 (|2.2
   JLocals 5
   JS 4 JL 3

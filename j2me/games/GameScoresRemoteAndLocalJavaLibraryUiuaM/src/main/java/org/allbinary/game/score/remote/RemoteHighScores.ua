@@ -83,7 +83,7 @@
     ◌ J {{f:RemoteHighScores__initFields/1}} ¤ JL 2
     ◌ J {{f:RemoteHighScores__uset_abeClientInformation/2}} JAL 10 ¤ JL 2
     ◌ J {{f:RemoteHighScores__uset_softwareInformation/2}} JAL 11 ¤ JL 2
-    ◌ J {{f:jm_setAscending_1__hO/2}} JAL 15 ¤ JL 2
+    ◌ J {{f:jm_setAscending_1__hO__xBoolean/2}} JAL 15 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -123,7 +123,7 @@
   JS 11 JL 5
   JS 12 JL 6
   JS 13 JL 7
-  JR J {{f:RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ/7}} ˜⊂1 JAL 13 JAL 12 JAL 11 JAL 10 JAL 9 ¤ JL 8
+  JR J {{f:RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ__xAbeClientInformationInterface_SoftwareInformation_GameInfo_String_String_Boolean_boolean/7}} ˜⊂1 JAL 13 JAL 12 JAL 11 JAL 10 JAL 9 ¤ JL 8
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -145,7 +145,7 @@
   JX
   ⨬(Jkeep|
     ⍢(
-      JS 17 J {{f:jm_get_1__hO/2}} JAL 11 ¤ J {{f:RemoteHighScores__sget_hashTable/0}} []
+      JS 17 J {{f:jm_get_1__hO__xGameInfo/2}} JAL 11 ¤ J {{f:RemoteHighScores__sget_hashTable/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
         ⨬(
@@ -154,7 +154,7 @@
           JS 17 J {{f:RemoteHighScores__new_7/7}} JAL 15 JAL 14 JAL 13 JAL 12 JAL 11 JAL 10 ¤ JL 9
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
-            ◌ J {{f:jm_put_2__hOO/3}} JAL 17 JAL 11 ¤ J {{f:RemoteHighScores__sget_hashTable/0}} []
+            ◌ J {{f:jm_put_2__hOO__xGameInfo_HighScores/3}} JAL 17 JAL 11 ¤ J {{f:RemoteHighScores__sget_hashTable/0}} []
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         ) ˜= 0 JL 17
@@ -195,7 +195,7 @@
   Jret
 )
 # jend
-# jfn RemoteHighScores__m_addHighScore_1__pO 2
+# jfn RemoteHighScores__m_addHighScore_1__pO__xHighScore 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -207,14 +207,14 @@
   Jret
 )
 # jend
-# jfn RemoteHighScores__m_update_1__pO 2
+# jfn RemoteHighScores__m_update_1__pO__xABHashtable 2
 (|2.2
   JLocals 18
   JS 4 JL 3
   ◌ J {{f:jm_clear_0/1}} ¤ J {{f:jm_getList_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JS 5 J {{f:jm_get_1__hO/2}} ⊂⊙(J {{f:jgetf_HIGH_SCORES/1}} ¤ J {{f:RemoteHighScoresData__s_getInstance_0/0}} []) ¤ JL 4
+    JS 5 J {{f:jm_get_1__hO__xAny/2}} ⊂⊙(J {{f:jgetf_HIGH_SCORES/1}} ¤ J {{f:RemoteHighScoresData__s_getInstance_0/0}} []) ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
@@ -232,13 +232,13 @@
       ⨬(Jkeep|
         JS 17 0
         ⍢(
-          JS 17 J {{f:jm_nextElement_1__hO/2}} JAL 16 ¤ J {{f:RemoteHighScores__uget_enumerationUtil/1}} ¤ JL 2
+          JS 17 J {{f:jm_nextElement_1__hO__xEnumeration/2}} JAL 16 ¤ J {{f:RemoteHighScores__uget_enumerationUtil/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
             ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_PROCESS/1}} ¤ JL 15) JAL 2 ⊂⊙(J {{f:jr_concat/2}} ⊂⊙(J {{f:jr_strOf/1}} ¤ JL 17) ¤ JL 14) ¤ J {{f:RemoteHighScores__uget_logUtil/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
-        | ⨬(≠0 J {{f:jm_hasMoreElements_1__hO/2}} JAL 16 ¤ J {{f:RemoteHighScores__uget_enumerationUtil/1}} ¤ JL 2|Jno) JNZ
+        | ⨬(≠0 J {{f:jm_hasMoreElements_1__hO__xEnumeration/2}} JAL 16 ¤ J {{f:RemoteHighScores__uget_enumerationUtil/1}} ¤ JL 2|Jno) JNZ
         )
         JCB
         JX
@@ -274,7 +274,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_add_1__hO/2}} JAL 13 ¤ J {{f:jm_getList_0/1}} ¤ JL 2
+            ◌ J {{f:jm_add_1__hO__xHighScore/2}} JAL 13 ¤ J {{f:jm_getList_0/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         | JZ
@@ -290,7 +290,7 @@
   Jret
 )
 # jend
-# jfn RemoteHighScores__m_setAscending_1__pO 2
+# jfn RemoteHighScores__m_setAscending_1__pO__xBoolean 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn PlatformImage__m_getImage_1__pO 2
+# jfn PlatformImage__m_getImage_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -70,7 +70,7 @@
   Jret
 )
 # jend
-# jfn PlatformImage__m_getSurfaceWidth_2__pOI 3
+# jfn PlatformImage__m_getSurfaceWidth_2__pOI__xAny_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -82,7 +82,7 @@
   Jret
 )
 # jend
-# jfn PlatformImage__m_getSurfaceHeight_2__pOI 3
+# jfn PlatformImage__m_getSurfaceHeight_2__pOI__xAny_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -94,7 +94,7 @@
   Jret
 )
 # jend
-# jfn PlatformImage__m_getWidth_2__pOI 3
+# jfn PlatformImage__m_getWidth_2__pOI__xImage_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -106,7 +106,7 @@
   Jret
 )
 # jend
-# jfn PlatformImage__m_getHeight_2__pOI 3
+# jfn PlatformImage__m_getHeight_2__pOI__xImage_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -118,7 +118,7 @@
   Jret
 )
 # jend
-# jfn PlatformImage__m_getGraphics_4__pOIIO 5
+# jfn PlatformImage__m_getGraphics_4__pOIIO__xAny_int_int_Image 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -133,7 +133,7 @@
   Jret
 )
 # jend
-# jfn PlatformImage__m_drawImage_6__pOIIIOO 7
+# jfn PlatformImage__m_drawImage_6__pOIIIOO__xImage_int_int_int_Graphics_Any 7
 (|2.2
   JLocals 15
   JS 9 JL 3
@@ -146,7 +146,7 @@
   Jret
 )
 # jend
-# jfn PlatformImage__m_drawRegion_10__pOIIIIIIIIO 11
+# jfn PlatformImage__m_drawRegion_10__pOIIIIIIIIO__xImage_int_int_int_int_int_int_int_int_Graphics 11
 (|2.2
   JLocals 23
   JS 13 JL 3
@@ -163,7 +163,7 @@
   Jret
 )
 # jend
-# jfn PlatformImage__m_getRGB_8__pAIIIIIIO 9
+# jfn PlatformImage__m_getRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image 9
 (|2.2
   JLocals 19
   JS 11 JL 3
@@ -178,7 +178,7 @@
   Jret
 )
 # jend
-# jfn PlatformImage__m_setRGB_8__pAIIIIIIO 9
+# jfn PlatformImage__m_setRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image 9
 (|2.2
   JLocals 19
   JS 11 JL 3
@@ -193,7 +193,7 @@
   Jret
 )
 # jend
-# jfn PlatformImage__m_getData_1__pO 2
+# jfn PlatformImage__m_getData_1__pO__xImage 2
 (|2.2
   JLocals 5
   JS 4 JL 3

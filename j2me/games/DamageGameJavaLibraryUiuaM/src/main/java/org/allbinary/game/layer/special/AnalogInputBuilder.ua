@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn AnalogInputBuilder__m_disable_2__pAO 3
+# jfn AnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -122,7 +122,7 @@
   Jret
 )
 # jend
-# jfn AnalogInputBuilder__m_enable_2__pAO 3
+# jfn AnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer 3
 (|2.2
   JLocals 7
   JS 5 JL 3

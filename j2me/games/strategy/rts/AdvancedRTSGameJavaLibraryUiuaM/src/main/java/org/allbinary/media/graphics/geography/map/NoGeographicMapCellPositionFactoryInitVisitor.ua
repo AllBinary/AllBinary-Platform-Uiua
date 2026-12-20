@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO 3
+# jfn NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition 3
 (|2.2
   JLocals 7
   JS 5 JL 3

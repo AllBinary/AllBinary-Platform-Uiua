@@ -73,7 +73,7 @@
   Jret
 )
 # jend
-# jfn AbeLicenseClient__m_get_1__pO 2
+# jfn AbeLicenseClient__m_get_1__pO__xAbeClientInformationInterface 2
 (|2.2
   JLocals 14
   JS 4 JL 3
@@ -104,7 +104,7 @@
     ) JZ
     ⨬(Jkeep|
       ⨬(Jkeep|JS 9 1) ⨬(Jno|˜=0 J {{f:jm_isSameId_1__hS/2}} JAL 7 ¤ JL 4) ≠0 J {{f:jm_isEmpty_1__hS/2}} ⊂⊙(J {{f:jm_getLicenseId_0/1}} ¤ JL 4) ¤ JL 11
-      ⨬(Jkeep|JS 10 1) ⨬(Jno|≠0 J {{f:jm_isLargerOrDifferentServerList_1__hO/2}} JAL 8 ¤ JL 4) ≤ ⊙(J {{f:AbeLicenseClient__uget_MINSERVERS/1}} ¤ JL 2) J {{f:jm_size_0/1}} ¤ JL 8
+      ⨬(Jkeep|JS 10 1) ⨬(Jno|≠0 J {{f:jm_isLargerOrDifferentServerList_1__hO__xBasicArrayList/2}} JAL 8 ¤ JL 4) ≤ ⊙(J {{f:AbeLicenseClient__uget_MINSERVERS/1}} ¤ JL 2) J {{f:jm_size_0/1}} ¤ JL 8
       ⨬(
         Jkeep
       |
@@ -115,11 +115,11 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_setServerList_1__hO/2}} JAL 8 ¤ JL 12
+          ◌ J {{f:jm_setServerList_1__hO__xBasicArrayList/2}} JAL 8 ¤ JL 12
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_write_1__hO/2}} JAL 12 ¤ J {{f:LicenseInitInfoUtil__s_getInstance_0/0}} []
+          ◌ J {{f:jm_write_1__hO__xLicenseInitInfo/2}} JAL 12 ¤ J {{f:LicenseInitInfoUtil__s_getInstance_0/0}} []
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|

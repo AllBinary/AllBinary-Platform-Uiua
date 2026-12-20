@@ -64,7 +64,7 @@
   Jret
 )
 # jend
-# jfn ImmutableBasicArrayList__m_add_1__pO 2
+# jfn ImmutableBasicArrayList__m_add_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -79,7 +79,7 @@
   Jret
 )
 # jend
-# jfn ImmutableBasicArrayList__m_addAt_2__pIO 3
+# jfn ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any 3
 (|2.2
   JLocals 7
   JS 5 JL 3

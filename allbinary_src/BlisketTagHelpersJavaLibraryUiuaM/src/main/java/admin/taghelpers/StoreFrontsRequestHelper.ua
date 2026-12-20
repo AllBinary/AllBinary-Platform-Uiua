@@ -111,7 +111,7 @@
     JS 4 J {{f:jm_toHashMap_0/1}} ¤ J {{f:StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jm_update_1__hO/2}} JAL 4 ¤ J {{f:jm_getStoreFrontsEntityInstance_0/1}} ¤ J {{f:StoreFrontsEntityFactory__s_getInstance_0/0}} []
+      ◌ J {{f:jm_update_1__hO__xHashMap/2}} JAL 4 ¤ J {{f:jm_getStoreFrontsEntityInstance_0/1}} ¤ J {{f:StoreFrontsEntityFactory__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -347,7 +347,7 @@
     JS 4 J {{f:jm_toVector_0/1}} ¤ J {{f:StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jm_insert_1__hO/2}} JAL 4 ¤ J {{f:jm_getStoreFrontsEntityInstance_0/1}} ¤ J {{f:StoreFrontsEntityFactory__s_getInstance_0/0}} []
+      ◌ J {{f:jm_insert_1__hO__xBasicArrayList/2}} JAL 4 ¤ J {{f:jm_getStoreFrontsEntityInstance_0/1}} ¤ J {{f:StoreFrontsEntityFactory__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

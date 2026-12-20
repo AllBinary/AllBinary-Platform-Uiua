@@ -79,7 +79,7 @@
   ◌ J {{f:RemoveActionScriptItemJPanel__uset_removeJButton/2}} ⊂⊙(J {{f:JButton__new_0/0}} []) ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:RemoveActionScriptItemJPanel__u_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:RemoveActionScriptItemJPanel__u_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -87,7 +87,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:RemoveActionScriptItemJPanel_1__new_1/1}} ¤ JL 2) ¤ J {{f:RemoveActionScriptItemJPanel__uget_removeJButton/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:RemoveActionScriptItemJPanel_1__new_1/1}} ¤ JL 2) ¤ J {{f:RemoveActionScriptItemJPanel__uget_removeJButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -100,7 +100,7 @@
   Jret
 )
 # jend
-# jfn RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO 2
+# jfn RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -165,11 +165,11 @@
   Jret
 )
 # jend
-# jfn RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO 2
+# jfn RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

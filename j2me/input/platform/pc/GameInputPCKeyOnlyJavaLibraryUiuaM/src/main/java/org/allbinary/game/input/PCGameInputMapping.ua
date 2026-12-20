@@ -60,7 +60,7 @@
   Jret
 )
 # jend
-# jfn PCGameInputMapping__m_init_1__pO 2
+# jfn PCGameInputMapping__m_init_1__pO__xAbeClientInformationInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -71,7 +71,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:PersistentInputMapping__m_init_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -81,7 +81,7 @@
       ◌ J {{f:jm_addMapping_1__hU/2}} ⊂⊙(J {{f:jm_getDefault_0/1}} ¤ JL 2) ¤ J {{f:jm_getInputMapping_0/1}} ¤ JL 2
       JX
       ⨬(Jkeep|
-        ◌ J {{f:jm_save_1__hO/2}} JAL 4 ¤ JL 2
+        ◌ J {{f:jm_save_1__hO__xAbeClientInformationInterface/2}} JAL 4 ¤ JL 2
         JX
       ) JZ
     ) ⨬(≠0 J {{f:jm_isDefaultNew_0/1}} ¤ JL 2|Jyes) ˜= 0 J {{f:jm_getTotalMapped_0/1}} ¤ JL 2
@@ -92,7 +92,7 @@
   Jret
 )
 # jend
-# jfn PCGameInputMapping__m_isDelete_1__pO 2
+# jfn PCGameInputMapping__m_isDelete_1__pO__xInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -103,7 +103,7 @@
   Jret
 )
 # jend
-# jfn PCGameInputMapping__m_isSystemInput_1__pO 2
+# jfn PCGameInputMapping__m_isSystemInput_1__pO__xInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3

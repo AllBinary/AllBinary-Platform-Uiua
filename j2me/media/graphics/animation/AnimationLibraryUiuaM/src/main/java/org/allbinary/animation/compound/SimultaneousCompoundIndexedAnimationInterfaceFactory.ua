@@ -73,7 +73,7 @@
   Jret
 )
 # jend
-# jfn SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA 2
+# jfn SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA 2
 (|2.2
   JLocals 5
   JS 4 JL 3

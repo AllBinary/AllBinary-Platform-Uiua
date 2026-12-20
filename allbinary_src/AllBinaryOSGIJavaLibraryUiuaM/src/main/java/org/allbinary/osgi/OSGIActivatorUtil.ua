@@ -83,7 +83,7 @@
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
-  JS 10 J {{f:jm_registerService_3__hSOO/4}} JAL 9 JAL 7 JAL 8 ¤ JL 6
+  JS 10 J {{f:jm_registerService_3__hSOO__xString_Any_ABHashtable/4}} JAL 9 JAL 7 JAL 8 ¤ JL 6
   JX
   ⨬(Jkeep|
     JS 11 J {{f:jm_getReference_0/1}} ¤ JL 10

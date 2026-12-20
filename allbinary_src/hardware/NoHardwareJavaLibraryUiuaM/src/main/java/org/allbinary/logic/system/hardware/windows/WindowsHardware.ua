@@ -214,7 +214,7 @@
   Jret
 )
 # jend
-# jfn WindowsHardware__m_compareTo_1__pO 2
+# jfn WindowsHardware__m_compareTo_1__pO__xHardwareInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -225,7 +225,7 @@
   Jret
 )
 # jend
-# jfn WindowsHardware__m_difference_1__pO 2
+# jfn WindowsHardware__m_difference_1__pO__xHardwareInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

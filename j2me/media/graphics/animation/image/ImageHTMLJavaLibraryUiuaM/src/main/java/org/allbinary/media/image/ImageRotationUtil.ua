@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn ImageRotationUtil__m_createRotatedImage_2__pOI 3
+# jfn ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int 3
 (|2.2
   JLocals 13
   JS 5 JL 3
@@ -118,7 +118,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        JS 12 J {{f:jm_getCanvasSurface_1__hO/2}} JAL 11 ¤ JL 10
+        JS 12 J {{f:jm_getCanvasSurface_1__hO__xCanvasImage/2}} JAL 11 ¤ JL 10
         JX
       ) JZ
       ⨬(Jkeep|

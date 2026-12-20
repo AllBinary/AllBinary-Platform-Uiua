@@ -83,7 +83,7 @@
   Jret
 )
 # jend
-# jfn GameMotionGestureListener__m_onEvent_1__pO 2
+# jfn GameMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -95,11 +95,11 @@
   Jret
 )
 # jend
-# jfn GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO 2
+# jfn GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_onMotionGestureEvent_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_onMotionGestureEvent_1__hO__xMotionGestureEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -107,11 +107,11 @@
   Jret
 )
 # jend
-# jfn GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO 2
+# jfn GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_onMotionGestureEvent_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_onMotionGestureEvent_1__hO__xMotionGestureEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -119,11 +119,11 @@
   Jret
 )
 # jend
-# jfn GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO 2
+# jfn GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_onMotionGestureEvent_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_onMotionGestureEvent_1__hO__xMotionGestureEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -131,11 +131,11 @@
   Jret
 )
 # jend
-# jfn GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO 2
+# jfn GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_onMotionGestureEvent_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_onMotionGestureEvent_1__hO__xMotionGestureEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -143,11 +143,11 @@
   Jret
 )
 # jend
-# jfn GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO 2
+# jfn GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_onMotionGestureEvent_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_onMotionGestureEvent_1__hO__xMotionGestureEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -155,11 +155,11 @@
   Jret
 )
 # jend
-# jfn GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO 2
+# jfn GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_onMotionGestureEvent_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_onMotionGestureEvent_1__hO__xMotionGestureEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -167,11 +167,11 @@
   Jret
 )
 # jend
-# jfn GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO 2
+# jfn GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_onMotionGestureEvent_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_onMotionGestureEvent_1__hO__xMotionGestureEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -179,11 +179,11 @@
   Jret
 )
 # jend
-# jfn GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO 2
+# jfn GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_onMotionGestureEvent_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_onMotionGestureEvent_1__hO__xMotionGestureEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -191,7 +191,7 @@
   Jret
 )
 # jend
-# jfn GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO 2
+# jfn GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -203,7 +203,7 @@
   Jret
 )
 # jend
-# jfn GameMotionGestureListener__m_released_1__pO 2
+# jfn GameMotionGestureListener__m_released_1__pO__xMotionGestureEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -253,7 +253,7 @@
   Jret
 )
 # jend
-# jfn GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO 2
+# jfn GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -261,7 +261,7 @@
   Jret
 )
 # jend
-# jfn GameMotionGestureListener__m_onMotionGestureEvent_1__pO 2
+# jfn GameMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -271,7 +271,7 @@
     ⨬(Jkeep|
       ⨬(
         ⨬(
-          ◌ J {{f:jm_add_1__hO/2}} JAL 5 ¤ J {{f:GameMotionGestureListener__uget_motionGestureCollection/1}} ¤ JL 2
+          ◌ J {{f:jm_add_1__hO__xMotionGestureInput/2}} JAL 5 ¤ J {{f:GameMotionGestureListener__uget_motionGestureCollection/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
             ◌ J {{f:jm_onMotionGestureCompleted_1__hO/2}} ⊂⊙(J {{f:GameMotionGestureListener__uget_motionGestureCollection/1}} ¤ JL 2) ¤ J {{f:GameMotionGestureListener__uget_signed/1}} ¤ JL 2
@@ -286,11 +286,11 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         |
-          ◌ J {{f:jm_released_1__hO/2}} JAL 4 ¤ JL 2
+          ◌ J {{f:jm_released_1__hO__xMotionGestureEvent/2}} JAL 4 ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) ˜= ⊙(J {{f:jgetf_RELEASED/1}} ¤ J {{f:TouchMotionGestureFactory__s_getInstance_0/0}} []) JL 5
       |
-        ◌ J {{f:jm_onPressedMotionGestureEvent_1__hO/2}} JAL 4 ¤ JL 2
+        ◌ J {{f:jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent/2}} JAL 4 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) ˜= ⊙(J {{f:jgetf_PRESSED/1}} ¤ J {{f:TouchMotionGestureFactory__s_getInstance_0/0}} []) JL 5
     ) JZ

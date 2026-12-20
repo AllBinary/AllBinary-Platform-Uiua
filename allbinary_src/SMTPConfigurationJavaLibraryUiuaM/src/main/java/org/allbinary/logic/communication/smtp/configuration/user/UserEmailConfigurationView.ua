@@ -68,7 +68,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 6 J {{f:DomSearchHelper__s_getNodeNoThrow_2__hSO/2}} JAL 5 ¤ J {{f:UserEmailEventsConfigurationData__sget_NAME/0}} []
+    JS 6 J {{f:DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList/2}} JAL 5 ¤ J {{f:UserEmailEventsConfigurationData__sget_NAME/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -135,7 +135,7 @@
   Jret
 )
 # jend
-# jfn UserEmailConfigurationView__m_toXmlNode_1__pO 2
+# jfn UserEmailConfigurationView__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -146,7 +146,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 7 J {{f:ModDomHelper__s_createNameValueNodes_3__hOSO/3}} JAL 6 ⊂⊙(J {{f:UserEmailConfigurationData__sget_NAME/0}} []) ¤ JL 4
+    JS 7 J {{f:ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap/3}} JAL 6 ⊂⊙(J {{f:UserEmailConfigurationData__sget_NAME/0}} []) ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
@@ -162,7 +162,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ JL 10) ¤ JL 7
+    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ JL 10) ¤ JL 7
     JX
   ) JZ
   ⨬(Jkeep|

@@ -73,11 +73,11 @@
   Jret
 )
 # jend
-# jfn BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO 2
+# jfn BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:BasicMenuInputProcessor__uget_motionGestureEventList/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xMotionGestureEvent/2}} JAL 4 ¤ J {{f:BasicMenuInputProcessor__uget_motionGestureEventList/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -85,7 +85,7 @@
   Jret
 )
 # jend
-# jfn BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO 2
+# jfn BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -93,7 +93,7 @@
   Jret
 )
 # jend
-# jfn BasicMenuInputProcessor__m_setCanvas_1__pO 2
+# jfn BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3

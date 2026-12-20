@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn OpenGLImageUtilBase__m_paint_3__pOOI 4
+# jfn OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -73,7 +73,7 @@
   Jret
 )
 # jend
-# jfn OpenGLImageUtilBase__m_paint_4__pOOIO 5
+# jfn OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -100,7 +100,7 @@
   Jret
 )
 # jend
-# jfn OpenGLImageUtilBase__m_createImageFromInputStream_1__pO 2
+# jfn OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -169,7 +169,7 @@
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_addResource_2__hSO/3}} ⊂⊙(J {{f:Integer__new_1/1}} ¤ J {{f:AndroidBasicTitleProgressBar__sget_background/0}} []) ⊂⊙(J {{f:AndroidBasicTitleProgressBar__sget_RESOURCE/0}} []) ¤ J {{f:ResourceUtil__s_getInstance_0/0}} []
+      ◌ J {{f:jm_addResource_2__hSO__xString_Integer/3}} ⊂⊙(J {{f:Integer__new_1/1}} ¤ J {{f:AndroidBasicTitleProgressBar__sget_background/0}} []) ⊂⊙(J {{f:AndroidBasicTitleProgressBar__sget_RESOURCE/0}} []) ¤ J {{f:ResourceUtil__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
         ◌ J {{f:GameFeatureImageCacheFactory__s_init_0/0}} []
@@ -203,7 +203,7 @@
   Jret
 )
 # jend
-# jfn AndroidBasicTitleProgressBar__m_initActivity_1__pO 2
+# jfn AndroidBasicTitleProgressBar__m_initActivity_1__pO__xActivity 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -315,7 +315,7 @@
   Jret
 )
 # jend
-# jfn AndroidBasicTitleProgressBar__m_onEvent_1__pO 2
+# jfn AndroidBasicTitleProgressBar__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -327,7 +327,7 @@
   Jret
 )
 # jend
-# jfn AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO 2
+# jfn AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -698,7 +698,7 @@
   Jret
 )
 # jend
-# jfn AndroidBasicTitleProgressBar__m_initOpenGL_1__pO 2
+# jfn AndroidBasicTitleProgressBar__m_initOpenGL_1__pO__xGraphics 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -743,14 +743,14 @@
   Jret
 )
 # jend
-# jfn AndroidBasicTitleProgressBar__m_update_1__pO 2
+# jfn AndroidBasicTitleProgressBar__m_update_1__pO__xGraphics 2
 (|2.2
   JLocals 9
   JS 4 JL 3
   ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_UPDATE/1}} ¤ J {{f:AndroidBasicTitleProgressBar__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jgetf_START/1}} ¤ J {{f:AndroidBasicTitleProgressBar__uget_commonStrings/1}} ¤ JL 2) ¤ J {{f:AndroidBasicTitleProgressBar__uget_logUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_initOpenGL_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_initOpenGL_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -809,15 +809,15 @@
   Jret
 )
 # jend
-# jfn AndroidBasicTitleProgressBar__m_paint2_1__pO 2
+# jfn AndroidBasicTitleProgressBar__m_paint2_1__pO__xGraphics 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   ⍢(
-    ◌ J {{f:jm_paintXY_3__hOII/4}} ˜⊂20 ˜⊂0 JAL 4 ¤ J {{f:AndroidBasicTitleProgressBar__uget_animation/1}} ¤ JL 2
+    ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} ˜⊂20 ˜⊂0 JAL 4 ¤ J {{f:AndroidBasicTitleProgressBar__uget_animation/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:ProgressCanvas__m_paint2_1__hO/2}} JAL 4 ¤ JL 2
+      ◌ J {{f:ProgressCanvas__m_paint2_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

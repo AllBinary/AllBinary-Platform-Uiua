@@ -92,7 +92,7 @@
   Jret
 )
 # jend
-# jfn ImageCache__m_addListener_1__pO 2
+# jfn ImageCache__m_addListener_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -100,7 +100,7 @@
   Jret
 )
 # jend
-# jfn ImageCache__m_getIndex_1__pO 2
+# jfn ImageCache__m_getIndex_1__pO__xAny 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -126,7 +126,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_RUN/1}} ¤ J {{f:ImageCache__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 4 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_1d069fa4ad133694}} ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:ImageCache__uget_logUtil/1}} ¤ JL 2
+    ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_RUN/1}} ¤ J {{f:ImageCache__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xAny/2}} JAL 4 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_1d069fa4ad133694}} ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:ImageCache__uget_logUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -186,7 +186,7 @@
         ) ˜= ¯1 JL 9
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} JAL 10 ¤ J {{f:jr_aget/2}} JAL 9 ¤ J {{f:ImageCache__uget_listOfList/1}} ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xImage/2}} JAL 10 ¤ J {{f:jr_aget/2}} JAL 9 ¤ J {{f:ImageCache__uget_listOfList/1}} ¤ JL 2
         JX
       ) JZ
     ) ˜= ⊙(J {{f:NullImage__sget_NULL_IMAGE/0}} []) JL 10
@@ -200,32 +200,32 @@
   Jret
 )
 # jend
-# jfn ImageCache__m_getWithKey_1__pO 2
+# jfn ImageCache__m_getWithKey_1__pO__xAny 2
 (|2.2
   JLocals 10
   JS 4 JL 3
   JS 5 J {{f:ResourceUtil__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    JS 6 J {{f:jm_getResourceId_1__hO/2}} JAL 4 ¤ JL 5
+    JS 6 J {{f:jm_getResourceId_1__hO__xString/2}} JAL 4 ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 7 J {{f:jm_getImage_1__hO/2}} JAL 6 ¤ JL 2
+    JS 7 J {{f:jm_getImage_1__hO__xInteger/2}} JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
     ⨬(
       Jkeep
     |
-      JS 8 J {{f:jm_getResourceAsStream_1__hO/2}} JAL 4 ¤ JL 5
+      JS 8 J {{f:jm_getResourceAsStream_1__hO__xString/2}} JAL 4 ¤ JL 5
       JX
       ⨬(Jkeep|
         ⍢(
           ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_GET/1}} ¤ J {{f:ImageCache__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:Memory__s_getInfo_0/0}} []) ¤ J {{f:ImageCache__uget_logUtil/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
-            JS 7 J {{f:jm_createImageFromInputStream_2__hOO/3}} JAL 8 JAL 4 ¤ JL 2
+            JS 7 J {{f:jm_createImageFromInputStream_2__hOO__xAny_InputStream/3}} JAL 8 JAL 4 ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
@@ -242,7 +242,7 @@
           ◌ J {{f:jm_put_4__hSOSU/5}} JAL 9 ⊂⊙(J {{f:jgetf_GET/1}} ¤ J {{f:ImageCache__uget_commonStrings/1}} ¤ JL 2) JAL 2 ˜⊂{{l:jls_76750ffbe532dd46}} ¤ J {{f:ImageCache__uget_logUtil/1}} ¤ JL 2
           JX
           ⨬(Jkeep|
-            ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_GET/1}} ¤ J {{f:ImageCache__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 8 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_4ee0cde53ce6d175}} ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:ImageCache__uget_logUtil/1}} ¤ JL 2
+            ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_GET/1}} ¤ J {{f:ImageCache__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xInputStream/2}} JAL 8 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_4ee0cde53ce6d175}} ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:ImageCache__uget_logUtil/1}} ¤ JL 2
             JX
           ) JZ
           ⨬(Jkeep|
@@ -262,7 +262,7 @@
             JX
           ) JZ
           ⨬(Jkeep|
-            JS 7 J {{f:jm_createImageFromInputStream_2__hOO/3}} JAL 8 JAL 4 ¤ JL 2
+            JS 7 J {{f:jm_createImageFromInputStream_2__hOO__xAny_InputStream/3}} JAL 8 JAL 4 ¤ JL 2
             JX
           ) JZ
         ) ⨬(Jno|≠0 J {{f:jr_catch/1}} ¤ {{c:Exception}}) ≠ 0 JG {{g:jexc}}
@@ -275,7 +275,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_put_2__hOO/3}} JAL 7 JAL 6 ¤ J {{f:ImageCache__uget_hashtable/1}} ¤ JL 2
+        ◌ J {{f:jm_put_2__hOO__xInteger_Image/3}} JAL 7 JAL 6 ¤ J {{f:ImageCache__uget_hashtable/1}} ¤ JL 2
         JX
       ) JZ
     ) ˜= ⊙(J {{f:NullImage__sget_NULL_IMAGE/0}} []) JL 7

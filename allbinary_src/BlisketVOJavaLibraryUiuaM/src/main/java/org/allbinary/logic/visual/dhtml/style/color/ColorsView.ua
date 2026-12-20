@@ -77,7 +77,7 @@
   Jret
 )
 # jend
-# jfn ColorsView__m_getColorNode_4__pOIII 5
+# jfn ColorsView__m_getColorNode_4__pOIII__xDocument_int_int_int 5
 (|2.2
   JLocals 13
   JS 7 JL 3
@@ -123,7 +123,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 12 J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS/3}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 11) ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:ColorData__s_getInstance_0/0}} []) ¤ JL 7
+    JS 12 J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String/3}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 11) ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:ColorData__s_getInstance_0/0}} []) ¤ JL 7
     JX
   ) JZ
   ⨬(Jkeep|
@@ -135,18 +135,18 @@
   Jret
 )
 # jend
-# jfn ColorsView__m_toXmlNode_1__pO 2
+# jfn ColorsView__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 27
   JS 4 JL 3
-  JS 5 J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS/3}} ˜⊂{{l:jls_ff1ad55a792e2979}} ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:ColorsData__s_getInstance_0/0}} []) ¤ JL 4
+  JS 5 J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String/3}} ˜⊂{{l:jls_ff1ad55a792e2979}} ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:ColorsData__s_getInstance_0/0}} []) ¤ JL 4
   JX
   ⨬(Jkeep|
-    JS 6 J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS/3}} ˜⊂{{l:jls_150cc623e59bea39}} ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:ColorData__s_getInstance_0/0}} []) ¤ JL 4
+    JS 6 J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String/3}} ˜⊂{{l:jls_150cc623e59bea39}} ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:ColorData__s_getInstance_0/0}} []) ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 6 ¤ JL 5
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 6 ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
@@ -197,11 +197,11 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 10 J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS/3}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 9) ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:ColorData__s_getInstance_0/0}} []) ¤ JL 4
+        JS 10 J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String/3}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 9) ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:ColorData__s_getInstance_0/0}} []) ¤ JL 4
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendChild_1__hO/2}} JAL 10 ¤ JL 5
+        ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 10 ¤ JL 5
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -210,11 +210,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 11 J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS/3}} ˜⊂{{l:jls_89d99182a8b6afff}} ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:ColorData__s_getInstance_0/0}} []) ¤ JL 4
+    JS 11 J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String/3}} ˜⊂{{l:jls_89d99182a8b6afff}} ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:ColorData__s_getInstance_0/0}} []) ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 11 ¤ JL 5
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 11 ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
@@ -239,7 +239,7 @@
               JS 17 0
               ⨬(Jkeep|JBK) ¬ > ⊙(J {{f:jidiv/2}} ˜⊂2 ¤ J {{f:ColorsView__uget_MAX/1}} ¤ JL 2) JL 16
               ⨬(Jkeep|
-                ◌ J {{f:jm_appendChild_1__hO/2}} ⊂⊙(J {{f:jm_getColorNode_4__hOIII/5}} JAL 12 JAL 14 JAL 16 JAL 4 ¤ JL 2) ¤ JL 5
+                ◌ J {{f:jm_appendChild_1__hO/2}} ⊂⊙(J {{f:jm_getColorNode_4__hOIII__xDocument_int_int_int/5}} JAL 12 JAL 14 JAL 16 JAL 4 ¤ JL 2) ¤ JL 5
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
             | JZ
@@ -279,7 +279,7 @@
               JS 20 0
               ⨬(Jkeep|JBK) ¬ > ⊙(J {{f:jidiv/2}} ˜⊂2 ¤ J {{f:ColorsView__uget_MAX/1}} ¤ JL 2) JL 12
               ⨬(Jkeep|
-                ◌ J {{f:jm_appendChild_1__hO/2}} ⊂⊙(J {{f:jm_getColorNode_4__hOIII/5}} JAL 12 JAL 14 JAL 16 JAL 4 ¤ JL 2) ¤ JL 5
+                ◌ J {{f:jm_appendChild_1__hO/2}} ⊂⊙(J {{f:jm_getColorNode_4__hOIII__xDocument_int_int_int/5}} JAL 12 JAL 14 JAL 16 JAL 4 ¤ JL 2) ¤ JL 5
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
             | JZ
@@ -319,7 +319,7 @@
               JS 23 0
               ⨬(Jkeep|JBK) ¬ > ⊙(J {{f:jidiv/2}} ˜⊂2 ¤ J {{f:ColorsView__uget_MAX/1}} ¤ JL 2) JL 12
               ⨬(Jkeep|
-                ◌ J {{f:jm_appendChild_1__hO/2}} ⊂⊙(J {{f:jm_getColorNode_4__hOIII/5}} JAL 12 JAL 14 JAL 16 JAL 4 ¤ JL 2) ¤ JL 5
+                ◌ J {{f:jm_appendChild_1__hO/2}} ⊂⊙(J {{f:jm_getColorNode_4__hOIII__xDocument_int_int_int/5}} JAL 12 JAL 14 JAL 16 JAL 4 ¤ JL 2) ¤ JL 5
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
             | JZ
@@ -359,7 +359,7 @@
               JS 26 0
               ⨬(Jkeep|JBK) ¬ > ⊙(J {{f:ColorsView__uget_MAX/1}} ¤ JL 2) JL 12
               ⨬(Jkeep|
-                ◌ J {{f:jm_appendChild_1__hO/2}} ⊂⊙(J {{f:jm_getColorNode_4__hOIII/5}} JAL 12 JAL 14 JAL 16 JAL 4 ¤ JL 2) ¤ JL 5
+                ◌ J {{f:jm_appendChild_1__hO/2}} ⊂⊙(J {{f:jm_getColorNode_4__hOIII__xDocument_int_int_int/5}} JAL 12 JAL 14 JAL 16 JAL 4 ¤ JL 2) ¤ JL 5
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
             | JZ

@@ -84,7 +84,7 @@
   Jret
 )
 # jend
-# jfn FileItemUtil__m_getString_1__pA 2
+# jfn FileItemUtil__m_getString_1__pA__xbyteA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -95,18 +95,18 @@
   Jret
 )
 # jend
-# jfn FileItemUtil__m_getString_1__pO 2
+# jfn FileItemUtil__m_getString_1__pO__xFileItemStream 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jr_newString1/1}} ¤ J {{f:jm_getBytes_1__hO/2}} JAL 4 ¤ JL 2
+  JR J {{f:jr_newString1/1}} ¤ J {{f:jm_getBytes_1__hO__xFileItemStream/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn FileItemUtil__m_getBytes_1__pO 2
+# jfn FileItemUtil__m_getBytes_1__pO__xFileItemStream 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -152,7 +152,7 @@
         ) ≠0 J {{f:jm_isFormField_0/1}} ¤ JL 4
       ) JZ
       ⨬(Jkeep|
-        JS 7 J {{f:jm_get_3__hOOA/4}} ⊂⊙(J {{f:jr_newArray/1}} ¤ 16384) JAL 7 JAL 6 ¤ JL 5
+        JS 7 J {{f:jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA/4}} ⊂⊙(J {{f:jr_newArray/1}} ¤ 16384) JAL 7 JAL 6 ¤ JL 5
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -168,11 +168,11 @@
   ⨬(Jkeep|
     JS 9 JG {{g:jexc}}
     JGS {{g:jexc}} 0
-    ◌ J {{f:jm_close_1__hO/2}} JAL 7 ¤ JL 5
+    ◌ J {{f:jm_close_1__hO__xByteArrayOutputStream/2}} JAL 7 ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_close_1__hO/2}} JAL 6 ¤ JL 5
+    ◌ J {{f:jm_close_1__hO__xInputStream/2}} JAL 6 ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
@@ -185,12 +185,12 @@
   Jret
 )
 # jend
-# jfn FileItemUtil__m_write_2__pOO 3
+# jfn FileItemUtil__m_write_2__pOO__xFileItem_AbFile 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_write_1__hU/2}} ⊂⊙(J {{f:AbFileNativeUtil__s_get_1__hO/1}} ¤ JL 6) ¤ JL 5
+  ◌ J {{f:jm_write_1__hU/2}} ⊂⊙(J {{f:AbFileNativeUtil__s_get_1__hO__xAbFile/1}} ¤ JL 6) ¤ JL 5
   JX
   ⨬(Jkeep|
     JR 0

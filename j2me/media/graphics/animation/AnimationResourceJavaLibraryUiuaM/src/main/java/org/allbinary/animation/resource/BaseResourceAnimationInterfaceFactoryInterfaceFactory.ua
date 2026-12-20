@@ -107,7 +107,7 @@
   Jret
 )
 # jend
-# jfn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI 3
+# jfn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -116,7 +116,7 @@
   Jret
 )
 # jend
-# jfn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO 3
+# jfn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -126,9 +126,9 @@
   |
     ◌ J {{f:jthrow/1}} ¤ J {{f:Exception__new_1/1}} ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} JAL 5 ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_6b489aa3cb1cbc56}} ¤ J {{f:StringMaker__new_0/0}} []
     JX
-  ) ≠0 J {{f:jm_containsKey_1__hO/2}} JAL 5 ¤ J {{f:BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable/1}} ¤ JL 2
+  ) ≠0 J {{f:jm_containsKey_1__hO__xAny/2}} JAL 5 ¤ J {{f:BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable/1}} ¤ JL 2
   ⨬(Jkeep|
-    ◌ J {{f:jm_put_2__hSO/3}} JAL 6 JAL 5 ¤ J {{f:BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable/1}} ¤ JL 2
+    ◌ J {{f:jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface/3}} JAL 6 JAL 5 ¤ J {{f:BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -173,12 +173,12 @@
   Jret
 )
 # jend
-# jfn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO 3
+# jfn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_put_2__hSO/3}} JAL 6 JAL 5 ¤ J {{f:BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable/1}} ¤ JL 2
+  ◌ J {{f:jm_put_2__hSO__xString_Rectangle/3}} JAL 6 JAL 5 ¤ J {{f:BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -206,12 +206,12 @@
   Jret
 )
 # jend
-# jfn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA 3
+# jfn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_put_2__hSA/3}} JAL 6 JAL 5 ¤ J {{f:BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable/1}} ¤ JL 2
+  ◌ J {{f:jm_put_2__hSA__xString_RectangleAA/3}} JAL 6 JAL 5 ¤ J {{f:BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

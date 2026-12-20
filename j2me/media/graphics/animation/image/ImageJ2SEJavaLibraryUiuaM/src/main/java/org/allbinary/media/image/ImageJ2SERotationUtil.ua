@@ -103,19 +103,19 @@
   Jret
 )
 # jend
-# jfn ImageJ2SERotationUtil__m_getRotatedImage_2__pOI 3
+# jfn ImageJ2SERotationUtil__m_getRotatedImage_2__pOI__xImage_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  JR J {{f:jm_getRotatedImageRadians_2__hOD/3}} ⊂⊙(÷ 360.0 × ⊙(JL 6) J {{f:ImageJ2SERotationUtil__uget_TWO_PIE/1}} ¤ JL 2) JAL 5 ¤ JL 2
+  JR J {{f:jm_getRotatedImageRadians_2__hOD__xImage_double/3}} ⊂⊙(÷ 360.0 × ⊙(JL 6) J {{f:ImageJ2SERotationUtil__uget_TWO_PIE/1}} ¤ JL 2) JAL 5 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD 3
+# jfn ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD__xImage_double 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -131,7 +131,7 @@
   Jret
 )
 # jend
-# jfn ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD 5
+# jfn ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD__xImage_BufferedImage_Graphics2D_double 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -157,7 +157,7 @@
   Jret
 )
 # jend
-# jfn ImageJ2SERotationUtil__m_rotateImage_3__pOOI 4
+# jfn ImageJ2SERotationUtil__m_rotateImage_3__pOOI__xImage_BufferedImage_int 4
 (|2.2
   JLocals 10
   JS 6 JL 3
@@ -174,7 +174,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JR J {{f:jm_drawRotatedImageRadians_4__hOOOD/5}} ⊂⊙(÷ 360.0 × ⊙(JL 8) J {{f:ImageJ2SERotationUtil__uget_TWO_PIE/1}} ¤ JL 2) JAL 9 JAL 7 JAL 6 ¤ JL 2
+    JR J {{f:jm_drawRotatedImageRadians_4__hOOOD__xImage_BufferedImage_Graphics2D_double/5}} ⊂⊙(÷ 360.0 × ⊙(JL 8) J {{f:ImageJ2SERotationUtil__uget_TWO_PIE/1}} ¤ JL 2) JAL 9 JAL 7 JAL 6 ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -182,7 +182,7 @@
   Jret
 )
 # jend
-# jfn ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI 4
+# jfn ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI__xImage_BufferedImage_int 4
 (|2.2
   JLocals 10
   JS 6 JL 3
@@ -191,7 +191,7 @@
   JS 9 J {{f:jm_createGraphics_0/1}} ¤ JL 7
   JX
   ⨬(Jkeep|
-    JR J {{f:jm_drawRotatedImageRadians_4__hOOOD/5}} ⊂⊙(÷ 360.0 × ⊙(JL 8) J {{f:ImageJ2SERotationUtil__uget_TWO_PIE/1}} ¤ JL 2) JAL 9 JAL 7 JAL 6 ¤ JL 2
+    JR J {{f:jm_drawRotatedImageRadians_4__hOOOD__xImage_BufferedImage_Graphics2D_double/5}} ⊂⊙(÷ 360.0 × ⊙(JL 8) J {{f:ImageJ2SERotationUtil__uget_TWO_PIE/1}} ¤ JL 2) JAL 9 JAL 7 JAL 6 ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -199,7 +199,7 @@
   Jret
 )
 # jend
-# jfn ImageJ2SERotationUtil__m_getRotatedImages_3__pOII 4
+# jfn ImageJ2SERotationUtil__m_getRotatedImages_3__pOII__xImage_int_int 4
 (|2.2
   JLocals 15
   JS 6 JL 3
@@ -218,7 +218,7 @@
       ⨬(Jkeep|JBK) ¬ < JLa 11 JL 12
       ⨬(Jkeep|
         JS 14 × ⊙(JL 12) ˜÷ ⊙(JL 11) JL 10
-        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_getRotatedImageRadians_2__hOD/3}} JAL 14 JAL 6 ¤ JL 2) JAL 12 ¤ JL 9
+        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_getRotatedImageRadians_2__hOD__xImage_double/3}} JAL 14 JAL 6 ¤ JL 2) JAL 12 ¤ JL 9
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -235,7 +235,7 @@
   Jret
 )
 # jend
-# jfn ImageJ2SERotationUtil__m_createSpriteImage_1__pA 2
+# jfn ImageJ2SERotationUtil__m_createSpriteImage_1__pA__xBufferedImageA 2
 (|2.2
   JLocals 16
   JS 4 JL 3

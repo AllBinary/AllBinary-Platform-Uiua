@@ -60,7 +60,7 @@
   Jret
 )
 # jend
-# jfn OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI 4
+# jfn OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int 4
 (|2.2
   JLocals 17
   JS 6 JL 3
@@ -100,20 +100,20 @@
             ⨬(
               Jkeep
             |
-              ◌ J {{f:jm_collide_2__hOO/3}} JAL 13 JAL 9 ¤ JL 10
+              ◌ J {{f:jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer/3}} JAL 13 JAL 9 ¤ JL 10
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ⨬(Jkeep|
-                ◌ J {{f:jm_collide_2__hOO/3}} JAL 9 JAL 13 ¤ JL 14
+                ◌ J {{f:jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer/3}} JAL 9 JAL 13 ¤ JL 14
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
-            ) ⨬(Jno|≠0 J {{f:jm_isCollision_2__hOO/3}} JAL 13 JAL 9 ¤ JL 10) ≠0 J {{f:jm_isCollidable_1__hO/2}} JAL 9 ¤ JL 14
+            ) ⨬(Jno|≠0 J {{f:jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer/3}} JAL 13 JAL 9 ¤ JL 10) ≠0 J {{f:jm_isCollidable_1__hO__xCollidableCompositeLayer/2}} JAL 9 ¤ JL 14
           ) JZ
         | JZ
         )
         JCB
         JX
       ) JZ
-    ) ≠0 J {{f:jm_isCollidable_1__hO/2}} JAL 9 ¤ JL 10
+    ) ≠0 J {{f:jm_isCollidable_1__hO__xCollidableCompositeLayer/2}} JAL 9 ¤ JL 10
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -121,7 +121,7 @@
   Jret
 )
 # jend
-# jfn OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO 2
+# jfn OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3

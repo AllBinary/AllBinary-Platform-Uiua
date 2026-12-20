@@ -59,13 +59,13 @@
   Jret
 )
 # jend
-# jfn AllBinaryTiledLayerFactory__m_getInstance_2__pOO 3
+# jfn AllBinaryTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData 3
 (|2.2
   JLocals 9
   JS 5 JL 3
   JS 6 JL 4
   JS 7 0
-  JS 8 J {{f:jm_getInstance_1__hO/2}} JAL 6 ¤ J {{f:TiledLayerFactory__new_0/0}} []
+  JS 8 J {{f:jm_getInstance_1__hO__xRaceTrackData/2}} JAL 6 ¤ J {{f:TiledLayerFactory__new_0/0}} []
   JX
   ⨬(Jkeep|
     JS 7 J {{f:AllBinaryJ2METiledLayer__new_4/4}} ⊂⊙(J {{f:jm_intValue_0/1}} ¤ J {{f:jgetf_RED/1}} ¤ J {{f:BasicColorFactory__s_getInstance_0/0}} []) ⊂⊙(J {{f:jm_getMapArray_0/1}} ¤ JL 6) JAL 8 ¤ J {{f:jm_getId_0/1}} ¤ JL 6
@@ -84,14 +84,14 @@
   Jret
 )
 # jend
-# jfn AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO 2
+# jfn AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData 2
 (|2.2
   JLocals 8
   JS 4 JL 3
   JS 5 J {{f:SmallIntegerSingletonFactory__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    JS 6 J {{f:jm_getMiniInstance_1__hO/2}} JAL 4 ¤ J {{f:TiledLayerFactory__new_0/0}} []
+    JS 6 J {{f:jm_getMiniInstance_1__hO__xRaceTrackData/2}} JAL 4 ¤ J {{f:TiledLayerFactory__new_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|

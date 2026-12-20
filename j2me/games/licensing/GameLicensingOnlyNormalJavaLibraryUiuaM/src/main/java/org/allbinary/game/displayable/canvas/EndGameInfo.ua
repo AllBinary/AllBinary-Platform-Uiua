@@ -77,7 +77,7 @@
   Jret
 )
 # jend
-# jfn EndGameInfo__m_update_2__pOO 3
+# jfn EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas 3
 (|2.2
   JLocals 7
   JS 5 JL 3

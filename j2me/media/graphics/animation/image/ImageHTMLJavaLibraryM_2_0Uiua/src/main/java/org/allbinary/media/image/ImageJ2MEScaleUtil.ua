@@ -95,7 +95,7 @@
   Jret
 )
 # jend
-# jfn ImageJ2MEScaleUtil__m_scaleArray_3__pAII 4
+# jfn ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int 4
 (|2.2
   JLocals 12
   JS 6 JL 3
@@ -127,7 +127,7 @@
   Jret
 )
 # jend
-# jfn ImageJ2MEScaleUtil__m_scale_3__pOII 4
+# jfn ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int 4
 (|2.2
   JLocals 15
   JS 6 JL 3
@@ -153,11 +153,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 14 J {{f:jm_get_1__hO/2}} JAL 13 ¤ J {{f:jm_graphics_0/1}} ¤ J {{f:PlayN__s_getInstance_0/0}} []
+    JS 14 J {{f:jm_get_1__hO__xHtmlImage/2}} JAL 13 ¤ J {{f:jm_graphics_0/1}} ¤ J {{f:PlayN__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_drawScale_9__hOIIIIIIII/10}} ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 6) ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 6) ˜⊂0 ˜⊂0 ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 11) ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 11) ˜⊂0 ˜⊂0 JAL 9 ¤ JL 14
+    ◌ J {{f:jm_drawScale_9__hOIIIIIIII__xCoreImage_int_int_int_int_int_int_int_int/10}} ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 6) ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 6) ˜⊂0 ˜⊂0 ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 11) ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 11) ˜⊂0 ˜⊂0 JAL 9 ¤ JL 14
     JX
   ) JZ
   ⨬(Jkeep|

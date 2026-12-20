@@ -97,7 +97,7 @@
   Jret
 )
 # jend
-# jfn BasicLayerPlacement__m_setLayerType_1__pO 2
+# jfn BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO 2
+# jfn IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation 2
 (|2.2
   JLocals 8
   JS 4 JL 3

@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO 7
+# jfn TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition 7
 (|2.2
   JLocals 15
   JS 9 JL 3
@@ -72,7 +72,7 @@
   Jret
 )
 # jend
-# jfn TopViewCharacterBehavior__m_terrainMove_4__pOAII 5
+# jfn TopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -83,7 +83,7 @@
   Jret
 )
 # jend
-# jfn TopViewCharacterBehavior__m_hasSolidBlock_2__pAA 3
+# jfn TopViewCharacterBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA 3
 (|2.2
   JLocals 11
   JS 5 JL 3

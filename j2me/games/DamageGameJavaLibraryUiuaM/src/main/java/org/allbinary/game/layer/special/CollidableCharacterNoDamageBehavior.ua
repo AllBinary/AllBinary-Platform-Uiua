@@ -61,7 +61,7 @@
   Jret
 )
 # jend
-# jfn CollidableCharacterNoDamageBehavior__m_collide_2__pOO 3
+# jfn CollidableCharacterNoDamageBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
 (|2.2
   JLocals 10
   JS 5 JL 3
@@ -69,7 +69,7 @@
   JS 7 J {{f:CollisionTypeFactory__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    JS 8 J {{f:jm_getCollisionTypeWith_1__hO/2}} JAL 5 ¤ J {{f:jm_getCollidableInferface_0/1}} ¤ JL 6
+    JS 8 J {{f:jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer/2}} JAL 5 ¤ J {{f:jm_getCollidableInferface_0/1}} ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
@@ -77,7 +77,7 @@
       Jkeep
     |
       JS 9 JL 5
-      ◌ J {{f:jm_doPickupLayer_1__hO/2}} JAL 6 ¤ J {{f:jm_getPickupBehavior_0/1}} ¤ JL 9
+      ◌ J {{f:jm_doPickupLayer_1__hO__xPickedUpLayerInterface/2}} JAL 6 ¤ J {{f:jm_getPickupBehavior_0/1}} ¤ JL 9
       JX
     ) ˜= ⊙(J {{f:jgetf_PICKUP/1}} ¤ JL 7) JL 8
   ) JZ
@@ -87,7 +87,7 @@
   Jret
 )
 # jend
-# jfn CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO 3
+# jfn CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3
 (|2.2
   JLocals 7
   JS 5 JL 3

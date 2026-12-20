@@ -75,7 +75,7 @@
   Jret
 )
 # jend
-# jfn ImageComparisonSearchWorker__m_onImageComparisonResultsEvent_1__pO 2
+# jfn ImageComparisonSearchWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -91,11 +91,11 @@
   Jret
 )
 # jend
-# jfn ImageComparisonSearchWorker__m_onEvent_1__pO 2
+# jfn ImageComparisonSearchWorker__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_onImageComparisonResultsEvent_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_onImageComparisonResultsEvent_1__hO__xImageComparisonResultsEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -153,7 +153,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:ImageComparisonSearchWorker__uget_imageComparisonInfoVector/1}} ¤ JL 2
+      ◌ J {{f:jm_remove_1__hO__xImageComparisonResult/2}} JAL 4 ¤ J {{f:ImageComparisonSearchWorker__uget_imageComparisonInfoVector/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

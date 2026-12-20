@@ -86,7 +86,7 @@
   Jret
 )
 # jend
-# jfn BaseCircularPool__m_init_1__pO 2
+# jfn BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface 2
 (|2.2
   JLocals 8
   JS 4 JL 3

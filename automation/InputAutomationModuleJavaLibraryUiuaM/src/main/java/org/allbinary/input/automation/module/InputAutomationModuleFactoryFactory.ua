@@ -71,7 +71,7 @@
       JS 9 J {{f:jm_next_0/1}} ¤ JL 8
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} JAL 9 ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xInputAutomationModuleConfiguration/2}} JAL 9 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | ⨬(≠0 J {{f:jm_hasNext_0/1}} ¤ JL 8|Jno) JNZ
@@ -106,14 +106,14 @@
   Jret
 )
 # jend
-# jfn InputAutomationModuleFactoryFactory__m_add_1__pO 2
+# jfn InputAutomationModuleFactoryFactory__m_add_1__pO__xInputAutomationModuleConfiguration 2
 (|2.2
   JLocals 8
   JS 4 JL 3
   JS 5 J {{f:jm_getInputAutomationModuleInterface_0/1}} ¤ JL 4
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_put_2__hSO/3}} JAL 5 ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 4) ¤ J {{f:InputAutomationModuleFactoryFactory__uget_hashMap/1}} ¤ JL 2
+    ◌ J {{f:jm_put_2__hSO__xString_InputAutomationModuleFactoryInterface/3}} JAL 5 ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 4) ¤ J {{f:InputAutomationModuleFactoryFactory__uget_hashMap/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -131,10 +131,10 @@
       JS 7 J {{f:HelpSetEvent__new_3/3}} ⊂⊙(J {{f:HelpSetEvent__sget_HELPSET_ADDED/0}} []) JAL 6 ¤ JL 2
       JX
       ⨬(Jkeep|
-        ◌ J {{f:jm_helpSetAdded_1__hO/2}} JAL 7 ¤ J {{f:InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface/1}} ¤ JL 2
+        ◌ J {{f:jm_helpSetAdded_1__hO__xHelpSetEvent/2}} JAL 7 ¤ J {{f:InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface/1}} ¤ JL 2
         JX
       ) JZ
-    ) ˜=0 J {{f:JavaHelpSetNotifier__s_isNotified_1__hO/1}} ¤ JL 6
+    ) ˜=0 J {{f:JavaHelpSetNotifier__s_isNotified_1__hO__xHelpSet/1}} ¤ JL 6
   ) JZ
   ⨬(Jkeep|
     JR 0

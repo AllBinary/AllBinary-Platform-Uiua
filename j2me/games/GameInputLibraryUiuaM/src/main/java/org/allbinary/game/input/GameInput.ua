@@ -77,17 +77,17 @@
   Jret
 )
 # jend
-# jfn GameInput__m_add_1__pO 2
+# jfn GameInput__m_add_1__pO__xGameKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ⨬(Jkeep|JR 0) ⨬(Jno|≠0 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:GameInput__uget_gameKeyEventList/1}} ¤ JL 2) ≠0 J {{f:GameInput__uget_isRemoveDuplicateKeyPresses/1}} ¤ JL 2
+  ⨬(Jkeep|JR 0) ⨬(Jno|≠0 J {{f:jm_contains_1__hO__xGameKeyEvent/2}} JAL 4 ¤ J {{f:GameInput__uget_gameKeyEventList/1}} ¤ JL 2) ≠0 J {{f:GameInput__uget_isRemoveDuplicateKeyPresses/1}} ¤ JL 2
   ⨬(Jkeep|
     ⨬(
       ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_ADD/1}} ¤ J {{f:GameInput__uget_commonStrings/1}} ¤ JL 2) JAL 2 ˜⊂{{l:jls_ee8277e1d312862f}} ¤ J {{f:GameInput__uget_logUtil/1}} ¤ JL 2
       JX
     |
-      ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:GameInput__uget_gameKeyEventList/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xGameKeyEvent/2}} JAL 4 ¤ J {{f:GameInput__uget_gameKeyEventList/1}} ¤ JL 2
       JX
     ) ≠ 0 JL 4
   ) JZ
@@ -97,11 +97,11 @@
   Jret
 )
 # jend
-# jfn GameInput__m_addForRemoval_1__pO 2
+# jfn GameInput__m_addForRemoval_1__pO__xGameKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:GameInput__uget_removalGameKeyEventList/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xGameKeyEvent/2}} JAL 4 ¤ J {{f:GameInput__uget_removalGameKeyEventList/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -109,11 +109,11 @@
   Jret
 )
 # jend
-# jfn GameInput__m_isForRemoval_1__pO 2
+# jfn GameInput__m_isForRemoval_1__pO__xGameKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:GameInput__uget_removalGameKeyEventList/1}} ¤ JL 2
+  JR J {{f:jm_contains_1__hO__xGameKeyEvent/2}} JAL 4 ¤ J {{f:GameInput__uget_removalGameKeyEventList/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ

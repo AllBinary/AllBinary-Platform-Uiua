@@ -71,7 +71,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setGenericProfileActions_1__hO/2}} JAL 8 ¤ JL 2
+    ◌ J {{f:jm_setGenericProfileActions_1__hO__xGenericProfileActions/2}} JAL 8 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -151,7 +151,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_get_1__hO/2}} JAL 4 ¤ JL 3
+        ◌ J {{f:jm_get_1__hO__xAny/2}} JAL 4 ¤ JL 3
         JX
       ) JZ
     ) > 0 J {{f:jm_size_0/1}} ¤ J {{f:jm_keySet_0/1}} ¤ JL 3
@@ -191,7 +191,7 @@
   Jret
 )
 # jend
-# jfn TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO 2
+# jfn TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO__xGenericProfileActions 2
 (|2.2
   JLocals 5
   JS 4 JL 3

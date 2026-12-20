@@ -102,7 +102,7 @@
   Jret
 )
 # jend
-# jfn BasicCryptUtil__m_getDecryptedInputStream_2__pOO 3
+# jfn BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface 3
 (|2.2
   JLocals 12
   JS 5 JL 3

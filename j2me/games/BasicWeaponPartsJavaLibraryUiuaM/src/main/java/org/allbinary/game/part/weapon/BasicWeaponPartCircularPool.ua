@@ -83,7 +83,7 @@
   Jret
 )
 # jend
-# jfn BasicWeaponPartCircularPool__m_init_1__pO 2
+# jfn BasicWeaponPartCircularPool__m_init_1__pO__xBasicWeaponPartFactoryInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -95,14 +95,14 @@
   Jret
 )
 # jend
-# jfn BasicWeaponPartCircularPool__m_getInstance_4__pOOOO 5
+# jfn BasicWeaponPartCircularPool__m_getInstance_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_init_4__hOOOO/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:BasicWeaponPartCircularPool__uget_basicWeaponPart/1}} ¤ JL 2
+  ◌ J {{f:jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:BasicWeaponPartCircularPool__uget_basicWeaponPart/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR J {{f:BasicWeaponPartCircularPool__uget_basicWeaponPart/1}} ¤ JL 2

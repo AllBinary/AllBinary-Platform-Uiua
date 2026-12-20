@@ -78,7 +78,7 @@
   Jret
 )
 # jend
-# jfn PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL 6
+# jfn PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long 6
 (|2.2
   JLocals 13
   JS 8 JL 3
@@ -94,7 +94,7 @@
   Jret
 )
 # jend
-# jfn PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO 4
+# jfn PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition 4
 (|2.2
   JLocals 9
   JS 6 JL 3

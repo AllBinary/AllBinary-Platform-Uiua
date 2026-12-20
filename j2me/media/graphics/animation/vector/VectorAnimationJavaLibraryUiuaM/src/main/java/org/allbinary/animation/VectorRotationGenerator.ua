@@ -103,7 +103,7 @@
   Jret
 )
 # jend
-# jfn VectorRotationGenerator__m_getInstance_1__pO 2
+# jfn VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -114,7 +114,7 @@
   Jret
 )
 # jend
-# jfn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI 5
+# jfn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int 5
 (|2.2
   JLocals 22
   JS 7 JL 3
@@ -165,7 +165,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 19 J {{f:jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI/3}} ⊂⊙(J {{f:jm_size_0/1}} ¤ JL 14) JAL 13 ¤ J {{f:VectorRotationGenerator__uget_vectorAnimationUtil/1}} ¤ JL 2
+      JS 19 J {{f:jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int/3}} ⊂⊙(J {{f:jm_size_0/1}} ¤ JL 14) JAL 13 ¤ J {{f:VectorRotationGenerator__uget_vectorAnimationUtil/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -203,7 +203,7 @@
   Jret
 )
 # jend
-# jfn VectorRotationGenerator__m_getListAtAngle_4__pIIOO 5
+# jfn VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle 5
 (|2.2
   JLocals 12
   JS 7 JL 3
@@ -221,7 +221,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_rotateToAngle_1__hO/2}} JAL 10 ¤ JL 11
+    ◌ J {{f:jm_rotateToAngle_1__hO__xAngle/2}} JAL 10 ¤ JL 11
     JX
   ) JZ
   ⨬(Jkeep|

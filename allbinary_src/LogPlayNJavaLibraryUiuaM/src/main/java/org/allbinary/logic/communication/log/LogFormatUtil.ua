@@ -139,7 +139,7 @@
   Jret
 )
 # jend
-# jfn LogFormatUtil__m_get_4__pSSSO 5
+# jfn LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any 5
 (|2.2
   JLocals 12
   JS 7 JL 3
@@ -149,7 +149,7 @@
   JS 11 J {{f:jm_getF_2__hSS/3}} JAL 8 JAL 7 ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_append_1/2}} ⊂⊙(J {{f:jr_strOf/1}} ¤ J {{f:jm_getO_1__hO/2}} JAL 10 ¤ JL 2) ¤ JL 11
+    ◌ J {{f:jm_append_1/2}} ⊂⊙(J {{f:jr_strOf/1}} ¤ J {{f:jm_getO_1__hO__xAny/2}} JAL 10 ¤ JL 2) ¤ JL 11
     JX
   ) JZ
   ⨬(Jkeep|
@@ -242,7 +242,7 @@
   Jret
 )
 # jend
-# jfn LogFormatUtil__m_getO_1__pO 2
+# jfn LogFormatUtil__m_getO_1__pO__xAny 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -277,7 +277,7 @@
         ◌ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_NULL_STRING/1}} ¤ J {{f:LogFormatUtil__uget_stringUtil/1}} ¤ JL 2) ¤ JL 5
         JX
       |
-        ◌ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_getStackTrace_1__hO/2}} JAL 4 ¤ J {{f:LogFormatUtil__uget_exceptionUtil/1}} ¤ JL 2) ¤ JL 5
+        ◌ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_getStackTrace_1__hO__xThrowable/2}} JAL 4 ¤ J {{f:LogFormatUtil__uget_exceptionUtil/1}} ¤ JL 2) ¤ JL 5
         JX
       ) ≠ ⊙(J {{f:jgetf_NULL_OBJECT/1}} ¤ J {{f:LogFormatUtil__uget_nullUtil/1}} ¤ JL 2) JL 4
     ) JZ

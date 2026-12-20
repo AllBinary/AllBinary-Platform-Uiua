@@ -103,7 +103,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO 3
+# jfn GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition 3
 (|2.2
   JLocals 12
   JS 5 JL 3
@@ -163,7 +163,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO 3
+# jfn GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition 3
 (|2.2
   JLocals 12
   JS 5 JL 3
@@ -225,7 +225,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO 3
+# jfn GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition 3
 (|2.2
   JLocals 14
   JS 5 JL 3
@@ -256,7 +256,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 13 J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:CellPosition__s_toStringCellPosition_1__hO/1}} ¤ JL 6) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_b94c0891000282f6}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:CellPosition__s_toStringCellPosition_1__hO/1}} ¤ JL 5) ¤ JL 12
+    JS 13 J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition/1}} ¤ JL 6) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_b94c0891000282f6}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition/1}} ¤ JL 5) ¤ JL 12
     JX
   ) JZ
   ⨬(Jkeep|
@@ -273,7 +273,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO 3
+# jfn GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition 3
 (|2.2
   JLocals 13
   JS 5 JL 3
@@ -308,7 +308,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:CellPosition__s_toStringCellPosition_1__hO/1}} ¤ JL 5) ¤ JL 12
+    ◌ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition/1}} ¤ JL 5) ¤ JL 12
     JX
   ) JZ
   ⨬(Jkeep|
@@ -316,7 +316,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:CellPosition__s_toStringCellPosition_1__hO/1}} ¤ JL 6) ¤ JL 12
+    ◌ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition/1}} ¤ JL 6) ¤ JL 12
     JX
   ) JZ
   ⨬(Jkeep|

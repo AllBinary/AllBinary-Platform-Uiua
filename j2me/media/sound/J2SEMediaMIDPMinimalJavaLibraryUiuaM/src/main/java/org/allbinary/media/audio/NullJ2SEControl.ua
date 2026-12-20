@@ -14,7 +14,7 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media.audio
-# jclass NullJ2SEControl extends Control
+# jclass NullJ2SEControl extends SoundControl
 # jglobal NullJ2SEControl__sinit 0
 # jfn NullJ2SEControl__clinit 0
 (|2.2
@@ -22,7 +22,7 @@
   ⨬(Jkeep|JR 0) ≠ 0 JG {{g:NullJ2SEControl__sinit}}
   ⨬(Jkeep|
     JGS {{g:NullJ2SEControl__sinit}} 1
-    ◌ J {{f:Control__clinit/0}} []
+    ◌ J {{f:SoundControl__clinit/0}} []
     JR 0
   ) JZ
   Jret
@@ -39,7 +39,7 @@
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:Control__init_1/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:SoundControl__init_1/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:NullJ2SEControl__initFields/1}} ¤ JL 2

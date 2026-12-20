@@ -101,15 +101,15 @@
     ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_EMAILLOGGING/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setAccountName_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:EmailServerConfigurationData__sget_ACCOUNT/0}} []) ¤ JL 4) ¤ JL 2
+    ◌ J {{f:jm_setAccountName_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:EmailServerConfigurationData__sget_ACCOUNT/0}} []) ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setPassword_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:EmailServerConfigurationData__sget_PASSWORD/0}} []) ¤ JL 4) ¤ JL 2
+    ◌ J {{f:jm_setPassword_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:EmailServerConfigurationData__sget_PASSWORD/0}} []) ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setSmtpServer_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:EmailServerConfigurationData__sget_SERVER/0}} []) ¤ JL 4) ¤ JL 2
+    ◌ J {{f:jm_setSmtpServer_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:EmailServerConfigurationData__sget_SERVER/0}} []) ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

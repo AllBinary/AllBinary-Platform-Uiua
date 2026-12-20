@@ -69,7 +69,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationModuleServiceFactory__m_getService_2__pOO 3
+# jfn InputAutomationModuleServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -85,7 +85,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationModuleServiceFactory__m_ungetService_3__pOOO 4
+# jfn InputAutomationModuleServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -105,7 +105,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationModuleServiceFactory__m_setInputAutomationModuleInterfaceArray_1__pA 2
+# jfn InputAutomationModuleServiceFactory__m_setInputAutomationModuleInterfaceArray_1__pA__xInputAutomationModuleFactoryInterfaceA 2
 (|2.2
   JLocals 5
   JS 4 JL 3

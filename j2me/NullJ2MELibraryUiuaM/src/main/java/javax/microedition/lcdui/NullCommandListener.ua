@@ -64,7 +64,7 @@
   Jret
 )
 # jend
-# jfn NullCommandListener__m_commandAction_2__pOO 3
+# jfn NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable 3
 (|2.2
   JLocals 7
   JS 5 JL 3

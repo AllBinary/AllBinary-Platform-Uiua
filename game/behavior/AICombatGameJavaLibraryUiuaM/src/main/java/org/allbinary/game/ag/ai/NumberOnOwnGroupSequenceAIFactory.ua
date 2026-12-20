@@ -64,7 +64,7 @@
   Jret
 )
 # jend
-# jfn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO 5
+# jfn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput 5
 (|2.2
   JLocals 20
   JS 7 JL 3
@@ -85,14 +85,14 @@
       JS 14 0
       ⨬(Jkeep|JBK) ¬ > ⊙(J {{f:jr_alen/1}} ¤ JL 11) JL 13
       ⨬(Jkeep|
-        JS 15 J {{f:jm_get_1__hO/2}} ⊂⊙(J {{f:jr_aget/2}} JAL 13 ¤ JL 11) ¤ JL 7
+        JS 15 J {{f:jm_get_1__hO__xAny/2}} ⊂⊙(J {{f:jr_aget/2}} JAL 13 ¤ JL 11) ¤ JL 7
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
         ⨬(Jkeep|JBK) ˜= 0 JL 15
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} JAL 15 ¤ JL 12
+        ◌ J {{f:jm_add_1__hO__xAny/2}} JAL 15 ¤ JL 12
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

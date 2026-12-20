@@ -127,7 +127,7 @@
   Jret
 )
 # jend
-# jfn CompoundIndexedAnimation__m_setSequence_1__pA 2
+# jfn CompoundIndexedAnimation__m_setSequence_1__pA__xintA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -156,13 +156,13 @@
   Jret
 )
 # jend
-# jfn CompoundIndexedAnimation__m_paintXY_3__pOII 4
+# jfn CompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_paintXY_3__hOII/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:jr_aget/2}} ⊂⊙(J {{f:jm_getIndex_0/1}} ¤ J {{f:CompoundIndexedAnimation__uget_circularIndexUtil/1}} ¤ JL 2) ¤ J {{f:CompoundIndexedAnimation__uget_animationInterfaceArray/1}} ¤ JL 2
+  ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:jr_aget/2}} ⊂⊙(J {{f:jm_getIndex_0/1}} ¤ J {{f:CompoundIndexedAnimation__uget_circularIndexUtil/1}} ¤ JL 2) ¤ J {{f:CompoundIndexedAnimation__uget_animationInterfaceArray/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -170,14 +170,14 @@
   Jret
 )
 # jend
-# jfn CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII 5
+# jfn CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_paintThreedXYZ_4__hOIII/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:jr_aget/2}} ⊂⊙(J {{f:jm_getIndex_0/1}} ¤ J {{f:CompoundIndexedAnimation__uget_circularIndexUtil/1}} ¤ JL 2) ¤ J {{f:CompoundIndexedAnimation__uget_animationInterfaceArray/1}} ¤ JL 2
+  ◌ J {{f:jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:jr_aget/2}} ⊂⊙(J {{f:jm_getIndex_0/1}} ¤ J {{f:CompoundIndexedAnimation__uget_circularIndexUtil/1}} ¤ JL 2) ¤ J {{f:CompoundIndexedAnimation__uget_animationInterfaceArray/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -263,7 +263,7 @@
   Jret
 )
 # jend
-# jfn CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA 2
+# jfn CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -272,7 +272,7 @@
   Jret
 )
 # jend
-# jfn CompoundIndexedAnimation__m_set_1__pO 2
+# jfn CompoundIndexedAnimation__m_set_1__pO__xGL 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -282,7 +282,7 @@
     JS 6 0
     ⨬(Jkeep|JBK) ¬ ≥ 0 JPreDecI 5
     ⨬(Jkeep|
-      ◌ J {{f:jm_set_1__hO/2}} JAL 4 ¤ J {{f:jr_aget/2}} JAL 5 ¤ J {{f:CompoundIndexedAnimation__uget_animationInterfaceArray/1}} ¤ JL 2
+      ◌ J {{f:jm_set_1__hO__xGL/2}} JAL 4 ¤ J {{f:jr_aget/2}} JAL 5 ¤ J {{f:CompoundIndexedAnimation__uget_animationInterfaceArray/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
   | JZ

@@ -94,7 +94,7 @@
   Jret
 )
 # jend
-# jfn ScreenListenerHandler__m_setListener_1__pO 2
+# jfn ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

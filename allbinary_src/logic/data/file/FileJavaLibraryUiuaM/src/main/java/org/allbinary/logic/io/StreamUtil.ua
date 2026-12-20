@@ -95,7 +95,7 @@
   Jret
 )
 # jend
-# jfn StreamUtil__m_get_3__pOOA 4
+# jfn StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA 4
 (|2.2
   JLocals 10
   JS 6 JL 3
@@ -103,7 +103,7 @@
   JS 8 JL 5
   JS 9 0
   ⍢(
-    JS 9 J {{f:jm_read_3__hAII/4}} ⊂⊙(J {{f:jr_alen/1}} ¤ JL 8) ˜⊂0 JAL 8 ¤ JL 6
+    JS 9 J {{f:jm_read_3__hAII__xbyteA_int_int/4}} ⊂⊙(J {{f:jr_alen/1}} ¤ JL 8) ˜⊂0 JAL 8 ¤ JL 6
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       ⨬(
@@ -113,7 +113,7 @@
       ) ≠ ¯1 JL 9
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_write_3__hAII/4}} JAL 9 ˜⊂0 JAL 8 ¤ JL 7
+      ◌ J {{f:jm_write_3__hAII__xbyteA_int_int/4}} JAL 9 ˜⊂0 JAL 8 ¤ JL 7
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
   | ⨬(≠0 1|Jno) JNZ
@@ -129,7 +129,7 @@
   Jret
 )
 # jend
-# jfn StreamUtil__m_getByteArray_3__pOOA 4
+# jfn StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA 4
 (|2.2
   JLocals 12
   JS 6 JL 3
@@ -137,7 +137,7 @@
   JS 8 JL 5
   JS 9 JL 7
   ⍢(
-    ◌ J {{f:jm_get_3__hOOA/4}} JAL 8 JAL 9 JAL 6 ¤ JL 2
+    ◌ J {{f:jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA/4}} JAL 8 JAL 9 JAL 6 ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       JR J {{f:jm_toByteArray_0/1}} ¤ JL 9
@@ -161,7 +161,7 @@
   ⨬(Jkeep|
     JS 11 JG {{g:jexc}}
     JGS {{g:jexc}} 0
-    ◌ J {{f:jm_close_1__hO/2}} JAL 9 ¤ JL 2
+    ◌ J {{f:jm_close_1__hO__xByteArrayOutputStream/2}} JAL 9 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -174,7 +174,7 @@
   Jret
 )
 # jend
-# jfn StreamUtil__m_close_1__pO 2
+# jfn StreamUtil__m_close_1__pO__xCloseable 2
 (|2.2
   JLocals 7
   JS 4 JL 3

@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn OpenGLImageSpecificFactory__m_setImageFactory_1__pO 2
+# jfn OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory 2
 (|2.2
   JLocals 5
   JS 4 JL 3

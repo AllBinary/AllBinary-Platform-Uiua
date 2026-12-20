@@ -79,45 +79,45 @@
   Jret
 )
 # jend
-# jfn ABHashMap__m_get_1__pO 2
+# jfn ABHashMap__m_get_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:HashMap__m_get_1__hO/2}} JAL 4 ¤ JL 2
+  JR J {{f:HashMap__m_get_1__hO__xAny/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ABHashMap__m_containsKey_1__pO 2
+# jfn ABHashMap__m_containsKey_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:HashMap__m_containsKey_1__hO/2}} JAL 4 ¤ JL 2
+  JR J {{f:HashMap__m_containsKey_1__hO__xAny/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ABHashMap__m_put_2__pOO 3
+# jfn ABHashMap__m_put_2__pOO__xK_V 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  JR J {{f:HashMap__m_put_2__hOO/3}} JAL 6 JAL 5 ¤ JL 2
+  JR J {{f:HashMap__m_put_2__hOO__xK_V/3}} JAL 6 JAL 5 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ABHashMap__m_putAll_1__pO 2
+# jfn ABHashMap__m_putAll_1__pO__xMap 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:HashMap__m_putAll_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:HashMap__m_putAll_1__hO__xMap/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -125,11 +125,11 @@
   Jret
 )
 # jend
-# jfn ABHashMap__m_remove_1__pO 2
+# jfn ABHashMap__m_remove_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:HashMap__m_remove_1__hO/2}} JAL 4 ¤ JL 2
+  JR J {{f:HashMap__m_remove_1__hO__xAny/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -147,11 +147,11 @@
   Jret
 )
 # jend
-# jfn ABHashMap__m_containsValue_1__pO 2
+# jfn ABHashMap__m_containsValue_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:HashMap__m_containsValue_1__hO/2}} JAL 4 ¤ JL 2
+  JR J {{f:HashMap__m_containsValue_1__hO__xAny/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -178,24 +178,24 @@
   Jret
 )
 # jend
-# jfn ABHashMap__m_getOrDefault_2__pOO 3
+# jfn ABHashMap__m_getOrDefault_2__pOO__xAny_V 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  JR J {{f:HashMap__m_getOrDefault_2__hOO/3}} JAL 6 JAL 5 ¤ JL 2
+  JR J {{f:HashMap__m_getOrDefault_2__hOO__xAny_V/3}} JAL 6 JAL 5 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ABHashMap__m_putIfAbsent_2__pOO 3
+# jfn ABHashMap__m_putIfAbsent_2__pOO__xK_V 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  JR J {{f:HashMap__m_putIfAbsent_2__hOO/3}} JAL 6 JAL 5 ¤ JL 2
+  JR J {{f:HashMap__m_putIfAbsent_2__hOO__xK_V/3}} JAL 6 JAL 5 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ

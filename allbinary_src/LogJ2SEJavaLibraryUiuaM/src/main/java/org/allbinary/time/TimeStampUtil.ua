@@ -105,7 +105,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JR J {{f:jm_format_1__hO/2}} JAL 4 ¤ J {{f:TimeStampUtil__uget_simpleDataFormat/1}} ¤ JL 2
+    JR J {{f:jm_format_1__hO__xDate/2}} JAL 4 ¤ J {{f:TimeStampUtil__uget_simpleDataFormat/1}} ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0

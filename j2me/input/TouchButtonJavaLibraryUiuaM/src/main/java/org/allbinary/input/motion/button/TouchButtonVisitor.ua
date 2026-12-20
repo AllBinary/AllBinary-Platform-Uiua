@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn TouchButtonVisitor__m_process_2__pOS 3
+# jfn TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String 3
 (|2.2
   JLocals 7
   JS 5 JL 3

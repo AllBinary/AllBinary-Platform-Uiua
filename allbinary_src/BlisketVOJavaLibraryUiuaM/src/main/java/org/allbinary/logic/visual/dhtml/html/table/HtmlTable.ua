@@ -161,7 +161,7 @@
   Jret
 )
 # jend
-# jfn HtmlTable__m_addRow_1__pO 2
+# jfn HtmlTable__m_addRow_1__pO__xHtmlRow 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -172,7 +172,7 @@
     JX
   ) > ⊙(J {{f:jm_getNumberOfColumns_0/1}} ¤ JL 4) J {{f:HtmlTable__uget_numberOfColumns/1}} ¤ JL 2
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:HtmlTable__uget_htmlRowsVector/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xHtmlRow/2}} JAL 4 ¤ J {{f:HtmlTable__uget_htmlRowsVector/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

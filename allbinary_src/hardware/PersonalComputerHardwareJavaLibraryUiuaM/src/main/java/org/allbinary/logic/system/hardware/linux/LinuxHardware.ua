@@ -127,10 +127,10 @@
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_add_1__hO/2}} JAL 3 ¤ J {{f:LinuxHardware__uget_cpuInterfaceVector/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xCpu/2}} JAL 3 ¤ J {{f:LinuxHardware__uget_cpuInterfaceVector/1}} ¤ JL 2
       JX
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} JAL 3 ¤ J {{f:LinuxHardware__uget_componentInterfaceVector/1}} ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xCpu/2}} JAL 3 ¤ J {{f:LinuxHardware__uget_componentInterfaceVector/1}} ¤ JL 2
         JX
       ) JZ
     ) ≠ 0 JL 3
@@ -168,7 +168,7 @@
   JS 4 JL 3
   JS 5 0
   ⍢(
-    ◌ J {{f:jm_init_2__hOS/3}} JAL 4 JAL 5 ¤ JL 2
+    ◌ J {{f:jm_init_2__hOS__xLineNumberReader_String/3}} JAL 4 JAL 5 ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       JBK
@@ -201,7 +201,7 @@
   Jret
 )
 # jend
-# jfn LinuxHardware__m_init_2__pOS 3
+# jfn LinuxHardware__m_init_2__pOS__xLineNumberReader_String 3
 (|2.2
   JLocals 15
   JS 5 JL 3
@@ -376,7 +376,7 @@
               ⨬(
                 Jkeep
               |
-                ◌ J {{f:jm_add_1__hO/2}} JAL 13 ¤ J {{f:LinuxHardware__uget_componentInterfaceVector/1}} ¤ JL 2
+                ◌ J {{f:jm_add_1__hO__xHardwareComponentInterface/2}} JAL 13 ¤ J {{f:LinuxHardware__uget_componentInterfaceVector/1}} ¤ JL 2
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) ≠ 0 JL 13
             ) JZ
@@ -601,7 +601,7 @@
   Jret
 )
 # jend
-# jfn LinuxHardware__m_compareTo_1__pO 2
+# jfn LinuxHardware__m_compareTo_1__pO__xHardwareInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -612,7 +612,7 @@
   Jret
 )
 # jend
-# jfn LinuxHardware__m_difference_1__pO 2
+# jfn LinuxHardware__m_difference_1__pO__xHardwareInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

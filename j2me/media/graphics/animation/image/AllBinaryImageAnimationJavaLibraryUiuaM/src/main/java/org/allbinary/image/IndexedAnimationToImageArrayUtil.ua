@@ -84,7 +84,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_getInstanceWH_3__hIIO/4}} JAL 7 JAL 6 JAL 5 ¤ J {{f:AnimationFrameToImageUtil__s_getInstance_0/0}} []) JAL 10 ¤ JL 9
+        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation/4}} JAL 7 JAL 6 JAL 5 ¤ J {{f:AnimationFrameToImageUtil__s_getInstance_0/0}} []) JAL 10 ¤ JL 9
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

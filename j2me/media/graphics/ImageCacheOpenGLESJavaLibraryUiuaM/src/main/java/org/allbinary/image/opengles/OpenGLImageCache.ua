@@ -85,7 +85,7 @@
   Jret
 )
 # jend
-# jfn OpenGLImageCache__m_addListener_1__pO 2
+# jfn OpenGLImageCache__m_addListener_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -94,7 +94,7 @@
   Jret
 )
 # jend
-# jfn OpenGLImageCache__m_update_1__pO 2
+# jfn OpenGLImageCache__m_update_1__pO__xGL10 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -113,7 +113,7 @@
       ⨬(
         Jkeep
       |
-        ◌ J {{f:jm_set_1__hO/2}} JAL 4 ¤ JL 7
+        ◌ J {{f:jm_set_1__hO__xGL10/2}} JAL 4 ¤ JL 7
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) ≠ ⊙(J {{f:OpenGLESImage__sget_NULL_OPENGL_IMAGE/0}} []) JL 7
     ) JZ
@@ -144,14 +144,14 @@
   JS 10 J {{f:jm_get_3__hSII/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:OpenGLImageCache__uget_imageCache/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JS 11 J {{f:jm_encapsulate_1__hO/2}} JAL 10 ¤ J {{f:OpenGLImageCache__uget_preResourceImageUtil/1}} ¤ JL 2
+    JS 11 J {{f:jm_encapsulate_1__hO__xImage/2}} JAL 10 ¤ J {{f:OpenGLImageCache__uget_preResourceImageUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_add_1__hO/2}} JAL 11 ¤ J {{f:OpenGLImageCache__uget_list/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xImage/2}} JAL 11 ¤ J {{f:OpenGLImageCache__uget_list/1}} ¤ JL 2
       JX
     ) ≠ ⊙(J {{f:NullImage__sget_NULL_IMAGE/0}} []) JL 11
   ) JZ
@@ -164,22 +164,22 @@
   Jret
 )
 # jend
-# jfn OpenGLImageCache__m_createImageFromInputStream_2__pOO 3
+# jfn OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream 3
 (|2.2
   JLocals 9
   JS 5 JL 3
   JS 6 JL 4
-  JS 7 J {{f:jm_getWithKey_1__hO/2}} JAL 5 ¤ J {{f:OpenGLImageCache__uget_imageCache/1}} ¤ JL 2
+  JS 7 J {{f:jm_getWithKey_1__hO__xAny/2}} JAL 5 ¤ J {{f:OpenGLImageCache__uget_imageCache/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JS 8 J {{f:jm_encapsulate_1__hO/2}} JAL 7 ¤ J {{f:OpenGLImageCache__uget_preResourceImageUtil/1}} ¤ JL 2
+    JS 8 J {{f:jm_encapsulate_1__hO__xImage/2}} JAL 7 ¤ J {{f:OpenGLImageCache__uget_preResourceImageUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_add_1__hO/2}} JAL 8 ¤ J {{f:OpenGLImageCache__uget_list/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xImage/2}} JAL 8 ¤ J {{f:OpenGLImageCache__uget_list/1}} ¤ JL 2
       JX
     ) ≠ ⊙(J {{f:NullImage__sget_NULL_IMAGE/0}} []) JL 8
   ) JZ
@@ -202,7 +202,7 @@
   Jret
 )
 # jend
-# jfn OpenGLImageCache__m_init_1__pO 2
+# jfn OpenGLImageCache__m_init_1__pO__xImage 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -212,13 +212,13 @@
     |
       ◌ J {{f:jthrow/1}} ¤ J {{f:RuntimeException__new_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
-    ) ≠0 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:OpenGLImageCache__uget_list/1}} ¤ JL 2
+    ) ≠0 J {{f:jm_contains_1__hO__xImage/2}} JAL 4 ¤ J {{f:OpenGLImageCache__uget_list/1}} ¤ JL 2
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:OpenGLImageCache__uget_list/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xImage/2}} JAL 4 ¤ J {{f:OpenGLImageCache__uget_list/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:OpenGLImageCache__uget_renderer/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xImage/2}} JAL 4 ¤ J {{f:OpenGLImageCache__uget_renderer/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

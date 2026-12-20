@@ -94,7 +94,7 @@
   Jret
 )
 # jend
-# jfn DisposalUtil__m_disposeImage_1__pO 2
+# jfn DisposalUtil__m_disposeImage_1__pO__xImage 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -104,7 +104,7 @@
       Jkeep
     |
       JS 5 JL 4
-      ◌ J {{f:jm_disposeResource_1__hO/2}} ⊂⊙(J {{f:jm_getImage_0/1}} ¤ JL 5) ¤ JL 2
+      ◌ J {{f:jm_disposeResource_1__hO__xResource/2}} ⊂⊙(J {{f:jm_getImage_0/1}} ¤ JL 5) ¤ JL 2
       JX
     ) ≠0 J {{f:jm_isMutable_0/1}} ¤ JL 4
   ) JZ
@@ -114,7 +114,7 @@
   Jret
 )
 # jend
-# jfn DisposalUtil__m_disposeResource_1__pO 2
+# jfn DisposalUtil__m_disposeResource_1__pO__xResource 2
 (|2.2
   JLocals 5
   JS 4 JL 3

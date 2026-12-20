@@ -42,11 +42,11 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:LogTag__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setTagHelperFactory_1__hO/2}} ⊂⊙(J {{f:LogHelperFactory__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setTagHelperFactory_1__hO__xLogHelperFactory/2}} ⊂⊙(J {{f:LogHelperFactory__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setTagRequestHelperFactory_1__hO/2}} ⊂⊙(J {{f:LogHelperFactory__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setTagRequestHelperFactory_1__hO__xLogHelperFactory/2}} ⊂⊙(J {{f:LogHelperFactory__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

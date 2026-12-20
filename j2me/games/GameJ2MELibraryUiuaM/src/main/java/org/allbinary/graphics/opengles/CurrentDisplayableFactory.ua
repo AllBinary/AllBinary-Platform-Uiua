@@ -167,7 +167,7 @@
   Jret
 )
 # jend
-# jfn CurrentDisplayableFactory__m_setMyCanvas_1__pO 2
+# jfn CurrentDisplayableFactory__m_setMyCanvas_1__pO__xMyCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -177,15 +177,15 @@
     ⨬(
       Jkeep
     |
-      ◌ J {{f:PreLogUtil__s_put_3__hSOS/3}} ⊂⊙(J {{f:CurrentDisplayableFactory__uget_SET_DISPLAYABLE/1}} ¤ JL 2) JAL 2 ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 4 ¤ J {{f:CurrentDisplayableFactory__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_2e212364d0b7485d}} ¤ J {{f:StringMaker__new_0/0}} []
+      ◌ J {{f:PreLogUtil__s_put_3__hSOS/3}} ⊂⊙(J {{f:CurrentDisplayableFactory__uget_SET_DISPLAYABLE/1}} ¤ JL 2) JAL 2 ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xMyCanvas/2}} JAL 4 ¤ J {{f:CurrentDisplayableFactory__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_2e212364d0b7485d}} ¤ J {{f:StringMaker__new_0/0}} []
       JX
       ⨬(Jkeep|
         JR 0
       ) JZ
-    ) ≠0 J {{f:jm_hasChild_1__hO/2}} ⊂⊙(J {{f:CurrentDisplayableFactory__uget_displayable/1}} ¤ JL 2) ¤ JL 4
+    ) ≠0 J {{f:jm_hasChild_1__hO__xMyCanvas/2}} ⊂⊙(J {{f:CurrentDisplayableFactory__uget_displayable/1}} ¤ JL 2) ¤ JL 4
   ) ≠0 J {{f:jisa/2}} ˜⊂{{c:MyCanvas}} ¤ JclassL J {{f:CurrentDisplayableFactory__uget_displayable/1}} ¤ JL 2
   ⨬(Jkeep|
-    ◌ J {{f:jm_setDisplayable_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setDisplayable_1__hO__xMyCanvas/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -194,12 +194,12 @@
   Jret
 )
 # jend
-# jfn CurrentDisplayableFactory__m_setDisplayable_1__pO 2
+# jfn CurrentDisplayableFactory__m_setDisplayable_1__pO__xDisplayable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ◌ J {{f:CurrentDisplayableFactory__uset_displayable/2}} JAL 4 ¤ JL 2
-  ◌ J {{f:jm_setOpenGlReadydisplayable_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_setOpenGlReadydisplayable_1__hO__xDisplayable/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -207,7 +207,7 @@
   Jret
 )
 # jend
-# jfn CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO 2
+# jfn CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO__xDisplayable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -230,16 +230,16 @@
   Jret
 )
 # jend
-# jfn CurrentDisplayableFactory__m_setRunnable_1__pO 2
+# jfn CurrentDisplayableFactory__m_setRunnable_1__pO__xGameRunnable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:PreLogUtil__s_put_3__hSOS/3}} ⊂⊙(J {{f:CurrentDisplayableFactory__uget_SET_RUNNABLE/1}} ¤ JL 2) JAL 2 ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 4 ¤ J {{f:CurrentDisplayableFactory__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:CurrentDisplayableFactory__uget_RUNNABLE/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []
+  ◌ J {{f:PreLogUtil__s_put_3__hSOS/3}} ⊂⊙(J {{f:CurrentDisplayableFactory__uget_SET_RUNNABLE/1}} ¤ JL 2) JAL 2 ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xGameRunnable/2}} JAL 4 ¤ J {{f:CurrentDisplayableFactory__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:CurrentDisplayableFactory__uget_RUNNABLE/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []
   JX
   ⨬(Jkeep|
     ◌ J {{f:CurrentDisplayableFactory__uset_runnable/2}} JAL 4 ¤ JL 2
     ⨬(
-      ◌ J {{f:PreLogUtil__s_put_3__hSOS/3}} ⊂⊙(J {{f:CurrentDisplayableFactory__uget_SET_RUNNABLE/1}} ¤ JL 2) JAL 2 ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 4 ¤ J {{f:CurrentDisplayableFactory__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []
+      ◌ J {{f:PreLogUtil__s_put_3__hSOS/3}} ⊂⊙(J {{f:CurrentDisplayableFactory__uget_SET_RUNNABLE/1}} ¤ JL 2) JAL 2 ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xGameRunnable/2}} JAL 4 ¤ J {{f:CurrentDisplayableFactory__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []
       JX
     |
       ◌ J {{f:jm_update_0/1}} ¤ JL 2
@@ -345,11 +345,11 @@
   Jret
 )
 # jend
-# jfn CurrentDisplayableFactory__m_setUsedRunnable_1__pO 2
+# jfn CurrentDisplayableFactory__m_setUsedRunnable_1__pO__xGameRunnable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:PreLogUtil__s_put_3__hSOS/3}} ⊂⊙(J {{f:CurrentDisplayableFactory__uget_SET_USED_RUNNABLE/1}} ¤ JL 2) JAL 2 ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 4 ¤ J {{f:CurrentDisplayableFactory__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_COLON_SEP/1}} ¤ J {{f:CommonSeps__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} ⊂⊙(J {{f:CurrentDisplayableFactory__uget_runnable/1}} ¤ JL 2) ¤ J {{f:CurrentDisplayableFactory__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:CurrentDisplayableFactory__uget_RUNNABLE/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []
+  ◌ J {{f:PreLogUtil__s_put_3__hSOS/3}} ⊂⊙(J {{f:CurrentDisplayableFactory__uget_SET_USED_RUNNABLE/1}} ¤ JL 2) JAL 2 ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xGameRunnable/2}} JAL 4 ¤ J {{f:CurrentDisplayableFactory__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_COLON_SEP/1}} ¤ J {{f:CommonSeps__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} ⊂⊙(J {{f:CurrentDisplayableFactory__uget_runnable/1}} ¤ JL 2) ¤ J {{f:CurrentDisplayableFactory__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:CurrentDisplayableFactory__uget_RUNNABLE/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []
   JX
   ⨬(Jkeep|
     ◌ J {{f:CurrentDisplayableFactory__uset_usedRunnable/2}} JAL 4 ¤ JL 2

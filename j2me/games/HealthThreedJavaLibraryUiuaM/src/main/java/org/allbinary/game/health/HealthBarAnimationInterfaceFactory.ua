@@ -60,7 +60,7 @@
   Jret
 )
 # jend
-# jfn HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI 3
+# jfn HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI__xAllBinaryLayer_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -83,7 +83,7 @@
   Jret
 )
 # jend
-# jfn HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO 2
+# jfn HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -94,7 +94,7 @@
   Jret
 )
 # jend
-# jfn HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO 2
+# jfn HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties 2
 (|2.2
   JLocals 5
   JS 4 JL 3

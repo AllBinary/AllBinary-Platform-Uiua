@@ -130,7 +130,7 @@
   Jret
 )
 # jend
-# jfn ResourceUtil__m_setContextFromActivity_1__pO 2
+# jfn ResourceUtil__m_setContextFromActivity_1__pO__xActivity 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -139,7 +139,7 @@
   Jret
 )
 # jend
-# jfn ResourceUtil__m_setContext_1__pO 2
+# jfn ResourceUtil__m_setContext_1__pO__xContext 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -171,7 +171,7 @@
   Jret
 )
 # jend
-# jfn ResourceUtil__m_addResource_2__pSO 3
+# jfn ResourceUtil__m_addResource_2__pSO__xString_Integer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -187,11 +187,11 @@
       |
         ◌ J {{f:ForcedLogUtil__s_log_2__hSO/2}} JAL 2 ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} JAL 5 ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_14abb34095e2678c}} ¤ J {{f:StringMaker__new_0/0}} []
         JX
-      ) ≠0 J {{f:jm_containsDuplicate_2__hSO/3}} JAL 6 JAL 5 ¤ JL 2
+      ) ≠0 J {{f:jm_containsDuplicate_2__hSO__xString_Integer/3}} JAL 6 JAL 5 ¤ JL 2
     ) JZ
   ) ≠ ⊙(J {{f:NoDebug__s_getInstance_0/0}} []) J {{f:DebugFactory__s_getInstance_0/0}} []
   ⨬(Jkeep|
-    ◌ J {{f:jm_put_2__hSO/3}} JAL 6 JAL 5 ¤ J {{f:ResourceUtil__uget_hashMap/1}} ¤ JL 2
+    ◌ J {{f:jm_put_2__hSO__xString_Integer/3}} JAL 6 JAL 5 ¤ J {{f:ResourceUtil__uget_hashMap/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -200,7 +200,7 @@
   Jret
 )
 # jend
-# jfn ResourceUtil__m_containsDuplicate_2__pSO 3
+# jfn ResourceUtil__m_containsDuplicate_2__pSO__xString_Integer 3
 (|2.2
   JLocals 11
   JS 5 JL 3
@@ -214,7 +214,7 @@
       JS 9 0
       ⨬(Jkeep|JBK) ¬ ≥ 0 JPreDecI 8
       ⨬(Jkeep|
-        JS 10 J {{f:jm_get_1__hO/2}} ⊂⊙(J {{f:jr_aget/2}} JAL 8 ¤ JL 7) ¤ J {{f:ResourceUtil__uget_hashMap/1}} ¤ JL 2
+        JS 10 J {{f:jm_get_1__hO__xAny/2}} ⊂⊙(J {{f:jr_aget/2}} JAL 8 ¤ JL 7) ¤ J {{f:ResourceUtil__uget_hashMap/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -236,7 +236,7 @@
   Jret
 )
 # jend
-# jfn ResourceUtil__m_setResources_1__pO 2
+# jfn ResourceUtil__m_setResources_1__pO__xResources 2
 (|2.2
   JLocals 5
   JS 4 JL 3

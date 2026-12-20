@@ -77,7 +77,7 @@
   Jret
 )
 # jend
-# jfn ScoreComparator__m_compare_2__pAA 3
+# jfn ScoreComparator__m_compare_2__pAA__xbyteA_byteA 3
 (|2.2
   JLocals 15
   JS 5 JL 3

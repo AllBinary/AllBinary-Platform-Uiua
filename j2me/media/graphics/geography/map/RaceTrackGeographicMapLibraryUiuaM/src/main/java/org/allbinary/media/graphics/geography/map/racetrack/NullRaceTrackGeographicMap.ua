@@ -122,7 +122,7 @@
   Jret
 )
 # jend
-# jfn NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA 4
+# jfn NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -187,7 +187,7 @@
   Jret
 )
 # jend
-# jfn NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO 2
+# jfn NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -254,7 +254,7 @@
   Jret
 )
 # jend
-# jfn NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO 2
+# jfn NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -277,7 +277,7 @@
   Jret
 )
 # jend
-# jfn NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO 2
+# jfn NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData 2
 (|2.2
   JLocals 5
   JS 4 JL 3

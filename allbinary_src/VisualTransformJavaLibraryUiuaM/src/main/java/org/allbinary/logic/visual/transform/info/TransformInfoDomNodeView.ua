@@ -141,7 +141,7 @@
   Jret
 )
 # jend
-# jfn TransformInfoDomNodeView__m_toXmlNode_1__pO 2
+# jfn TransformInfoDomNodeView__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -164,7 +164,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setNamedItem_1__hO/2}} JAL 7 ¤ JL 8
+    ◌ J {{f:jm_setNamedItem_1__hO__xAttr/2}} JAL 7 ¤ JL 8
     JX
   ) JZ
   ⨬(Jkeep|
@@ -178,7 +178,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_setNamedItem_1__hO/2}} JAL 9 ¤ JL 8
+        ◌ J {{f:jm_setNamedItem_1__hO__xAttr/2}} JAL 9 ¤ JL 8
         JX
       ) JZ
     ) ≠ 0 J {{f:jm_getMappedName_0/1}} ¤ JL 2

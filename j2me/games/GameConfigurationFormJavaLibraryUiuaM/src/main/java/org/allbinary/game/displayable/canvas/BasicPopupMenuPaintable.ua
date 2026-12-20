@@ -89,7 +89,7 @@
     ) ⨬(≠0 J {{f:J2MEUtil__s_isHTML_0/0}} []|Jyes) ≠0 J {{f:J2MEUtil__s_isJ2ME_0/0}} []
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_init_1__hO/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:jm_init_1__hO__xRectangle/2}} JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -111,7 +111,7 @@
   Jret
 )
 # jend
-# jfn BasicPopupMenuPaintable__m_updateMeasurement_1__pO 2
+# jfn BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -126,21 +126,21 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_updateMeasurement_2__hOS/3}} ⊂⊙(J {{f:BasicPopupMenuPaintable__uget_label/1}} ¤ JL 2) JAL 4 ¤ J {{f:BasicPopupMenuPaintable__uget_drawStringUtil/1}} ¤ JL 2
+    ◌ J {{f:jm_updateMeasurement_2__hOS__xGraphics_String/3}} ⊂⊙(J {{f:BasicPopupMenuPaintable__uget_label/1}} ¤ JL 2) JAL 4 ¤ J {{f:BasicPopupMenuPaintable__uget_drawStringUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
     JS 8 0
     ⨬(
       ⨬(
-        JS 8 Ji ˜JrImul 2 J {{f:MyFontProcessor__s_defaultCharWidth_1__hO/1}} ¤ JL 5
+        JS 8 Ji ˜JrImul 2 J {{f:MyFontProcessor__s_defaultCharWidth_1__hO__xFont/1}} ¤ JL 5
         JX
       |
-        JS 8 J {{f:MyFontProcessor__s_defaultCharWidth_1__hO/1}} ¤ JL 5
+        JS 8 J {{f:MyFontProcessor__s_defaultCharWidth_1__hO__xFont/1}} ¤ JL 5
         JX
       ) ⨬(≠0 J {{f:SWTUtil__sget_isSWT/0}} []|Jyes) ⨬(≠0 J {{f:J2MEUtil__s_isJ2SE_0/0}} []|Jyes) ≠0 J {{f:AndroidUtil__s_isAndroid_0/0}} []
     |
-      JS 8 J {{f:jidiv/2}} ˜⊂2 ¤ J {{f:MyFontProcessor__s_defaultCharWidth_1__hO/1}} ¤ JL 5
+      JS 8 J {{f:jidiv/2}} ˜⊂2 ¤ J {{f:MyFontProcessor__s_defaultCharWidth_1__hO__xFont/1}} ¤ JL 5
       JX
     ) ↥ ⊙(≠0 JL 7) ≠0 J {{f:J2MEUtil__s_isHTML_0/0}} []
   ) JZ
@@ -180,7 +180,7 @@
   Jret
 )
 # jend
-# jfn BasicPopupMenuPaintable__m_init_1__pO 2
+# jfn BasicPopupMenuPaintable__m_init_1__pO__xRectangle 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -210,11 +210,11 @@
   Jret
 )
 # jend
-# jfn BasicPopupMenuPaintable__m_paint_1__pO 2
+# jfn BasicPopupMenuPaintable__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 10
   JS 4 JL 3
-  ◌ J {{f:jm_process_1__hO/2}} JAL 4 ¤ J {{f:BasicPopupMenuPaintable__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:BasicPopupMenuPaintable__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 5 J {{f:jm_getPoint_0/1}} ¤ J {{f:BasicPopupMenuPaintable__uget_rectangle/1}} ¤ JL 2
@@ -237,7 +237,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paintXY_3__hOII/4}} JAL 7 JAL 6 JAL 4 ¤ J {{f:BasicPopupMenuPaintable__uget_animationInterface/1}} ¤ JL 2
+    ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} JAL 7 JAL 6 JAL 4 ¤ J {{f:BasicPopupMenuPaintable__uget_animationInterface/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -245,7 +245,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paintVerticle_5__hOSIII/6}} ˜⊂0 ⊂⊙(Ji + ⊙(J {{f:BasicPopupMenuPaintable__uget_offset/1}} ¤ JL 2) JL 7) ⊂⊙(Ji + ⊙(J {{f:BasicPopupMenuPaintable__uget_BORDER/1}} ¤ JL 2) JL 6) ⊂⊙(J {{f:BasicPopupMenuPaintable__uget_label/1}} ¤ JL 2) JAL 4 ¤ J {{f:BasicPopupMenuPaintable__uget_drawStringUtil/1}} ¤ JL 2
+    ◌ J {{f:jm_paintVerticle_5__hOSIII__xGraphics_String_int_int_int/6}} ˜⊂0 ⊂⊙(Ji + ⊙(J {{f:BasicPopupMenuPaintable__uget_offset/1}} ¤ JL 2) JL 7) ⊂⊙(Ji + ⊙(J {{f:BasicPopupMenuPaintable__uget_BORDER/1}} ¤ JL 2) JL 6) ⊂⊙(J {{f:BasicPopupMenuPaintable__uget_label/1}} ¤ JL 2) JAL 4 ¤ J {{f:BasicPopupMenuPaintable__uget_drawStringUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

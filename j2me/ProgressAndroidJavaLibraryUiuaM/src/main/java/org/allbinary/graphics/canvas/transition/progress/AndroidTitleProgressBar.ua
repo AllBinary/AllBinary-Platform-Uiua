@@ -32,18 +32,18 @@
 # jfn AndroidTitleProgressBar__initFields 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:AndroidTitleProgressBar__uset_showTitleProgressBarRunnable/2}} ⊂⊙(J {{f:ShowTitleProgressBarRunnable__new_2/2}} JAL 2 ¤ JL 2) ¤ JL 2
+  ◌ J {{f:AndroidTitleProgressBar__uset_showTitleProgressBarRunnable/2}} ⊂⊙(J {{f:AndroidTitleProgressBar_ShowTitleProgressBarRunnable__new_2/2}} JAL 2 ¤ JL 2) ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:AndroidTitleProgressBar__uset_dismissTitleProgressBarRunnable/2}} ⊂⊙(J {{f:DismissTitleProgressBarRunnable__new_2/2}} JAL 2 ¤ JL 2) ¤ JL 2
+    ◌ J {{f:AndroidTitleProgressBar__uset_dismissTitleProgressBarRunnable/2}} ⊂⊙(J {{f:AndroidTitleProgressBar_DismissTitleProgressBarRunnable__new_2/2}} JAL 2 ¤ JL 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:AndroidTitleProgressBar__uset_progressDialogPortionSetProgressRunnable/2}} ⊂⊙(J {{f:TitleProgressBarPortionSetProgressRunnable__new_2/2}} JAL 2 ¤ JL 2) ¤ JL 2
+    ◌ J {{f:AndroidTitleProgressBar__uset_progressDialogPortionSetProgressRunnable/2}} ⊂⊙(J {{f:AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__new_2/2}} JAL 2 ¤ JL 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:AndroidTitleProgressBar__uset_progressDialogSetProgressRunnable/2}} ⊂⊙(J {{f:TitleProgressBarSetProgressRunnable__new_2/2}} JAL 2 ¤ JL 2) ¤ JL 2
+    ◌ J {{f:AndroidTitleProgressBar__uset_progressDialogSetProgressRunnable/2}} ⊂⊙(J {{f:AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__new_2/2}} JAL 2 ¤ JL 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -88,7 +88,7 @@
   Jret
 )
 # jend
-# jfn AndroidTitleProgressBar__m_init_1__pO 2
+# jfn AndroidTitleProgressBar__m_init_1__pO__xProgressActivityInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -295,7 +295,7 @@
   Jret
 )
 # jend
-# jfn AndroidTitleProgressBar__m_paint_1__pO 2
+# jfn AndroidTitleProgressBar__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -303,50 +303,50 @@
   Jret
 )
 # jend
-# jclass TitleProgressBarSetProgressRunnable extends Object implements Runnable
-# jfield TitleProgressBarSetProgressRunnable jouter androidTitleProgressBar
-# jouter TitleProgressBarSetProgressRunnable AndroidTitleProgressBar
-# jglobal TitleProgressBarSetProgressRunnable__sinit 0
-# jfn TitleProgressBarSetProgressRunnable__clinit 0
+# jclass AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable extends Object implements Runnable
+# jfield AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable jouter androidTitleProgressBar
+# jouter AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable AndroidTitleProgressBar
+# jglobal AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit 0
+# jfn AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__clinit 0
 (|2.2
   ⊂[0 0]
-  ⨬(Jkeep|JR 0) ≠ 0 JG {{g:TitleProgressBarSetProgressRunnable__sinit}}
+  ⨬(Jkeep|JR 0) ≠ 0 JG {{g:AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit}}
   ⨬(Jkeep|
-    JGS {{g:TitleProgressBarSetProgressRunnable__sinit}} 1
+    JGS {{g:AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit}} 1
     ◌ J {{f:Object__clinit/0}} []
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn TitleProgressBarSetProgressRunnable__initFields 1
+# jfn AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__initFields 1
 (|2.2
   ⊂[0 0]
   JR 0
   Jret
 )
 # jend
-# jfn TitleProgressBarSetProgressRunnable__init_2 3
+# jfn AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__init_2 3
 (|2.2
   JLocals 6
-  ◌ J {{f:TitleProgressBarSetProgressRunnable__uset_jouter/2}} JAL 3 ¤ JL 2
+  ◌ J {{f:AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uset_jouter/2}} JAL 3 ¤ JL 2
   JS 5 JL 4
   ◌ J {{f:Object__init_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:TitleProgressBarSetProgressRunnable__initFields/1}} ¤ JL 2
-    ◌ J {{f:TitleProgressBarSetProgressRunnable__uset_androidTitleProgressBar/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__initFields/1}} ¤ JL 2
+    ◌ J {{f:AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uset_androidTitleProgressBar/2}} JAL 5 ¤ JL 2
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn TitleProgressBarSetProgressRunnable__new_2 2
+# jfn AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__new_2 2
 (|2.2
   JLocals 5
-  ◌ J {{f:TitleProgressBarSetProgressRunnable__clinit/0}} []
-  JS 4 JnewL ˜⊂{{s:TitleProgressBarSetProgressRunnable}} ¤ {{c:TitleProgressBarSetProgressRunnable}}
-  ◌ J {{f:TitleProgressBarSetProgressRunnable__init_2/3}} JAL 3 JAL 2 ¤ JL 4
+  ◌ J {{f:AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__clinit/0}} []
+  JS 4 JnewL ˜⊂{{s:AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable}} ¤ {{c:AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable}}
+  ◌ J {{f:AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__init_2/3}} JAL 3 JAL 2 ¤ JL 4
   JX
   ⨬(Jkeep|
     JR JL 4
@@ -354,7 +354,7 @@
   Jret
 )
 # jend
-# jfn TitleProgressBarSetProgressRunnable__m_run_0 1
+# jfn AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__m_run_0 1
 (|2.2
   JLocals 7
   JS 3 J {{f:LogUtil__s_getInstance_0/0}} []
@@ -365,10 +365,10 @@
   ) JZ
   ⨬(Jkeep|
     ⍢(
-      JS 5 JrDtoi J {{f:jm_getValue_0/1}} ¤ J {{f:TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar/1}} ¤ JL 2
+      JS 5 JrDtoi J {{f:jm_getValue_0/1}} ¤ J {{f:AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
-        ◌ J {{f:jm_onTitleProgressBarSetProgress_1__hI/2}} JAL 5 ¤ J {{f:jgetf_progressActivity/1}} ¤ J {{f:TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar/1}} ¤ JL 2
+        ◌ J {{f:jm_onTitleProgressBarSetProgress_1__hI/2}} JAL 5 ¤ J {{f:jgetf_progressActivity/1}} ¤ J {{f:AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -395,50 +395,50 @@
   Jret
 )
 # jend
-# jclass TitleProgressBarPortionSetProgressRunnable extends Object implements Runnable
-# jfield TitleProgressBarPortionSetProgressRunnable jouter androidTitleProgressBar
-# jouter TitleProgressBarPortionSetProgressRunnable AndroidTitleProgressBar
-# jglobal TitleProgressBarPortionSetProgressRunnable__sinit 0
-# jfn TitleProgressBarPortionSetProgressRunnable__clinit 0
+# jclass AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable extends Object implements Runnable
+# jfield AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable jouter androidTitleProgressBar
+# jouter AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable AndroidTitleProgressBar
+# jglobal AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit 0
+# jfn AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__clinit 0
 (|2.2
   ⊂[0 0]
-  ⨬(Jkeep|JR 0) ≠ 0 JG {{g:TitleProgressBarPortionSetProgressRunnable__sinit}}
+  ⨬(Jkeep|JR 0) ≠ 0 JG {{g:AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit}}
   ⨬(Jkeep|
-    JGS {{g:TitleProgressBarPortionSetProgressRunnable__sinit}} 1
+    JGS {{g:AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit}} 1
     ◌ J {{f:Object__clinit/0}} []
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn TitleProgressBarPortionSetProgressRunnable__initFields 1
+# jfn AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__initFields 1
 (|2.2
   ⊂[0 0]
   JR 0
   Jret
 )
 # jend
-# jfn TitleProgressBarPortionSetProgressRunnable__init_2 3
+# jfn AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__init_2 3
 (|2.2
   JLocals 6
-  ◌ J {{f:TitleProgressBarPortionSetProgressRunnable__uset_jouter/2}} JAL 3 ¤ JL 2
+  ◌ J {{f:AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uset_jouter/2}} JAL 3 ¤ JL 2
   JS 5 JL 4
   ◌ J {{f:Object__init_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:TitleProgressBarPortionSetProgressRunnable__initFields/1}} ¤ JL 2
-    ◌ J {{f:TitleProgressBarPortionSetProgressRunnable__uset_androidTitleProgressBar/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__initFields/1}} ¤ JL 2
+    ◌ J {{f:AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uset_androidTitleProgressBar/2}} JAL 5 ¤ JL 2
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn TitleProgressBarPortionSetProgressRunnable__new_2 2
+# jfn AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__new_2 2
 (|2.2
   JLocals 5
-  ◌ J {{f:TitleProgressBarPortionSetProgressRunnable__clinit/0}} []
-  JS 4 JnewL ˜⊂{{s:TitleProgressBarPortionSetProgressRunnable}} ¤ {{c:TitleProgressBarPortionSetProgressRunnable}}
-  ◌ J {{f:TitleProgressBarPortionSetProgressRunnable__init_2/3}} JAL 3 JAL 2 ¤ JL 4
+  ◌ J {{f:AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__clinit/0}} []
+  JS 4 JnewL ˜⊂{{s:AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable}} ¤ {{c:AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable}}
+  ◌ J {{f:AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__init_2/3}} JAL 3 JAL 2 ¤ JL 4
   JX
   ⨬(Jkeep|
     JR JL 4
@@ -446,7 +446,7 @@
   Jret
 )
 # jend
-# jfn TitleProgressBarPortionSetProgressRunnable__m_run_0 1
+# jfn AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__m_run_0 1
 (|2.2
   JLocals 7
   JS 3 J {{f:LogUtil__s_getInstance_0/0}} []
@@ -457,10 +457,10 @@
   ) JZ
   ⨬(Jkeep|
     ⍢(
-      JS 5 Ji JrFloat + ⊙(JrFloat ˜÷ ⊙(J {{f:jgetf_portion/1}} ¤ J {{f:TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar/1}} ¤ JL 2) J {{f:jm_getMaxValue_0/1}} ¤ J {{f:TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar/1}} ¤ JL 2) J {{f:jm_getValue_0/1}} ¤ J {{f:TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar/1}} ¤ JL 2
+      JS 5 Ji JrFloat + ⊙(JrFloat ˜÷ ⊙(J {{f:jgetf_portion/1}} ¤ J {{f:AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar/1}} ¤ JL 2) J {{f:jm_getMaxValue_0/1}} ¤ J {{f:AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar/1}} ¤ JL 2) J {{f:jm_getValue_0/1}} ¤ J {{f:AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
-        ◌ J {{f:jm_onTitleProgressBarSetProgress_1__hI/2}} JAL 5 ¤ J {{f:jgetf_progressActivity/1}} ¤ J {{f:TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar/1}} ¤ JL 2
+        ◌ J {{f:jm_onTitleProgressBarSetProgress_1__hI/2}} JAL 5 ¤ J {{f:jgetf_progressActivity/1}} ¤ J {{f:AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -487,50 +487,50 @@
   Jret
 )
 # jend
-# jclass ShowTitleProgressBarRunnable extends Object implements Runnable
-# jfield ShowTitleProgressBarRunnable jouter androidTitleProgressBar
-# jouter ShowTitleProgressBarRunnable AndroidTitleProgressBar
-# jglobal ShowTitleProgressBarRunnable__sinit 0
-# jfn ShowTitleProgressBarRunnable__clinit 0
+# jclass AndroidTitleProgressBar_ShowTitleProgressBarRunnable extends Object implements Runnable
+# jfield AndroidTitleProgressBar_ShowTitleProgressBarRunnable jouter androidTitleProgressBar
+# jouter AndroidTitleProgressBar_ShowTitleProgressBarRunnable AndroidTitleProgressBar
+# jglobal AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit 0
+# jfn AndroidTitleProgressBar_ShowTitleProgressBarRunnable__clinit 0
 (|2.2
   ⊂[0 0]
-  ⨬(Jkeep|JR 0) ≠ 0 JG {{g:ShowTitleProgressBarRunnable__sinit}}
+  ⨬(Jkeep|JR 0) ≠ 0 JG {{g:AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit}}
   ⨬(Jkeep|
-    JGS {{g:ShowTitleProgressBarRunnable__sinit}} 1
+    JGS {{g:AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit}} 1
     ◌ J {{f:Object__clinit/0}} []
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ShowTitleProgressBarRunnable__initFields 1
+# jfn AndroidTitleProgressBar_ShowTitleProgressBarRunnable__initFields 1
 (|2.2
   ⊂[0 0]
   JR 0
   Jret
 )
 # jend
-# jfn ShowTitleProgressBarRunnable__init_2 3
+# jfn AndroidTitleProgressBar_ShowTitleProgressBarRunnable__init_2 3
 (|2.2
   JLocals 6
-  ◌ J {{f:ShowTitleProgressBarRunnable__uset_jouter/2}} JAL 3 ¤ JL 2
+  ◌ J {{f:AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uset_jouter/2}} JAL 3 ¤ JL 2
   JS 5 JL 4
   ◌ J {{f:Object__init_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:ShowTitleProgressBarRunnable__initFields/1}} ¤ JL 2
-    ◌ J {{f:ShowTitleProgressBarRunnable__uset_androidTitleProgressBar/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:AndroidTitleProgressBar_ShowTitleProgressBarRunnable__initFields/1}} ¤ JL 2
+    ◌ J {{f:AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uset_androidTitleProgressBar/2}} JAL 5 ¤ JL 2
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ShowTitleProgressBarRunnable__new_2 2
+# jfn AndroidTitleProgressBar_ShowTitleProgressBarRunnable__new_2 2
 (|2.2
   JLocals 5
-  ◌ J {{f:ShowTitleProgressBarRunnable__clinit/0}} []
-  JS 4 JnewL ˜⊂{{s:ShowTitleProgressBarRunnable}} ¤ {{c:ShowTitleProgressBarRunnable}}
-  ◌ J {{f:ShowTitleProgressBarRunnable__init_2/3}} JAL 3 JAL 2 ¤ JL 4
+  ◌ J {{f:AndroidTitleProgressBar_ShowTitleProgressBarRunnable__clinit/0}} []
+  JS 4 JnewL ˜⊂{{s:AndroidTitleProgressBar_ShowTitleProgressBarRunnable}} ¤ {{c:AndroidTitleProgressBar_ShowTitleProgressBarRunnable}}
+  ◌ J {{f:AndroidTitleProgressBar_ShowTitleProgressBarRunnable__init_2/3}} JAL 3 JAL 2 ¤ JL 4
   JX
   ⨬(Jkeep|
     JR JL 4
@@ -538,7 +538,7 @@
   Jret
 )
 # jend
-# jfn ShowTitleProgressBarRunnable__m_run_0 1
+# jfn AndroidTitleProgressBar_ShowTitleProgressBarRunnable__m_run_0 1
 (|2.2
   JLocals 7
   JS 3 J {{f:LogUtil__s_getInstance_0/0}} []
@@ -549,10 +549,10 @@
   ) JZ
   ⨬(Jkeep|
     ⍢(
-      JS 5 JrDtoi J {{f:jm_getMaxValue_0/1}} ¤ J {{f:ShowTitleProgressBarRunnable__uget_androidTitleProgressBar/1}} ¤ JL 2
+      JS 5 JrDtoi J {{f:jm_getMaxValue_0/1}} ¤ J {{f:AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uget_androidTitleProgressBar/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
-        ◌ J {{f:jm_onShowTitleProgressBar_2__hIZ/3}} ˜⊂0 JAL 5 ¤ J {{f:jgetf_progressActivity/1}} ¤ J {{f:ShowTitleProgressBarRunnable__uget_androidTitleProgressBar/1}} ¤ JL 2
+        ◌ J {{f:jm_onShowTitleProgressBar_2__hIZ/3}} ˜⊂0 JAL 5 ¤ J {{f:jgetf_progressActivity/1}} ¤ J {{f:AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uget_androidTitleProgressBar/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -579,50 +579,50 @@
   Jret
 )
 # jend
-# jclass DismissTitleProgressBarRunnable extends Object implements Runnable
-# jfield DismissTitleProgressBarRunnable jouter androidTitleProgressBar
-# jouter DismissTitleProgressBarRunnable AndroidTitleProgressBar
-# jglobal DismissTitleProgressBarRunnable__sinit 0
-# jfn DismissTitleProgressBarRunnable__clinit 0
+# jclass AndroidTitleProgressBar_DismissTitleProgressBarRunnable extends Object implements Runnable
+# jfield AndroidTitleProgressBar_DismissTitleProgressBarRunnable jouter androidTitleProgressBar
+# jouter AndroidTitleProgressBar_DismissTitleProgressBarRunnable AndroidTitleProgressBar
+# jglobal AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit 0
+# jfn AndroidTitleProgressBar_DismissTitleProgressBarRunnable__clinit 0
 (|2.2
   ⊂[0 0]
-  ⨬(Jkeep|JR 0) ≠ 0 JG {{g:DismissTitleProgressBarRunnable__sinit}}
+  ⨬(Jkeep|JR 0) ≠ 0 JG {{g:AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit}}
   ⨬(Jkeep|
-    JGS {{g:DismissTitleProgressBarRunnable__sinit}} 1
+    JGS {{g:AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit}} 1
     ◌ J {{f:Object__clinit/0}} []
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn DismissTitleProgressBarRunnable__initFields 1
+# jfn AndroidTitleProgressBar_DismissTitleProgressBarRunnable__initFields 1
 (|2.2
   ⊂[0 0]
   JR 0
   Jret
 )
 # jend
-# jfn DismissTitleProgressBarRunnable__init_2 3
+# jfn AndroidTitleProgressBar_DismissTitleProgressBarRunnable__init_2 3
 (|2.2
   JLocals 6
-  ◌ J {{f:DismissTitleProgressBarRunnable__uset_jouter/2}} JAL 3 ¤ JL 2
+  ◌ J {{f:AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uset_jouter/2}} JAL 3 ¤ JL 2
   JS 5 JL 4
   ◌ J {{f:Object__init_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:DismissTitleProgressBarRunnable__initFields/1}} ¤ JL 2
-    ◌ J {{f:DismissTitleProgressBarRunnable__uset_androidTitleProgressBar/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:AndroidTitleProgressBar_DismissTitleProgressBarRunnable__initFields/1}} ¤ JL 2
+    ◌ J {{f:AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uset_androidTitleProgressBar/2}} JAL 5 ¤ JL 2
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn DismissTitleProgressBarRunnable__new_2 2
+# jfn AndroidTitleProgressBar_DismissTitleProgressBarRunnable__new_2 2
 (|2.2
   JLocals 5
-  ◌ J {{f:DismissTitleProgressBarRunnable__clinit/0}} []
-  JS 4 JnewL ˜⊂{{s:DismissTitleProgressBarRunnable}} ¤ {{c:DismissTitleProgressBarRunnable}}
-  ◌ J {{f:DismissTitleProgressBarRunnable__init_2/3}} JAL 3 JAL 2 ¤ JL 4
+  ◌ J {{f:AndroidTitleProgressBar_DismissTitleProgressBarRunnable__clinit/0}} []
+  JS 4 JnewL ˜⊂{{s:AndroidTitleProgressBar_DismissTitleProgressBarRunnable}} ¤ {{c:AndroidTitleProgressBar_DismissTitleProgressBarRunnable}}
+  ◌ J {{f:AndroidTitleProgressBar_DismissTitleProgressBarRunnable__init_2/3}} JAL 3 JAL 2 ¤ JL 4
   JX
   ⨬(Jkeep|
     JR JL 4
@@ -630,7 +630,7 @@
   Jret
 )
 # jend
-# jfn DismissTitleProgressBarRunnable__m_run_0 1
+# jfn AndroidTitleProgressBar_DismissTitleProgressBarRunnable__m_run_0 1
 (|2.2
   JLocals 6
   JS 3 J {{f:LogUtil__s_getInstance_0/0}} []
@@ -641,7 +641,7 @@
   ) JZ
   ⨬(Jkeep|
     ⍢(
-      ◌ J {{f:jm_onDismissTitleProgressBar_0/1}} ¤ J {{f:jgetf_progressActivity/1}} ¤ J {{f:DismissTitleProgressBarRunnable__uget_androidTitleProgressBar/1}} ¤ JL 2
+      ◌ J {{f:jm_onDismissTitleProgressBar_0/1}} ¤ J {{f:jgetf_progressActivity/1}} ¤ J {{f:AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uget_androidTitleProgressBar/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
         JBK

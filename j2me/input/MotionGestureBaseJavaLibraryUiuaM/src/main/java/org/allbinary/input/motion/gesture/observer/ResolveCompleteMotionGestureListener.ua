@@ -55,7 +55,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addListener_1__hO/2}} ⊂⊙(J {{f:GameKeyFromMotionGestureEventListener__new_0/0}} []) ¤ J {{f:CompleteMotionGestureInputEventHandler__s_getInstance_0/0}} []
+    ◌ J {{f:jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener/2}} ⊂⊙(J {{f:GameKeyFromMotionGestureEventListener__new_0/0}} []) ¤ J {{f:CompleteMotionGestureInputEventHandler__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -77,7 +77,7 @@
   Jret
 )
 # jend
-# jfn ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO 2
+# jfn ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 12
   JS 4 JL 3
@@ -109,13 +109,13 @@
           JS 11 J {{f:jm_getCommandAction_0/1}} ¤ JL 10
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
-            ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 11 ¤ J {{f:CompleteMotionGestureInputEventHandler__s_getInstance_0/0}} []
+            ◌ J {{f:jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent/2}} JAL 11 ¤ J {{f:CompleteMotionGestureInputEventHandler__s_getInstance_0/0}} []
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
             JBK
           ) JZ
-        ) ˜= 1 J {{f:jm_isMotionGestureArrayEquals_1__hO/2}} JAL 4 ¤ JL 10
+        ) ˜= 1 J {{f:jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList/2}} JAL 4 ¤ JL 10
       ) JZ
     | JZ
     )

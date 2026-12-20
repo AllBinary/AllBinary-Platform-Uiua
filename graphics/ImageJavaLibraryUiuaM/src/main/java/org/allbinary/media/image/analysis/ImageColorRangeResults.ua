@@ -43,7 +43,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:ImageColorRangeResults__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setColorRangeInterface_1__hO/2}} ⊂⊙(J {{f:ColorRange__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setColorRangeInterface_1__hO__xColorRangeInterface/2}} ⊂⊙(J {{f:ColorRange__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -75,7 +75,7 @@
   Jret
 )
 # jend
-# jfn ImageColorRangeResults__m_setColorRangeInterface_1__pO 2
+# jfn ImageColorRangeResults__m_setColorRangeInterface_1__pO__xColorRangeInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -92,7 +92,7 @@
   ⨬(Jkeep|
     ◌ J {{f:TransformHttpRequestDocument__initFields/1}} ¤ JL 2
     ⍢(
-      JS 7 J {{f:jm_get_1__hO/2}} ⊂⊙(J {{f:jm_getRequest_0/1}} ¤ JL 5) ¤ J {{f:AcceptableResponseGenerator__s_getInstance_0/0}} []
+      JS 7 J {{f:jm_get_1__hO__xHttpServletRequest/2}} ⊂⊙(J {{f:jm_getRequest_0/1}} ¤ JL 5) ¤ J {{f:AcceptableResponseGenerator__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
         ◌ J {{f:TransformHttpRequestDocument__uset_document/2}} ⊂⊙(J {{f:DomDocumentHelper__s_create_0/0}} []) ¤ JL 2
@@ -112,15 +112,15 @@
       ) JZ
       ⨬(Jkeep|
         ◌ J {{f:TransformHttpRequestDocument__uset_baseNode/2}} JAL 10 ¤ JL 2
-        ◌ J {{f:jm_appendChild_1__hO/2}} JAL 10 ¤ JL 9
+        ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 10 ¤ JL 9
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendChild_1__hO/2}} JAL 9 ¤ JL 8
+        ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 9 ¤ JL 8
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendChild_1__hO/2}} JAL 8 ¤ J {{f:TransformHttpRequestDocument__uget_document/1}} ¤ JL 2
+        ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 8 ¤ J {{f:TransformHttpRequestDocument__uget_document/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -205,15 +205,15 @@
       ) JZ
       ⨬(Jkeep|
         ◌ J {{f:TransformHttpRequestDocument__uset_baseNode/2}} JAL 8 ¤ JL 2
-        ◌ J {{f:jm_appendChild_1__hO/2}} JAL 8 ¤ JL 7
+        ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 8 ¤ JL 7
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendChild_1__hO/2}} JAL 7 ¤ JL 6
+        ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 7 ¤ JL 6
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendChild_1__hO/2}} JAL 6 ¤ J {{f:TransformHttpRequestDocument__uget_document/1}} ¤ JL 2
+        ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 6 ¤ J {{f:TransformHttpRequestDocument__uget_document/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|

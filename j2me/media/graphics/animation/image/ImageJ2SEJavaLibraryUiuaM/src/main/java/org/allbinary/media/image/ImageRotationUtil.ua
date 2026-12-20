@@ -95,7 +95,7 @@
   Jret
 )
 # jend
-# jfn ImageRotationUtil__m_rotateImage_3__pOOI 4
+# jfn ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int 4
 (|2.2
   JLocals 13
   JS 6 JL 3
@@ -121,7 +121,7 @@
       ) ≠0 J {{f:jm_isMutable_0/1}} ¤ JL 6
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_rotateImage_3__hOOI/4}} JAL 8 JAL 10 JAL 11 ¤ J {{f:ImageRotationUtil__uget_imageJ2SERotationUtil/1}} ¤ JL 2
+      ◌ J {{f:jm_rotateImage_3__hOOI__xImage_BufferedImage_int/4}} JAL 8 JAL 10 JAL 11 ¤ J {{f:ImageRotationUtil__uget_imageJ2SERotationUtil/1}} ¤ JL 2
       JX
     ) JZ
   ) ≠0 J {{f:jm_isMutable_0/1}} ¤ JL 7
@@ -131,7 +131,7 @@
   Jret
 )
 # jend
-# jfn ImageRotationUtil__m_createRotatedImage_2__pOI 3
+# jfn ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int 3
 (|2.2
   JLocals 13
   JS 5 JL 3
@@ -159,7 +159,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        JS 12 J {{f:jm_createRotatedImage_3__hOOI/4}} JAL 6 JAL 11 JAL 8 ¤ J {{f:ImageRotationUtil__uget_imageJ2SERotationUtil/1}} ¤ JL 2
+        JS 12 J {{f:jm_createRotatedImage_3__hOOI__xImage_BufferedImage_int/4}} JAL 6 JAL 11 JAL 8 ¤ J {{f:ImageRotationUtil__uget_imageJ2SERotationUtil/1}} ¤ JL 2
         JX
       ) JZ
       ⨬(Jkeep|

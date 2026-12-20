@@ -64,11 +64,11 @@
   Jret
 )
 # jend
-# jfn DemoGameMidletEvent__m_init_1__pO 2
+# jfn DemoGameMidletEvent__m_init_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_setSource_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_setSource_1__hO__xAny/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -76,7 +76,7 @@
   Jret
 )
 # jend
-# jfn DemoGameMidletEvent__m_setDemoGameMidletState_1__pO 2
+# jfn DemoGameMidletEvent__m_setDemoGameMidletState_1__pO__xDemoGameMidletState 2
 (|2.2
   JLocals 5
   JS 4 JL 3

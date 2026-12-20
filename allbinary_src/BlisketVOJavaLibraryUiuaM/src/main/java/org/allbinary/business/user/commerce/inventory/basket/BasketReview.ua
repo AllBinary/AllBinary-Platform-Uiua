@@ -75,11 +75,11 @@
   Jret
 )
 # jend
-# jfn BasketReview__m_addItem_1__pO 2
+# jfn BasketReview__m_addItem_1__pO__xItem 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:BasketReview__uget_items/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xItem/2}} JAL 4 ¤ J {{f:BasketReview__uget_items/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -119,7 +119,7 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_remove_1__hO/2}} JAL 9 ¤ J {{f:BasketReview__uget_items/1}} ¤ JL 2
+          ◌ J {{f:jm_remove_1__hO__xItem/2}} JAL 9 ¤ J {{f:BasketReview__uget_items/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} JAL 4 ¤ J {{f:jm_getId_0/1}} ¤ JL 9
       ) JZ
@@ -294,7 +294,7 @@
   Jret
 )
 # jend
-# jfn BasketReview__m_toXmlNode_1__pO 2
+# jfn BasketReview__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -317,7 +317,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ J {{f:ItemView__new_2/2}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) ¤ JL 10) ¤ JL 5
+        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ J {{f:ItemView__new_2/2}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) ¤ JL 10) ¤ JL 5
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

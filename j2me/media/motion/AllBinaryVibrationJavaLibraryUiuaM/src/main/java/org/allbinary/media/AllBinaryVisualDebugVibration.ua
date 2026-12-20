@@ -80,7 +80,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO 2
+# jfn AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -111,7 +111,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryVisualDebugVibration__m_paint_1__pO 2
+# jfn AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -119,7 +119,7 @@
     Jkeep
   |
     ◌ J {{f:jsetf_delay/2}} ⊂⊙(J {{f:Integer__sget_MAX_VALUE/0}} []) ¤ J {{f:AllBinaryVisualDebugVibration__uget_timeDelayHelper/1}} ¤ JL 2
-    ◌ J {{f:jm_process_1__hO/2}} JAL 4 ¤ J {{f:AllBinaryVisualDebugVibration__uget_myFontProcessor/1}} ¤ JL 2
+    ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:AllBinaryVisualDebugVibration__uget_myFontProcessor/1}} ¤ JL 2
     JX
     ⨬(Jkeep|
       ◌ J {{f:jm_drawString_4__hSIII/5}} ⊂⊙(J {{f:AllBinaryVisualDebugVibration__uget_anchor/1}} ¤ JL 2) ˜⊂0 ⊂⊙(Ji ˜- ⊙(˜Jishr 1 J {{f:AllBinaryVisualDebugVibration__uget_width/1}} ¤ JL 2) J {{f:jm_getLastHalfWidth_0/1}} ¤ J {{f:AllBinaryVisualDebugVibration__uget_displayInfoSingleton/1}} ¤ JL 2) ⊂⊙(J {{f:AllBinaryVisualDebugVibration__uget_VIBRATING/1}} ¤ JL 2) ¤ JL 4

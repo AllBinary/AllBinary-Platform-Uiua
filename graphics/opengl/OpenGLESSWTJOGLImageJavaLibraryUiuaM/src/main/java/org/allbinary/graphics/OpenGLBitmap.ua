@@ -75,7 +75,7 @@
   Jret
 )
 # jend
-# jfn OpenGLBitmap__m_getPixels_7__pAIIIIII 8
+# jfn OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int 8
 (|2.2
   JLocals 19
   JS 10 JL 3
@@ -87,11 +87,11 @@
   JS 16 JL 9
   ⨬(
     JS 18 J {{f:OpenGLBitmap__uget_image/1}} ¤ JL 2
-    ◌ J {{f:jm_getRGB_7__hAIIIIII/8}} JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 JAL 11 JAL 10 ¤ JL 18
+    ◌ J {{f:jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int/8}} JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 JAL 11 JAL 10 ¤ JL 18
     JX
   |
     JS 17 J {{f:OpenGLBitmap__uget_image/1}} ¤ JL 2
-    ◌ J {{f:jm_getRGB_7__hAIIIIII/8}} JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 JAL 11 JAL 10 ¤ JL 17
+    ◌ J {{f:jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int/8}} JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 JAL 11 JAL 10 ¤ JL 17
     JX
   ) ≠0 J {{f:jm_isMutable_0/1}} ¤ J {{f:OpenGLBitmap__uget_image/1}} ¤ JL 2
   ⨬(Jkeep|
@@ -100,7 +100,7 @@
   Jret
 )
 # jend
-# jfn OpenGLBitmap__m_setPixels_7__pAIIIIII 8
+# jfn OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int 8
 (|2.2
   JLocals 17
   JS 10 JL 3
@@ -110,7 +110,7 @@
   JS 14 JL 7
   JS 15 JL 8
   JS 16 JL 9
-  ◌ J {{f:jm_setRGB2_7__hAIIIIII/8}} JAL 16 JAL 15 JAL 14 JAL 13 JAL 16 JAL 11 JAL 10 ¤ J {{f:OpenGLBitmap__uget_image/1}} ¤ JL 2
+  ◌ J {{f:jm_setRGB2_7__hAIIIIII__xintA_int_int_int_int_int_int/8}} JAL 16 JAL 15 JAL 14 JAL 13 JAL 16 JAL 11 JAL 10 ¤ J {{f:OpenGLBitmap__uget_image/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

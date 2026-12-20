@@ -122,7 +122,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_processPressedMotionEvent_3__hOII/4}} JAL 10 JAL 9 JAL 11 ¤ J {{f:GestureOnlyMotionRecognizer__uget_motionGestureRecognizer/1}} ¤ JL 2
+    ◌ J {{f:jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int/4}} JAL 10 JAL 9 JAL 11 ¤ J {{f:GestureOnlyMotionRecognizer__uget_motionGestureRecognizer/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -149,7 +149,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_processReleasedMotionEvent_3__hOII/4}} JAL 10 JAL 9 JAL 11 ¤ J {{f:GestureOnlyMotionRecognizer__uget_motionGestureRecognizer/1}} ¤ JL 2
+    ◌ J {{f:jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int/4}} JAL 10 JAL 9 JAL 11 ¤ J {{f:GestureOnlyMotionRecognizer__uget_motionGestureRecognizer/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -176,7 +176,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_processDraggedMotionEvent_3__hOII/4}} JAL 10 JAL 9 JAL 11 ¤ J {{f:GestureOnlyMotionRecognizer__uget_motionGestureRecognizer/1}} ¤ JL 2
+    ◌ J {{f:jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int/4}} JAL 10 JAL 9 JAL 11 ¤ J {{f:GestureOnlyMotionRecognizer__uget_motionGestureRecognizer/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

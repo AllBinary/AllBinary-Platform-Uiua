@@ -73,11 +73,11 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:Driver__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setTurnSpeed_1__hO/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:jm_setTurnSpeed_1__hO__xInteger/2}} JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setTrackPathSelectionSkill_1__hO/2}} JAL 7 ¤ JL 2
+    ◌ J {{f:jm_setTrackPathSelectionSkill_1__hO__xInteger/2}} JAL 7 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -110,7 +110,7 @@
   Jret
 )
 # jend
-# jfn Driver__m_setTurnSpeed_1__pO 2
+# jfn Driver__m_setTurnSpeed_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -129,7 +129,7 @@
   Jret
 )
 # jend
-# jfn Driver__m_setTrackPathSelectionSkill_1__pO 2
+# jfn Driver__m_setTrackPathSelectionSkill_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -148,7 +148,7 @@
   Jret
 )
 # jend
-# jfn Driver__m_setAggression_1__pO 2
+# jfn Driver__m_setAggression_1__pO__xAggression 2
 (|2.2
   JLocals 5
   JS 4 JL 3

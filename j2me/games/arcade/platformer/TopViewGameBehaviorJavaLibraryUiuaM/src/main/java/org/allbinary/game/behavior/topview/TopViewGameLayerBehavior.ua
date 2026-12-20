@@ -92,7 +92,7 @@
   Jret
 )
 # jend
-# jfn TopViewGameLayerBehavior__m_land_1__pO 2
+# jfn TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -119,7 +119,7 @@
   Jret
 )
 # jend
-# jfn TopViewGameLayerBehavior__m_up_4__pOOOI 5
+# jfn TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int 5
 (|2.2
   JLocals 12
   JS 7 JL 3
@@ -164,7 +164,7 @@
   Jret
 )
 # jend
-# jfn TopViewGameLayerBehavior__m_inputFrames_1__pO 2
+# jfn TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties 2
 (|2.2
   JLocals 5
   JS 4 JL 3

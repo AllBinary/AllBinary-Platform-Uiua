@@ -95,7 +95,7 @@
   Jret
 )
 # jend
-# jfn TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO 2
+# jfn TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO__xTransformInfoInterface 2
 (|2.2
   JLocals 7
   JS 4 JL 3

@@ -153,7 +153,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 12 J {{f:jm_getCellTypeAt_1__hO/2}} JAL 11 ¤ J {{f:RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap/1}} ¤ JL 2
+        JS 12 J {{f:jm_getCellTypeAt_1__hO__xGeographicMapCellPosition/2}} JAL 11 ¤ J {{f:RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -162,7 +162,7 @@
         |
           JS 7 JL 11
           JBK
-        ) ˜=0 J {{f:jm_isPath_1__hO/2}} JAL 12 ¤ JL 10
+        ) ˜=0 J {{f:jm_isPath_1__hO__xRaceTrackGeographicMapCellType/2}} JAL 12 ¤ JL 10
       ) JZ
     | JZ
     )
@@ -178,7 +178,7 @@
   Jret
 )
 # jend
-# jfn RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO 3
+# jfn RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -186,7 +186,7 @@
   ◌ J {{f:jm_put_2__hUO/3}} JAL 5 ⊂⊙(J {{f:AllBinaryGameLayerManager__sget_ID/0}} []) ¤ J {{f:RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:RaceTrackDropCellPositionGenerator__m_update_2__hOO/3}} JAL 6 JAL 5 ¤ JL 2
+    ◌ J {{f:RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap/3}} JAL 6 JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -195,7 +195,7 @@
   Jret
 )
 # jend
-# jfn RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI 3
+# jfn RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int 3
 (|2.2
   JLocals 22
   JS 5 JL 3
@@ -217,7 +217,7 @@
     ⨬(
       Jkeep
     |
-      JS 10 J {{f:jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO/3}} JAL 7 JAL 8 ¤ J {{f:RaceTrackAdjacentDropCellPositionGenerator__uget_geographicMapDirectionUtil/1}} ¤ JL 2
+      JS 10 J {{f:jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition/3}} JAL 7 JAL 8 ¤ J {{f:RaceTrackAdjacentDropCellPositionGenerator__uget_geographicMapDirectionUtil/1}} ¤ JL 2
       JX
       ⨬(Jkeep|
         JS 11 J {{f:jm_get_1__hU/2}} ⊂⊙(J {{f:jgetf_ID/1}} ¤ J {{f:RaceTrackAdjacentDropCellPositionGenerator__uget_groupCommonFactory/1}} ¤ JL 2) ¤ J {{f:RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable/1}} ¤ JL 2
@@ -232,7 +232,7 @@
         ) ≠ 0 JL 11
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_put_2__hSO/3}} JAL 10 ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:DirectionFactory__s_getInstance_0/0}} []) ¤ J {{f:RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable/1}} ¤ JL 2
+        ◌ J {{f:jm_put_2__hSO__xString_Direction/3}} JAL 10 ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:DirectionFactory__s_getInstance_0/0}} []) ¤ J {{f:RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable/1}} ¤ JL 2
         JX
       ) JZ
       ⨬(Jkeep|
@@ -252,16 +252,16 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        JS 16 J {{f:jm_getNextInstance_4__hOIII/5}} JAL 15 JAL 14 JAL 13 ⊂⊙(J {{f:RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable/1}} ¤ JL 2) ¤ J {{f:jm_getRandomInstance_0/1}} ¤ J {{f:RaceTrackAdjacentDropLayerFactory__s_getInstance_0/0}} []
+        JS 16 J {{f:jm_getNextInstance_4__hOIII__xABHashtable_int_int_int/5}} JAL 15 JAL 14 JAL 13 ⊂⊙(J {{f:RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable/1}} ¤ JL 2) ¤ J {{f:jm_getRandomInstance_0/1}} ¤ J {{f:RaceTrackAdjacentDropLayerFactory__s_getInstance_0/0}} []
         JX
       ) JZ
       ⨬(Jkeep|
         JS 17 J {{f:RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap/1}} ¤ JL 2
-        JS 18 J {{f:jm_getAll_4__hOOOO/5}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) JAL 16 JAL 8 JAL 17 ¤ J {{f:RaceTrackAdjacentDropCellPositionGenerator__uget_layerCoveringCellPositionsUtil/1}} ¤ JL 2
+        JS 18 J {{f:jm_getAll_4__hOOOO__xBaseRaceTrackGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayListD/5}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) JAL 16 JAL 8 JAL 17 ¤ J {{f:RaceTrackAdjacentDropCellPositionGenerator__uget_layerCoveringCellPositionsUtil/1}} ¤ JL 2
         JX
       ) JZ
       ⨬(Jkeep|
-        ⨬(Jkeep|JR 0) ≠0 J {{f:jm_anyCellPositionWithDrop_1__hO/2}} JAL 18 ¤ JL 9
+        ⨬(Jkeep|JR 0) ≠0 J {{f:jm_anyCellPositionWithDrop_1__hO__xBasicArrayList/2}} JAL 18 ¤ JL 9
       ) JZ
       ⨬(Jkeep|
         JS 19 0
@@ -271,11 +271,11 @@
           JS 21 0
           ⨬(Jkeep|JBK) ¬ ≥ 0 JPreDecI 20
           ⨬(Jkeep|
-            JS 19 J {{f:jm_getCellTypeAt_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} JAL 20 ¤ JL 18) ¤ J {{f:RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap/1}} ¤ JL 2
+            JS 19 J {{f:jm_getCellTypeAt_1__hO__xGeographicMapCellPosition/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} JAL 20 ¤ JL 18) ¤ J {{f:RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ⨬(Jkeep|JR 0) ≠0 J {{f:jm_isPath_1__hO/2}} JAL 19 ¤ J {{f:RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory/1}} ¤ JL 2
+            ⨬(Jkeep|JR 0) ≠0 J {{f:jm_isPath_1__hO__xGeographicMapCellType/2}} JAL 19 ¤ J {{f:RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory/1}} ¤ JL 2
           ) JZ
         | JZ
         )
@@ -285,14 +285,14 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_addAll_2__hOO/3}} JAL 16 JAL 18 ¤ JL 9
+        ◌ J {{f:jm_addAll_2__hOO__xBasicArrayList_AllBinaryLayer/3}} JAL 16 JAL 18 ¤ JL 9
         JX
       ) JZ
       ⨬(Jkeep|
         ◌ J {{f:jm_append_1/2}} ⊂⊙(J {{f:jr_strOf/1}} ¤ JL 16) ¤ JL 5
         JX
       ) JZ
-    ) ˜=0 J {{f:jm_isCellPositionWithDrop_1__hO/2}} JAL 7 ¤ JL 9
+    ) ˜=0 J {{f:jm_isCellPositionWithDrop_1__hO__xGeographicMapCellPosition/2}} JAL 7 ¤ JL 9
   ) JZ
   ⨬(Jkeep|
     JR 0

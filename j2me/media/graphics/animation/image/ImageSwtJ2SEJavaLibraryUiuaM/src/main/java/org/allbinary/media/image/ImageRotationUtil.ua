@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn ImageRotationUtil__m_rotateImage_3__pOOI 4
+# jfn ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int 4
 (|2.2
   JLocals 15
   JS 6 JL 3
@@ -113,7 +113,7 @@
       ◌ J {{f:PreLogUtil__s_put_3__hSOS/3}} ˜⊂{{l:jls_6f8419cba30b520d}} JAL 2 ¤ J {{f:jr_concat/2}} ⊂⊙(J {{f:jr_strOfLong/1}} ¤ J {{f:jm_getType_0/1}} ¤ JL 7) ¤ J {{f:jr_concat/2}} ˜⊂{{l:jls_ca6451ae0fd4fbb2}} ¤ J {{f:jr_concat/2}} ⊂⊙(J {{f:jr_strOf/1}} ¤ JL 7) ¤ {{l:jls_4832bb2fe9bcde73}}
       JX
     |
-      JS 10 J {{f:SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO/1}} ¤ JL 7
+      JS 10 J {{f:SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage/1}} ¤ JL 7
       JX
       ⨬(Jkeep|
         ◌ J {{f:jsetf_angle/2}} JAL 8 ¤ J {{f:jgetf_openGLESImageProperties/1}} ¤ JL 10
@@ -140,7 +140,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_rotateImage_4__hOOOI/5}} JAL 8 JAL 12 JAL 13 JAL 11 ¤ J {{f:ImageRotationUtil__uget_imageSwtRotationUtil/1}} ¤ JL 2
+        ◌ J {{f:jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int/5}} JAL 8 JAL 12 JAL 13 JAL 11 ¤ J {{f:ImageRotationUtil__uget_imageSwtRotationUtil/1}} ¤ JL 2
         JX
       ) JZ
     ) ≠0 J {{f:jm_isMutable_0/1}} ¤ JL 7
@@ -151,7 +151,7 @@
   Jret
 )
 # jend
-# jfn ImageRotationUtil__m_createRotatedImage_2__pOI 3
+# jfn ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3

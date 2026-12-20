@@ -52,7 +52,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:AllBinaryFlickerAndroidImageRotationAnimationFactory__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setImage_1__hO/2}} JAL 8 ¤ JL 2
+    ◌ J {{f:jm_setImage_1__hO__xImage/2}} JAL 8 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -101,7 +101,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO 2
+# jfn AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO__xImage 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -120,7 +120,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO 2
+# jfn AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2
 (|2.2
   JLocals 5
   JS 4 JL 3

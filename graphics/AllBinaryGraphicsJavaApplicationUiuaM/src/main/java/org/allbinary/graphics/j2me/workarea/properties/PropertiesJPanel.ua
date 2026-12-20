@@ -65,11 +65,11 @@
   Jret
 )
 # jend
-# jfn PropertiesJPanel__m_set_1__pO 2
+# jfn PropertiesJPanel__m_set_1__pO__xJPanel 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:PropertiesJPanel__uget_workAreaPropertiesJPanel/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xJPanel/2}} JAL 4 ¤ J {{f:PropertiesJPanel__uget_workAreaPropertiesJPanel/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_repaint_0/1}} ¤ JL 2
@@ -135,11 +135,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:PropertiesJPanel__u_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂1 ¤ 2) ¤ JL 2
+    ◌ J {{f:PropertiesJPanel__u_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂1 ¤ 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_0/0}} []) ¤ J {{f:PropertiesJPanel__uget_workAreaPropertiesJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_0/0}} []) ¤ J {{f:PropertiesJPanel__uget_workAreaPropertiesJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -147,11 +147,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂0 ¤ 6) ¤ J {{f:PropertiesJPanel__uget_modifierJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂0 ¤ 6) ¤ J {{f:PropertiesJPanel__uget_modifierJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setFont_1__hO/2}} ⊂⊙(J {{f:Font__new_3/3}} ˜⊂10 ˜⊂0 ¤ {{l:jls_2939898c600cfe11}}) ¤ J {{f:PropertiesJPanel__uget_copyVerticalJButton/1}} ¤ JL 2
+    ◌ J {{f:jm_setFont_1__hO__xFont/2}} ⊂⊙(J {{f:Font__new_3/3}} ˜⊂10 ˜⊂0 ¤ {{l:jls_2939898c600cfe11}}) ¤ J {{f:PropertiesJPanel__uget_copyVerticalJButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -163,7 +163,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setFont_1__hO/2}} ⊂⊙(J {{f:Font__new_3/3}} ˜⊂10 ˜⊂0 ¤ {{l:jls_2939898c600cfe11}}) ¤ J {{f:PropertiesJPanel__uget_copyHorizontalJButton/1}} ¤ JL 2
+    ◌ J {{f:jm_setFont_1__hO__xFont/2}} ⊂⊙(J {{f:Font__new_3/3}} ˜⊂10 ˜⊂0 ¤ {{l:jls_2939898c600cfe11}}) ¤ J {{f:PropertiesJPanel__uget_copyHorizontalJButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -175,11 +175,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂2 ¤ 1) ¤ J {{f:PropertiesJPanel__uget_rotateJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂2 ¤ 1) ¤ J {{f:PropertiesJPanel__uget_rotateJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setFont_1__hO/2}} ⊂⊙(J {{f:Font__new_3/3}} ˜⊂10 ˜⊂0 ¤ {{l:jls_2939898c600cfe11}}) ¤ J {{f:PropertiesJPanel__uget_rotateJButton/1}} ¤ JL 2
+    ◌ J {{f:jm_setFont_1__hO__xFont/2}} ⊂⊙(J {{f:Font__new_3/3}} ˜⊂10 ˜⊂0 ¤ {{l:jls_2939898c600cfe11}}) ¤ J {{f:PropertiesJPanel__uget_rotateJButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -203,11 +203,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂2 ¤ 1) ¤ J {{f:PropertiesJPanel__uget_jPanel7/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂2 ¤ 1) ¤ J {{f:PropertiesJPanel__uget_jPanel7/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setFont_1__hO/2}} ⊂⊙(J {{f:Font__new_3/3}} ˜⊂10 ˜⊂0 ¤ {{l:jls_2939898c600cfe11}}) ¤ J {{f:PropertiesJPanel__uget_upJButton/1}} ¤ JL 2
+    ◌ J {{f:jm_setFont_1__hO__xFont/2}} ⊂⊙(J {{f:Font__new_3/3}} ˜⊂10 ˜⊂0 ¤ {{l:jls_2939898c600cfe11}}) ¤ J {{f:PropertiesJPanel__uget_upJButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -219,7 +219,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setFont_1__hO/2}} ⊂⊙(J {{f:Font__new_3/3}} ˜⊂10 ˜⊂0 ¤ {{l:jls_2939898c600cfe11}}) ¤ J {{f:PropertiesJPanel__uget_downJButton/1}} ¤ JL 2
+    ◌ J {{f:jm_setFont_1__hO__xFont/2}} ⊂⊙(J {{f:Font__new_3/3}} ˜⊂10 ˜⊂0 ¤ {{l:jls_2939898c600cfe11}}) ¤ J {{f:PropertiesJPanel__uget_downJButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -235,11 +235,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂2 ¤ 1) ¤ J {{f:PropertiesJPanel__uget_jPanel8/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂2 ¤ 1) ¤ J {{f:PropertiesJPanel__uget_jPanel8/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setFont_1__hO/2}} ⊂⊙(J {{f:Font__new_3/3}} ˜⊂10 ˜⊂0 ¤ {{l:jls_2939898c600cfe11}}) ¤ J {{f:PropertiesJPanel__uget_leftJButton/1}} ¤ JL 2
+    ◌ J {{f:jm_setFont_1__hO__xFont/2}} ⊂⊙(J {{f:Font__new_3/3}} ˜⊂10 ˜⊂0 ¤ {{l:jls_2939898c600cfe11}}) ¤ J {{f:PropertiesJPanel__uget_leftJButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -251,7 +251,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setFont_1__hO/2}} ⊂⊙(J {{f:Font__new_3/3}} ˜⊂10 ˜⊂0 ¤ {{l:jls_2939898c600cfe11}}) ¤ J {{f:PropertiesJPanel__uget_rightJButton/1}} ¤ JL 2
+    ◌ J {{f:jm_setFont_1__hO__xFont/2}} ⊂⊙(J {{f:Font__new_3/3}} ˜⊂10 ˜⊂0 ¤ {{l:jls_2939898c600cfe11}}) ¤ J {{f:PropertiesJPanel__uget_rightJButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

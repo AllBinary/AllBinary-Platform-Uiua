@@ -186,7 +186,7 @@
   Jret
 )
 # jend
-# jfn Advertisement__m_setListPrice_1__pO 2
+# jfn Advertisement__m_setListPrice_1__pO__xMoney 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -205,7 +205,7 @@
   Jret
 )
 # jend
-# jfn Advertisement__m_setOurPrice_1__pO 2
+# jfn Advertisement__m_setOurPrice_1__pO__xMoney 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -243,7 +243,7 @@
   Jret
 )
 # jend
-# jfn Advertisement__m_setImage_1__pO 2
+# jfn Advertisement__m_setImage_1__pO__xAdvertisementImageInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -262,7 +262,7 @@
   Jret
 )
 # jend
-# jfn Advertisement__m_setProduct_1__pO 2
+# jfn Advertisement__m_setProduct_1__pO__xAdvertisementProductInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -281,7 +281,7 @@
   Jret
 )
 # jend
-# jfn Advertisement__m_setThumbnail_1__pO 2
+# jfn Advertisement__m_setThumbnail_1__pO__xAdvertisementThumbnailInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -144,7 +144,7 @@
   Jret
 )
 # jend
-# jfn ImageArraySpecialAnimation__m_paintXY_3__pOII 4
+# jfn ImageArraySpecialAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -154,7 +154,7 @@
   JX
   ⨬(Jkeep|
     JS 8 5
-    ◌ J {{f:ImageArrayAnimation__m_paintXY_3__hOII/4}} JAL 8 JAL 7 JAL 6 ¤ JL 2
+    ◌ J {{f:ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int/4}} JAL 8 JAL 7 JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

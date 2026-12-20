@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn ImagesRatioUtil__m_isEqual_2__pAI 3
+# jfn ImagesRatioUtil__m_isEqual_2__pAI__xBufferedImageA_int 3
 (|2.2
   JLocals 11
   JS 5 JL 3
@@ -134,7 +134,7 @@
   Jret
 )
 # jend
-# jfn ImagesRatioUtil__m_getAverage_2__pAI 3
+# jfn ImagesRatioUtil__m_getAverage_2__pAI__xBufferedImageA_int 3
 (|2.2
   JLocals 11
   JS 5 JL 3
@@ -165,7 +165,7 @@
   Jret
 )
 # jend
-# jfn ImagesRatioUtil__m_fudge_2__pOD 3
+# jfn ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double 3
 (|2.2
   JLocals 21
   JS 5 JL 3
@@ -302,7 +302,7 @@
   Jret
 )
 # jend
-# jfn ImagesRatioUtil__m_fudge_3__pAID 4
+# jfn ImagesRatioUtil__m_fudge_3__pAID__xBufferedImageA_int_double 4
 (|2.2
   JLocals 13
   JS 6 JL 3

@@ -72,7 +72,7 @@
   Jret
 )
 # jend
-# jfn SearchRequest__m_setStoreFront_1__pO 2
+# jfn SearchRequest__m_setStoreFront_1__pO__xStoreFrontInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -81,7 +81,7 @@
   Jret
 )
 # jend
-# jfn SearchRequest__m_setParams_1__pO 2
+# jfn SearchRequest__m_setParams_1__pO__xSearchParams 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -167,7 +167,7 @@
   Jret
 )
 # jend
-# jfn SearchRequest__m_getFileBaseNameNode_1__pO 2
+# jfn SearchRequest__m_getFileBaseNameNode_1__pO__xDocument 2
 (|2.2
   JLocals 5
   JS 4 JL 3

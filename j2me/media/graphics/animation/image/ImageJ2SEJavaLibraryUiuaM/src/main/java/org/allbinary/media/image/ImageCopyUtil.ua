@@ -107,18 +107,18 @@
   Jret
 )
 # jend
-# jfn ImageCopyUtil__m_createImageForRotation_1__pO 2
+# jfn ImageCopyUtil__m_createImageForRotation_1__pO__xImage 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_createImage_1__hO/2}} JAL 4 ¤ JL 2
+  JR J {{f:jm_createImage_1__hO__xImage/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ImageCopyUtil__m_createImage_1__pO 2
+# jfn ImageCopyUtil__m_createImage_1__pO__xImage 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -129,7 +129,7 @@
       ◌ J {{f:jthrow/1}} ¤ J {{f:Exception__new_1/1}} ¤ {{l:jls_dea9fd9f3fc99b3a}}
       JX
     |
-      ◌ J {{f:jm_drawImage_4__hOIII/5}} ⊂⊙(J {{f:ImageCopyUtil__uget_anchor/1}} ¤ JL 2) ˜⊂0 ˜⊂0 JAL 4 ¤ J {{f:jm_getGraphics_0/1}} ¤ JL 5
+      ◌ J {{f:jm_drawImage_4__hOIII__xImage_int_int_int/5}} ⊂⊙(J {{f:ImageCopyUtil__uget_anchor/1}} ¤ JL 2) ˜⊂0 ˜⊂0 JAL 4 ¤ J {{f:jm_getGraphics_0/1}} ¤ JL 5
       JX
       ⨬(Jkeep|
         JR JL 5
@@ -142,7 +142,7 @@
   Jret
 )
 # jend
-# jfn ImageCopyUtil__m_createImageScale_3__pODZ 4
+# jfn ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean 4
 (|2.2
   JLocals 14
   JS 6 JL 3
@@ -161,11 +161,11 @@
       ⨬(Jkeep|JS 9 JL 10) < JLa 10 JL 9
       ⨬(Jkeep|JS 10 JL 9) < JLa 9 JL 10
     ) ≠0 JL 8
-    JS 11 J {{f:jm_getBufferedImage_1__hO/2}} JAL 6 ¤ J {{f:ImageCopyUtil__uget_imageUtil/1}} ¤ JL 2
+    JS 11 J {{f:jm_getBufferedImage_1__hO__xImage/2}} JAL 6 ¤ J {{f:ImageCopyUtil__uget_imageUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 12 J {{f:jm_createBufferedImageWithLargerCanvas_3__hOII/4}} JAL 10 JAL 9 JAL 11 ¤ J {{f:ImageCopyUtil__uget_imageUtil/1}} ¤ JL 2
+    JS 12 J {{f:jm_createBufferedImageWithLargerCanvas_3__hOII__xBufferedImage_int_int/4}} JAL 10 JAL 9 JAL 11 ¤ J {{f:ImageCopyUtil__uget_imageUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

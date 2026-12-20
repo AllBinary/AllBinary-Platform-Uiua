@@ -61,7 +61,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII 7
+# jfn GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int 7
 (|2.2
   JLocals 15
   JS 9 JL 3
@@ -77,7 +77,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO 6
+# jfn GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer 6
 (|2.2
   JLocals 13
   JS 8 JL 3
@@ -92,7 +92,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO 6
+# jfn GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_BasicArrayList_VelocityProperties_AllBinaryLayer 6
 (|2.2
   JLocals 13
   JS 8 JL 3
@@ -107,7 +107,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO 5
+# jfn GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO__xVelocityProperties_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -118,7 +118,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapTopViewLayerBehavior__m_left_4__pAAOO 5
+# jfn GeographicMapTopViewLayerBehavior__m_left_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -129,7 +129,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII 7
+# jfn GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int 7
 (|2.2
   JLocals 15
   JS 9 JL 3
@@ -145,7 +145,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII 8
+# jfn GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int 8
 (|2.2
   JLocals 17
   JS 10 JL 3
@@ -159,7 +159,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapTopViewLayerBehavior__m_right_4__pAAOO 5
+# jfn GeographicMapTopViewLayerBehavior__m_right_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -170,7 +170,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA 3
+# jfn GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA 3
 (|2.2
   JLocals 11
   JS 5 JL 3
@@ -205,7 +205,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA 3
+# jfn GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA 3
 (|2.2
   JLocals 11
   JS 5 JL 3

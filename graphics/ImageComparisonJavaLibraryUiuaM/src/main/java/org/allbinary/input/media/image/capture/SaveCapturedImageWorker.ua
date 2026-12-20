@@ -92,11 +92,11 @@
   Jret
 )
 # jend
-# jfn SaveCapturedImageWorker__m_onCaptureEvent_1__pO 2
+# jfn SaveCapturedImageWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xCapturedImageWorkerResultsEvent/2}} JAL 4 ¤ J {{f:SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_run_0/1}} ¤ JL 2
@@ -108,11 +108,11 @@
   Jret
 )
 # jend
-# jfn SaveCapturedImageWorker__m_onEvent_1__pO 2
+# jfn SaveCapturedImageWorker__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_onCaptureEvent_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_onCaptureEvent_1__hO__xCapturedImageWorkerResultsEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -151,7 +151,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector/1}} ¤ JL 2
+      ◌ J {{f:jm_remove_1__hO__xCapturedImageWorkerResultsEvent/2}} JAL 4 ¤ J {{f:SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

@@ -188,7 +188,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_putL_1__hO/2}} JAL 8 ¤ J {{f:OperatingSystemFactory__uget_logUtil/1}} ¤ JL 2
+          ◌ J {{f:jm_putL_1__hO__xLog/2}} JAL 8 ¤ J {{f:OperatingSystemFactory__uget_logUtil/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
       ) ˜=0 J {{f:OperatingSystemFactory__uget_hasDetected/1}} ¤ JL 2

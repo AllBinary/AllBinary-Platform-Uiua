@@ -95,7 +95,7 @@
   Jret
 )
 # jend
-# jfn TableTag__m_setTagHelperFactory_1__pO 2
+# jfn TableTag__m_setTagHelperFactory_1__pO__xTagHelperFactoryInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -114,7 +114,7 @@
   Jret
 )
 # jend
-# jfn TableTag__m_setTagRequestHelperFactory_1__pO 2
+# jfn TableTag__m_setTagRequestHelperFactory_1__pO__xTagHelperFactoryInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -133,7 +133,7 @@
   Jret
 )
 # jend
-# jfn TableTag__m_setCurrent_1__pO 2
+# jfn TableTag__m_setCurrent_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -152,7 +152,7 @@
   Jret
 )
 # jend
-# jfn TableTag__m_setTotal_1__pO 2
+# jfn TableTag__m_setTotal_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3

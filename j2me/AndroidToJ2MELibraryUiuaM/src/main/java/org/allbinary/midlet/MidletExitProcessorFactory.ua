@@ -89,11 +89,11 @@
   Jret
 )
 # jend
-# jfn MidletExitProcessorFactory__m_getExitInstance_1__pO 2
+# jfn MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ⨬(JR J {{f:MidletExitProcessor__new_1/1}} ¤ JL 4|JR J {{f:Processor__s_getInstance_0/0}} []) ⨬(≠0 J {{f:J2MEUtil__s_isJ2ME_0/0}} []|Jyes) ≠0 J {{f:AppletUtil__s_isAppletLoader_1__hO/1}} ¤ JL 4
+  ⨬(JR J {{f:MidletExitProcessor__new_1/1}} ¤ JL 4|JR J {{f:Processor__s_getInstance_0/0}} []) ⨬(≠0 J {{f:J2MEUtil__s_isJ2ME_0/0}} []|Jyes) ≠0 J {{f:AppletUtil__s_isAppletLoader_1__hO__xMIDlet/1}} ¤ JL 4
   ⨬(Jkeep|
     JR 0
   ) JZ

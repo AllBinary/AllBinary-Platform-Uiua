@@ -63,12 +63,12 @@
   Jret
 )
 # jend
-# jfn ImageComparator__m_process_2__pOO 3
+# jfn ImageComparator__m_process_2__pOO__xImageComparisonResult_GPoint 3
 (|2.2
   JLocals 17
   JS 5 JL 3
   JS 6 JL 4
-  JS 7 J {{f:jm_isCollisionWithAvoidRectangles_1__hO/2}} JAL 6 ¤ J {{f:ImageComparator__uget_imageComparatorConstraintsInterface/1}} ¤ JL 2
+  JS 7 J {{f:jm_isCollisionWithAvoidRectangles_1__hO__xGPoint/2}} JAL 6 ¤ J {{f:ImageComparator__uget_imageComparatorConstraintsInterface/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(
@@ -89,7 +89,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        JS 12 J {{f:jm_get_1__hO/2}} JAL 11 ¤ JL 10
+        JS 12 J {{f:jm_get_1__hO__xInteger/2}} JAL 11 ¤ JL 10
         JX
       ) JZ
       ⨬(Jkeep|
@@ -101,7 +101,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        JS 15 J {{f:jm_get_1__hO/2}} JAL 11 ¤ JL 10
+        JS 15 J {{f:jm_get_1__hO__xInteger/2}} JAL 11 ¤ JL 10
         JX
       ) JZ
       ⨬(Jkeep|
@@ -118,7 +118,7 @@
           |
             ◌ J {{f:jsetf_pixelsThatMatch/2}} ⊂⊙(Ji + 1 J {{f:jgetf_pixelsThatMatch/1}} ¤ JL 5) ¤ JL 5
           ) ≥ ⊙(J {{f:jm_getTolerance_0/1}} ¤ JL 5) JrIabs Ji - JLa 9 JL 8
-        ) ⨬(≠0 J {{f:jm_isColorAllowed_3__hIOO/4}} JAL 16 JAL 6 ˜⊂1 ¤ J {{f:ImageComparator__uget_imageComparatorConstraintsInterface/1}} ¤ JL 2|Jyes) ≠0 J {{f:jm_isColorAllowed_3__hIOO/4}} JAL 13 JAL 6 ˜⊂0 ¤ J {{f:ImageComparator__uget_imageComparatorConstraintsInterface/1}} ¤ JL 2
+        ) ⨬(≠0 J {{f:jm_isColorAllowed_3__hIOO__xint_GPoint_Color/4}} JAL 16 JAL 6 ˜⊂1 ¤ J {{f:ImageComparator__uget_imageComparatorConstraintsInterface/1}} ¤ JL 2|Jyes) ≠0 J {{f:jm_isColorAllowed_3__hIOO__xint_GPoint_Color/4}} JAL 13 JAL 6 ˜⊂0 ¤ J {{f:ImageComparator__uget_imageComparatorConstraintsInterface/1}} ¤ JL 2
       ) JZ
     ) ˜=0 JL 7
   ) JZ
@@ -128,7 +128,7 @@
   Jret
 )
 # jend
-# jfn ImageComparator__m_compare_5__pOOOOI 6
+# jfn ImageComparator__m_compare_5__pOOOOI__xBufferedImage_BufferedImage_Long_Long_int 6
 (|2.2
   JLocals 13
   JS 8 JL 3
@@ -136,14 +136,14 @@
   JS 10 JL 5
   JS 11 JL 6
   JS 12 JL 7
-  JR J {{f:jm_compare_6__hOOOOIS/7}} ⊂⊙(J {{f:jgetf_EMPTY_STRING/1}} ¤ J {{f:StringUtil__s_getInstance_0/0}} []) JAL 12 JAL 11 JAL 10 JAL 9 JAL 8 ¤ JL 2
+  JR J {{f:jm_compare_6__hOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String/7}} ⊂⊙(J {{f:jgetf_EMPTY_STRING/1}} ¤ J {{f:StringUtil__s_getInstance_0/0}} []) JAL 12 JAL 11 JAL 10 JAL 9 JAL 8 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ImageComparator__m_compare_6__pOOOOIS 7
+# jfn ImageComparator__m_compare_6__pOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String 7
 (|2.2
   JLocals 20
   JS 9 JL 3

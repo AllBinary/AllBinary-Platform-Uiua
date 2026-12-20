@@ -59,7 +59,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setGenericProfiles_1__hO/2}} ⊂⊙(J {{f:GenericProfiles__new_1/1}} ¤ J {{f:GenericProfiles__sget_DEFAULT_FILE/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setGenericProfiles_1__hO__xGenericProfiles/2}} ⊂⊙(J {{f:GenericProfiles__new_1/1}} ¤ J {{f:GenericProfiles__sget_DEFAULT_FILE/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -167,7 +167,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMinimumSize_1__hO/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂150 ¤ 250) ¤ J {{f:GenericModuleConfigurationJPanel__uget_newProfileJDialog/1}} ¤ JL 2
+    ◌ J {{f:jm_setMinimumSize_1__hO__xDimension/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂150 ¤ 250) ¤ J {{f:GenericModuleConfigurationJPanel__uget_newProfileJDialog/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -179,7 +179,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel_1__new_1/1}} ¤ JL 2) ¤ J {{f:GenericModuleConfigurationJPanel__uget_okNewProfileJButton/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel_1__new_1/1}} ¤ JL 2) ¤ J {{f:GenericModuleConfigurationJPanel__uget_okNewProfileJButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -191,27 +191,27 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} JAL 3 ¤ J {{f:jm_getContentPane_0/1}} ¤ J {{f:GenericModuleConfigurationJPanel__uget_newProfileJDialog/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGroupLayout/2}} JAL 3 ¤ J {{f:jm_getContentPane_0/1}} ¤ J {{f:GenericModuleConfigurationJPanel__uget_newProfileJDialog/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_2__hII/3}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂35 ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_okNewProfileJButton/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂100 ˜⊂100 ˜⊂100 ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUIU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ˜⊂180 ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_newProfileNameJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂30 ˜⊂30 ˜⊂30 ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_newProfileNameJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂80 ˜⊂80 ˜⊂80 ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
+    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_2__hII/3}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂35 ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJButton/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_okNewProfileJButton/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂100 ˜⊂100 ˜⊂100 ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUIU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ˜⊂180 ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_newProfileNameJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂30 ˜⊂30 ˜⊂30 ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_newProfileNameJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂80 ˜⊂80 ˜⊂80 ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_okNewProfileJButton/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂20 ˜⊂20 ˜⊂20 ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_newProfileNameJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂16 ˜⊂16 ˜⊂16 ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_newProfileNameJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂10 ˜⊂10 ˜⊂10 ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
+    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJButton/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_okNewProfileJButton/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂20 ˜⊂20 ˜⊂20 ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_newProfileNameJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂16 ˜⊂16 ˜⊂16 ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_newProfileNameJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂10 ˜⊂10 ˜⊂10 ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:GenericModuleConfigurationJPanel__u_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂0 ¤ 1) ¤ JL 2
+    ◌ J {{f:GenericModuleConfigurationJPanel__u_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂0 ¤ 1) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:GenericModuleConfigurationJPanel__u_setMinimumSize_1__hO/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂300 ¤ 400) ¤ JL 2
+    ◌ J {{f:GenericModuleConfigurationJPanel__u_setMinimumSize_1__hO__xDimension/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂300 ¤ 400) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:GenericModuleConfigurationJPanel__u_setPreferredSize_1__hO/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂700 ¤ 700) ¤ JL 2
+    ◌ J {{f:GenericModuleConfigurationJPanel__u_setPreferredSize_1__hO__xDimension/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂700 ¤ 700) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -219,19 +219,19 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMinimumSize_1__hO/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂600 ¤ 800) ¤ J {{f:GenericModuleConfigurationJPanel__uget_genericJTabbedPane/1}} ¤ JL 2
+    ◌ J {{f:jm_setMinimumSize_1__hO__xDimension/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂600 ¤ 800) ¤ J {{f:GenericModuleConfigurationJPanel__uget_genericJTabbedPane/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMinimumSize_1__hO/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂300 ¤ 400) ¤ J {{f:GenericModuleConfigurationJPanel__uget_genericProfilesJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_setMinimumSize_1__hO__xDimension/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂300 ¤ 400) ¤ J {{f:GenericModuleConfigurationJPanel__uget_genericProfilesJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setPreferredSize_1__hO/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂0 ¤ 0) ¤ J {{f:GenericModuleConfigurationJPanel__uget_genericProfilesJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_setPreferredSize_1__hO__xDimension/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂0 ¤ 0) ¤ J {{f:GenericModuleConfigurationJPanel__uget_genericProfilesJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addListSelectionListener_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel_2__new_1/1}} ¤ JL 2) ¤ J {{f:GenericModuleConfigurationJPanel__uget_genericProfilesJList/1}} ¤ JL 2
+    ◌ J {{f:jm_addListSelectionListener_1__hO__xListSelectionListener/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel_2__new_1/1}} ¤ JL 2) ¤ J {{f:GenericModuleConfigurationJPanel__uget_genericProfilesJList/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -247,7 +247,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel_3__new_1/1}} ¤ JL 2) ¤ J {{f:GenericModuleConfigurationJPanel__uget_newProfileJButton/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel_3__new_1/1}} ¤ JL 2) ¤ J {{f:GenericModuleConfigurationJPanel__uget_newProfileJButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -259,11 +259,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel_4__new_1/1}} ¤ JL 2) ¤ J {{f:GenericModuleConfigurationJPanel__uget_deleteProfileJButton/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel_4__new_1/1}} ¤ JL 2) ¤ J {{f:GenericModuleConfigurationJPanel__uget_deleteProfileJButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setPreferredSize_1__hO/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂100 ¤ 1000) ¤ J {{f:GenericModuleConfigurationJPanel__uget_jPanel1/1}} ¤ JL 2
+    ◌ J {{f:jm_setPreferredSize_1__hO__xDimension/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂100 ¤ 1000) ¤ J {{f:GenericModuleConfigurationJPanel__uget_jPanel1/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -279,11 +279,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMargin_1__hO/2}} ⊂⊙(J {{f:Insets__new_4/4}} ˜⊂0 ˜⊂0 ˜⊂0 ¤ 0) ¤ J {{f:GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton/1}} ¤ JL 2
+    ◌ J {{f:jm_setMargin_1__hO__xInsets/2}} ⊂⊙(J {{f:Insets__new_4/4}} ˜⊂0 ˜⊂0 ˜⊂0 ¤ 0) ¤ J {{f:GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel_5__new_1/1}} ¤ JL 2) ¤ J {{f:GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel_5__new_1/1}} ¤ JL 2) ¤ J {{f:GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -307,11 +307,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMargin_1__hO/2}} ⊂⊙(J {{f:Insets__new_4/4}} ˜⊂0 ˜⊂0 ˜⊂0 ¤ 0) ¤ J {{f:GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton/1}} ¤ JL 2
+    ◌ J {{f:jm_setMargin_1__hO__xInsets/2}} ⊂⊙(J {{f:Insets__new_4/4}} ˜⊂0 ˜⊂0 ˜⊂0 ¤ 0) ¤ J {{f:GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel_6__new_1/1}} ¤ JL 2) ¤ J {{f:GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel_6__new_1/1}} ¤ JL 2) ¤ J {{f:GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -327,11 +327,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMargin_1__hO/2}} ⊂⊙(J {{f:Insets__new_4/4}} ˜⊂0 ˜⊂0 ˜⊂0 ¤ 0) ¤ J {{f:GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox/1}} ¤ JL 2
+    ◌ J {{f:jm_setMargin_1__hO__xInsets/2}} ⊂⊙(J {{f:Insets__new_4/4}} ˜⊂0 ˜⊂0 ˜⊂0 ¤ 0) ¤ J {{f:GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel_7__new_1/1}} ¤ JL 2) ¤ J {{f:GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel_7__new_1/1}} ¤ JL 2) ¤ J {{f:GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -347,11 +347,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMargin_1__hO/2}} ⊂⊙(J {{f:Insets__new_4/4}} ˜⊂0 ˜⊂0 ˜⊂0 ¤ 0) ¤ J {{f:GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox/1}} ¤ JL 2
+    ◌ J {{f:jm_setMargin_1__hO__xInsets/2}} ⊂⊙(J {{f:Insets__new_4/4}} ˜⊂0 ˜⊂0 ˜⊂0 ¤ 0) ¤ J {{f:GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel_8__new_1/1}} ¤ JL 2) ¤ J {{f:GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel_8__new_1/1}} ¤ JL 2) ¤ J {{f:GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -367,15 +367,15 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} JAL 4 ¤ J {{f:GenericModuleConfigurationJPanel__uget_jPanel1/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGroupLayout/2}} JAL 4 ¤ J {{f:GenericModuleConfigurationJPanel__uget_jPanel1/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_2__hII/3}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂22 ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_jLabel3/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_jLabel2/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 4) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ JL 4
+    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_2__hII/3}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂22 ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_jLabel3/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJCheckBox/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJCheckBox/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJRadioButton/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_jLabel2/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJRadioButton/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 4) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_2__hII/3}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂106 ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂7 ˜⊂7 ˜⊂7 ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_jLabel3/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂7 ˜⊂7 ˜⊂7 ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_jLabel2/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 4) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ JL 4
+    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_2__hII/3}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂106 ¤ J {{f:jm_addComponent_1__hO__xJCheckBox/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO__xJCheckBox/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂7 ˜⊂7 ˜⊂7 ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_jLabel3/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO__xJRadioButton/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO__xJRadioButton/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂7 ˜⊂7 ˜⊂7 ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_jLabel2/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 4) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
@@ -383,19 +383,19 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} JAL 5 ¤ J {{f:GenericModuleConfigurationJPanel__uget_genericProfilesJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGroupLayout/2}} JAL 5 ¤ J {{f:GenericModuleConfigurationJPanel__uget_genericProfilesJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUII/5}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂119 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_jPanel1/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_genericProfilesJScrollPane/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 5) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_deleteProfileJButton/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_newProfileJButton/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 5) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 5) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 5) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 5) ¤ JL 5
+    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUII/5}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂119 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_jPanel1/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_genericProfilesJScrollPane/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 5) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJButton/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_deleteProfileJButton/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO__xJButton/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_newProfileJButton/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 5) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 5) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 5) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 5) ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUII/5}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂246 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_genericProfilesJScrollPane/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_4__hOUII/5}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂246 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_jPanel1/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 5) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_deleteProfileJButton/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_newProfileJButton/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 5) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 5) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 5) ¤ JL 5
+    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUII/5}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂246 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_genericProfilesJScrollPane/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_4__hOUII/5}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂246 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_jPanel1/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 5) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJButton/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_deleteProfileJButton/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJButton/2}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_newProfileJButton/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 5) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 5) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 5) ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addTab_2__hSO/3}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_genericProfilesJPanel/1}} ¤ JL 2) ˜⊂{{l:jls_5f9ea8e3c43fa866}} ¤ J {{f:GenericModuleConfigurationJPanel__uget_genericJTabbedPane/1}} ¤ JL 2
+    ◌ J {{f:jm_addTab_2__hSO__xString_JPanel/3}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_genericProfilesJPanel/1}} ¤ JL 2) ˜⊂{{l:jls_5f9ea8e3c43fa866}} ¤ J {{f:GenericModuleConfigurationJPanel__uget_genericJTabbedPane/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -403,7 +403,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} JAL 6 ¤ J {{f:GenericModuleConfigurationJPanel__uget_blankGenericProfileActionsJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGroupLayout/2}} JAL 6 ¤ J {{f:GenericModuleConfigurationJPanel__uget_blankGenericProfileActionsJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -415,7 +415,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addTab_2__hSO/3}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_blankGenericProfileActionsJPanel/1}} ¤ JL 2) ˜⊂{{l:jls_a1507132c00bfcd5}} ¤ J {{f:GenericModuleConfigurationJPanel__uget_genericJTabbedPane/1}} ¤ JL 2
+    ◌ J {{f:jm_addTab_2__hSO__xString_JPanel/3}} ⊂⊙(J {{f:GenericModuleConfigurationJPanel__uget_blankGenericProfileActionsJPanel/1}} ¤ JL 2) ˜⊂{{l:jls_a1507132c00bfcd5}} ¤ J {{f:GenericModuleConfigurationJPanel__uget_genericJTabbedPane/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -428,7 +428,7 @@
   Jret
 )
 # jend
-# jfn GenericModuleConfigurationJPanel__m_savedCaptureJRadioButtonActionPerformed_1__pO 2
+# jfn GenericModuleConfigurationJPanel__m_savedCaptureJRadioButtonActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -478,7 +478,7 @@
   Jret
 )
 # jend
-# jfn GenericModuleConfigurationJPanel__m_screenCaptureJRadioButtonActionPerformed_1__pO 2
+# jfn GenericModuleConfigurationJPanel__m_screenCaptureJRadioButtonActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -528,7 +528,7 @@
   Jret
 )
 # jend
-# jfn GenericModuleConfigurationJPanel__m_captureMotionAnalysisJCheckBoxActionPerformed_1__pO 2
+# jfn GenericModuleConfigurationJPanel__m_captureMotionAnalysisJCheckBoxActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -567,7 +567,7 @@
   Jret
 )
 # jend
-# jfn GenericModuleConfigurationJPanel__m_captureComparisonJCheckBoxActionPerformed_1__pO 2
+# jfn GenericModuleConfigurationJPanel__m_captureComparisonJCheckBoxActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -624,7 +624,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_setGenericProfileActions_1__hO/2}} ⊂⊙(J {{f:GenericProfileActions__new_2/2}} JAL 4 ¤ JL 5) ¤ J {{f:jm_getSelectedGenericProfile_0/1}} ¤ JL 2
+        ◌ J {{f:jm_setGenericProfileActions_1__hO__xGenericProfileActions/2}} ⊂⊙(J {{f:GenericProfileActions__new_2/2}} JAL 4 ¤ JL 5) ¤ J {{f:jm_getSelectedGenericProfile_0/1}} ¤ JL 2
         JX
       ) JZ
       ⨬(Jkeep|
@@ -675,7 +675,7 @@
       ◌ J {{f:jm_setSelectedValue_2__hUZ/3}} ˜⊂1 ⊂⊙(J {{f:jm_getElementAt_1__hI/2}} ˜⊂0 ¤ J {{f:jm_getModel_0/1}} ¤ J {{f:GenericModuleConfigurationJPanel__uget_genericProfilesJList/1}} ¤ JL 2) ¤ J {{f:GenericModuleConfigurationJPanel__uget_genericProfilesJList/1}} ¤ JL 2
       JX
       ⨬(Jkeep|
-        ◌ J {{f:jm_updateProfileUI_1__hO/2}} ⊂⊙(J {{f:jm_getElementAt_1__hI/2}} ˜⊂0 ¤ J {{f:jm_getModel_0/1}} ¤ J {{f:GenericModuleConfigurationJPanel__uget_genericProfilesJList/1}} ¤ JL 2) ¤ JL 2
+        ◌ J {{f:jm_updateProfileUI_1__hO__xString/2}} ⊂⊙(J {{f:jm_getElementAt_1__hI/2}} ˜⊂0 ¤ J {{f:jm_getModel_0/1}} ¤ J {{f:GenericModuleConfigurationJPanel__uget_genericProfilesJList/1}} ¤ JL 2) ¤ JL 2
         JX
       ) JZ
     ) > 0 J {{f:jm_getSize_0/1}} ¤ J {{f:jm_getModel_0/1}} ¤ J {{f:GenericModuleConfigurationJPanel__uget_genericProfilesJList/1}} ¤ JL 2
@@ -810,7 +810,7 @@
   Jret
 )
 # jend
-# jfn GenericModuleConfigurationJPanel__m_setBlankGenericProfileActionsJPanel_1__pO 2
+# jfn GenericModuleConfigurationJPanel__m_setBlankGenericProfileActionsJPanel_1__pO__xJPanel 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -829,7 +829,7 @@
   Jret
 )
 # jend
-# jfn GenericModuleConfigurationJPanel__m_setGenericProfiles_1__pO 2
+# jfn GenericModuleConfigurationJPanel__m_setGenericProfiles_1__pO__xGenericProfiles 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -848,7 +848,7 @@
   Jret
 )
 # jend
-# jfn GenericModuleConfigurationJPanel__m_setSelectedGenericProfile_1__pO 2
+# jfn GenericModuleConfigurationJPanel__m_setSelectedGenericProfile_1__pO__xGenericProfile 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -857,7 +857,7 @@
   Jret
 )
 # jend
-# jfn GenericModuleConfigurationJPanel__m_genericProfilesJListValueChanged_1__pO 2
+# jfn GenericModuleConfigurationJPanel__m_genericProfilesJListValueChanged_1__pO__xListSelectionEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -891,7 +891,7 @@
   Jret
 )
 # jend
-# jfn GenericModuleConfigurationJPanel__m_deleteProfileJButtonActionPerformed_1__pO 2
+# jfn GenericModuleConfigurationJPanel__m_deleteProfileJButtonActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -945,7 +945,7 @@
   Jret
 )
 # jend
-# jfn GenericModuleConfigurationJPanel__m_okNewProfileJButtonActionPerformed_1__pO 2
+# jfn GenericModuleConfigurationJPanel__m_okNewProfileJButtonActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -995,7 +995,7 @@
   Jret
 )
 # jend
-# jfn GenericModuleConfigurationJPanel__m_newProfileJButtonActionPerformed_1__pO 2
+# jfn GenericModuleConfigurationJPanel__m_newProfileJButtonActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1041,11 +1041,11 @@
   Jret
 )
 # jend
-# jfn GenericModuleConfigurationJPanel_1__m_actionPerformed_1__pO 2
+# jfn GenericModuleConfigurationJPanel_1__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:GenericModuleConfigurationJPanel_1__u_okNewProfileJButtonActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:GenericModuleConfigurationJPanel_1__u_okNewProfileJButtonActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1087,11 +1087,11 @@
   Jret
 )
 # jend
-# jfn GenericModuleConfigurationJPanel_2__m_valueChanged_1__pO 2
+# jfn GenericModuleConfigurationJPanel_2__m_valueChanged_1__pO__xListSelectionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:GenericModuleConfigurationJPanel_2__u_genericProfilesJListValueChanged_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:GenericModuleConfigurationJPanel_2__u_genericProfilesJListValueChanged_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1133,11 +1133,11 @@
   Jret
 )
 # jend
-# jfn GenericModuleConfigurationJPanel_3__m_actionPerformed_1__pO 2
+# jfn GenericModuleConfigurationJPanel_3__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:GenericModuleConfigurationJPanel_3__u_newProfileJButtonActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:GenericModuleConfigurationJPanel_3__u_newProfileJButtonActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1179,11 +1179,11 @@
   Jret
 )
 # jend
-# jfn GenericModuleConfigurationJPanel_4__m_actionPerformed_1__pO 2
+# jfn GenericModuleConfigurationJPanel_4__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:GenericModuleConfigurationJPanel_4__u_deleteProfileJButtonActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:GenericModuleConfigurationJPanel_4__u_deleteProfileJButtonActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1225,11 +1225,11 @@
   Jret
 )
 # jend
-# jfn GenericModuleConfigurationJPanel_5__m_actionPerformed_1__pO 2
+# jfn GenericModuleConfigurationJPanel_5__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:GenericModuleConfigurationJPanel_5__u_screenCaptureJRadioButtonActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:GenericModuleConfigurationJPanel_5__u_screenCaptureJRadioButtonActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1271,11 +1271,11 @@
   Jret
 )
 # jend
-# jfn GenericModuleConfigurationJPanel_6__m_actionPerformed_1__pO 2
+# jfn GenericModuleConfigurationJPanel_6__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:GenericModuleConfigurationJPanel_6__u_savedCaptureJRadioButtonActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:GenericModuleConfigurationJPanel_6__u_savedCaptureJRadioButtonActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1317,11 +1317,11 @@
   Jret
 )
 # jend
-# jfn GenericModuleConfigurationJPanel_7__m_actionPerformed_1__pO 2
+# jfn GenericModuleConfigurationJPanel_7__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:GenericModuleConfigurationJPanel_7__u_captureMotionAnalysisJCheckBoxActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:GenericModuleConfigurationJPanel_7__u_captureMotionAnalysisJCheckBoxActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1363,11 +1363,11 @@
   Jret
 )
 # jend
-# jfn GenericModuleConfigurationJPanel_8__m_actionPerformed_1__pO 2
+# jfn GenericModuleConfigurationJPanel_8__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:GenericModuleConfigurationJPanel_8__u_captureComparisonJCheckBoxActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:GenericModuleConfigurationJPanel_8__u_captureComparisonJCheckBoxActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

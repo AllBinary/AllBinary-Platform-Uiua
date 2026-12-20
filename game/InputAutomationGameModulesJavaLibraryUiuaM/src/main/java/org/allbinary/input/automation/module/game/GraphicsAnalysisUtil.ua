@@ -102,7 +102,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 14 J {{f:jm_get_1__hO/2}} JAL 12 ¤ JL 13
+      JS 14 J {{f:jm_get_1__hO__xInteger/2}} JAL 12 ¤ JL 13
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

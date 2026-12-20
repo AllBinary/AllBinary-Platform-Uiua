@@ -138,7 +138,7 @@
       JX
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_processPressedMotionEvent_3__hOII/4}} JAL 10 JAL 9 JAL 11 ¤ J {{f:AllMotionRecognizer__uget_motionGestureRecognizer/1}} ¤ JL 2
+      ◌ J {{f:jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int/4}} JAL 10 JAL 9 JAL 11 ¤ J {{f:AllMotionRecognizer__uget_motionGestureRecognizer/1}} ¤ JL 2
       JX
     ) JZ
   ) ˜=0 J {{f:AllMotionRecognizer__uget_touchButtonProcessing/1}} ¤ JL 2
@@ -169,7 +169,7 @@
       JX
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_processReleasedMotionEvent_3__hOII/4}} JAL 10 JAL 9 JAL 11 ¤ J {{f:AllMotionRecognizer__uget_motionGestureRecognizer/1}} ¤ JL 2
+      ◌ J {{f:jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int/4}} JAL 10 JAL 9 JAL 11 ¤ J {{f:AllMotionRecognizer__uget_motionGestureRecognizer/1}} ¤ JL 2
       JX
     ) JZ
   ) ˜=0 J {{f:AllMotionRecognizer__uget_touchButtonProcessing/1}} ¤ JL 2
@@ -208,7 +208,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_processDraggedMotionEvent_3__hOII/4}} JAL 10 JAL 9 JAL 11 ¤ J {{f:AllMotionRecognizer__uget_motionGestureRecognizer/1}} ¤ JL 2
+        ◌ J {{f:jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int/4}} JAL 10 JAL 9 JAL 11 ¤ J {{f:AllMotionRecognizer__uget_motionGestureRecognizer/1}} ¤ JL 2
         JX
       ) JZ
     ) ˜=0 J {{f:AllMotionRecognizer__uget_touchButtonProcessing/1}} ¤ JL 2
@@ -242,7 +242,7 @@
       JX
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_processMovedMotionEvent_3__hOII/4}} JAL 10 JAL 9 JAL 11 ¤ J {{f:AllMotionRecognizer__uget_motionGestureRecognizer/1}} ¤ JL 2
+      ◌ J {{f:jm_processMovedMotionEvent_3__hOII__xCustomGPoint_int_int/4}} JAL 10 JAL 9 JAL 11 ¤ J {{f:AllMotionRecognizer__uget_motionGestureRecognizer/1}} ¤ JL 2
       JX
     ) JZ
   ) ⨬(≠ ⊙(J {{f:AllMotionRecognizer__uget_lastY/1}} ¤ JL 2) JL 8|Jyes) ≠ ⊙(J {{f:AllMotionRecognizer__uget_lastX/1}} ¤ JL 2) JL 7
@@ -270,7 +270,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_processScrolledMotionEvent_3__hOII/4}} JAL 10 JAL 9 JAL 11 ¤ J {{f:AllMotionRecognizer__uget_motionGestureRecognizer/1}} ¤ JL 2
+    ◌ J {{f:jm_processScrolledMotionEvent_3__hOII__xCustomGPoint_int_int/4}} JAL 10 JAL 9 JAL 11 ¤ J {{f:AllMotionRecognizer__uget_motionGestureRecognizer/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

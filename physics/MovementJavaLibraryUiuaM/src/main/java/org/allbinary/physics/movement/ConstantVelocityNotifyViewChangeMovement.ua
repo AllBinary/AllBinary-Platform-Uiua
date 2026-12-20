@@ -70,7 +70,7 @@
   Jret
 )
 # jend
-# jfn ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII 4
+# jfn ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int 4
 (|2.2
   JLocals 10
   JS 6 JL 3
@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII 5
+# jfn ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int 5
 (|2.2
   JLocals 15
   JS 7 JL 3
@@ -120,7 +120,7 @@
   Jret
 )
 # jend
-# jfn ConstantVelocityNotifyViewChangeMovement__m_process_1__pO 2
+# jfn ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer 2
 (|2.2
   JLocals 8
   JS 4 JL 3

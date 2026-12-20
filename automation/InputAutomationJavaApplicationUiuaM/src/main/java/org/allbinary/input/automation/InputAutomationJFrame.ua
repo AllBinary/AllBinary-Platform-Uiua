@@ -89,7 +89,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:InputAutomationJFrame__uset_helpSet/2}} ⊂⊙(J {{f:jm_getHelpSet_1__hO/2}} JAL 3 ¤ J {{f:JavaHelpUtil__s_getInstance_0/0}} []) ¤ JL 2
+    ◌ J {{f:InputAutomationJFrame__uset_helpSet/2}} ⊂⊙(J {{f:jm_getHelpSet_1__hO__xURL/2}} JAL 3 ¤ J {{f:JavaHelpUtil__s_getInstance_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -127,7 +127,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame__m_helpSetAdded_1__pO 2
+# jfn InputAutomationJFrame__m_helpSetAdded_1__pO__xHelpSetEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -139,7 +139,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame__m_helpSetRemoved_1__pO 2
+# jfn InputAutomationJFrame__m_helpSetRemoved_1__pO__xHelpSetEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -272,7 +272,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMinimumSize_1__hO/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂100 ¤ 200) ¤ J {{f:InputAutomationJFrame__uget_noModuleSelectedJDialog/1}} ¤ JL 2
+    ◌ J {{f:jm_setMinimumSize_1__hO__xDimension/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂100 ¤ 200) ¤ J {{f:InputAutomationJFrame__uget_noModuleSelectedJDialog/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -284,11 +284,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} JAL 3 ¤ J {{f:jm_getContentPane_0/1}} ¤ J {{f:InputAutomationJFrame__uget_noModuleSelectedJDialog/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGroupLayout/2}} JAL 3 ¤ J {{f:jm_getContentPane_0/1}} ¤ J {{f:InputAutomationJFrame__uget_noModuleSelectedJDialog/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_2__hUI/3}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:InputAutomationJFrame__uget_noModuleSelectedJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
+    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_2__hUI/3}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:InputAutomationJFrame__uget_noModuleSelectedJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|
@@ -300,7 +300,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMinimumSize_1__hO/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂215 ¤ 325) ¤ JL 2
+    ◌ J {{f:jm_setMinimumSize_1__hO__xDimension/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂215 ¤ 325) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -308,23 +308,23 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:InputAutomationJFrame__u_addWindowFocusListener_1__hO/2}} ⊂⊙(J {{f:InputAutomationJFrame_1__new_1/1}} ¤ JL 2) ¤ JL 2
+    ◌ J {{f:InputAutomationJFrame__u_addWindowFocusListener_1__hO__xWindowFocusListener/2}} ⊂⊙(J {{f:InputAutomationJFrame_1__new_1/1}} ¤ JL 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:InputAutomationJFrame__u_addFocusListener_1__hO/2}} ⊂⊙(J {{f:InputAutomationJFrame_2__new_1/1}} ¤ JL 2) ¤ JL 2
+    ◌ J {{f:InputAutomationJFrame__u_addFocusListener_1__hO__xFocusAdapter/2}} ⊂⊙(J {{f:InputAutomationJFrame_2__new_1/1}} ¤ JL 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMinimumSize_1__hO/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂200 ¤ 320) ¤ J {{f:InputAutomationJFrame__uget_gameRobotJTabbedPane/1}} ¤ JL 2
+    ◌ J {{f:jm_setMinimumSize_1__hO__xDimension/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂200 ¤ 320) ¤ J {{f:InputAutomationJFrame__uget_gameRobotJTabbedPane/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMinimumSize_1__hO/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂0 ¤ 200) ¤ J {{f:InputAutomationJFrame__uget_inputAutomationModuleJList/1}} ¤ JL 2
+    ◌ J {{f:jm_setMinimumSize_1__hO__xDimension/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂0 ¤ 200) ¤ J {{f:InputAutomationJFrame__uget_inputAutomationModuleJList/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addListSelectionListener_1__hO/2}} ⊂⊙(J {{f:InputAutomationJFrame_3__new_1/1}} ¤ JL 2) ¤ J {{f:InputAutomationJFrame__uget_inputAutomationModuleJList/1}} ¤ JL 2
+    ◌ J {{f:jm_addListSelectionListener_1__hO__xListSelectionListener/2}} ⊂⊙(J {{f:InputAutomationJFrame_3__new_1/1}} ¤ JL 2) ¤ J {{f:InputAutomationJFrame__uget_inputAutomationModuleJList/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -336,7 +336,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} JAL 4 ¤ J {{f:InputAutomationJFrame__uget_inputAutomationModuleJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGroupLayout/2}} JAL 4 ¤ J {{f:InputAutomationJFrame__uget_inputAutomationModuleJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -348,7 +348,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addTab_2__hSO/3}} ⊂⊙(J {{f:InputAutomationJFrame__uget_inputAutomationModuleJPanel/1}} ¤ JL 2) ˜⊂{{l:jls_5a2c5f634d1becac}} ¤ J {{f:InputAutomationJFrame__uget_gameRobotJTabbedPane/1}} ¤ JL 2
+    ◌ J {{f:jm_addTab_2__hSO__xString_JPanel/3}} ⊂⊙(J {{f:InputAutomationJFrame__uget_inputAutomationModuleJPanel/1}} ¤ JL 2) ˜⊂{{l:jls_5a2c5f634d1becac}} ¤ J {{f:InputAutomationJFrame__uget_gameRobotJTabbedPane/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -356,7 +356,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} JAL 5 ¤ J {{f:InputAutomationJFrame__uget_automationModuleConfigurationJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGroupLayout/2}} JAL 5 ¤ J {{f:InputAutomationJFrame__uget_automationModuleConfigurationJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -368,7 +368,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addTab_2__hSO/3}} ⊂⊙(J {{f:InputAutomationJFrame__uget_automationModuleConfigurationJPanel/1}} ¤ JL 2) ˜⊂{{l:jls_2fa2f8fae260cfef}} ¤ J {{f:InputAutomationJFrame__uget_gameRobotJTabbedPane/1}} ¤ JL 2
+    ◌ J {{f:jm_addTab_2__hSO__xString_JPanel/3}} ⊂⊙(J {{f:InputAutomationJFrame__uget_automationModuleConfigurationJPanel/1}} ¤ JL 2) ˜⊂{{l:jls_2fa2f8fae260cfef}} ¤ J {{f:InputAutomationJFrame__uget_gameRobotJTabbedPane/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -384,7 +384,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:InputAutomationJFrame_4__new_1/1}} ¤ JL 2) ¤ J {{f:InputAutomationJFrame__uget_startJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:InputAutomationJFrame_4__new_1/1}} ¤ JL 2) ¤ J {{f:InputAutomationJFrame__uget_startJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -396,7 +396,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:InputAutomationJFrame_5__new_1/1}} ¤ JL 2) ¤ J {{f:InputAutomationJFrame__uget_stopJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:InputAutomationJFrame_5__new_1/1}} ¤ JL 2) ¤ J {{f:InputAutomationJFrame__uget_stopJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -412,7 +412,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:InputAutomationJFrame_6__new_1/1}} ¤ JL 2) ¤ J {{f:InputAutomationJFrame__uget_optionsJMenu/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:InputAutomationJFrame_6__new_1/1}} ¤ JL 2) ¤ J {{f:InputAutomationJFrame__uget_optionsJMenu/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -428,7 +428,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:InputAutomationJFrame_7__new_1/1}} ¤ JL 2) ¤ J {{f:InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:InputAutomationJFrame_7__new_1/1}} ¤ JL 2) ¤ J {{f:InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -448,7 +448,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:InputAutomationJFrame_8__new_1/1}} ¤ JL 2) ¤ J {{f:InputAutomationJFrame__uget_helpJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:InputAutomationJFrame_8__new_1/1}} ¤ JL 2) ¤ J {{f:InputAutomationJFrame__uget_helpJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -460,7 +460,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:InputAutomationJFrame_9__new_1/1}} ¤ JL 2) ¤ J {{f:InputAutomationJFrame__uget_updatesJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:InputAutomationJFrame_9__new_1/1}} ¤ JL 2) ¤ J {{f:InputAutomationJFrame__uget_updatesJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -472,7 +472,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:InputAutomationJFrame_10__new_1/1}} ¤ JL 2) ¤ J {{f:InputAutomationJFrame__uget_subscriptionJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:InputAutomationJFrame_10__new_1/1}} ¤ JL 2) ¤ J {{f:InputAutomationJFrame__uget_subscriptionJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -484,7 +484,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:InputAutomationJFrame_11__new_1/1}} ¤ JL 2) ¤ J {{f:InputAutomationJFrame__uget_modulesJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:InputAutomationJFrame_11__new_1/1}} ¤ JL 2) ¤ J {{f:InputAutomationJFrame__uget_modulesJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -496,7 +496,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:InputAutomationJFrame_12__new_1/1}} ¤ JL 2) ¤ J {{f:InputAutomationJFrame__uget_aboutJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:InputAutomationJFrame_12__new_1/1}} ¤ JL 2) ¤ J {{f:InputAutomationJFrame__uget_aboutJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -516,7 +516,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} JAL 6 ¤ J {{f:InputAutomationJFrame__u_getContentPane_0/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGroupLayout/2}} JAL 6 ¤ J {{f:InputAutomationJFrame__u_getContentPane_0/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -537,7 +537,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO 2
+# jfn InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -567,7 +567,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO 2
+# jfn InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -597,7 +597,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO 2
+# jfn InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -617,7 +617,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO 2
+# jfn InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -647,7 +647,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO 2
+# jfn InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -659,7 +659,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO 2
+# jfn InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -667,7 +667,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO 2
+# jfn InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -675,7 +675,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame__m_formWindowLostFocus_1__pO 2
+# jfn InputAutomationJFrame__m_formWindowLostFocus_1__pO__xAwtWindowEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -687,7 +687,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame__m_formWindowGainedFocus_1__pO 2
+# jfn InputAutomationJFrame__m_formWindowGainedFocus_1__pO__xAwtWindowEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -711,7 +711,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame__m_formFocusLost_1__pO 2
+# jfn InputAutomationJFrame__m_formFocusLost_1__pO__xAwtFocusEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -719,7 +719,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame__m_formFocusGained_1__pO 2
+# jfn InputAutomationJFrame__m_formFocusGained_1__pO__xAwtFocusEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -727,7 +727,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO 2
+# jfn InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO__xListSelectionEvent 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -794,7 +794,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO 2
+# jfn InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -815,7 +815,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO 2
+# jfn InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -926,7 +926,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:URLGLOBALS__s_init_1__hO/1}} ¤ JL 4
+    ◌ J {{f:URLGLOBALS__s_init_1__hO__xAppUrlGlobals/1}} ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
@@ -934,7 +934,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:EventQueue__s_invokeLater_1__hO/1}} ¤ J {{f:InputAutomationJFrame_13__new_2/2}} JAL 3 ¤ 0
+    ◌ J {{f:EventQueue__s_invokeLater_1__hO__xARunnable/1}} ¤ J {{f:InputAutomationJFrame_13__new_2/2}} JAL 3 ¤ 0
     JX
   ) JZ
   ⨬(Jkeep|
@@ -966,7 +966,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO 2
+# jfn InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO__xJPanel 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -975,7 +975,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame__m_onAdd_1__pO 2
+# jfn InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationRobotChangeEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -1009,7 +1009,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame__m_onRemove_1__pO 2
+# jfn InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationRobotChangeEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -1043,7 +1043,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame__m_onAdd_1__pO 2
+# jfn InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationConfigurationModuleChangeEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -1081,7 +1081,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame__m_onRemove_1__pO 2
+# jfn InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationConfigurationModuleChangeEvent 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -1185,11 +1185,11 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame_1__m_windowGainedFocus_1__pO 2
+# jfn InputAutomationJFrame_1__m_windowGainedFocus_1__pO__xAwtWindowEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:InputAutomationJFrame_1__u_formWindowGainedFocus_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:InputAutomationJFrame_1__u_formWindowGainedFocus_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1197,11 +1197,11 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame_1__m_windowLostFocus_1__pO 2
+# jfn InputAutomationJFrame_1__m_windowLostFocus_1__pO__xAwtWindowEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:InputAutomationJFrame_1__u_formWindowLostFocus_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:InputAutomationJFrame_1__u_formWindowLostFocus_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1243,11 +1243,11 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame_2__m_focusGained_1__pO 2
+# jfn InputAutomationJFrame_2__m_focusGained_1__pO__xAwtFocusEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:InputAutomationJFrame_2__u_formFocusGained_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:InputAutomationJFrame_2__u_formFocusGained_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1255,11 +1255,11 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame_2__m_focusLost_1__pO 2
+# jfn InputAutomationJFrame_2__m_focusLost_1__pO__xAwtFocusEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:InputAutomationJFrame_2__u_formFocusLost_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:InputAutomationJFrame_2__u_formFocusLost_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1301,11 +1301,11 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame_3__m_valueChanged_1__pO 2
+# jfn InputAutomationJFrame_3__m_valueChanged_1__pO__xListSelectionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:InputAutomationJFrame_3__u_inputAutomationModuleJListValueChanged_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:InputAutomationJFrame_3__u_inputAutomationModuleJListValueChanged_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1347,11 +1347,11 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame_4__m_actionPerformed_1__pO 2
+# jfn InputAutomationJFrame_4__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:InputAutomationJFrame_4__u_startJMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:InputAutomationJFrame_4__u_startJMenuItemActionPerformed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1393,11 +1393,11 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame_5__m_actionPerformed_1__pO 2
+# jfn InputAutomationJFrame_5__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:InputAutomationJFrame_5__u_stopJMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:InputAutomationJFrame_5__u_stopJMenuItemActionPerformed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1439,11 +1439,11 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame_6__m_actionPerformed_1__pO 2
+# jfn InputAutomationJFrame_6__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:InputAutomationJFrame_6__u_optionsJMenuActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:InputAutomationJFrame_6__u_optionsJMenuActionPerformed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1485,11 +1485,11 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame_7__m_actionPerformed_1__pO 2
+# jfn InputAutomationJFrame_7__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:InputAutomationJFrame_7__u_stopOnFocusJCheckBoxMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:InputAutomationJFrame_7__u_stopOnFocusJCheckBoxMenuItemActionPerformed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1531,11 +1531,11 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame_8__m_actionPerformed_1__pO 2
+# jfn InputAutomationJFrame_8__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:InputAutomationJFrame_8__u_helpJMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:InputAutomationJFrame_8__u_helpJMenuItemActionPerformed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1577,11 +1577,11 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame_9__m_actionPerformed_1__pO 2
+# jfn InputAutomationJFrame_9__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:InputAutomationJFrame_9__u_updatesJMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:InputAutomationJFrame_9__u_updatesJMenuItemActionPerformed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1623,11 +1623,11 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame_10__m_actionPerformed_1__pO 2
+# jfn InputAutomationJFrame_10__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:InputAutomationJFrame_10__u_subscriptionJMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:InputAutomationJFrame_10__u_subscriptionJMenuItemActionPerformed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1669,11 +1669,11 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame_11__m_actionPerformed_1__pO 2
+# jfn InputAutomationJFrame_11__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:InputAutomationJFrame_11__u_modulesJMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:InputAutomationJFrame_11__u_modulesJMenuItemActionPerformed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1715,11 +1715,11 @@
   Jret
 )
 # jend
-# jfn InputAutomationJFrame_12__m_actionPerformed_1__pO 2
+# jfn InputAutomationJFrame_12__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:InputAutomationJFrame_12__u_aboutJMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:InputAutomationJFrame_12__u_aboutJMenuItemActionPerformed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

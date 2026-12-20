@@ -64,7 +64,7 @@
   Jret
 )
 # jend
-# jfn SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO 2
+# jfn SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -76,7 +76,7 @@
   Jret
 )
 # jend
-# jfn SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO 2
+# jfn SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -85,7 +85,7 @@
     JS 6 J {{f:jm_getGameKeyEvent_0/1}} ¤ JL 5
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 6 ¤ J {{f:PressGameKeyEventHandler__s_getInstance_0/0}} []
+      ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 6 ¤ J {{f:PressGameKeyEventHandler__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

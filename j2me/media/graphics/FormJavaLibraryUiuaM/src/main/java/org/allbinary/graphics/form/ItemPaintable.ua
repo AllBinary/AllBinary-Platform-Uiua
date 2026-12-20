@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn ItemPaintable__m_paint_4__pOIII 5
+# jfn ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3

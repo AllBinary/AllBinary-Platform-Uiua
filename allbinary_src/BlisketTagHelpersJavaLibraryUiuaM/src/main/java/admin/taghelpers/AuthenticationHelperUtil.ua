@@ -94,7 +94,7 @@
   Jret
 )
 # jend
-# jfn AuthenticationHelperUtil__m_isAuthorized_2__pOS 3
+# jfn AuthenticationHelperUtil__m_isAuthorized_2__pOS__xAuthenticationHelper_String 3
 (|2.2
   JLocals 13
   JS 5 JL 3
@@ -150,7 +150,7 @@
       ⨬(Jkeep|
         JR 1
       ) JZ
-    ) ≠0 J {{f:jm_contains_1__hO/2}} JAL 12 ¤ JL 10
+    ) ≠0 J {{f:jm_contains_1__hO__xBasicUserRole/2}} JAL 12 ¤ JL 10
   ) JZ
   ⨬(Jkeep|
     JR 0

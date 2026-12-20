@@ -50,11 +50,11 @@
   ) JZ
   ⨬(Jkeep|
     ◌ J {{f:Line__uset_p2/2}} ⊂⊙(J {{f:Line__uget_p1/1}} ¤ JL 2) ¤ JL 2
-    ◌ J {{f:jm_setP1_1__hO/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_setP1_1__hO__xGPoint/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setP2_1__hO/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:jm_setP2_1__hO__xGPoint/2}} JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -141,7 +141,7 @@
   Jret
 )
 # jend
-# jfn Line__m_setP1_1__pO 2
+# jfn Line__m_setP1_1__pO__xGPoint 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -154,7 +154,7 @@
   Jret
 )
 # jend
-# jfn Line__m_setP2_1__pO 2
+# jfn Line__m_setP2_1__pO__xGPoint 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -63,11 +63,11 @@
   Jret
 )
 # jend
-# jfn AdvertisementCampaigns__m_add_1__pO 2
+# jfn AdvertisementCampaigns__m_add_1__pO__xAdvertisementInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AdvertisementCampaigns__uget_advertisementsVector/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xAdvertisementInterface/2}} JAL 4 ¤ J {{f:AdvertisementCampaigns__uget_advertisementsVector/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -106,7 +106,7 @@
   Jret
 )
 # jend
-# jfn AdvertisementCampaigns__m_search_1__pO 2
+# jfn AdvertisementCampaigns__m_search_1__pO__xAdvertisementSearchInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

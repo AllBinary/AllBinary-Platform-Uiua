@@ -95,16 +95,16 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellPositionEventHandler__m_addListener_1__pO 2
+# jfn GeographicMapCellPositionEventHandler__m_addListener_1__pO__xMiniMapLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ⨬(
     Jkeep
   |
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:GeographicMapCellPositionEventHandler__uget_list/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xMiniMapLayer/2}} JAL 4 ¤ J {{f:GeographicMapCellPositionEventHandler__uget_list/1}} ¤ JL 2
     JX
-  ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:GeographicMapCellPositionEventHandler__uget_list/1}} ¤ JL 2
+  ) ˜=0 J {{f:jm_contains_1__hO__xMiniMapLayer/2}} JAL 4 ¤ J {{f:GeographicMapCellPositionEventHandler__uget_list/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -126,14 +126,14 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellPositionEventHandler__m_removeListener_1__pO 2
+# jfn GeographicMapCellPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:GeographicMapCellPositionEventHandler__uget_list/1}} ¤ JL 2
+  ◌ J {{f:jm_remove_1__hO__xEventListenerInterface/2}} JAL 4 ¤ J {{f:GeographicMapCellPositionEventHandler__uget_list/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:BasicEventHandler__m_removeListener_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -142,7 +142,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellPositionEventHandler__m_fireEvent_1__pO 2
+# jfn GeographicMapCellPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -156,7 +156,7 @@
         JS 7 J {{f:jm_get_1__hI/2}} JAL 5 ¤ J {{f:GeographicMapCellPositionEventHandler__uget_list/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
-          ◌ J {{f:jm_onGeographicMapCellPositionEvent_1__hO/2}} JAL 4 ¤ JL 7
+          ◌ J {{f:jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent/2}} JAL 4 ¤ JL 7
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -182,7 +182,7 @@
   JCB
   JX
   ⨬(Jkeep|
-    ◌ J {{f:BasicEventHandler__m_fireEvent_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -191,7 +191,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO 2
+# jfn GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 14
   JS 4 JL 3
@@ -206,7 +206,7 @@
         JS 8 J {{f:jm_get_1__hI/2}} JAL 6 ¤ J {{f:GeographicMapCellPositionEventHandler__uget_list/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
-          ◌ J {{f:jm_onRemoveGeographicMapCellPositionEvent_1__hO/2}} JAL 4 ¤ JL 8
+          ◌ J {{f:jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent/2}} JAL 4 ¤ JL 8
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -250,7 +250,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
             JS 11 JL 10
-            ◌ J {{f:jm_onRemoveGeographicMapCellPositionEvent_1__hO/2}} JAL 4 ¤ JL 11
+            ◌ J {{f:jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent/2}} JAL 4 ¤ JL 11
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
@@ -282,13 +282,13 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellPositionEventHandler__m_process_2__pOO 3
+# jfn GeographicMapCellPositionEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface 3
 (|2.2
   JLocals 8
   JS 5 JL 3
   JS 6 JL 4
   JS 7 JL 6
-  ◌ J {{f:jm_onGeographicMapCellPositionEvent_1__hO/2}} JAL 5 ¤ JL 7
+  ◌ J {{f:jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent/2}} JAL 5 ¤ JL 7
   JX
   ⨬(Jkeep|
     JR 0

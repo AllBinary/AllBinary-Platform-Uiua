@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn ColorUtil__m_isGreyishOrWhiteLike_1__pO 2
+# jfn ColorUtil__m_isGreyishOrWhiteLike_1__pO__xColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -103,7 +103,7 @@
   Jret
 )
 # jend
-# jfn ColorUtil__m_isDark_1__pO 2
+# jfn ColorUtil__m_isDark_1__pO__xColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3

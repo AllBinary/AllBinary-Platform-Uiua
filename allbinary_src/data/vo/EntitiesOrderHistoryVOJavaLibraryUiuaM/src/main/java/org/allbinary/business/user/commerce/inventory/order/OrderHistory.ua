@@ -123,19 +123,19 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:Order__m_setUserComments_1__hO/2}} ⊂⊙(J {{f:jm_getUserComments_0/1}} ¤ JL 6) ¤ JL 2
+    ◌ J {{f:Order__m_setUserComments_1__hO__xString/2}} ⊂⊙(J {{f:jm_getUserComments_0/1}} ¤ JL 6) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:Order__m_setUserCancelComments_1__hO/2}} ⊂⊙(J {{f:jm_getUserCancelComments_0/1}} ¤ JL 6) ¤ JL 2
+    ◌ J {{f:Order__m_setUserCancelComments_1__hO__xString/2}} ⊂⊙(J {{f:jm_getUserCancelComments_0/1}} ¤ JL 6) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:Order__m_setStoreComments_1__hO/2}} ⊂⊙(J {{f:jm_getStoreComments_0/1}} ¤ JL 6) ¤ JL 2
+    ◌ J {{f:Order__m_setStoreComments_1__hO__xString/2}} ⊂⊙(J {{f:jm_getStoreComments_0/1}} ¤ JL 6) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:Order__m_setStoreCancelComments_1__hO/2}} ⊂⊙(J {{f:jm_getStoreCancelComments_0/1}} ¤ JL 6) ¤ JL 2
+    ◌ J {{f:Order__m_setStoreCancelComments_1__hO__xString/2}} ⊂⊙(J {{f:jm_getStoreCancelComments_0/1}} ¤ JL 6) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -218,19 +218,19 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:Order__m_setUserComments_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:OrderData__sget_CUSTOMERCOMMENT/0}} []) ¤ JL 6) ¤ JL 2
+    ◌ J {{f:Order__m_setUserComments_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:OrderData__sget_CUSTOMERCOMMENT/0}} []) ¤ JL 6) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:Order__m_setUserCancelComments_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:OrderData__sget_CUSTOMERCANCELCOMMENT/0}} []) ¤ JL 6) ¤ JL 2
+    ◌ J {{f:Order__m_setUserCancelComments_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:OrderData__sget_CUSTOMERCANCELCOMMENT/0}} []) ¤ JL 6) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:Order__m_setStoreComments_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:OrderData__sget_STORECOMMENT/0}} []) ¤ JL 6) ¤ JL 2
+    ◌ J {{f:Order__m_setStoreComments_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:OrderData__sget_STORECOMMENT/0}} []) ¤ JL 6) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:Order__m_setStoreCancelComments_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:OrderData__sget_STORECANCELCOMMENT/0}} []) ¤ JL 6) ¤ JL 2
+    ◌ J {{f:Order__m_setStoreCancelComments_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:OrderData__sget_STORECANCELCOMMENT/0}} []) ¤ JL 6) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -261,7 +261,7 @@
   Jret
 )
 # jend
-# jfn OrderHistory__m_setDefaultShippingAddress_1__pO 2
+# jfn OrderHistory__m_setDefaultShippingAddress_1__pO__xStreetAddress 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -270,7 +270,7 @@
   Jret
 )
 # jend
-# jfn OrderHistory__m_setBillingAddress_1__pO 2
+# jfn OrderHistory__m_setBillingAddress_1__pO__xStreetAddress 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -279,7 +279,7 @@
   Jret
 )
 # jend
-# jfn OrderHistory__m_setPaymentInfo_1__pO 2
+# jfn OrderHistory__m_setPaymentInfo_1__pO__xPayment 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -333,7 +333,7 @@
   Jret
 )
 # jend
-# jfn OrderHistory__m_setSubTotal_1__pO 2
+# jfn OrderHistory__m_setSubTotal_1__pO__xMoney 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -342,7 +342,7 @@
   Jret
 )
 # jend
-# jfn OrderHistory__m_setShippingCost_1__pO 2
+# jfn OrderHistory__m_setShippingCost_1__pO__xMoney 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -351,7 +351,7 @@
   Jret
 )
 # jend
-# jfn OrderHistory__m_setTaxes_1__pO 2
+# jfn OrderHistory__m_setTaxes_1__pO__xMoney 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -360,7 +360,7 @@
   Jret
 )
 # jend
-# jfn OrderHistory__m_setTotal_1__pO 2
+# jfn OrderHistory__m_setTotal_1__pO__xMoney 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -569,7 +569,7 @@
   Jret
 )
 # jend
-# jfn OrderHistory__m_toXmlNode_1__pO 2
+# jfn OrderHistory__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 16
   JS 4 JL 3
@@ -589,7 +589,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:Order__m_toXmlNode_1__hO/2}} JAL 4 ¤ JL 2) ¤ JL 9
+    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:Order__m_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ JL 2) ¤ JL 9
     JX
   ) JZ
   ⨬(Jkeep|
@@ -597,7 +597,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ J {{f:OrderHistory__uget_billingAddress/1}} ¤ JL 2) ¤ JL 10
+    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ J {{f:OrderHistory__uget_billingAddress/1}} ¤ JL 2) ¤ JL 10
     JX
   ) JZ
   ⨬(Jkeep|
@@ -605,19 +605,19 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ J {{f:OrderHistory__uget_shippingAddress/1}} ¤ JL 2) ¤ JL 11
+    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ J {{f:OrderHistory__uget_shippingAddress/1}} ¤ JL 2) ¤ JL 11
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 10 ¤ JL 9
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 10 ¤ JL 9
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 11 ¤ JL 9
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 11 ¤ JL 9
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ J {{f:OrderHistory__uget_payment/1}} ¤ JL 2) ¤ JL 9
+    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ J {{f:OrderHistory__uget_payment/1}} ¤ JL 2) ¤ JL 9
     JX
   ) JZ
   ⨬(Jkeep|
@@ -640,7 +640,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS/3}} JAL 15 JAL 14 ¤ JL 4) ¤ JL 9
+        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String/3}} JAL 15 JAL 14 ¤ JL 4) ¤ JL 9
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

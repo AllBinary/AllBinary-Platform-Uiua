@@ -116,7 +116,7 @@
   Jret
 )
 # jend
-# jfn SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO 2
+# jfn SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -141,11 +141,11 @@
   Jret
 )
 # jend
-# jfn SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO 2
+# jfn SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ⨬(JR 0|JR 1) ≠0 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList/1}} ¤ JL 2
+  ⨬(JR 0|JR 1) ≠0 J {{f:jm_contains_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -337,7 +337,7 @@
   Jret
 )
 # jend
-# jfn SelectedRTSLayersPlayerGameInput__m_processInput_1__pO 2
+# jfn SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -411,7 +411,7 @@
   Jret
 )
 # jend
-# jfn SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO 2
+# jfn SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -422,9 +422,9 @@
       ⨬(
         Jkeep
       |
-        ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList/1}} ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList/1}} ¤ JL 2
         JX
-      ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList/1}} ¤ JL 2
+      ) ˜=0 J {{f:jm_contains_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList/1}} ¤ JL 2
     |
       ◌ J {{f:jm_deselectAll_0/1}} ¤ JL 2
       JX
@@ -441,7 +441,7 @@
   Jret
 )
 # jend
-# jfn SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO 2
+# jfn SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestroyableDamageableLayer 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -468,7 +468,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_visit_1__hO/2}} JAL 4 ¤ J {{f:SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface/1}} ¤ JL 2
+    ◌ J {{f:jm_visit_1__hO__xCollidableDestroyableDamageableLayer/2}} JAL 4 ¤ J {{f:SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -497,7 +497,7 @@
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xCollidableDestroyableDamageableLayer/2}} JAL 4 ¤ J {{f:SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList/1}} ¤ JL 2
       JX
     ) ≠ ⊙(J {{f:CollidableDestroyableDamageableLayer__s_getNullInstance_0/0}} []) JL 4
   ) JZ

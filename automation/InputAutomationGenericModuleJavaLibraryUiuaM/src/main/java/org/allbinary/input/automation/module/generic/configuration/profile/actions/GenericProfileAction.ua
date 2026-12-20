@@ -57,12 +57,12 @@
       ◌ J {{f:jthrow/1}} ¤ J {{f:Exception__new_1/1}} ¤ {{l:jls_35a82b783e450de3}}
       JX
     |
-      ◌ J {{f:GenericProfileAction__uset_name/2}} ⊂⊙(J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 7) ¤ JL 2
+      ◌ J {{f:GenericProfileAction__uset_name/2}} ⊂⊙(J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 7) ¤ JL 2
       JX
     ) ≠ 0 JL 7
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setGenericProfileActionScript_1__hO/2}} ⊂⊙(J {{f:GenericProfileActionScript__new_2/2}} JAL 6 ¤ J {{f:GenericProfileAction__uget_genericProfileActionJPanel/1}} ¤ JL 2) ¤ JL 2
+    ◌ J {{f:jm_setGenericProfileActionScript_1__hO__xGenericProfileActionScript/2}} ⊂⊙(J {{f:GenericProfileActionScript__new_2/2}} JAL 6 ¤ J {{f:GenericProfileAction__uget_genericProfileActionJPanel/1}} ¤ JL 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -93,7 +93,7 @@
   ⨬(Jkeep|
     ◌ J {{f:GenericProfileAction__initFields/1}} ¤ JL 2
     ◌ J {{f:GenericProfileAction__uset_name/2}} JAL 4 ¤ JL 2
-    ◌ J {{f:jm_setGenericProfileActionScript_1__hO/2}} ⊂⊙(J {{f:GenericProfileActionScript__new_1/1}} ¤ J {{f:GenericProfileAction__uget_genericProfileActionJPanel/1}} ¤ JL 2) ¤ JL 2
+    ◌ J {{f:jm_setGenericProfileActionScript_1__hO__xGenericProfileActionScript/2}} ⊂⊙(J {{f:GenericProfileActionScript__new_1/1}} ¤ J {{f:GenericProfileAction__uget_genericProfileActionJPanel/1}} ¤ JL 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -156,14 +156,14 @@
   Jret
 )
 # jend
-# jfn GenericProfileAction__m_toXmlNode_1__pO 2
+# jfn GenericProfileAction__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 J {{f:ModDomHelper__s_createNodeWithValueNodes_3__hOSO/3}} ⊂⊙(J {{f:jm_toHashMap_0/1}} ¤ JL 2) ⊂⊙(J {{f:GenericProfileActionData__sget_NAME/0}} []) ¤ JL 4
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ J {{f:GenericProfileAction__u_getGenericProfileActionScript_0/1}} ¤ JL 2) ¤ JL 5
+    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ J {{f:GenericProfileAction__u_getGenericProfileActionScript_0/1}} ¤ JL 2) ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
@@ -185,7 +185,7 @@
   Jret
 )
 # jend
-# jfn GenericProfileAction__m_setGenericProfileActionScript_1__pO 2
+# jfn GenericProfileAction__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript 2
 (|2.2
   JLocals 5
   JS 4 JL 3

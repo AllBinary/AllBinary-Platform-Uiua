@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameLayer__m_set_1__pO 2
+# jfn AllBinaryGameLayer__m_set_1__pO__xGL 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -127,7 +127,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameLayer__m_processInput_1__pO 2
+# jfn AllBinaryGameLayer__m_processInput_1__pO__xAllBinaryLayerManager 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -139,7 +139,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameLayer__m_processTick_1__pO 2
+# jfn AllBinaryGameLayer__m_processTick_1__pO__xAllBinaryLayerManager 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -151,7 +151,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameLayer__m_onEvent_1__pO 2
+# jfn AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -174,7 +174,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameLayer__m_onChangeEvent_1__pO 2
+# jfn AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -191,11 +191,11 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameLayer__m_paintFirst_1__pO 2
+# jfn AllBinaryGameLayer__m_paintFirst_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:AllBinaryGameLayer__uget_paintable/1}} ¤ JL 2
+  ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:AllBinaryGameLayer__uget_paintable/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -203,7 +203,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameLayer__m_paintDebug_1__pO 2
+# jfn AllBinaryGameLayer__m_paintDebug_1__pO__xGraphics 2
 (|2.2
   JLocals 8
   JS 4 JL 3

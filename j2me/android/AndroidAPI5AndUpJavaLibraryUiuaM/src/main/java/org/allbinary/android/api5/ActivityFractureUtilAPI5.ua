@@ -102,7 +102,7 @@
   Jret
 )
 # jend
-# jfn ActivityFractureUtilAPI5__m_process_1__pO 2
+# jfn ActivityFractureUtilAPI5__m_process_1__pO__xActivity 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -113,19 +113,19 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setTouch_1__hZ/2}} ⊂⊙(J {{f:jm_isTouch_1__hO/2}} JAL 4 ¤ JL 2) ¤ JL 5
+    ◌ J {{f:jm_setTouch_1__hZ/2}} ⊂⊙(J {{f:jm_isTouch_1__hO__xActivity/2}} JAL 4 ¤ JL 2) ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMultiTouch_1__hZ/2}} ⊂⊙(J {{f:jm_isMultiTouch_1__hO/2}} JAL 4 ¤ JL 2) ¤ JL 5
+    ◌ J {{f:jm_setMultiTouch_1__hZ/2}} ⊂⊙(J {{f:jm_isMultiTouch_1__hO__xActivity/2}} JAL 4 ¤ JL 2) ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMultiTouchDistinct_1__hZ/2}} ⊂⊙(J {{f:jm_isMultiTouchDistinct_1__hO/2}} JAL 4 ¤ JL 2) ¤ JL 5
+    ◌ J {{f:jm_setMultiTouchDistinct_1__hZ/2}} ⊂⊙(J {{f:jm_isMultiTouchDistinct_1__hO__xActivity/2}} JAL 4 ¤ JL 2) ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_update_1__hO/2}} JAL 4 ¤ JL 6
+    ◌ J {{f:jm_update_1__hO__xActivity/2}} JAL 4 ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
@@ -142,40 +142,40 @@
   Jret
 )
 # jend
-# jfn ActivityFractureUtilAPI5__m_isTouch_1__pO 2
+# jfn ActivityFractureUtilAPI5__m_isTouch_1__pO__xActivity 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_isFeature_2__hOS/3}} ⊂⊙(J {{f:ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN/1}} ¤ JL 2) JAL 4 ¤ JL 2
+  JR J {{f:jm_isFeature_2__hOS__xActivity_String/3}} ⊂⊙(J {{f:ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN/1}} ¤ JL 2) JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ActivityFractureUtilAPI5__m_isMultiTouch_1__pO 2
+# jfn ActivityFractureUtilAPI5__m_isMultiTouch_1__pO__xActivity 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_isFeature_2__hOS/3}} ⊂⊙(J {{f:ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH/1}} ¤ JL 2) JAL 4 ¤ JL 2
+  JR J {{f:jm_isFeature_2__hOS__xActivity_String/3}} ⊂⊙(J {{f:ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH/1}} ¤ JL 2) JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO 2
+# jfn ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO__xActivity 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_isFeature_2__hOS/3}} ⊂⊙(J {{f:ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH_DISTINCT/1}} ¤ JL 2) JAL 4 ¤ JL 2
+  JR J {{f:jm_isFeature_2__hOS__xActivity_String/3}} ⊂⊙(J {{f:ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH_DISTINCT/1}} ¤ JL 2) JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ActivityFractureUtilAPI5__m_isFeature_2__pOS 3
+# jfn ActivityFractureUtilAPI5__m_isFeature_2__pOS__xActivity_String 3
 (|2.2
   JLocals 7
   JS 5 JL 3

@@ -63,7 +63,7 @@
   Jret
 )
 # jend
-# jfn PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO 2
+# jfn PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm 2
 (|2.2
   JLocals 5
   JS 4 JL 3

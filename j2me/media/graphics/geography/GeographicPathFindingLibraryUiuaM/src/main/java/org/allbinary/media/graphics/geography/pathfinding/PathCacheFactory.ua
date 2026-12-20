@@ -109,12 +109,12 @@
   Jret
 )
 # jend
-# jfn PathCacheFactory__m_add_2__pOO 3
+# jfn PathCacheFactory__m_add_2__pOO__xInteger_BasicArrayList 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_put_2__hOO/3}} JAL 6 JAL 5 ¤ J {{f:PathCacheFactory__uget_hashtable/1}} ¤ JL 2
+  ◌ J {{f:jm_put_2__hOO__xInteger_BasicArrayList/3}} JAL 6 JAL 5 ¤ J {{f:PathCacheFactory__uget_hashtable/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -122,11 +122,11 @@
   Jret
 )
 # jend
-# jfn PathCacheFactory__m_remove_1__pO 2
+# jfn PathCacheFactory__m_remove_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:PathCacheFactory__uget_hashtable/1}} ¤ JL 2
+  ◌ J {{f:jm_remove_1__hO__xInteger/2}} JAL 4 ¤ J {{f:PathCacheFactory__uget_hashtable/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -153,11 +153,11 @@
   Jret
 )
 # jend
-# jfn PathCacheFactory__m_getOrCreate_1__pO 2
+# jfn PathCacheFactory__m_getOrCreate_1__pO__xInteger 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  JS 5 J {{f:jm_get_1__hO/2}} JAL 4 ¤ J {{f:PathCacheFactory__uget_hashtable/1}} ¤ JL 2
+  JS 5 J {{f:jm_get_1__hO__xInteger/2}} JAL 4 ¤ J {{f:PathCacheFactory__uget_hashtable/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(

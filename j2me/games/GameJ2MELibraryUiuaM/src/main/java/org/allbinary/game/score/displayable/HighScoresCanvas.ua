@@ -132,7 +132,7 @@
     ) ˜= ⊙(J {{f:jr_alen/1}} ¤ J {{f:jgetf_NO_HIGH_SCORES/1}} ¤ J {{f:NoHighScoresFactory__s_getInstance_0/0}} []) J {{f:jr_alen/1}} ¤ J {{f:jm_getHighScoresArray_0/1}} ¤ J {{f:HighScoresCanvas__uget_highScoresHelper/1}} ¤ JL 2
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_runTask_1__hO/2}} ⊂⊙(J {{f:HighScoreRunnable__new_1/1}} ¤ JL 2) ¤ J {{f:SecondaryThreadPool__s_getInstance_0/0}} []
+    ◌ J {{f:jm_runTask_1__hO__xHighScoreRunnable/2}} ⊂⊙(J {{f:HighScoreRunnable__new_1/1}} ¤ JL 2) ¤ J {{f:SecondaryThreadPool__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -154,7 +154,7 @@
   Jret
 )
 # jend
-# jfn HighScoresCanvas__m_initCommands_1__pO 2
+# jfn HighScoresCanvas__m_initCommands_1__pO__xCommandListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -165,7 +165,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setCommandListener_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setCommandListener_1__hO__xCommandListener/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -204,26 +204,26 @@
   Jret
 )
 # jend
-# jfn HighScoresCanvas__m_paint_1__pO 2
+# jfn HighScoresCanvas__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:HighScoresCanvas__uget_colorFillPaintable/1}} ¤ JL 2
+  ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:HighScoresCanvas__uget_colorFillPaintable/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:HighScoresCanvas__uget_paintable/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:HighScoresCanvas__uget_paintable/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:HighScoresCanvas__uget_highScoresCanvasInputProcessor/1}} ¤ JL 2
+      ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:HighScoresCanvas__uget_highScoresCanvasInputProcessor/1}} ¤ JL 2
       JX
     ) ≠ ⊙(J {{f:HighScoresCanvas__uget_paintable/1}} ¤ JL 2) J {{f:HighScoresCanvas__uget_waitPaintable/1}} ¤ JL 2
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:GameCommandCanvas__m_paint_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:GameCommandCanvas__m_paint_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -272,7 +272,7 @@
   Jret
 )
 # jend
-# jfn HighScoresCanvas__m_setHighScoresArray_1__pA 2
+# jfn HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -285,7 +285,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) ≠ 0 JL 4
     ⨬(Jkeep|
-      ◌ J {{f:jm_setHighScoresArray_1__hA/2}} JAL 4 ¤ J {{f:HighScoresCanvas__uget_highScoresHelper/1}} ¤ JL 2
+      ◌ J {{f:jm_setHighScoresArray_1__hA__xHighScoresA/2}} JAL 4 ¤ J {{f:HighScoresCanvas__uget_highScoresHelper/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -319,11 +319,11 @@
   Jret
 )
 # jend
-# jfn HighScoresCanvas__m_updateCommand_1__pO 2
+# jfn HighScoresCanvas__m_updateCommand_1__pO__xCommand 2
 (|2.2
   JLocals 9
   JS 4 JL 3
-  ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_UPDATE/1}} ¤ J {{f:HighScoresCanvas__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 4 ¤ J {{f:HighScoresCanvas__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_START/1}} ¤ J {{f:HighScoresCanvas__uget_commonStrings/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:HighScoresCanvas__uget_logUtil/1}} ¤ JL 2
+  ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_UPDATE/1}} ¤ J {{f:HighScoresCanvas__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xCommand/2}} JAL 4 ¤ J {{f:HighScoresCanvas__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_START/1}} ¤ J {{f:HighScoresCanvas__uget_commonStrings/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:HighScoresCanvas__uget_logUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 5 J {{f:GameCommandsFactory__s_getInstance_0/0}} []
@@ -333,7 +333,7 @@
     ⨬(
       Jkeep
     |
-      JS 6 J {{f:jm_getIndex_1__hO/2}} JAL 4 ¤ J {{f:HighScoresCanvas__uget_highScoreCommandsFactory/1}} ¤ JL 2
+      JS 6 J {{f:jm_getIndex_1__hO__xCommand/2}} JAL 4 ¤ J {{f:HighScoresCanvas__uget_highScoreCommandsFactory/1}} ¤ JL 2
       JX
       ⨬(Jkeep|
         JS 7 Ji + 1 JL 6
@@ -366,7 +366,7 @@
           ) JZ
         ) ≠ JLa 7 JL 6
       ) JZ
-    ) ≠0 J {{f:jm_isHighScoreCommand_1__hO/2}} JAL 4 ¤ J {{f:HighScoresCanvas__uget_highScoreCommandsFactory/1}} ¤ JL 2
+    ) ≠0 J {{f:jm_isHighScoreCommand_1__hO__xCommand/2}} JAL 4 ¤ J {{f:HighScoresCanvas__uget_highScoreCommandsFactory/1}} ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     ◌ J {{f:HighScoresCanvas__uset_currentCommand/2}} JAL 4 ¤ JL 2
@@ -401,7 +401,7 @@
   Jret
 )
 # jend
-# jfn HighScoresCanvas__m_setPaintable_1__pO 2
+# jfn HighScoresCanvas__m_setPaintable_1__pO__xPaintable 2
 (|2.2
   JLocals 5
   JS 4 JL 3

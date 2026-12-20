@@ -95,7 +95,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} JAL 12 ¤ JL 5
+        ◌ J {{f:jm_add_1__hO__xGPoint/2}} JAL 12 ¤ JL 5
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

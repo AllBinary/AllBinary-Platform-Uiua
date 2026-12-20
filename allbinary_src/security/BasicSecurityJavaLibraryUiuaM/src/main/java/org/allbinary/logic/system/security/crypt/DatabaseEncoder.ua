@@ -137,7 +137,7 @@
     JS 4 J {{f:Tokenizer__new_1/1}} ¤ J {{f:jgetf_SPACE/1}} ¤ J {{f:CommonSeps__s_getInstance_0/0}} []
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      JS 5 J {{f:jm_getTokensFromString_2__hSO/3}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) JAL 3 ¤ JL 4
+      JS 5 J {{f:jm_getTokensFromString_2__hSO__xString_BasicArrayListD/3}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) JAL 3 ¤ JL 4
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

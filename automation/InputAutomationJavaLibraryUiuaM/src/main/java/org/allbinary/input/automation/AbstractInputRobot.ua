@@ -48,7 +48,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:AbstractInputRobot__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setHelpSet_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setHelpSet_1__hO__xHelpSet/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -80,7 +80,7 @@
   Jret
 )
 # jend
-# jfn AbstractInputRobot__m_mouseMove_1__pO 2
+# jfn AbstractInputRobot__m_mouseMove_1__pO__xPoint 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -96,13 +96,13 @@
   Jret
 )
 # jend
-# jfn AbstractInputRobot__m_mouseMoveToTarget_3__pOOO 4
+# jfn AbstractInputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer 4
 (|2.2
   JLocals 10
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  JS 9 J {{f:PointHelper__s_getCenterPoint_1__hO/1}} ¤ JL 6
+  JS 9 J {{f:PointHelper__s_getCenterPoint_1__hO__xRectangle/1}} ¤ JL 6
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_mouseMove_2__hUU/3}} ⊂⊙(˜Jladd JLa 8 J {{f:jgetf_y/1}} ¤ JL 9) ⊂⊙(˜Jladd JLa 7 J {{f:jgetf_x/1}} ¤ JL 9) ¤ JL 2
@@ -118,11 +118,11 @@
   Jret
 )
 # jend
-# jfn AbstractInputRobot__m_mouseMoveToTarget_1__pO 2
+# jfn AbstractInputRobot__m_mouseMoveToTarget_1__pO__xRectangle 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_mouseMoveToTarget_3__hOII/4}} ˜⊂0 ˜⊂0 JAL 4 ¤ JL 2
+  ◌ J {{f:jm_mouseMoveToTarget_3__hOII__xRectangle_int_int/4}} ˜⊂0 ˜⊂0 JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -130,7 +130,7 @@
   Jret
 )
 # jend
-# jfn AbstractInputRobot__m_mouseMove_2__pOO 3
+# jfn AbstractInputRobot__m_mouseMove_2__pOO__xInteger_Integer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -143,7 +143,7 @@
   Jret
 )
 # jend
-# jfn AbstractInputRobot__m_setHelpSet_1__pO 2
+# jfn AbstractInputRobot__m_setHelpSet_1__pO__xHelpSet 2
 (|2.2
   JLocals 5
   JS 4 JL 3

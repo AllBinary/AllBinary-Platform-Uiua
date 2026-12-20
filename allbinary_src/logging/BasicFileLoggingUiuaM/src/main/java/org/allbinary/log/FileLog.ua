@@ -514,7 +514,7 @@
       ) ≠ 0 J {{f:jr_classNameOf/1}} ¤ JL 7
     ) JZ
     ⨬(Jkeep|
-      JS 12 J {{f:jm_get_4__hSSSO/5}} JAL 9 JAL 6 JAL 8 JAL 11 ¤ J {{f:LogFormatUtil__s_getInstance_0/0}} []
+      JS 12 J {{f:jm_get_4__hSSSO__xString_String_String_Throwable/5}} JAL 9 JAL 6 JAL 8 JAL 11 ¤ J {{f:LogFormatUtil__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -612,7 +612,7 @@
       ) ˜= 0 JL 6
     ) JZ
     ⨬(Jkeep|
-      JS 11 J {{f:jm_get_4__hSSSO/5}} JAL 9 JAL 6 JAL 8 JAL 7 ¤ J {{f:LogFormatUtil__s_getInstance_0/0}} []
+      JS 11 J {{f:jm_get_4__hSSSO__xString_String_String_Exception/5}} JAL 9 JAL 6 JAL 8 JAL 7 ¤ J {{f:LogFormatUtil__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

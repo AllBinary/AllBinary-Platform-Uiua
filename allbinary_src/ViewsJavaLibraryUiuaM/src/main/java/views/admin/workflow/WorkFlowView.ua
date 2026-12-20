@@ -66,7 +66,7 @@
   Jret
 )
 # jend
-# jfn WorkFlowView__m_toXmlNode_1__pO 2
+# jfn WorkFlowView__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -107,7 +107,7 @@
 # jfn WorkFlowView__m_addDomNodeInterfaces_0 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:jm_addDomNodeInterface_1__hO/2}} JAL 2 ¤ JL 2
+  ◌ J {{f:jm_addDomNodeInterface_1__hO__xDomNodeInterface/2}} JAL 2 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

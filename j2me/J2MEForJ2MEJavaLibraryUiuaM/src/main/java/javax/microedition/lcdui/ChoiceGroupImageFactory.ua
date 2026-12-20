@@ -156,7 +156,7 @@
   Jret
 )
 # jend
-# jfn ChoiceGroupImageFactory__m_init_1__pA 2
+# jfn ChoiceGroupImageFactory__m_init_1__pA__xImageA 2
 (|2.2
   JLocals 5
   JS 4 JL 3

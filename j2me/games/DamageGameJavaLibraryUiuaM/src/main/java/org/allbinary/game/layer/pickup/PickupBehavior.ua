@@ -107,7 +107,7 @@
   Jret
 )
 # jend
-# jfn PickupBehavior__m_doPickup_1__pO 2
+# jfn PickupBehavior__m_doPickup_1__pO__xPickupProcessorInterface 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -146,7 +146,7 @@
   Jret
 )
 # jend
-# jfn PickupBehavior__m_doPickupLayer_1__pO 2
+# jfn PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface 2
 (|2.2
   JLocals 12
   JS 4 JL 3
@@ -166,18 +166,18 @@
         ⨬(
           ⨬(
             JS 9 JL 5
-            ◌ J {{f:jm_doPickup_1__hO/2}} JAL 9 ¤ JL 2
+            ◌ J {{f:jm_doPickup_1__hO__xPickupProcessorInterface/2}} JAL 9 ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           |
             Jkeep
           ) ˜= ⊙(J {{f:jgetf_NONE/1}} ¤ JL 7) JL 6
         |
           JS 8 J {{f:PickupBehavior__uget_ownerLayerInterface/1}} ¤ JL 2
-          ◌ J {{f:jm_addPart_1__hO/2}} JAL 5 ¤ JL 8
+          ◌ J {{f:jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface/2}} JAL 5 ¤ JL 8
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) ˜= ⊙(J {{f:jgetf_PART/1}} ¤ JL 7) J {{f:jm_getPickedUpLayerType_0/1}} ¤ JL 5
       |
-        ◌ J {{f:jm_add_1__hO/2}} JAL 5 ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface/2}} JAL 5 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) ⨬(˜= ⊙(J {{f:jgetf_ENHANCEMENT/1}} ¤ JL 7) JL 6|Jyes) ⨬(˜= ⊙(J {{f:jgetf_PROJECTILE/1}} ¤ JL 7) JL 6|Jyes) ⨬(˜= ⊙(J {{f:jgetf_MINE/1}} ¤ JL 7) JL 6|Jyes) ˜= ⊙(J {{f:jgetf_BEAM/1}} ¤ JL 7) JL 6
     ) JZ
@@ -212,14 +212,14 @@
   Jret
 )
 # jend
-# jfn PickupBehavior__m_add_1__pO 2
+# jfn PickupBehavior__m_add_1__pO__xCountedPickedUpLayerInterfaceFactoryInterface 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 Ji + ⊙(J {{f:PickupBehavior__uget_countedIndex/1}} ¤ JL 2) J {{f:jm_getId_0/1}} ¤ JL 4
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_addAt_2__hOI/3}} JAL 5 JAL 4 ¤ JL 2
+    ◌ J {{f:jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int/3}} JAL 5 JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -228,7 +228,7 @@
   Jret
 )
 # jend
-# jfn PickupBehavior__m_addAt_2__pOI 3
+# jfn PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int 3
 (|2.2
   JLocals 9
   JS 5 JL 3
@@ -246,7 +246,7 @@
   Jret
 )
 # jend
-# jfn PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA 2
+# jfn PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA 2
 (|2.2
   JLocals 14
   JS 4 JL 3

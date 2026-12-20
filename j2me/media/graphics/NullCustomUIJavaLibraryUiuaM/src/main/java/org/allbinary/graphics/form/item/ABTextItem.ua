@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn ABTextItem__m_paintUnselected_3__pOII 4
+# jfn ABTextItem__m_paintUnselected_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -109,13 +109,13 @@
   Jret
 )
 # jend
-# jfn ABTextItem__m_paintXY_3__pOII 4
+# jfn ABTextItem__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:CustomCustomItem__m_paintXY_3__hOII/4}} JAL 8 JAL 7 JAL 6 ¤ JL 2
+  ◌ J {{f:CustomCustomItem__m_paintXY_3__hOII__xGraphics_int_int/4}} JAL 8 JAL 7 JAL 6 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

@@ -67,7 +67,7 @@
   Jret
 )
 # jend
-# jfn LockablePaintable__m_paint_4__pOIII 5
+# jfn LockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -77,7 +77,7 @@
   ⨬(
     Jkeep
   |
-    ◌ J {{f:jm_paintXY_3__hOII/4}} JAL 10 JAL 9 JAL 7 ¤ J {{f:jm_getAnimation_0/1}} ¤ JL 2
+    ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} JAL 10 JAL 9 JAL 7 ¤ J {{f:jm_getAnimation_0/1}} ¤ JL 2
     JX
   ) ⨬(Jno|≤ ⊙(J {{f:jm_getLockedIndex_0/1}} ¤ JL 2) JL 8) ≠0 J {{f:jm_isLocked_0/1}} ¤ J {{f:LockedUtil__s_getInstance_0/0}} []
   ⨬(Jkeep|

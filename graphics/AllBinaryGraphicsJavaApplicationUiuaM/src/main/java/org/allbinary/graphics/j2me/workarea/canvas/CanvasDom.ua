@@ -407,7 +407,7 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:CanvasDom__uset_graphicItemHashMap/2}} ⊂⊙(J {{f:jm_getInstance_1__hO/2}} JAL 30 ¤ J {{f:GraphicItemFactory__s_getInstance_0/0}} []) ¤ JL 2
+          ◌ J {{f:CanvasDom__uset_graphicItemHashMap/2}} ⊂⊙(J {{f:jm_getInstance_1__hO__xBasicArrayList/2}} JAL 30 ¤ J {{f:GraphicItemFactory__s_getInstance_0/0}} []) ¤ JL 2
           JX
         ) ≠ 0 JL 30
       ) JZ
@@ -512,7 +512,7 @@
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_setDimension_1__hO/2}} ⊂⊙(J {{f:IntegerDimension__new_2/2}} JAL 6 ¤ JL 5) ¤ JL 2
+  ◌ J {{f:jm_setDimension_1__hO__xIntegerDimension/2}} ⊂⊙(J {{f:IntegerDimension__new_2/2}} JAL 6 ¤ JL 5) ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -533,7 +533,7 @@
   Jret
 )
 # jend
-# jfn CanvasDom__m_getPointNode_2__pOS 3
+# jfn CanvasDom__m_getPointNode_2__pOS__xGPoint_String 3
 (|2.2
   JLocals 13
   JS 5 JL 3
@@ -553,7 +553,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 10 ¤ JL 9
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 10 ¤ JL 9
     JX
   ) JZ
   ⨬(Jkeep|
@@ -565,15 +565,15 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 12 ¤ JL 11
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 12 ¤ JL 11
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 9 ¤ JL 8
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 9 ¤ JL 8
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 11 ¤ JL 8
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 11 ¤ JL 8
     JX
   ) JZ
   ⨬(Jkeep|
@@ -603,7 +603,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 6 ¤ JL 5
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 6 ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
@@ -619,7 +619,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 9 ¤ JL 8
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 9 ¤ JL 8
     JX
   ) JZ
   ⨬(Jkeep|
@@ -631,7 +631,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 11 ¤ JL 10
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 11 ¤ JL 10
     JX
   ) JZ
   ⨬(Jkeep|
@@ -643,11 +643,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 13 ¤ JL 12
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 13 ¤ JL 12
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 12 ¤ JL 10
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 12 ¤ JL 10
     JX
   ) JZ
   ⨬(Jkeep|
@@ -659,11 +659,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 15 ¤ JL 14
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 15 ¤ JL 14
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 14 ¤ JL 10
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 14 ¤ JL 10
     JX
   ) JZ
   ⨬(Jkeep|
@@ -687,11 +687,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 19 ¤ JL 18
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 19 ¤ JL 18
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 18 ¤ JL 16
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 18 ¤ JL 16
     JX
   ) JZ
   ⨬(Jkeep|
@@ -703,31 +703,31 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 21 ¤ JL 20
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 21 ¤ JL 20
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 20 ¤ JL 16
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 20 ¤ JL 16
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 5 ¤ JL 4
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 5 ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 7 ¤ JL 4
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 7 ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 8 ¤ JL 4
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 8 ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 10 ¤ JL 4
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 10 ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 16 ¤ JL 4
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 16 ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
@@ -768,7 +768,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 22 ¤ JL 4
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 22 ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
@@ -790,7 +790,7 @@
   Jret
 )
 # jend
-# jfn CanvasDom__m_setDimension_1__pO 2
+# jfn CanvasDom__m_setDimension_1__pO__xIntegerDimension 2
 (|2.2
   JLocals 5
   JS 4 JL 3

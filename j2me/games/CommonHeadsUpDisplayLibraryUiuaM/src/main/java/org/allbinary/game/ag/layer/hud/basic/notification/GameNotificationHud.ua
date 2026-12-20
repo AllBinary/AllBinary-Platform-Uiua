@@ -92,7 +92,7 @@
   Jret
 )
 # jend
-# jfn GameNotificationHud__m_onEvent_1__pO 2
+# jfn GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -104,7 +104,7 @@
   Jret
 )
 # jend
-# jfn GameNotificationHud__m_onGameNotificationEvent_1__pO 2
+# jfn GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -125,7 +125,7 @@
   Jret
 )
 # jend
-# jfn GameNotificationHud__m_add_4__pSOOO 5
+# jfn GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -143,7 +143,7 @@
   Jret
 )
 # jend
-# jfn GameNotificationHud__m_paint_1__pO 2
+# jfn GameNotificationHud__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3

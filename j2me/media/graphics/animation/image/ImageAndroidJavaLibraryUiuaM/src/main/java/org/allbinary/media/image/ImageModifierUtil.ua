@@ -75,14 +75,14 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_setColor_4__pOOIO 5
+# jfn ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_setColorFilter_1__hO/2}} ⊂⊙(J {{f:PorterDuffColorFilter__new_2/2}} ⊂⊙(J {{f:jgetf_SRC_IN/1}} ¤ J {{f:PorterDuff__sget_Mode/0}} []) ¤ J {{f:jm_intValue_0/1}} ¤ JL 10) ¤ J {{f:ImageModifierUtil__uget_paint/1}} ¤ JL 2
+  ◌ J {{f:jm_setColorFilter_1__hO__xPorterDuffColorFilter/2}} ⊂⊙(J {{f:PorterDuffColorFilter__new_2/2}} ⊂⊙(J {{f:jgetf_SRC_IN/1}} ¤ J {{f:PorterDuff__sget_Mode/0}} []) ¤ J {{f:jm_intValue_0/1}} ¤ JL 10) ¤ J {{f:ImageModifierUtil__uget_paint/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -90,14 +90,14 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_changeColor_4__pOOIO 5
+# jfn ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_setColorFilter_1__hO/2}} ⊂⊙(J {{f:PorterDuffColorFilter__new_2/2}} ⊂⊙(J {{f:jgetf_SRC_IN/1}} ¤ J {{f:PorterDuff__sget_Mode/0}} []) ¤ J {{f:jm_intValue_0/1}} ¤ JL 10) ¤ J {{f:ImageModifierUtil__uget_paint/1}} ¤ JL 2
+  ◌ J {{f:jm_setColorFilter_1__hO__xPorterDuffColorFilter/2}} ⊂⊙(J {{f:PorterDuffColorFilter__new_2/2}} ⊂⊙(J {{f:jgetf_SRC_IN/1}} ¤ J {{f:PorterDuff__sget_Mode/0}} []) ¤ J {{f:jm_intValue_0/1}} ¤ JL 10) ¤ J {{f:ImageModifierUtil__uget_paint/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -105,7 +105,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_setAlpha_4__pOOII 5
+# jfn ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -124,7 +124,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_getImageArray_1__pA 2
+# jfn ImageModifierUtil__m_getImageArray_1__pA__xImageA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -135,7 +135,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_handleImage_3__pAIO 4
+# jfn ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image 4
 (|2.2
   JLocals 9
   JS 6 JL 3

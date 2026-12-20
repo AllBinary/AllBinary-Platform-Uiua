@@ -77,22 +77,22 @@
   Jret
 )
 # jend
-# jfn LayerManager__m_contains_1__pO 2
+# jfn LayerManager__m_contains_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:LayerManager__uget_list/1}} ¤ JL 2
+  JR J {{f:jm_contains_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ J {{f:LayerManager__uget_list/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn LayerManager__m_update_1__pO 2
+# jfn LayerManager__m_update_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 10
   JS 4 JL 3
-  JS 5 J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:LayerManager__uget_list/1}} ¤ JL 2
+  JS 5 J {{f:jm_remove_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ J {{f:LayerManager__uget_list/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(
@@ -116,7 +116,7 @@
             ⨬(
               Jkeep
             |
-              ◌ J {{f:jm_addAt_2__hIO/3}} JAL 4 JAL 8 ¤ J {{f:LayerManager__uget_list/1}} ¤ JL 2
+              ◌ J {{f:jm_addAt_2__hIO__xint_AllBinaryLayer/3}} JAL 4 JAL 8 ¤ J {{f:LayerManager__uget_list/1}} ¤ JL 2
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ⨬(Jkeep|
                 JR 0
@@ -131,7 +131,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:LayerManager__uget_list/1}} ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ J {{f:LayerManager__uget_list/1}} ¤ JL 2
         JX
       ) JZ
     ) ≠0 JL 5
@@ -142,7 +142,7 @@
   Jret
 )
 # jend
-# jfn LayerManager__m_insert_1__pO 2
+# jfn LayerManager__m_insert_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -164,7 +164,7 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_appendAt_2__hOI/3}} JAL 7 JAL 4 ¤ JL 2
+          ◌ J {{f:jm_appendAt_2__hOI__xAllBinaryLayer_int/3}} JAL 7 JAL 4 ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
             JR 0
@@ -179,7 +179,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_append_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_append_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -188,14 +188,14 @@
   Jret
 )
 # jend
-# jfn LayerManager__m_append_1__pO 2
+# jfn LayerManager__m_append_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_append_1__hO/2}} JAL 4 ¤ J {{f:LayerManager__uget_layerManagerLogging/1}} ¤ JL 2
+  ◌ J {{f:jm_append_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ J {{f:LayerManager__uget_layerManagerLogging/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:LayerManager__uget_list/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ J {{f:LayerManager__uget_list/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -204,15 +204,15 @@
   Jret
 )
 # jend
-# jfn LayerManager__m_appendAt_2__pOI 3
+# jfn LayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_appendAt_2__hOI/3}} JAL 6 JAL 5 ¤ J {{f:LayerManager__uget_layerManagerLogging/1}} ¤ JL 2
+  ◌ J {{f:jm_appendAt_2__hOI__xAllBinaryLayer_int/3}} JAL 6 JAL 5 ¤ J {{f:LayerManager__uget_layerManagerLogging/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_addAt_2__hIO/3}} JAL 5 JAL 6 ¤ J {{f:LayerManager__uget_list/1}} ¤ JL 2
+    ◌ J {{f:jm_addAt_2__hIO__xint_AllBinaryLayer/3}} JAL 5 JAL 6 ¤ J {{f:LayerManager__uget_list/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -221,14 +221,14 @@
   Jret
 )
 # jend
-# jfn LayerManager__m_remove_1__pO 2
+# jfn LayerManager__m_remove_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:LayerManager__uget_layerManagerLogging/1}} ¤ JL 2
+  ◌ J {{f:jm_remove_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ J {{f:LayerManager__uget_layerManagerLogging/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JS 5 J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:LayerManager__uget_list/1}} ¤ JL 2
+    JS 5 J {{f:jm_remove_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ J {{f:LayerManager__uget_list/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -285,7 +285,7 @@
   Jret
 )
 # jend
-# jfn LayerManager__m_paint_3__pOII 4
+# jfn LayerManager__m_paint_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 12
   JS 6 JL 3
@@ -305,7 +305,7 @@
       ⨬(
         Jkeep
       |
-        ◌ J {{f:jm_paint_1__hO/2}} JAL 6 ¤ JL 9
+        ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 6 ¤ JL 9
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) ⨬(Jno|≠0 J {{f:jm_isVisible_0/1}} ¤ JL 9) ≠ 0 JL 9
     ) JZ

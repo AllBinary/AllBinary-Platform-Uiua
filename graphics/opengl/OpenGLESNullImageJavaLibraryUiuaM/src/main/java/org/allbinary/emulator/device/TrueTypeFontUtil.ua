@@ -119,7 +119,7 @@
   Jret
 )
 # jend
-# jfn TrueTypeFontUtil__m_getFontBitmap_4__pSIIO 5
+# jfn TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -141,7 +141,7 @@
   Jret
 )
 # jend
-# jfn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO 5
+# jfn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor 5
 (|2.2
   JLocals 11
   JS 7 JL 3

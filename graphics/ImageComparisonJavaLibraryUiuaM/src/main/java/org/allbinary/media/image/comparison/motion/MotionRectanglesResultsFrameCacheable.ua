@@ -46,7 +46,7 @@
   ⨬(Jkeep|
     ◌ J {{f:MotionRectanglesResultsFrameCacheable__initFields/1}} ¤ JL 2
     ◌ J {{f:MotionRectanglesResultsFrameCacheable__uset_frame/2}} JAL 6 ¤ JL 2
-    ◌ J {{f:jm_setMotionRectangles_1__hO/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_setMotionRectangles_1__hO__xMotionRectangles/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -88,7 +88,7 @@
   Jret
 )
 # jend
-# jfn MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO 2
+# jfn MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO__xMotionRectangles 2
 (|2.2
   JLocals 5
   JS 4 JL 3

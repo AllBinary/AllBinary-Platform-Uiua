@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn ScaleBaseProcessor__m_update_8__pOAAIDDDD 9
+# jfn ScaleBaseProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float 9
 (|2.2
   JLocals 19
   JS 11 JL 3

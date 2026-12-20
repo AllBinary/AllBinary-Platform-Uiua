@@ -71,7 +71,7 @@
   Jret
 )
 # jend
-# jfn ImageArrayRotationAnimationInfo__m_setImageArray_1__pA 2
+# jfn ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA 2
 (|2.2
   JLocals 5
   JS 4 JL 3

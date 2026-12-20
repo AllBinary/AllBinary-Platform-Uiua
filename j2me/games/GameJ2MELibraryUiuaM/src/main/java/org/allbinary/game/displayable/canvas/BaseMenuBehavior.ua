@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO 3
+# jfn BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn BaseMenuBehavior__m_initSpecialPaint_1__pO 2
+# jfn BaseMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -110,7 +110,7 @@
   Jret
 )
 # jend
-# jfn BaseMenuBehavior__m_initMenu_1__pO 2
+# jfn BaseMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -118,7 +118,7 @@
   Jret
 )
 # jend
-# jfn BaseMenuBehavior__m_updateMenu_1__pO 2
+# jfn BaseMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -126,7 +126,7 @@
   Jret
 )
 # jend
-# jfn BaseMenuBehavior__m_popupMenu_1__pO 2
+# jfn BaseMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -134,7 +134,7 @@
   Jret
 )
 # jend
-# jfn BaseMenuBehavior__m_closeMenu_1__pO 2
+# jfn BaseMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3

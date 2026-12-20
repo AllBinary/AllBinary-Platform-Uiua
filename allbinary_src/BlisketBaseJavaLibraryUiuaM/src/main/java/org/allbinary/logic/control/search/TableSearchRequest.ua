@@ -79,7 +79,7 @@
   Jret
 )
 # jend
-# jfn TableSearchRequest__m_setParams_1__pO 2
+# jfn TableSearchRequest__m_setParams_1__pO__xSearchParams 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -169,7 +169,7 @@
   Jret
 )
 # jend
-# jfn TableSearchRequest__m_getFileBaseNameNode_1__pO 2
+# jfn TableSearchRequest__m_getFileBaseNameNode_1__pO__xDocument 2
 (|2.2
   JLocals 5
   JS 4 JL 3

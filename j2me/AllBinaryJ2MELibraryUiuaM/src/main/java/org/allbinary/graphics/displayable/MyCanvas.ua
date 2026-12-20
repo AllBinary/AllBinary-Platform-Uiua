@@ -164,45 +164,45 @@
   Jret
 )
 # jend
-# jfn MyCanvas__m_isCommand_1__pO 2
+# jfn MyCanvas__m_isCommand_1__pO__xCommand 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:MyCanvas__uget_commandStack/1}} ¤ JL 2
+  JR J {{f:jm_contains_1__hO__xCommand/2}} JAL 4 ¤ J {{f:MyCanvas__uget_commandStack/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn MyCanvas__m_addCommand_1__pO 2
+# jfn MyCanvas__m_addCommand_1__pO__xCommand 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ⨬(
     Jkeep
   |
-    ◌ J {{f:jm_push_1__hO/2}} JAL 4 ¤ J {{f:MyCanvas__uget_commandStack/1}} ¤ JL 2
+    ◌ J {{f:jm_push_1__hO__xCommand/2}} JAL 4 ¤ J {{f:MyCanvas__uget_commandStack/1}} ¤ JL 2
     JX
     ⨬(Jkeep|
-      ◌ J {{f:Canvas__m_addCommand_1__hO/2}} JAL 4 ¤ JL 2
+      ◌ J {{f:Canvas__m_addCommand_1__hO__xCommand/2}} JAL 4 ¤ JL 2
       JX
     ) JZ
-  ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:MyCanvas__uget_commandStack/1}} ¤ JL 2
+  ) ˜=0 J {{f:jm_contains_1__hO__xCommand/2}} JAL 4 ¤ J {{f:MyCanvas__uget_commandStack/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn MyCanvas__m_removeCommand_1__pO 2
+# jfn MyCanvas__m_removeCommand_1__pO__xCommand 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_removeElement_1__hO/2}} JAL 4 ¤ J {{f:MyCanvas__uget_commandStack/1}} ¤ JL 2
+  ◌ J {{f:jm_removeElement_1__hO__xCommand/2}} JAL 4 ¤ J {{f:MyCanvas__uget_commandStack/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:Canvas__m_removeCommand_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:Canvas__m_removeCommand_1__hO__xCommand/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -224,7 +224,7 @@
       JS 5 0
       ⨬(Jkeep|JBK) ¬ < JLa 3 JL 4
       ⨬(Jkeep|
-        ◌ J {{f:Canvas__m_removeCommand_1__hO/2}} ⊂⊙(J {{f:jm_pop_0/1}} ¤ J {{f:MyCanvas__uget_commandStack/1}} ¤ JL 2) ¤ JL 2
+        ◌ J {{f:Canvas__m_removeCommand_1__hO__xCommand/2}} ⊂⊙(J {{f:jm_pop_0/1}} ¤ J {{f:MyCanvas__uget_commandStack/1}} ¤ JL 2) ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -238,11 +238,11 @@
   Jret
 )
 # jend
-# jfn MyCanvas__m_setCommandListener_1__pO 2
+# jfn MyCanvas__m_setCommandListener_1__pO__xCommandListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:Canvas__m_setCommandListener_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:Canvas__m_setCommandListener_1__hO__xCommandListener/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:MyCanvas__uset_commandListener/2}} JAL 4 ¤ JL 2
@@ -339,7 +339,7 @@
   Jret
 )
 # jend
-# jfn MyCanvas__m_paint_1__pO 2
+# jfn MyCanvas__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -347,7 +347,7 @@
   Jret
 )
 # jend
-# jfn MyCanvas__m_draw_1__pO 2
+# jfn MyCanvas__m_draw_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -355,7 +355,7 @@
   Jret
 )
 # jend
-# jfn MyCanvas__m_hasChild_1__pO 2
+# jfn MyCanvas__m_hasChild_1__pO__xMyCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -452,7 +452,7 @@
   Jret
 )
 # jend
-# jfn MyCanvas__m_nextSong_3__pOII 4
+# jfn MyCanvas__m_nextSong_3__pOII__xSound_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3

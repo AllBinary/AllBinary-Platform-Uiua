@@ -46,7 +46,7 @@
   ⨬(Jkeep|
     ◌ J {{f:BufferedImageFrameCacheable__initFields/1}} ¤ JL 2
     ◌ J {{f:BufferedImageFrameCacheable__uset_frame/2}} JAL 6 ¤ JL 2
-    ◌ J {{f:jm_setBufferedImage_1__hO/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_setBufferedImage_1__hO__xBufferedImage/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -88,7 +88,7 @@
   Jret
 )
 # jend
-# jfn BufferedImageFrameCacheable__m_setBufferedImage_1__pO 2
+# jfn BufferedImageFrameCacheable__m_setBufferedImage_1__pO__xBufferedImage 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -107,7 +107,7 @@
   Jret
 )
 # jend
-# jfn BufferedImageFrameCacheable__m_setFrame_1__pO 2
+# jfn BufferedImageFrameCacheable__m_setFrame_1__pO__xLong 2
 (|2.2
   JLocals 5
   JS 4 JL 3

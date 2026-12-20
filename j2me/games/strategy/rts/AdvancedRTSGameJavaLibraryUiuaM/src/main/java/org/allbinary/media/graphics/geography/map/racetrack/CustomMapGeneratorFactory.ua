@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn CustomMapGeneratorFactory__m_create_1__pO 2
+# jfn CustomMapGeneratorFactory__m_create_1__pO__xRaceTrackGeographicMap 2
 (|2.2
   JLocals 5
   JS 4 JL 3

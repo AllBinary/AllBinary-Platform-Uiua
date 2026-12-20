@@ -85,7 +85,7 @@
     JS 16 JL 12
     JS 17 JL 12
     JS 18 JL 12
-    JS 19 J {{f:jm_getKeysAsArray_1__hO/2}} JAL 5 ¤ J {{f:HashtableUtil__s_getInstance_0/0}} []
+    JS 19 J {{f:jm_getKeysAsArray_1__hO__xABHashtable/2}} JAL 5 ¤ J {{f:HashtableUtil__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -245,11 +245,11 @@
   Jret
 )
 # jend
-# jfn BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO 2
+# jfn BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ⨬(Jkeep|JR 1) ≠0 J {{f:jm_isType_1__hO/2}} JAL 4 ¤ J {{f:BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE/1}} ¤ JL 2
+  ⨬(Jkeep|JR 1) ≠0 J {{f:jm_isType_1__hO__xGeographicMapCellType/2}} JAL 4 ¤ J {{f:BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ

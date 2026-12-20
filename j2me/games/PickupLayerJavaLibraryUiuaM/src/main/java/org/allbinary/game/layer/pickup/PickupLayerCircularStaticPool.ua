@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII 5
+# jfn PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int 5
 (|2.2
   JLocals 12
   JS 7 JL 3

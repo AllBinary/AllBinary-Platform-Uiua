@@ -44,7 +44,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:ContextTransformer__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setURIResolver_1__hO/2}} ⊂⊙(J {{f:ContextUriResolver__new_1/1}} ¤ J {{f:jm_getURIResolver_0/1}} ¤ JL 2) ¤ JL 2
+    ◌ J {{f:jm_setURIResolver_1__hO__xURIResolver/2}} ⊂⊙(J {{f:ContextUriResolver__new_1/1}} ¤ J {{f:jm_getURIResolver_0/1}} ¤ JL 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

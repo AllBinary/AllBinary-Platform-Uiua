@@ -142,7 +142,7 @@
   Jret
 )
 # jend
-# jfn Tokenizer__m_getTokensFromString_2__pSO 3
+# jfn Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList 3
 (|2.2
   JLocals 9
   JS 5 JL 3
@@ -181,7 +181,7 @@
   Jret
 )
 # jend
-# jfn Tokenizer__m_getTokens_1__pO 2
+# jfn Tokenizer__m_getTokens_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 11
   JS 4 JL 3

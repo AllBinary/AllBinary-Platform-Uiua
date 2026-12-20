@@ -79,7 +79,7 @@
   Jret
 )
 # jend
-# jfn CategoryPrivateTree__m_save_1__pO 2
+# jfn CategoryPrivateTree__m_save_1__pO__xCategoryInterface 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -115,7 +115,7 @@
   Jret
 )
 # jend
-# jfn CategoryPrivateTree__m_delete_1__pO 2
+# jfn CategoryPrivateTree__m_delete_1__pO__xCategoryInterface 2
 (|2.2
   JLocals 6
   JS 4 JL 3

@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO 3
+# jfn DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor 3
 (|2.2
   JLocals 8
   JS 5 JL 3

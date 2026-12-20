@@ -65,7 +65,7 @@
   Jret
 )
 # jend
-# jfn LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO 2
+# jfn LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3

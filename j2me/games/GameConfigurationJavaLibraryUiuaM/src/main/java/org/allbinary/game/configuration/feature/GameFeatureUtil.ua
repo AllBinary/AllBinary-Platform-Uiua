@@ -110,7 +110,7 @@
   Jret
 )
 # jend
-# jfn GameFeatureUtil__m_setDefault_1__pO 2
+# jfn GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup 2
 (|2.2
   JLocals 17
   JS 4 JL 3
@@ -124,7 +124,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 10 J {{f:jm_getSelectedFlags_1__hA/2}} JAL 9 ¤ JL 4
+    JS 10 J {{f:jm_getSelectedFlags_1__hA__xbooleanA/2}} JAL 9 ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
@@ -188,20 +188,20 @@
       ) JZ
       ⨬(Jkeep|
         ⨬(
-          ◌ J {{f:jm_remove_1__hO/2}} JAL 16 ¤ JL 11
+          ◌ J {{f:jm_remove_1__hO__xFeature/2}} JAL 16 ¤ JL 11
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
             ◌ J {{f:jm_setSelectedIndex_2__hIZ/3}} ˜⊂0 JAL 12 ¤ JL 4
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         |
-          ◌ J {{f:jm_add_1__hO/2}} JAL 16 ¤ JL 11
+          ◌ J {{f:jm_add_1__hO__xFeature/2}} JAL 16 ¤ JL 11
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
             ◌ J {{f:jm_setSelectedIndex_2__hIZ/3}} ˜⊂1 JAL 12 ¤ JL 4
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
-        ) ≠0 J {{f:jm_isDefault_1__hO/2}} JAL 16 ¤ JL 11
+        ) ≠0 J {{f:jm_isDefault_1__hO__xFeature/2}} JAL 16 ¤ JL 11
       ) JZ
     | JZ
     )
@@ -214,7 +214,7 @@
   Jret
 )
 # jend
-# jfn GameFeatureUtil__m_updateMultiple_1__pO 2
+# jfn GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup 2
 (|2.2
   JLocals 17
   JS 4 JL 3
@@ -228,7 +228,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 10 J {{f:jm_getSelectedFlags_1__hA/2}} JAL 9 ¤ JL 4
+    JS 10 J {{f:jm_getSelectedFlags_1__hA__xbooleanA/2}} JAL 9 ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
@@ -295,13 +295,13 @@
           ⨬(
             Jkeep
           |
-            ◌ J {{f:jm_add_1__hO/2}} JAL 16 ¤ JL 11
+            ◌ J {{f:jm_add_1__hO__xFeature/2}} JAL 16 ¤ JL 11
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
-          ) ⨬(Jno|˜=0 J {{f:jm_isFeature_1__hO/2}} JAL 16 ¤ JL 11) ≠0 JL 14
+          ) ⨬(Jno|˜=0 J {{f:jm_isFeature_1__hO__xFeature/2}} JAL 16 ¤ JL 11) ≠0 JL 14
         |
-          ◌ J {{f:jm_remove_1__hO/2}} JAL 16 ¤ JL 11
+          ◌ J {{f:jm_remove_1__hO__xFeature/2}} JAL 16 ¤ JL 11
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
-        ) ⨬(Jno|≠0 J {{f:jm_isFeature_1__hO/2}} JAL 16 ¤ JL 11) ˜=0 JL 14
+        ) ⨬(Jno|≠0 J {{f:jm_isFeature_1__hO__xFeature/2}} JAL 16 ¤ JL 11) ˜=0 JL 14
       ) JZ
     | JZ
     )
@@ -314,7 +314,7 @@
   Jret
 )
 # jend
-# jfn GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO 2
+# jfn GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup 2
 (|2.2
   JLocals 15
   JS 4 JL 3
@@ -328,7 +328,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 10 J {{f:jm_getSelectedFlags_1__hA/2}} JAL 9 ¤ JL 4
+    JS 10 J {{f:jm_getSelectedFlags_1__hA__xbooleanA/2}} JAL 9 ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
@@ -410,12 +410,12 @@
   ⨬(Jkeep|
     JS 6 0
     ⍢(
-      JS 6 J {{f:jm_nextElement_1__hO/2}} JAL 5 ¤ J {{f:GameFeatureUtil__uget_enumerationUtil/1}} ¤ JL 2
+      JS 6 J {{f:jm_nextElement_1__hO__xEnumeration/2}} JAL 5 ¤ J {{f:GameFeatureUtil__uget_enumerationUtil/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
         ⨬(Jkeep|JR 1) ˜= 0 J {{f:jm_compareTo_2__hSS/3}} JAL 6 JAL 4 ¤ J {{f:GameFeatureUtil__uget_tsUtil/1}} ¤ JL 2
       ) JZ
-    | ⨬(≠0 J {{f:jm_hasMoreElements_1__hO/2}} JAL 5 ¤ J {{f:GameFeatureUtil__uget_enumerationUtil/1}} ¤ JL 2|Jno) JNZ
+    | ⨬(≠0 J {{f:jm_hasMoreElements_1__hO__xEnumeration/2}} JAL 5 ¤ J {{f:GameFeatureUtil__uget_enumerationUtil/1}} ¤ JL 2|Jno) JNZ
     )
     JCB
   ) JZ
@@ -446,7 +446,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 7 J {{f:jm_getKeysAsArray_1__hO/2}} JAL 6 ¤ J {{f:HashtableUtil__s_getInstance_0/0}} []
+    JS 7 J {{f:jm_getKeysAsArray_1__hO__xABHashtable/2}} JAL 6 ¤ J {{f:HashtableUtil__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -464,11 +464,11 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 8 J {{f:jm_get_1__hO/2}} JAL 9 ¤ JL 6
+        JS 8 J {{f:jm_get_1__hO__xAny/2}} JAL 9 ¤ JL 6
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_updateExclusiveList_2__hOO/3}} JAL 8 JAL 5 ¤ JL 2
+        ◌ J {{f:jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList/3}} JAL 8 JAL 5 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -482,7 +482,7 @@
   Jret
 )
 # jend
-# jfn GameFeatureUtil__m_updateExclusiveList_2__pOO 3
+# jfn GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList 3
 (|2.2
   JLocals 12
   JS 5 JL 3
@@ -493,7 +493,7 @@
     JS 7 J {{f:Features__s_getInstance_0/0}} []
     JX
     ⨬(Jkeep|
-      JS 8 J {{f:jm_indexOf_1__hO/2}} JAL 5 ¤ JL 6
+      JS 8 J {{f:jm_indexOf_1__hO__xFeature/2}} JAL 5 ¤ JL 6
       JX
     ) JZ
     ⨬(Jkeep|
@@ -509,10 +509,10 @@
         ⨬(Jkeep|JBK) ¬ < JLa 9 JL 10
         ⨬(Jkeep|
           ⨬(
-            ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:jr_aget/2}} JAL 10 ¤ J {{f:jgetf_objectArray/1}} ¤ JL 6) ¤ JL 7
+            ◌ J {{f:jm_add_1__hO__xFeature/2}} ⊂⊙(J {{f:jr_aget/2}} JAL 10 ¤ J {{f:jgetf_objectArray/1}} ¤ JL 6) ¤ JL 7
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           |
-            ◌ J {{f:jm_remove_1__hO/2}} ⊂⊙(J {{f:jr_aget/2}} JAL 10 ¤ J {{f:jgetf_objectArray/1}} ¤ JL 6) ¤ JL 7
+            ◌ J {{f:jm_remove_1__hO__xFeature/2}} ⊂⊙(J {{f:jr_aget/2}} JAL 10 ¤ J {{f:jgetf_objectArray/1}} ¤ JL 6) ¤ JL 7
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) ≠ JLa 10 JL 8
         ) JZ
@@ -521,7 +521,7 @@
       JCB
       JX
     ) JZ
-  ) ≠0 J {{f:jm_contains_1__hO/2}} JAL 5 ¤ JL 6
+  ) ≠0 J {{f:jm_contains_1__hO__xFeature/2}} JAL 5 ¤ JL 6
   ⨬(Jkeep|
     JR 0
   ) JZ

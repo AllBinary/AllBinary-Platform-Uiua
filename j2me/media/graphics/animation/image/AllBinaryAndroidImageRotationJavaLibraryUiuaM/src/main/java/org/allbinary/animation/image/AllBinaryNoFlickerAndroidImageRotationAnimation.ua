@@ -82,7 +82,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createImage_1__hO/2}} JAL 9 ¤ J {{f:ImageCopyUtil__s_getInstance_0/0}} []) ˜⊂1 ¤ J {{f:AllBinaryNoFlickerAndroidImageRotationAnimation__uget_twoImages/1}} ¤ JL 2
+    ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createImage_1__hO__xImage/2}} JAL 9 ¤ J {{f:ImageCopyUtil__s_getInstance_0/0}} []) ˜⊂1 ¤ J {{f:AllBinaryNoFlickerAndroidImageRotationAnimation__uget_twoImages/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -104,7 +104,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO 2
+# jfn AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -119,7 +119,7 @@
     ) JZ
   ) ⨬(≠ ⊙(J {{f:jm_intValue_0/1}} ¤ JL 4) J {{f:jm_intValue_0/1}} ¤ J {{f:jm_getBasicColorP_0/1}} ¤ JL 2|Jyes) ˜= 0 J {{f:jm_getBasicColorP_0/1}} ¤ JL 2
   ⨬(Jkeep|
-    ◌ J {{f:ImageBaseRotationAnimation__m_setBasicColorP_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -140,11 +140,11 @@
   Jret
 )
 # jend
-# jfn AllBinaryNoFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO 2
+# jfn AllBinaryNoFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -279,7 +279,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryNoFlickerAndroidImageRotationAnimation__m_paintXY_3__pOII 4
+# jfn AllBinaryNoFlickerAndroidImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3

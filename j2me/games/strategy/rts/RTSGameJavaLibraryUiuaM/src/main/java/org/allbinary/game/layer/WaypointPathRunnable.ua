@@ -88,7 +88,7 @@
       ) ˜= 0 JL 4
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_setWaypointPathsList_1__hU/2}} ⊂⊙(J {{f:jm_getPathsListRunnable_1__hO/2}} JAL 4 ¤ J {{f:jm_getWaypoint_0/1}} ¤ J {{f:jm_getWaypointBehavior_0/1}} ¤ J {{f:WaypointPathRunnable__uget_targetPathFindingLayer/1}} ¤ JL 2) ¤ JL 3
+      ◌ J {{f:jm_setWaypointPathsList_1__hU/2}} ⊂⊙(J {{f:jm_getPathsListRunnable_1__hO__xGeographicMapCellPosition/2}} JAL 4 ¤ J {{f:jm_getWaypoint_0/1}} ¤ J {{f:jm_getWaypointBehavior_0/1}} ¤ J {{f:WaypointPathRunnable__uget_targetPathFindingLayer/1}} ¤ JL 2) ¤ JL 3
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

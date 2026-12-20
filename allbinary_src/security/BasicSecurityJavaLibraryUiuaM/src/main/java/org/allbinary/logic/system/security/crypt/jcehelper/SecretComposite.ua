@@ -71,18 +71,18 @@
   Jret
 )
 # jend
-# jfn SecretComposite__m_encrypt_1__pA 2
+# jfn SecretComposite__m_encrypt_1__pA__xbyteA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JS 4 J {{f:jm_mutilate_1__hA/2}} JAL 4 ¤ JL 2
+  JS 4 J {{f:jm_mutilate_1__hA__xbyteA/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_init_2__hUO/3}} ⊂⊙(J {{f:SecretComposite__uget_secretKey/1}} ¤ JL 2) ⊂⊙(J {{f:Cipher__sget_ENCRYPT_MODE/0}} []) ¤ J {{f:SecretComposite__uget_cipher/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    JR J {{f:jm_doFinal_1__hA/2}} JAL 4 ¤ J {{f:SecretComposite__uget_cipher/1}} ¤ JL 2
+    JR J {{f:jm_doFinal_1__hA__xbyteA/2}} JAL 4 ¤ J {{f:SecretComposite__uget_cipher/1}} ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -90,14 +90,14 @@
   Jret
 )
 # jend
-# jfn SecretComposite__m_decrypt_1__pA 2
+# jfn SecretComposite__m_decrypt_1__pA__xbyteA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ◌ J {{f:jm_init_2__hUO/3}} ⊂⊙(J {{f:SecretComposite__uget_secretKey/1}} ¤ JL 2) ⊂⊙(J {{f:Cipher__sget_DECRYPT_MODE/0}} []) ¤ J {{f:SecretComposite__uget_cipher/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JR J {{f:jm_mutilate_1__hU/2}} ⊂⊙(J {{f:jm_doFinal_1__hA/2}} JAL 4 ¤ J {{f:SecretComposite__uget_cipher/1}} ¤ JL 2) ¤ JL 2
+    JR J {{f:jm_mutilate_1__hU/2}} ⊂⊙(J {{f:jm_doFinal_1__hA__xbyteA/2}} JAL 4 ¤ J {{f:SecretComposite__uget_cipher/1}} ¤ JL 2) ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -105,7 +105,7 @@
   Jret
 )
 # jend
-# jfn SecretComposite__m_mutilate_1__pA 2
+# jfn SecretComposite__m_mutilate_1__pA__xbyteA 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -123,7 +123,7 @@
       ⨬(
         Jkeep
       |
-        JS 4 J {{f:jm_xorByte_2__hAI/3}} JAL 7 JAL 4 ¤ J {{f:SecretComposite__uget_byteUtil/1}} ¤ JL 2
+        JS 4 J {{f:jm_xorByte_2__hAI__xbyteA_int/3}} JAL 7 JAL 4 ¤ J {{f:SecretComposite__uget_byteUtil/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) × ⊙(> 0 JL 7) < 8 JL 7
     ) JZ

@@ -63,23 +63,23 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setCaptureWorker_1__hU/2}} ⊂⊙(J {{f:GenericProfileCaptureWorkerFactory__s_getInstance_1__hO/1}} ¤ JL 8) ¤ JL 2
+    ◌ J {{f:jm_setCaptureWorker_1__hU/2}} ⊂⊙(J {{f:GenericProfileCaptureWorkerFactory__s_getInstance_1__hO__xGenericProfile/1}} ¤ JL 8) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setInputAutomationActionInterface_1__hO/2}} JAL 7 ¤ JL 2
+    ◌ J {{f:jm_setInputAutomationActionInterface_1__hO__xInputAutomationActionInterface/2}} JAL 7 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setImageComparisonWorker_1__hO/2}} ⊂⊙(J {{f:ImageComparisonWorker__new_1/1}} ¤ JL 10) ¤ JL 2
+    ◌ J {{f:jm_setImageComparisonWorker_1__hO__xImageComparisonWorker/2}} ⊂⊙(J {{f:ImageComparisonWorker__new_1/1}} ¤ JL 10) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMotionRectanglesWorker_1__hO/2}} ⊂⊙(J {{f:MotionRectanglesWorker__new_1/1}} ¤ JL 9) ¤ JL 2
+    ◌ J {{f:jm_setMotionRectanglesWorker_1__hO__xMotionRectanglesWorker/2}} ⊂⊙(J {{f:MotionRectanglesWorker__new_1/1}} ¤ JL 9) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setGenericProfile_1__hO/2}} JAL 8 ¤ JL 2
+    ◌ J {{f:jm_setGenericProfile_1__hO__xGenericProfile/2}} JAL 8 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -167,7 +167,7 @@
       ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS/1}} ¤ JL 2) JAL 2 ˜⊂{{l:jls_9e39b094f7fbb2ad}} ¤ J {{f:GenericInputAutomationWorker__uget_logUtil/1}} ¤ JL 2
       JX
       ⨬(Jkeep|
-        ◌ J {{f:jm_setFrame_1__hO/2}} ⊂⊙(J {{f:jr_aget/2}} ⊂⊙(Ji - 1 J {{f:jr_alen/1}} ¤ JL 4) ¤ JL 4) ¤ JL 2
+        ◌ J {{f:jm_setFrame_1__hO__xLong/2}} ⊂⊙(J {{f:jr_aget/2}} ⊂⊙(Ji - 1 J {{f:jr_alen/1}} ¤ JL 4) ¤ JL 4) ¤ JL 2
         JX
       ) JZ
       ⨬(Jkeep|
@@ -272,7 +272,7 @@
   Jret
 )
 # jend
-# jfn GenericInputAutomationWorker__m_setGenericProfile_1__pO 2
+# jfn GenericInputAutomationWorker__m_setGenericProfile_1__pO__xGenericProfile 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -291,7 +291,7 @@
   Jret
 )
 # jend
-# jfn GenericInputAutomationWorker__m_setFrame_1__pO 2
+# jfn GenericInputAutomationWorker__m_setFrame_1__pO__xLong 2
 (|2.2
   JLocals 5
   JS 4 JL 3

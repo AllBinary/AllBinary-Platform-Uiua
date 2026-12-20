@@ -179,7 +179,7 @@
     ⨬(Jkeep|
       JS 7 J {{f:AbSqlBasic__uget_conn/1}} ¤ JL 2
       ◌ J {{f:AbSqlBasic__uset_conn/2}} ˜⊂0 ¤ JL 2
-      ◌ J {{f:jm_add_2__hSO/3}} JAL 7 ⊂⊙(J {{f:jm_getUrl_0/1}} ¤ J {{f:jm_getDatabaseConnectionInfoInterface_0/1}} ¤ JL 2) ¤ J {{f:AbSqlBasic__uget_sqlConnectionPool/1}} ¤ JL 2
+      ◌ J {{f:jm_add_2__hSO__xString_Connection/3}} JAL 7 ⊂⊙(J {{f:jm_getUrl_0/1}} ¤ J {{f:jm_getDatabaseConnectionInfoInterface_0/1}} ¤ JL 2) ¤ J {{f:AbSqlBasic__uget_sqlConnectionPool/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -418,7 +418,7 @@
   Jret
 )
 # jend
-# jfn AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO 2
+# jfn AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo 2
 (|2.2
   JLocals 5
   JS 4 JL 3

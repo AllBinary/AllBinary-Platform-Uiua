@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn ImageJ2MEScaleUtil__m_scaleArray_3__pAII 4
+# jfn ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int 4
 (|2.2
   JLocals 12
   JS 6 JL 3
@@ -123,7 +123,7 @@
   Jret
 )
 # jend
-# jfn ImageJ2MEScaleUtil__m_scale_3__pOII 4
+# jfn ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3

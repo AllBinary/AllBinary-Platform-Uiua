@@ -149,7 +149,7 @@
   Jret
 )
 # jend
-# jfn LayerManagerLogging__m_append_1__pO 2
+# jfn LayerManagerLogging__m_append_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -165,7 +165,7 @@
   Jret
 )
 # jend
-# jfn LayerManagerLogging__m_appendAt_2__pOI 3
+# jfn LayerManagerLogging__m_appendAt_2__pOI__xAllBinaryLayer_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -182,7 +182,7 @@
   Jret
 )
 # jend
-# jfn LayerManagerLogging__m_remove_1__pO 2
+# jfn LayerManagerLogging__m_remove_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -197,7 +197,7 @@
     ◌ J {{f:jm_delete_2__hII/3}} ⊂⊙(J {{f:jm_length_0/1}} ¤ J {{f:LayerManagerLogging__uget_stringBuilder/1}} ¤ JL 2) ˜⊂0 ¤ J {{f:LayerManagerLogging__uget_stringBuilder/1}} ¤ JL 2
     JX
     ⨬(Jkeep|
-      ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:LayerManagerLogging__uget_REMOVE/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 4 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:LayerManagerLogging__uget_ATTEMPT_REMOVE_/1}} ¤ JL 2) ¤ J {{f:jm_appendint_1__hI/2}} ⊂⊙(J {{f:jm_hashCode_1__hO/2}} JAL 2 ¤ J {{f:TsUtil__s_getInstance_0/0}} []) ¤ J {{f:LayerManagerLogging__uget_stringBuilder/1}} ¤ JL 2) ¤ J {{f:LayerManagerLogging__uget_logUtil/1}} ¤ JL 2
+      ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:LayerManagerLogging__uget_REMOVE/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:LayerManagerLogging__uget_ATTEMPT_REMOVE_/1}} ¤ JL 2) ¤ J {{f:jm_appendint_1__hI/2}} ⊂⊙(J {{f:jm_hashCode_1__hO/2}} JAL 2 ¤ J {{f:TsUtil__s_getInstance_0/0}} []) ¤ J {{f:LayerManagerLogging__uget_stringBuilder/1}} ¤ JL 2) ¤ J {{f:LayerManagerLogging__uget_logUtil/1}} ¤ JL 2
       JX
     ) JZ
   ) ˜= 0 JL 4
@@ -207,7 +207,7 @@
   Jret
 )
 # jend
-# jfn LayerManagerLogging__m_removeResult_3__pOOZ 4
+# jfn LayerManagerLogging__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -240,7 +240,7 @@
     ◌ J {{f:jm_delete_2__hII/3}} ⊂⊙(J {{f:jm_length_0/1}} ¤ J {{f:LayerManagerLogging__uget_stringBuilder/1}} ¤ JL 2) ˜⊂0 ¤ J {{f:LayerManagerLogging__uget_stringBuilder/1}} ¤ JL 2
     JX
     ⨬(Jkeep|
-      ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:LayerManagerLogging__uget_REMOVE/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 7 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:LayerManagerLogging__uget_REMOVE_/1}} ¤ JL 2) ¤ J {{f:jm_appendint_1__hI/2}} ⊂⊙(J {{f:jm_hashCode_1__hO/2}} JAL 2 ¤ J {{f:TsUtil__s_getInstance_0/0}} []) ¤ J {{f:LayerManagerLogging__uget_stringBuilder/1}} ¤ JL 2) ¤ J {{f:LayerManagerLogging__uget_logUtil/1}} ¤ JL 2
+      ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:LayerManagerLogging__uget_REMOVE/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xAllBinaryLayer/2}} JAL 7 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:LayerManagerLogging__uget_REMOVE_/1}} ¤ JL 2) ¤ J {{f:jm_appendint_1__hI/2}} ⊂⊙(J {{f:jm_hashCode_1__hO/2}} JAL 2 ¤ J {{f:TsUtil__s_getInstance_0/0}} []) ¤ J {{f:LayerManagerLogging__uget_stringBuilder/1}} ¤ JL 2) ¤ J {{f:LayerManagerLogging__uget_logUtil/1}} ¤ JL 2
       JX
     ) JZ
   ) ˜= 0 JL 7
@@ -250,7 +250,7 @@
   Jret
 )
 # jend
-# jfn LayerManagerLogging__m_log_1__pO 2
+# jfn LayerManagerLogging__m_log_1__pO__xLayerManager 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -265,7 +265,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_COLON_SEP/1}} ¤ JL 6) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:Integer__s_toHexString_1__hI/1}} ¤ J {{f:jm_hashCode_1__hO/2}} JAL 4 ¤ J {{f:TsUtil__s_getInstance_0/0}} []) ¤ J {{f:LayerManagerLogging__uget_stringBuilder/1}} ¤ JL 2
+    ◌ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_COLON_SEP/1}} ¤ JL 6) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:Integer__s_toHexString_1__hI/1}} ¤ J {{f:jm_hashCode_1__hO__xLayerManager/2}} JAL 4 ¤ J {{f:TsUtil__s_getInstance_0/0}} []) ¤ J {{f:LayerManagerLogging__uget_stringBuilder/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

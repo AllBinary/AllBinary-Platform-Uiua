@@ -94,7 +94,7 @@
   Jret
 )
 # jend
-# jfn LevelLayersFinder__m_get_1__pO 2
+# jfn LevelLayersFinder__m_get_1__pO__xABHashtable 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -113,10 +113,10 @@
     JS 9 0
     JS 10 0
     ⍢(
-      JS 8 J {{f:jm_get_1__hO/2}} ⊂⊙(J {{f:jm_nextElement_1__hO/2}} JAL 7 ¤ J {{f:LevelLayersFinder__uget_enumerationUtil/1}} ¤ JL 2) ¤ JL 4
+      JS 8 J {{f:jm_get_1__hO__xAny/2}} ⊂⊙(J {{f:jm_nextElement_1__hO__xEnumeration/2}} JAL 7 ¤ J {{f:LevelLayersFinder__uget_enumerationUtil/1}} ¤ JL 2) ¤ JL 4
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
-        JS 9 J {{f:jm_get_1__hO/2}} ⊂⊙(J {{f:Layer__sget_ID/0}} []) ¤ JL 8
+        JS 9 J {{f:jm_get_1__hO__xAny/2}} ⊂⊙(J {{f:Layer__sget_ID/0}} []) ¤ JL 8
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -127,11 +127,11 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_add_1__hO/2}} JAL 10 ¤ JL 6
+          ◌ J {{f:jm_add_1__hO__xInteger/2}} JAL 10 ¤ JL 6
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
-        ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 10 ¤ JL 6
+        ) ˜=0 J {{f:jm_contains_1__hO__xInteger/2}} JAL 10 ¤ JL 6
       ) JZ
-    | ⨬(≠0 J {{f:jm_hasMoreElements_1__hO/2}} JAL 7 ¤ J {{f:LevelLayersFinder__uget_enumerationUtil/1}} ¤ JL 2|Jno) JNZ
+    | ⨬(≠0 J {{f:jm_hasMoreElements_1__hO__xEnumeration/2}} JAL 7 ¤ J {{f:LevelLayersFinder__uget_enumerationUtil/1}} ¤ JL 2|Jno) JNZ
     )
     JCB
     JX

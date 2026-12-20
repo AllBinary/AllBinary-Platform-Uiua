@@ -116,7 +116,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          JS 9 J {{f:GameKeyEventUtil__s_getKey_1__hO/1}} ¤ JL 8
+          JS 9 J {{f:GameKeyEventUtil__s_getKey_1__hO__xAny/1}} ¤ JL 8
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|

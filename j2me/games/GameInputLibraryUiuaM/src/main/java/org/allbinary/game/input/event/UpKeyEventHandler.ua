@@ -167,11 +167,11 @@
   Jret
 )
 # jend
-# jfn UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO 2
+# jfn UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface 2
 (|2.2
   JLocals 7
   JS 4 JL 3
-  ◌ J {{f:UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 5 Ji - 1 J {{f:jr_alen/1}} ¤ J {{f:UpKeyEventHandler__sget_instanceArray/0}} []
@@ -181,7 +181,7 @@
       JS 6 0
       ⨬(Jkeep|JBK) ¬ ≥ 0 JL 5
       ⨬(Jkeep|
-        ◌ J {{f:jm_removeListenerSingleThreaded_1__hO/2}} JAL 4 ¤ J {{f:jr_aget/2}} JAL 5 ¤ J {{f:UpKeyEventHandler__sget_instanceArray/0}} []
+        ◌ J {{f:jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface/2}} JAL 4 ¤ J {{f:jr_aget/2}} JAL 5 ¤ J {{f:UpKeyEventHandler__sget_instanceArray/0}} []
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -195,11 +195,11 @@
   Jret
 )
 # jend
-# jfn UpKeyEventHandler__m_removeListener_1__pO 2
+# jfn UpKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface 2
 (|2.2
   JLocals 7
   JS 4 JL 3
-  ◌ J {{f:UpKeyEventHandlerBase__m_removeListener_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:UpKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 5 Ji - 1 J {{f:jr_alen/1}} ¤ J {{f:UpKeyEventHandler__sget_instanceArray/0}} []
@@ -209,7 +209,7 @@
       JS 6 0
       ⨬(Jkeep|JBK) ¬ ≥ 0 JL 5
       ⨬(Jkeep|
-        ◌ J {{f:jm_removeListener_1__hO/2}} JAL 4 ¤ J {{f:jr_aget/2}} JAL 5 ¤ J {{f:UpKeyEventHandler__sget_instanceArray/0}} []
+        ◌ J {{f:jm_removeListener_1__hO__xEventListenerInterface/2}} JAL 4 ¤ J {{f:jr_aget/2}} JAL 5 ¤ J {{f:UpKeyEventHandler__sget_instanceArray/0}} []
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

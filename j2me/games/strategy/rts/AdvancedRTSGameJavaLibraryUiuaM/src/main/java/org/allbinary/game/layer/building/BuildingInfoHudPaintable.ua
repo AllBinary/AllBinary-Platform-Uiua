@@ -167,7 +167,7 @@
   Jret
 )
 # jend
-# jfn BuildingInfoHudPaintable__m_updateMeasurement_1__pO 2
+# jfn BuildingInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -178,7 +178,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setX_1__hU/2}} ⊂⊙(Ji + ⊙(J {{f:MyFontProcessor__s_defaultStringWidth_2__hOI/2}} JAL 6 ¤ JL 5) J {{f:BuildingInfoHudPaintable__uget_textX/1}} ¤ JL 2) ¤ J {{f:BuildingInfoHudPaintable__uget_maxHealthHud/1}} ¤ JL 2
+    ◌ J {{f:jm_setX_1__hU/2}} ⊂⊙(Ji + ⊙(J {{f:MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int/2}} JAL 6 ¤ JL 5) J {{f:BuildingInfoHudPaintable__uget_textX/1}} ¤ JL 2) ¤ J {{f:BuildingInfoHudPaintable__uget_maxHealthHud/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -191,26 +191,26 @@
   Jret
 )
 # jend
-# jfn BuildingInfoHudPaintable__m_setBasicColorP_1__pO 2
+# jfn BuildingInfoHudPaintable__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:SelectionHudPaintable__m_setBasicColorP_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:SelectionHudPaintable__m_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 4 ¤ J {{f:BuildingInfoHudPaintable__uget_productivityHud/1}} ¤ JL 2
+    ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ J {{f:BuildingInfoHudPaintable__uget_productivityHud/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 4 ¤ J {{f:BuildingInfoHudPaintable__uget_efficiencyHud/1}} ¤ JL 2
+    ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ J {{f:BuildingInfoHudPaintable__uget_efficiencyHud/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 4 ¤ J {{f:BuildingInfoHudPaintable__uget_healthHud/1}} ¤ JL 2
+    ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ J {{f:BuildingInfoHudPaintable__uget_healthHud/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 4 ¤ J {{f:BuildingInfoHudPaintable__uget_maxHealthHud/1}} ¤ JL 2
+    ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ J {{f:BuildingInfoHudPaintable__uget_maxHealthHud/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -219,30 +219,30 @@
   Jret
 )
 # jend
-# jfn BuildingInfoHudPaintable__m_paint_1__pO 2
+# jfn BuildingInfoHudPaintable__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:SelectionHudPaintable__m_paint_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:SelectionHudPaintable__m_paint_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_process_1__hO/2}} JAL 4 ¤ J {{f:BuildingInfoHudPaintable__uget_myFontProcessor/1}} ¤ JL 2
+    ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:BuildingInfoHudPaintable__uget_myFontProcessor/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:BuildingInfoHudPaintable__uget_productivityHud/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:BuildingInfoHudPaintable__uget_productivityHud/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:BuildingInfoHudPaintable__uget_efficiencyHud/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:BuildingInfoHudPaintable__uget_efficiencyHud/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:BuildingInfoHudPaintable__uget_healthHud/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:BuildingInfoHudPaintable__uget_healthHud/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:BuildingInfoHudPaintable__uget_maxHealthHud/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:BuildingInfoHudPaintable__uget_maxHealthHud/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -292,7 +292,7 @@
   Jret
 )
 # jend
-# jfn BuildingInfoHudPaintable__m_setRtsLayer_1__pO 2
+# jfn BuildingInfoHudPaintable__m_setRtsLayer_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -363,14 +363,14 @@
   Jret
 )
 # jend
-# jfn BuildingNumberHud__m_updateMeasurement_1__pO 2
+# jfn BuildingNumberHud__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   ⨬(
     Jkeep
   |
-    ◌ J {{f:NumberStringHud__m_updateMeasurement_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:NumberStringHud__m_updateMeasurement_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
     JX
   ) ˜=0 J {{f:BuildingNumberHud__uget_positionBeforeMeasurement/1}} ¤ JL 2
   ⨬(Jkeep|
@@ -389,7 +389,7 @@
     ⨬(
       Jkeep
     |
-      ◌ J {{f:NumberStringHud__m_updateMeasurement_1__hO/2}} JAL 4 ¤ JL 2
+      ◌ J {{f:NumberStringHud__m_updateMeasurement_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
       JX
     ) ≠0 J {{f:BuildingNumberHud__uget_positionBeforeMeasurement/1}} ¤ JL 2
   ) JZ

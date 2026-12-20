@@ -66,7 +66,7 @@
   Jret
 )
 # jend
-# jfn MiniBasketView__m_toXmlNode_1__pO 2
+# jfn MiniBasketView__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 14
   JS 4 JL 3
@@ -86,7 +86,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_appendChild_1__hO/2}} JAL 8 ¤ JL 7
+      ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 8 ¤ JL 7
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -98,7 +98,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_appendChild_1__hO/2}} JAL 10 ¤ JL 9
+      ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 10 ¤ JL 9
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -110,19 +110,19 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_appendChild_1__hO/2}} JAL 12 ¤ JL 11
+      ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 12 ¤ JL 11
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_appendChild_1__hO/2}} JAL 7 ¤ JL 6
+      ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 7 ¤ JL 6
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_appendChild_1__hO/2}} JAL 9 ¤ JL 6
+      ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 9 ¤ JL 6
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_appendChild_1__hO/2}} JAL 11 ¤ JL 6
+      ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 11 ¤ JL 6
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -164,7 +164,7 @@
 # jfn MiniBasketView__m_addDomNodeInterfaces_0 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:jm_addDomNodeInterface_1__hO/2}} JAL 2 ¤ JL 2
+  ◌ J {{f:jm_addDomNodeInterface_1__hO__xDomNodeInterface/2}} JAL 2 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

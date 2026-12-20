@@ -61,7 +61,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:SimpleWeaponLayer__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setCollidableInferface_1__hO/2}} ⊂⊙(J {{f:CollidableWeaponBehavior__new_1/1}} ¤ 1) ¤ JL 2
+    ◌ J {{f:jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior/2}} ⊂⊙(J {{f:CollidableWeaponBehavior__new_1/1}} ¤ 1) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

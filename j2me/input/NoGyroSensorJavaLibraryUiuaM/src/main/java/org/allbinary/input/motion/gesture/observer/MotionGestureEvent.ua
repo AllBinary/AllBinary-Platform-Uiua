@@ -101,7 +101,7 @@
   ⨬(Jkeep|
     ◌ J {{f:MotionGestureEvent__initFields/1}} ¤ JL 2
     ◌ J {{f:MotionGestureEvent__uset_id/2}} JAL 7 ¤ JL 2
-    ◌ J {{f:jm_setMotionGesture_1__hO/2}} JAL 8 ¤ JL 2
+    ◌ J {{f:jm_setMotionGesture_1__hO__xMotionGestureInput/2}} JAL 8 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -133,7 +133,7 @@
   Jret
 )
 # jend
-# jfn MotionGestureEvent__m_setMotionGesture_1__pO 2
+# jfn MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -152,7 +152,7 @@
   Jret
 )
 # jend
-# jfn MotionGestureEvent__m_setPreviousPoint_1__pO 2
+# jfn MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -171,7 +171,7 @@
   Jret
 )
 # jend
-# jfn MotionGestureEvent__m_setCurrentPoint_1__pO 2
+# jfn MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint 2
 (|2.2
   JLocals 5
   JS 4 JL 3

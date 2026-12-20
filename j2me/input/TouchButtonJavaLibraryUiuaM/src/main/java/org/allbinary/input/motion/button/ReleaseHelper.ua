@@ -63,7 +63,7 @@
   Jret
 )
 # jend
-# jfn ReleaseHelper__m_release_2__pOI 3
+# jfn ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int 3
 (|2.2
   JLocals 11
   JS 5 JL 3
@@ -85,11 +85,11 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 8 ¤ J {{f:jgetf_upGameKeyEventHandler/1}} ¤ J {{f:ReleaseHelper__uget_touchButtonRecognizer/1}} ¤ JL 2
+      ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 8 ¤ J {{f:jgetf_upGameKeyEventHandler/1}} ¤ J {{f:ReleaseHelper__uget_touchButtonRecognizer/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 8 ¤ J {{f:jm_getInstanceForDevice_1__hI/2}} JAL 6 ¤ J {{f:jgetf_upGameKeyEventHandler/1}} ¤ J {{f:ReleaseHelper__uget_touchButtonRecognizer/1}} ¤ JL 2
+      ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 8 ¤ J {{f:jm_getInstanceForDevice_1__hI/2}} JAL 6 ¤ J {{f:jgetf_upGameKeyEventHandler/1}} ¤ J {{f:ReleaseHelper__uget_touchButtonRecognizer/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

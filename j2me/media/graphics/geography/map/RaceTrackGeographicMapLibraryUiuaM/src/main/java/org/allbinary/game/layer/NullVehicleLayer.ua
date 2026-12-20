@@ -371,7 +371,7 @@
   Jret
 )
 # jend
-# jfn NullVehicleLayer__m_setRotationAnimationInterface_1__pO 2
+# jfn NullVehicleLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -449,7 +449,7 @@
   Jret
 )
 # jend
-# jfn NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA 2
+# jfn NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA__xGeographicMapCellHistoryA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -461,7 +461,7 @@
   Jret
 )
 # jend
-# jfn NullVehicleLayer__m_paint_1__pO 2
+# jfn NullVehicleLayer__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -469,7 +469,7 @@
   Jret
 )
 # jend
-# jfn NullVehicleLayer__m_paintThreed_1__pO 2
+# jfn NullVehicleLayer__m_paintThreed_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3

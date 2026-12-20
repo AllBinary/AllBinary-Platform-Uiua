@@ -60,12 +60,12 @@
   Jret
 )
 # jend
-# jfn FrictionProperties__m_friction_2__pOI 3
+# jfn FrictionProperties__m_friction_2__pOI__xVelocityProperties_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_reduce_3__hOII/4}} ⊂⊙(J {{f:FrictionData__s_getFrictionDenominator_0/0}} []) JAL 6 JAL 5 ¤ J {{f:DragVelocityBehavior__sget_instance/0}} []
+  ◌ J {{f:jm_reduce_3__hOII__xVelocityProperties_int_int/4}} ⊂⊙(J {{f:FrictionData__s_getFrictionDenominator_0/0}} []) JAL 6 JAL 5 ¤ J {{f:DragVelocityBehavior__sget_instance/0}} []
   JX
   ⨬(Jkeep|
     JR 0

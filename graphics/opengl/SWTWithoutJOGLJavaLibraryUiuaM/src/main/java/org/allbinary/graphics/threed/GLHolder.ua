@@ -65,7 +65,7 @@
   Jret
 )
 # jend
-# jfn GLHolder__m_runOnSurfaceCreated_1__pO 2
+# jfn GLHolder__m_runOnSurfaceCreated_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -73,7 +73,7 @@
   Jret
 )
 # jend
-# jfn GLHolder__m_runOnSurfaceChanged_3__pOII 4
+# jfn GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -83,7 +83,7 @@
   Jret
 )
 # jend
-# jfn GLHolder__m_run_1__pO 2
+# jfn GLHolder__m_run_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3

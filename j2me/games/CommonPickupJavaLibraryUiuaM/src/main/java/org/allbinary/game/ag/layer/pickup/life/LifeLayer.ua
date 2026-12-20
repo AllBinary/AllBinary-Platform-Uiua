@@ -60,7 +60,7 @@
   Jret
 )
 # jend
-# jfn LifeLayer__m_paint_1__pO 2
+# jfn LifeLayer__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -68,7 +68,7 @@
   Jret
 )
 # jend
-# jfn LifeLayer__m_visit_1__pO 2
+# jfn LifeLayer__m_visit_1__pO__xLife 2
 (|2.2
   JLocals 5
   JS 4 JL 3

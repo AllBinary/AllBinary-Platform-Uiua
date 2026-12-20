@@ -61,7 +61,7 @@
   Jret
 )
 # jend
-# jfn CollidableWaypointBehavior__m_isCollision_2__pOO 3
+# jfn CollidableWaypointBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -73,7 +73,7 @@
   Jret
 )
 # jend
-# jfn CollidableWaypointBehavior__m_collide_2__pOO 3
+# jfn CollidableWaypointBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -82,7 +82,7 @@
   Jret
 )
 # jend
-# jfn CollidableWaypointBehavior__m_isCollisionInterface_2__pOO 3
+# jfn CollidableWaypointBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -94,7 +94,7 @@
   Jret
 )
 # jend
-# jfn CollidableWaypointBehavior__m_collideInterface_2__pOO 3
+# jfn CollidableWaypointBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3
 (|2.2
   JLocals 7
   JS 5 JL 3

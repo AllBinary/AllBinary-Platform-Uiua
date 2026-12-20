@@ -117,7 +117,7 @@
   Jret
 )
 # jend
-# jfn ImageUnifierUtil__m_getImage_2__pAO 3
+# jfn ImageUnifierUtil__m_getImage_2__pAO__xBufferedImageA_ImageUnifierProperties 3
 (|2.2
   JLocals 17
   JS 5 JL 3

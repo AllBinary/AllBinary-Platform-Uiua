@@ -152,7 +152,7 @@
   Jret
 )
 # jend
-# jfn BooleanUtil__m_toStringFromBooleanArray_1__pA 2
+# jfn BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA 2
 (|2.2
   JLocals 9
   JS 4 JL 3

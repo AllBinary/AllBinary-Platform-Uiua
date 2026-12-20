@@ -111,7 +111,7 @@
   Jret
 )
 # jend
-# jfn BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO 2
+# jfn BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

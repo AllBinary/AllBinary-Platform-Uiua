@@ -162,7 +162,7 @@
   Jret
 )
 # jend
-# jfn NullGameCanvasRunnable__m_initCommands_1__pO 2
+# jfn NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -190,7 +190,7 @@
   Jret
 )
 # jend
-# jfn NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO 2
+# jfn NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -208,7 +208,7 @@
   Jret
 )
 # jend
-# jfn NullGameCanvasRunnable__m_setGameState_1__pO 2
+# jfn NullGameCanvasRunnable__m_setGameState_1__pO__xGameState 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -226,7 +226,7 @@
   Jret
 )
 # jend
-# jfn NullGameCanvasRunnable__m_itemStateChanged_1__pO 2
+# jfn NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -234,7 +234,7 @@
   Jret
 )
 # jend
-# jfn NullGameCanvasRunnable__m_paint_1__pO 2
+# jfn NullGameCanvasRunnable__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -242,7 +242,7 @@
   Jret
 )
 # jend
-# jfn NullGameCanvasRunnable__m_paintThreed_1__pO 2
+# jfn NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -268,7 +268,7 @@
   Jret
 )
 # jend
-# jfn NullGameCanvasRunnable__m_setThread_1__pO 2
+# jfn NullGameCanvasRunnable__m_setThread_1__pO__xThread 2
 (|2.2
   JLocals 5
   JS 4 JL 3

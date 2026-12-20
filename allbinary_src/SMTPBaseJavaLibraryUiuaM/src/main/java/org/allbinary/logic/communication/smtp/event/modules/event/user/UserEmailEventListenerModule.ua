@@ -67,7 +67,7 @@
   Jret
 )
 # jend
-# jfn UserEmailEventListenerModule__m_onEmailSendFailure_1__pO 2
+# jfn UserEmailEventListenerModule__m_onEmailSendFailure_1__pO__xEmailEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -78,7 +78,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_offer_1__hO/2}} ⊂⊙(J {{f:jm_getEmail_0/1}} ¤ JL 6) ¤ J {{f:EmailQueueFactory__s_getInstance_0/0}} []
+    ◌ J {{f:jm_offer_1__hO__xEmailInterface/2}} ⊂⊙(J {{f:jm_getEmail_0/1}} ¤ JL 6) ¤ J {{f:EmailQueueFactory__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -87,7 +87,7 @@
   Jret
 )
 # jend
-# jfn UserEmailEventListenerModule__m_onEmailSendRequest_1__pO 2
+# jfn UserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -106,7 +106,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_offer_1__hO/2}} ⊂⊙(J {{f:jm_getEmail_0/1}} ¤ JL 6) ¤ J {{f:EmailQueueFactory__s_getInstance_0/0}} []
+    ◌ J {{f:jm_offer_1__hO__xEmailInterface/2}} ⊂⊙(J {{f:jm_getEmail_0/1}} ¤ JL 6) ¤ J {{f:EmailQueueFactory__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|

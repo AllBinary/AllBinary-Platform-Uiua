@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn VectorMirrorGenerator__m_getInstance_2__pAI 3
+# jfn VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int 3
 (|2.2
   JLocals 21
   JS 5 JL 3
@@ -148,7 +148,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_add_1__hO/2}} JAL 8 ¤ JL 12
+          ◌ J {{f:jm_add_1__hO__xBasicArrayList/2}} JAL 8 ¤ JL 12
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
       | JZ
@@ -164,7 +164,7 @@
         JS 17 0
         ⨬(Jkeep|JBK) ¬ > ⊙(J {{f:jr_alen/1}} ¤ JL 5) JL 15
         ⨬(Jkeep|
-          ◌ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_getInstance_2__hOI/3}} JAL 6 ⊂⊙(J {{f:jr_aget/2}} JAL 15 ¤ J {{f:jgetf_objectArray/1}} ¤ JL 12) ¤ JL 2) ¤ JL 12
+          ◌ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_getInstance_2__hOI__xBasicArrayList_int/3}} JAL 6 ⊂⊙(J {{f:jr_aget/2}} JAL 15 ¤ J {{f:jgetf_objectArray/1}} ¤ JL 12) ¤ JL 2) ¤ JL 12
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
       | JZ
@@ -173,7 +173,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 18 J {{f:jm_toAnimationArrayFromListOfPointList_1__hO/2}} JAL 12 ¤ J {{f:VectorMirrorGenerator__uget_vectorAnimationUtil/1}} ¤ JL 2
+      JS 18 J {{f:jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList/2}} JAL 12 ¤ J {{f:VectorMirrorGenerator__uget_vectorAnimationUtil/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -211,7 +211,7 @@
   Jret
 )
 # jend
-# jfn VectorMirrorGenerator__m_getInstance_2__pOI 3
+# jfn VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int 3
 (|2.2
   JLocals 8
   JS 5 JL 3

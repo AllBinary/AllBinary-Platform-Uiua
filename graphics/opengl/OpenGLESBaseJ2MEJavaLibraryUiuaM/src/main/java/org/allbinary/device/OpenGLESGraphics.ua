@@ -55,7 +55,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESGraphics__m_updateGL_1__pO 2
+# jfn OpenGLESGraphics__m_updateGL_1__pO__xGL 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -63,7 +63,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESGraphics__m_set_1__pO 2
+# jfn OpenGLESGraphics__m_set_1__pO__xGL 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -109,7 +109,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESGraphics__m_setFontDebug_2__pOO 3
+# jfn OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase 3
 (|2.2
   JLocals 7
   JS 5 JL 3

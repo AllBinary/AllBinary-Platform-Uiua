@@ -123,7 +123,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESGL10Image__m_set_1__pO 2
+# jfn OpenGLESGL10Image__m_set_1__pO__xGL 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -142,14 +142,14 @@
       ◌ J {{f:jm_logError_2__hOO/3}} JAL 2 JAL 5 ¤ J {{f:OpenGLLogUtil__s_getInstance_0/0}} []
       JX
     ) JZ
-  ) ≠0 J {{f:OpenGLESImage__m_initTexture_1__hO/2}} JAL 5 ¤ JL 2
+  ) ≠0 J {{f:OpenGLESImage__m_initTexture_1__hO__xGL10/2}} JAL 5 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII 10
+# jfn OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int 10
 (|2.2
   JLocals 21
   JS 12 JL 3
@@ -161,7 +161,7 @@
   JS 18 JL 9
   JS 19 JL 10
   JS 20 JL 11
-  ◌ J {{f:jm_drawRegion_9__hOIDDDDIII/10}} JAL 20 JAL 19 JAL 18 JAL 17 JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 ¤ J {{f:OpenGLESGL10Image__uget_openGLESImageDraw/1}} ¤ JL 2
+  ◌ J {{f:jm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int/10}} JAL 20 JAL 19 JAL 18 JAL 17 JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 ¤ J {{f:OpenGLESGL10Image__uget_openGLESImageDraw/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -169,14 +169,14 @@
   Jret
 )
 # jend
-# jfn OpenGLESGL10Image__m_draw_4__pOIII 5
+# jfn OpenGLESGL10Image__m_draw_4__pOIII__xGL10_int_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_draw_4__hOIII/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:OpenGLESGL10Image__uget_openGLESImageDraw/1}} ¤ JL 2
+  ◌ J {{f:jm_draw_4__hOIII__xGL10_int_int_int/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:OpenGLESGL10Image__uget_openGLESImageDraw/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -250,7 +250,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII 10
+# jfn OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int 10
 (|2.2
   JLocals 26
   JS 12 JL 3
@@ -346,11 +346,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_scale_3__hUDD/4}} ⊂⊙(J {{f:jgetf_scaleY/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_scaleX/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) JAL 12 ¤ JL 25
+    ◌ J {{f:jm_scale_3__hUDD__xGL10_float_float/4}} ⊂⊙(J {{f:jgetf_scaleY/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_scaleX/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) JAL 12 ¤ JL 25
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_colorMask_5__hUDDDD/6}} ⊂⊙(J {{f:jgetf_alphaf/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_bluef/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_greenf/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_redf/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) JAL 12 ¤ JL 25
+    ◌ J {{f:jm_colorMask_5__hUDDDD__xGL10_float_float_float_float/6}} ⊂⊙(J {{f:jgetf_alphaf/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_bluef/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_greenf/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_redf/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) JAL 12 ¤ JL 25
     JX
   ) JZ
   ⨬(Jkeep|
@@ -423,7 +423,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESGL10Image_1__m_draw_4__pOIII 5
+# jfn OpenGLESGL10Image_1__m_draw_4__pOIII__xGL10_int_int_int 5
 (|2.2
   JLocals 14
   JS 7 JL 3
@@ -502,11 +502,11 @@
   ) JZ
   ⨬(Jkeep|
     JS 13 J {{f:OpenGLESGL10Image_1__uget_imageProcessor/1}} ¤ JL 2
-    ◌ J {{f:jm_scale_3__hUDD/4}} ⊂⊙(J {{f:jgetf_scaleY/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_scaleX/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) JAL 7 ¤ JL 13
+    ◌ J {{f:jm_scale_3__hUDD__xGL10_float_float/4}} ⊂⊙(J {{f:jgetf_scaleY/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_scaleX/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) JAL 7 ¤ JL 13
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_colorMask_5__hUDDDD/6}} ⊂⊙(J {{f:jgetf_alphaf/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_bluef/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_greenf/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_redf/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) JAL 7 ¤ JL 13
+    ◌ J {{f:jm_colorMask_5__hUDDDD__xGL10_float_float_float_float/6}} ⊂⊙(J {{f:jgetf_alphaf/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_bluef/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_greenf/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_redf/1}} ¤ J {{f:OpenGLESGL10Image_1__uget_openGLESImageProperties/1}} ¤ JL 2) JAL 7 ¤ JL 13
     JX
   ) JZ
   ⨬(Jkeep|

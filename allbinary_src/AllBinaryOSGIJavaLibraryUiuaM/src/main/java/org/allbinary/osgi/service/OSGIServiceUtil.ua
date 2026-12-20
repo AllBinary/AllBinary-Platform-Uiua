@@ -95,7 +95,7 @@
   Jret
 )
 # jend
-# jfn OSGIServiceUtil__m_getServicesObjectVector_2__pOA 3
+# jfn OSGIServiceUtil__m_getServicesObjectVector_2__pOA__xBundleContext_ServiceReferenceA 3
 (|2.2
   JLocals 13
   JS 5 JL 3
@@ -124,7 +124,7 @@
             ⨬(
               Jkeep
             |
-              JS 12 J {{f:jm_getService_1__hO/2}} JAL 11 ¤ JL 5
+              JS 12 J {{f:jm_getService_1__hO__xServiceReference/2}} JAL 11 ¤ JL 5
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ⨬(Jkeep|
                 ⨬(
@@ -135,7 +135,7 @@
                 ) ˜= 0 JL 12
               ) JZ
               ⨬(Jkeep|
-                ◌ J {{f:jm_add_1__hO/2}} JAL 12 ¤ JL 7
+                ◌ J {{f:jm_add_1__hO__xOSGIServiceInterface/2}} JAL 12 ¤ JL 7
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
             ) ≠ 0 JL 11

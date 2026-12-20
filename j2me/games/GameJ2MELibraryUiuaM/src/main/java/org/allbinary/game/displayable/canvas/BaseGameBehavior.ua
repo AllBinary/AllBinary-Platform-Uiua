@@ -104,7 +104,7 @@
   Jret
 )
 # jend
-# jfn BaseGameBehavior__m_pause_1__pO 2
+# jfn BaseGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -128,7 +128,7 @@
   Jret
 )
 # jend
-# jfn BaseGameBehavior__m_unPause_1__pO 2
+# jfn BaseGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -142,7 +142,7 @@
       JX
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_setDisplayable_1__hO/2}} JAL 4 ¤ JL 5
+      ◌ J {{f:jm_setDisplayable_1__hO__xAllBinaryGameCanvas/2}} JAL 4 ¤ JL 5
       JX
     ) JZ
   ) ≠0 J {{f:jm_isDefault_1__hU/2}} ⊂⊙(J {{f:jgetf_OPENGL_AS_GAME_THREAD/1}} ¤ J {{f:OpenGLFeatureFactory__s_getInstance_0/0}} []) ¤ J {{f:Features__s_getInstance_0/0}} []
@@ -152,7 +152,7 @@
   Jret
 )
 # jend
-# jfn BaseGameBehavior__m_updateTouch_1__pO 2
+# jfn BaseGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -164,7 +164,7 @@
   Jret
 )
 # jend
-# jfn BaseGameBehavior__m_updateScreenButtonPaintable_1__pO 2
+# jfn BaseGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -176,7 +176,7 @@
   Jret
 )
 # jend
-# jfn BaseGameBehavior__m_setGameState_1__pO 2
+# jfn BaseGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -188,7 +188,7 @@
   Jret
 )
 # jend
-# jfn BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO 2
+# jfn BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -200,7 +200,7 @@
   Jret
 )
 # jend
-# jfn BaseGameBehavior__m_updateEndGameProcessor_1__pO 2
+# jfn BaseGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -212,7 +212,7 @@
   Jret
 )
 # jend
-# jfn BaseGameBehavior__m_buildGame_1__pO 2
+# jfn BaseGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -224,7 +224,7 @@
   Jret
 )
 # jend
-# jfn BaseGameBehavior__m_run_1__pO 2
+# jfn BaseGameBehavior__m_run_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -236,7 +236,7 @@
   Jret
 )
 # jend
-# jfn BaseGameBehavior__m_setHighScore_6__pOOSLZZ 7
+# jfn BaseGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean 7
 (|2.2
   JLocals 15
   JS 9 JL 3
@@ -245,7 +245,7 @@
   JS 12 JL 6
   JS 13 JL 7
   JS 14 JL 8
-  ◌ J {{f:jm_setHighScore2_5__hOSLZZ/6}} JAL 14 JAL 13 JAL 12 JAL 11 JAL 9 ¤ JL 10
+  ◌ J {{f:jm_setHighScore2_5__hOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean/6}} JAL 14 JAL 13 JAL 12 JAL 11 JAL 9 ¤ JL 10
   JX
   ⨬(Jkeep|
     JR 0

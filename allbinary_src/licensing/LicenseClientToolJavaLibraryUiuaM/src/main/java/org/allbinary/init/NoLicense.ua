@@ -66,7 +66,7 @@
   ◌ J {{f:NoLicense__clinit/0}} []
   JS 4 JL 2
   JS 5 JL 3
-  ◌ J {{f:Globals__s_init_2__hOS/2}} JAL 5 ¤ JL 4
+  ◌ J {{f:Globals__s_init_2__hOS__xClassLoader_String/2}} JAL 5 ¤ JL 4
   JX
   ⨬(Jkeep|
     JR 0

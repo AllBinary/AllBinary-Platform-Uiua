@@ -101,12 +101,12 @@
   Jret
 )
 # jend
-# jfn UserEntity__m_insert_1__pO 2
+# jfn UserEntity__m_insert_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   ⍢(
-    ◌ J {{f:AbSqlBean__m_insert_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:AbSqlBean__m_insert_1__hO__xBasicArrayList/2}} JAL 4 ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       ⨬(
@@ -153,7 +153,7 @@
   Jret
 )
 # jend
-# jfn UserEntity__m_getStoreManagers_1__pO 2
+# jfn UserEntity__m_getStoreManagers_1__pO__xStoreFrontInterface 2
 (|2.2
   JLocals 12
   JS 4 JL 3
@@ -172,7 +172,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 7 J {{f:AbSqlBean__m_getRows_1__hO/2}} JAL 5 ¤ JL 2
+    JS 7 J {{f:AbSqlBean__m_getRows_1__hO__xHashMap/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -194,7 +194,7 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:User__new_1/1}} ¤ JL 11) ¤ JL 6
+          ◌ J {{f:jm_add_1__hO__xUser/2}} ⊂⊙(J {{f:User__new_1/1}} ¤ JL 11) ¤ JL 6
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) ≠ 0 JL 11
       ) JZ
@@ -222,7 +222,7 @@
   Jret
 )
 # jend
-# jfn UserEntity__m_getUsersWithRole_1__pO 2
+# jfn UserEntity__m_getUsersWithRole_1__pO__xUserRole 2
 (|2.2
   JLocals 12
   JS 4 JL 3
@@ -237,7 +237,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 7 J {{f:AbSqlBean__m_getRows_1__hO/2}} JAL 5 ¤ JL 2
+    JS 7 J {{f:AbSqlBean__m_getRows_1__hO__xHashMap/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -259,7 +259,7 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:User__new_1/1}} ¤ JL 11) ¤ JL 6
+          ◌ J {{f:jm_add_1__hO__xUser/2}} ⊂⊙(J {{f:User__new_1/1}} ¤ JL 11) ¤ JL 6
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) ≠ 0 JL 11
       ) JZ
@@ -277,7 +277,7 @@
   Jret
 )
 # jend
-# jfn UserEntity__m_getUsers_1__pO 2
+# jfn UserEntity__m_getUsers_1__pO__xStoreFrontInterface 2
 (|2.2
   JLocals 12
   JS 4 JL 3
@@ -292,7 +292,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 7 J {{f:AbSqlBean__m_getRows_1__hO/2}} JAL 5 ¤ JL 2
+    JS 7 J {{f:AbSqlBean__m_getRows_1__hO__xHashMap/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -314,7 +314,7 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:User__new_1/1}} ¤ JL 11) ¤ JL 6
+          ◌ J {{f:jm_add_1__hO__xUser/2}} ⊂⊙(J {{f:User__new_1/1}} ¤ JL 11) ¤ JL 6
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) ≠ 0 JL 11
       ) JZ
@@ -343,11 +343,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 6 J {{f:AbSqlBean__m_getRow_1__hO/2}} JAL 5 ¤ JL 2
+    JS 6 J {{f:AbSqlBean__m_getRow_1__hO__xHashMap/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ⨬(JR 0|JR J {{f:CreateUserFactory__s_getInstance_1__hO/1}} ¤ JL 6) ≠ 0 JL 6
+    ⨬(JR 0|JR J {{f:CreateUserFactory__s_getInstance_1__hO__xHashMap/1}} ¤ JL 6) ≠ 0 JL 6
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -542,12 +542,12 @@
   Jret
 )
 # jend
-# jfn UserEntity__m_update_2__pSO 3
+# jfn UserEntity__m_update_2__pSO__xString_HashMap 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:AbSqlBean__m_updateWhere_3__hSSO/4}} JAL 6 JAL 5 ⊂⊙(J {{f:UserData__sget_USERNAME/0}} []) ¤ JL 2
+  ◌ J {{f:AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap/4}} JAL 6 JAL 5 ⊂⊙(J {{f:UserData__sget_USERNAME/0}} []) ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

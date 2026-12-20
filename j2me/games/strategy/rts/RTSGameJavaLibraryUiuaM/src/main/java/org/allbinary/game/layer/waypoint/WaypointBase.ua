@@ -100,7 +100,7 @@
   Jret
 )
 # jend
-# jfn WaypointBase__m_setAllBinaryGameLayerManager_1__pO 2
+# jfn WaypointBase__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -119,7 +119,7 @@
   Jret
 )
 # jend
-# jfn WaypointBase__m_onEvent_1__pO 2
+# jfn WaypointBase__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -131,7 +131,7 @@
   Jret
 )
 # jend
-# jfn WaypointBase__m_getPathFindingInfo_1__pO 2
+# jfn WaypointBase__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -143,7 +143,7 @@
   Jret
 )
 # jend
-# jfn WaypointBase__m_getPathsList_3__pOOO 4
+# jfn WaypointBase__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -157,7 +157,7 @@
   Jret
 )
 # jend
-# jfn WaypointBase__m_getPathsListRunnable_1__pO 2
+# jfn WaypointBase__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -169,7 +169,7 @@
   Jret
 )
 # jend
-# jfn WaypointBase__m_getPathsListFromCacheOnly_1__pO 2
+# jfn WaypointBase__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -181,7 +181,7 @@
   Jret
 )
 # jend
-# jfn WaypointBase__m_visit_1__pO 2
+# jfn WaypointBase__m_visit_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

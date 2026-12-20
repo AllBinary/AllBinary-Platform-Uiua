@@ -116,7 +116,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 3 ¤ J {{f:PaymentGatewayEntityFactory__s_getInstance_0/0}} []
+      ◌ J {{f:jm_add_1__hO__xPaymentGatewayInterface/2}} JAL 3 ¤ J {{f:PaymentGatewayEntityFactory__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -203,7 +203,7 @@
       ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_SQLTAGS/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_update_1__hO/2}} JAL 3 ¤ J {{f:PaymentGatewayEntityFactory__s_getInstance_0/0}} []
+      ◌ J {{f:jm_update_1__hO__xPaymentGatewayInterface/2}} JAL 3 ¤ J {{f:PaymentGatewayEntityFactory__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

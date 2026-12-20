@@ -114,7 +114,7 @@
   Jret
 )
 # jend
-# jfn PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO 2
+# jfn PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -123,7 +123,7 @@
   Jret
 )
 # jend
-# jfn PathFindingNodeCost__m_compareTo_1__pO 2
+# jfn PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost 2
 (|2.2
   JLocals 5
   JS 4 JL 3

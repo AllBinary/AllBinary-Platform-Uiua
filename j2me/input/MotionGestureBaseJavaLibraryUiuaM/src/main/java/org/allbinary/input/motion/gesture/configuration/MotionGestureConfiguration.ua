@@ -93,12 +93,12 @@
   Jret
 )
 # jend
-# jfn MotionGestureConfiguration__m_addMotionGestureAction_2__pOO 3
+# jfn MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:MotionGestureToMotionGestureActionAssociation__new_2/2}} JAL 6 ¤ JL 5) ¤ J {{f:MotionGestureConfiguration__uget_activeCommands/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation/2}} ⊂⊙(J {{f:MotionGestureToMotionGestureActionAssociation__new_2/2}} JAL 6 ¤ JL 5) ¤ J {{f:MotionGestureConfiguration__uget_activeCommands/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -232,7 +232,7 @@
   Jret
 )
 # jend
-# jfn MotionGestureConfiguration__m_setColor_1__pO 2
+# jfn MotionGestureConfiguration__m_setColor_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3

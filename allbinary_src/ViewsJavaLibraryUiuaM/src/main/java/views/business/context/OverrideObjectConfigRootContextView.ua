@@ -126,7 +126,7 @@
       ⨬(
         Jkeep
       |
-        ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_6080306ba09febb0}} JAL 2 ⊂⊙(J {{f:jr_concat/2}} ⊂⊙(J {{f:XmlDocumentHelper__s_toString_1__hO/1}} ¤ JL 6) ¤ {{l:jls_e91aac7c8607b101}}) ¤ J {{f:OverrideObjectConfigRootContextView__uget_logUtil/1}} ¤ JL 2
+        ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_6080306ba09febb0}} JAL 2 ⊂⊙(J {{f:jr_concat/2}} ⊂⊙(J {{f:XmlDocumentHelper__s_toString_1__hO__xDocument/1}} ¤ JL 6) ¤ {{l:jls_e91aac7c8607b101}}) ¤ J {{f:OverrideObjectConfigRootContextView__uget_logUtil/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_VIEW/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
     ) JZ
@@ -148,7 +148,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_setObjectConfigInterface_1__hO/2}} JAL 11 ¤ J {{f:jm_getTransformInfoInterface_0/1}} ¤ JL 10
+      ◌ J {{f:jm_setObjectConfigInterface_1__hO__xTransformInfoObjectConfigInterface/2}} JAL 11 ¤ J {{f:jm_getTransformInfoInterface_0/1}} ¤ JL 10
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

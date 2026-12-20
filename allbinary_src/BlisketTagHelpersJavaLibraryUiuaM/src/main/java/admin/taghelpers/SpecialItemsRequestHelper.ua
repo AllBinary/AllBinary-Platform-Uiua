@@ -215,7 +215,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_insert_1__hO/2}} JAL 5 ¤ J {{f:jm_getSpecialItemsEntityInstance_0/1}} ¤ J {{f:SpecialItemsEntityFactory__s_getInstance_0/0}} []
+      ◌ J {{f:jm_insert_1__hO__xBasicArrayList/2}} JAL 5 ¤ J {{f:jm_getSpecialItemsEntityInstance_0/1}} ¤ J {{f:SpecialItemsEntityFactory__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -322,7 +322,7 @@
     JS 4 J {{f:jm_getHashMap_0/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jm_update_1__hO/2}} JAL 4 ¤ J {{f:jm_getSpecialItemsEntityInstance_0/1}} ¤ J {{f:SpecialItemsEntityFactory__s_getInstance_0/0}} []
+      ◌ J {{f:jm_update_1__hO__xHashMap/2}} JAL 4 ¤ J {{f:jm_getSpecialItemsEntityInstance_0/1}} ¤ J {{f:SpecialItemsEntityFactory__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

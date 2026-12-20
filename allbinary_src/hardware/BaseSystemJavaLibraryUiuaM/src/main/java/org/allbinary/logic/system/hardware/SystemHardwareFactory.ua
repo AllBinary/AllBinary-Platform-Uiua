@@ -103,7 +103,7 @@
   Jret
 )
 # jend
-# jfn SystemHardwareFactory__m_getInstance_1__pO 2
+# jfn SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -111,7 +111,7 @@
     ⨬(
       Jkeep
     |
-      ◌ J {{f:SystemHardwareFactory__uset_hardwareInterface/2}} ⊂⊙(J {{f:jm_getInstance_1__hO/2}} JAL 4 ¤ J {{f:HardwareFactory__s_getInstance_0/0}} []) ¤ JL 2
+      ◌ J {{f:SystemHardwareFactory__uset_hardwareInterface/2}} ⊂⊙(J {{f:jm_getInstance_1__hO__xGenericOperatingSystem/2}} JAL 4 ¤ J {{f:HardwareFactory__s_getInstance_0/0}} []) ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) ˜= ⊙(J {{f:NoHardware__s_getInstance_0/0}} []) J {{f:SystemHardwareFactory__uget_hardwareInterface/1}} ¤ JL 2
     ⨬(Jkeep|

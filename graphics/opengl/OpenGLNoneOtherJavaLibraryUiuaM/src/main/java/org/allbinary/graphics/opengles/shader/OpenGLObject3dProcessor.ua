@@ -50,7 +50,7 @@
   Jret
 )
 # jend
-# jfn OpenGLObject3dProcessor__m_process_2__pOO 3
+# jfn OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn OpenGLObject3dProcessor__m_process_3__pOOI 4
+# jfn OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3

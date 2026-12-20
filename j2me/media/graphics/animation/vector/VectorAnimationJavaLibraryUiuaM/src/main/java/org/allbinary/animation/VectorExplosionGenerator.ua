@@ -107,7 +107,7 @@
   Jret
 )
 # jend
-# jfn VectorExplosionGenerator__m_createList_3__pOIO 4
+# jfn VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplosionType 4
 (|2.2
   JLocals 14
   JS 6 JL 3
@@ -145,7 +145,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JR J {{f:jm_createListFromPoints_4__hOAIO/5}} JAL 8 JAL 7 JAL 11 JAL 6 ¤ JL 2
+    JR J {{f:jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType/5}} JAL 8 JAL 7 JAL 11 JAL 6 ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -153,20 +153,20 @@
   Jret
 )
 # jend
-# jfn VectorExplosionGenerator__m_getInstance_3__pAIO 4
+# jfn VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplosionType 4
 (|2.2
   JLocals 12
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  JS 9 J {{f:jm_getInstanceStartFrame_4__hAIOZ/5}} ˜⊂1 JAL 8 JAL 7 JAL 6 ¤ JL 2
+  JS 9 J {{f:jm_getInstanceStartFrame_4__hAIOZ__xintAA_int_VectorExplosionType_boolean/5}} ˜⊂1 JAL 8 JAL 7 JAL 6 ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 10 J {{f:jr_aget/2}} ˜⊂0 ¤ J {{f:jgetf_objectArray/1}} ¤ JL 9
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 11 J {{f:jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI/3}} ⊂⊙(J {{f:jm_size_0/1}} ¤ JL 10) JAL 9 ¤ J {{f:VectorExplosionGenerator__uget_vectorAnimationUtil/1}} ¤ JL 2
+    JS 11 J {{f:jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int/3}} ⊂⊙(J {{f:jm_size_0/1}} ¤ JL 10) JAL 9 ¤ J {{f:VectorExplosionGenerator__uget_vectorAnimationUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -178,7 +178,7 @@
   Jret
 )
 # jend
-# jfn VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ 5
+# jfn VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean 5
 (|2.2
   JLocals 16
   JS 7 JL 3
@@ -189,7 +189,7 @@
     JS 11 J {{f:BasicArrayListS__new_1/1}} ¤ JL 8
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:jm_createPointsBasicArrayList_1__hA/2}} JAL 7 ¤ JL 2) ¤ JL 11
+      ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:jm_createPointsBasicArrayList_1__hA__xintAA/2}} JAL 7 ¤ JL 2) ¤ JL 11
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -200,11 +200,11 @@
         JS 13 J {{f:jr_aget/2}} JAL 12 ¤ J {{f:jgetf_objectArray/1}} ¤ JL 11
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
-          JS 14 J {{f:jm_createListFromPoints_4__hOAIO/5}} JAL 9 JAL 8 JAL 7 JAL 13 ¤ JL 2
+          JS 14 J {{f:jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType/5}} JAL 9 JAL 8 JAL 7 JAL 13 ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_add_1__hO/2}} JAL 14 ¤ JL 11
+          ◌ J {{f:jm_add_1__hO__xBasicArrayList/2}} JAL 14 ¤ JL 11
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -251,7 +251,7 @@
   Jret
 )
 # jend
-# jfn VectorExplosionGenerator__m_createListFromPoints_4__pOAIO 5
+# jfn VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType 5
 (|2.2
   JLocals 17
   JS 7 JL 3
@@ -280,14 +280,14 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 13 J {{f:RandomTranslation__s_getInstance_2__hOI/2}} JAL 9 ¤ JL 13
+        JS 13 J {{f:RandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int/2}} JAL 9 ¤ JL 13
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
         ⨬(
           Jkeep
         |
-          JS 13 J {{f:jm_getInstanceList_2__hOI/3}} JAL 9 JAL 13 ¤ J {{f:VectorExplosionGenerator__uget_randomRotationFactory/1}} ¤ JL 2
+          JS 13 J {{f:jm_getInstanceList_2__hOI__xBasicArrayList_int/3}} JAL 9 JAL 13 ¤ J {{f:VectorExplosionGenerator__uget_randomRotationFactory/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) ˜= ⊙(J {{f:VectorExplosionGenerator__uget_ROTATION/1}} ¤ JL 2) JL 10
       ) JZ
@@ -340,7 +340,7 @@
   Jret
 )
 # jend
-# jfn VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA 2
+# jfn VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA 2
 (|2.2
   JLocals 9
   JS 4 JL 3

@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn LevelHudWidget__m_updateMeasurement_1__pO 2
+# jfn LevelHudWidget__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -113,7 +113,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:BasicHud__m_updateMeasurement_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:BasicHud__m_updateMeasurement_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -185,7 +185,7 @@
   Jret
 )
 # jend
-# jfn LevelHudWidget__m_paint_1__pO 2
+# jfn LevelHudWidget__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -197,7 +197,7 @@
   Jret
 )
 # jend
-# jfn LevelHudWidget__m_paintThreed_1__pO 2
+# jfn LevelHudWidget__m_paintThreed_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -77,7 +77,7 @@
     JS 18 J {{f:CommandCurrentSelectionForm__new_6/6}} JAL 17 JAL 16 JAL 15 JAL 14 JAL 11 ¤ JL 10
     JX
     ⨬(Jkeep|
-      ◌ J {{f:jm_init_2__hOO/3}} JAL 13 JAL 12 ¤ JL 18
+      ◌ J {{f:jm_init_2__hOO__xRectangle_FormType/3}} JAL 13 JAL 12 ¤ JL 18
       JX
     ) JZ
     ⨬(Jkeep|

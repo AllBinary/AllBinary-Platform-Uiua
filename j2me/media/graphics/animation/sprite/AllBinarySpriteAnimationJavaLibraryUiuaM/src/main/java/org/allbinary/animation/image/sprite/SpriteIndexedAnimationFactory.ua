@@ -160,7 +160,7 @@
   Jret
 )
 # jend
-# jfn SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO 2
+# jfn SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation 2
 (|2.2
   JLocals 5
   JS 4 JL 3

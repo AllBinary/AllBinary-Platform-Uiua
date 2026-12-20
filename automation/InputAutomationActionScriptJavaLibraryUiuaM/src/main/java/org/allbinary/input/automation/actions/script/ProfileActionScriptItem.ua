@@ -344,7 +344,7 @@
 # jfn ProfileActionScriptItem__m_init_0 1
 (|2.2
   JLocals 5
-  ◌ J {{f:jm_setJPopupMenu_1__hO/2}} ⊂⊙(J {{f:JPopupMenu__new_0/0}} []) ¤ JL 2
+  ◌ J {{f:jm_setJPopupMenu_1__hO__xJPopupMenu/2}} ⊂⊙(J {{f:JPopupMenu__new_0/0}} []) ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 3 J {{f:JMenuItem__new_1/1}} ¤ J {{f:ProfileActionScriptItem__uget_EDIT/1}} ¤ JL 2
@@ -363,11 +363,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 3 ¤ J {{f:jm_getJPopupMenu_0/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xJMenuItem/2}} JAL 3 ¤ J {{f:jm_getJPopupMenu_0/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:jm_getJPopupMenu_0/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xJMenuItem/2}} JAL 4 ¤ J {{f:jm_getJPopupMenu_0/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -376,7 +376,7 @@
   Jret
 )
 # jend
-# jfn ProfileActionScriptItem__m_process_1__pO 2
+# jfn ProfileActionScriptItem__m_process_1__pO__xLong 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -409,7 +409,7 @@
   Jret
 )
 # jend
-# jfn ProfileActionScriptItem__m_actionPerformed_1__pO 2
+# jfn ProfileActionScriptItem__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -425,7 +425,7 @@
   Jret
 )
 # jend
-# jfn ProfileActionScriptItem__m_setJPopupMenu_1__pO 2
+# jfn ProfileActionScriptItem__m_setJPopupMenu_1__pO__xJPopupMenu 2
 (|2.2
   JLocals 5
   JS 4 JL 3

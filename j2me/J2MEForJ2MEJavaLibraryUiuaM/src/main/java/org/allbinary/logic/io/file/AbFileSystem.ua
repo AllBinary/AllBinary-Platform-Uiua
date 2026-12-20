@@ -138,7 +138,7 @@
   JS 5 J {{f:jr_newArray/1}} ¤ 1000000
   JX
   ⨬(Jkeep|
-    JR J {{f:jm_readAsString_2__hSA/3}} JAL 5 JAL 4 ¤ JL 2
+    JR J {{f:jm_readAsString_2__hSA__xString_byteA/3}} JAL 5 JAL 4 ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -146,7 +146,7 @@
   Jret
 )
 # jend
-# jfn AbFileSystem__m_readAsString_2__pSA 3
+# jfn AbFileSystem__m_readAsString_2__pSA__xString_byteA 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -158,7 +158,7 @@
   Jret
 )
 # jend
-# jfn AbFileSystem__m_close_1__pO 2
+# jfn AbFileSystem__m_close_1__pO__xAny 2
 (|2.2
   JLocals 7
   JS 4 JL 3

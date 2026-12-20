@@ -76,7 +76,7 @@
   ⨬(Jkeep|
     ◌ J {{f:WeaponLayer__initFields/1}} ¤ JL 2
     ◌ J {{f:WeaponLayer__uset_initAnimationInterface/2}} JAL 15 ¤ JL 2
-    ◌ J {{f:jm_setAnimationInterface_1__hO/2}} JAL 15 ¤ JL 2
+    ◌ J {{f:jm_setAnimationInterface_1__hO__xAnimation/2}} JAL 15 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -101,11 +101,11 @@
   Jret
 )
 # jend
-# jfn WeaponLayer__m_setCollidableInferface_1__pO 2
+# jfn WeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MultiPlayerGameLayer__m_setCollidableInferface_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:WeaponLayer__uset_collidableWeaponBehavior/2}} ⊂⊙(J {{f:jm_getCollidableInferface_0/1}} ¤ JL 2) ¤ JL 2
@@ -130,7 +130,7 @@
   Jret
 )
 # jend
-# jfn WeaponLayer__m_init_5__pOIIOO 6
+# jfn WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface 6
 (|2.2
   JLocals 13
   JS 8 JL 3
@@ -138,7 +138,7 @@
   JS 10 JL 5
   JS 11 JL 6
   JS 12 JL 7
-  ◌ J {{f:jm_setWeaponPropertiesP_1__hO/2}} JAL 11 ¤ JL 2
+  ◌ J {{f:jm_setWeaponPropertiesP_1__hO__xWeaponProperties/2}} JAL 11 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_setReadyForExplosion_1__hZ/2}} ˜⊂0 ¤ JL 2
@@ -149,11 +149,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setOwnerLayerInterface_1__hO/2}} JAL 8 ¤ JL 2
+    ◌ J {{f:jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer/2}} JAL 8 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_init_1__hO/2}} JAL 8 ¤ J {{f:WeaponLayer__uget_collidableWeaponBehavior/1}} ¤ JL 2
+    ◌ J {{f:jm_init_1__hO__xAllBinaryLayer/2}} JAL 8 ¤ J {{f:WeaponLayer__uget_collidableWeaponBehavior/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -200,7 +200,7 @@
   Jret
 )
 # jend
-# jfn WeaponLayer__m_processTick_1__pO 2
+# jfn WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -358,7 +358,7 @@
   Jret
 )
 # jend
-# jfn WeaponLayer__m_setAnimationInterface_1__pO 2
+# jfn WeaponLayer__m_setAnimationInterface_1__pO__xAnimation 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -387,7 +387,7 @@
   Jret
 )
 # jend
-# jfn WeaponLayer__m_setInitAnimationInterfaceP_1__pO 2
+# jfn WeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -416,7 +416,7 @@
   Jret
 )
 # jend
-# jfn WeaponLayer__m_setOwnerLayerInterface_1__pO 2
+# jfn WeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -425,14 +425,14 @@
   Jret
 )
 # jend
-# jfn WeaponLayer__m_paint_1__pO 2
+# jfn WeaponLayer__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 J {{f:jm_getViewPosition_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_paintXY_3__hOII/4}} ⊂⊙(Ji ˜- ⊙(J {{f:jm_getHalfHeight_0/1}} ¤ JL 2) J {{f:jm_getY_0/1}} ¤ JL 5) ⊂⊙(Ji ˜- ⊙(J {{f:jm_getHalfWidth_0/1}} ¤ JL 2) J {{f:jm_getX_0/1}} ¤ JL 5) JAL 4 ¤ J {{f:WeaponLayer__uget_animationInterface/1}} ¤ JL 2
+    ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} ⊂⊙(Ji ˜- ⊙(J {{f:jm_getHalfHeight_0/1}} ¤ JL 2) J {{f:jm_getY_0/1}} ¤ JL 5) ⊂⊙(Ji ˜- ⊙(J {{f:jm_getHalfWidth_0/1}} ¤ JL 2) J {{f:jm_getX_0/1}} ¤ JL 5) JAL 4 ¤ J {{f:WeaponLayer__uget_animationInterface/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -441,14 +441,14 @@
   Jret
 )
 # jend
-# jfn WeaponLayer__m_paintThreed_1__pO 2
+# jfn WeaponLayer__m_paintThreed_1__pO__xGraphics 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 J {{f:jm_getViewPosition_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_paintThreedXYZ_4__hOIII/5}} ⊂⊙(Ji ˜- ⊙(J {{f:jm_getHalfDepth_0/1}} ¤ JL 2) J {{f:jm_getZ_0/1}} ¤ JL 5) ⊂⊙(Ji ˜- ⊙(J {{f:jm_getHalfHeight_0/1}} ¤ JL 2) J {{f:jm_getY_0/1}} ¤ JL 5) ⊂⊙(Ji ˜- ⊙(J {{f:jm_getHalfWidth_0/1}} ¤ JL 2) J {{f:jm_getX_0/1}} ¤ JL 5) JAL 4 ¤ J {{f:WeaponLayer__uget_animationInterface/1}} ¤ JL 2
+    ◌ J {{f:jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int/5}} ⊂⊙(Ji ˜- ⊙(J {{f:jm_getHalfDepth_0/1}} ¤ JL 2) J {{f:jm_getZ_0/1}} ¤ JL 5) ⊂⊙(Ji ˜- ⊙(J {{f:jm_getHalfHeight_0/1}} ¤ JL 2) J {{f:jm_getY_0/1}} ¤ JL 5) ⊂⊙(Ji ˜- ⊙(J {{f:jm_getHalfWidth_0/1}} ¤ JL 2) J {{f:jm_getX_0/1}} ¤ JL 5) JAL 4 ¤ J {{f:WeaponLayer__uget_animationInterface/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -467,7 +467,7 @@
   Jret
 )
 # jend
-# jfn WeaponLayer__m_setMovement_1__pO 2
+# jfn WeaponLayer__m_setMovement_1__pO__xMovement 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -507,7 +507,7 @@
   Jret
 )
 # jend
-# jfn WeaponLayer__m_setWeaponPropertiesP_1__pO 2
+# jfn WeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -536,11 +536,11 @@
   Jret
 )
 # jend
-# jfn WeaponLayer__m_set_1__pO 2
+# jfn WeaponLayer__m_set_1__pO__xGL 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_set_1__hO/2}} JAL 4 ¤ J {{f:WeaponLayer__uget_initAnimationInterface/1}} ¤ JL 2
+  ◌ J {{f:jm_set_1__hO__xGL/2}} JAL 4 ¤ J {{f:WeaponLayer__uget_initAnimationInterface/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

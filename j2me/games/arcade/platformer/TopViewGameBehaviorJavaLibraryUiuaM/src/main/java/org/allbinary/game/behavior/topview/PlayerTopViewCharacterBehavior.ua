@@ -64,7 +64,7 @@
   Jret
 )
 # jend
-# jfn PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO 7
+# jfn PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition 7
 (|2.2
   JLocals 15
   JS 9 JL 3
@@ -73,7 +73,7 @@
   JS 12 JL 6
   JS 13 JL 7
   JS 14 JL 8
-  ◌ J {{f:jm_fireEvent_1__hU/2}} ⊂⊙(J {{f:jm_getNextInstance_1__hO/2}} JAL 9 ¤ J {{f:TrackingEventCircularStaticPool__s_getInstance_0/0}} []) ¤ J {{f:TrackingEventHandler__s_getInstance_0/0}} []
+  ◌ J {{f:jm_fireEvent_1__hU/2}} ⊂⊙(J {{f:jm_getNextInstance_1__hO__xAllBinaryLayer/2}} JAL 9 ¤ J {{f:TrackingEventCircularStaticPool__s_getInstance_0/0}} []) ¤ J {{f:TrackingEventHandler__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
     JR 0
@@ -81,7 +81,7 @@
   Jret
 )
 # jend
-# jfn PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII 5
+# jfn PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int 5
 (|2.2
   JLocals 12
   JS 7 JL 3
@@ -91,7 +91,7 @@
   JS 11 J {{f:BasicGeographicMapUtil__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_setPosition_3__hAII/4}} JAL 10 JAL 9 JAL 8 ¤ JL 11
+    ◌ J {{f:jm_setPosition_3__hAII__xBasicGeographicMapA_int_int/4}} JAL 10 JAL 9 JAL 8 ¤ JL 11
     JX
   ) JZ
   ⨬(Jkeep|
@@ -100,7 +100,7 @@
   Jret
 )
 # jend
-# jfn PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII 4
+# jfn PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII__xAllBinaryLayer_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -110,7 +110,7 @@
   Jret
 )
 # jend
-# jfn PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII 4
+# jfn PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII__xAllBinaryTiledLayer_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3

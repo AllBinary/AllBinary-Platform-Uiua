@@ -43,7 +43,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:ImageColorResults__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setColorRange_1__hO/2}} ⊂⊙(J {{f:ColorRange__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setColorRange_1__hO__xColorRange/2}} ⊂⊙(J {{f:ColorRange__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -71,7 +71,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setColorAverage_1__hO/2}} ⊂⊙(J {{f:ColorAverage__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setColorAverage_1__hO__xColorAverage/2}} ⊂⊙(J {{f:ColorAverage__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -103,7 +103,7 @@
   Jret
 )
 # jend
-# jfn ImageColorResults__m_setColorRange_1__pO 2
+# jfn ImageColorResults__m_setColorRange_1__pO__xColorRange 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -122,7 +122,7 @@
   Jret
 )
 # jend
-# jfn ImageColorResults__m_setColorAverage_1__pO 2
+# jfn ImageColorResults__m_setColorAverage_1__pO__xColorAverage 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -97,7 +97,7 @@
   Jret
 )
 # jend
-# jfn CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO 2
+# jfn CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2
 (|2.2
   JLocals 6
   JS 4 JL 3

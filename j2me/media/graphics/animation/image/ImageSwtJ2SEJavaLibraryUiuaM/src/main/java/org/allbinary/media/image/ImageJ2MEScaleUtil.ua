@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn ImageJ2MEScaleUtil__m_scaleArray_3__pAII 4
+# jfn ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int 4
 (|2.2
   JLocals 12
   JS 6 JL 3
@@ -122,13 +122,13 @@
   Jret
 )
 # jend
-# jfn ImageJ2MEScaleUtil__m_scale_3__pOII 4
+# jfn ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int 4
 (|2.2
   JLocals 10
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  JS 9 J {{f:jm_createImageWH_4__hOIIZ/5}} ˜⊂1 JAL 8 JAL 7 JAL 6 ¤ J {{f:ImageCopyUtil__s_getInstance_0/0}} []
+  JS 9 J {{f:jm_createImageWH_4__hOIIZ__xImage_int_int_boolean/5}} ˜⊂1 JAL 8 JAL 7 JAL 6 ¤ J {{f:ImageCopyUtil__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
     JR JL 9

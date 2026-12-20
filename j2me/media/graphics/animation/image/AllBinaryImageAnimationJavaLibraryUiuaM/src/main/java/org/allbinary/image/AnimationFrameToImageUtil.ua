@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO 4
+# jfn AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation 4
 (|2.2
   JLocals 13
   JS 6 JL 3
@@ -108,7 +108,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paintXY_3__hOII/4}} ˜⊂0 ˜⊂0 JAL 10 ¤ JL 8
+    ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} ˜⊂0 ˜⊂0 JAL 10 ¤ JL 8
     JX
   ) JZ
   ⨬(Jkeep|
@@ -124,7 +124,7 @@
   Jret
 )
 # jend
-# jfn AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO 4
+# jfn AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation 4
 (|2.2
   JLocals 11
   JS 6 JL 3
@@ -137,7 +137,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paintXY_3__hOII/4}} ˜⊂0 ˜⊂0 JAL 10 ¤ JL 8
+    ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} ˜⊂0 ˜⊂0 JAL 10 ¤ JL 8
     JX
   ) JZ
   ⨬(Jkeep|

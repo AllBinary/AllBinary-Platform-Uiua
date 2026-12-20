@@ -78,7 +78,7 @@
   Jret
 )
 # jend
-# jfn NullRecordComparator__m_compare_2__pAA 3
+# jfn NullRecordComparator__m_compare_2__pAA__xbyteA_byteA 3
 (|2.2
   JLocals 7
   JS 5 JL 3

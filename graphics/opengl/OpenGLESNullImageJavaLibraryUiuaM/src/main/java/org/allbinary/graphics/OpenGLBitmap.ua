@@ -49,7 +49,7 @@
   Jret
 )
 # jend
-# jfn OpenGLBitmap__m_getPixels_7__pAIIIIII 8
+# jfn OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int 8
 (|2.2
   JLocals 17
   JS 10 JL 3
@@ -63,7 +63,7 @@
   Jret
 )
 # jend
-# jfn OpenGLBitmap__m_setPixels_7__pAIIIIII 8
+# jfn OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int 8
 (|2.2
   JLocals 17
   JS 10 JL 3

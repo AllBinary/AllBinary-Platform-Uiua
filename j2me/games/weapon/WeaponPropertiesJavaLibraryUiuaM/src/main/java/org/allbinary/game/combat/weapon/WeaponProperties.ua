@@ -187,7 +187,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setSpeed_1__hO/2}} ⊂⊙(J {{f:BasicDecimal__new_1/1}} ¤ JL 10) ¤ JL 2
+    ◌ J {{f:jm_setSpeed_1__hO__xBasicDecimal/2}} ⊂⊙(J {{f:BasicDecimal__new_1/1}} ¤ JL 10) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -274,7 +274,7 @@
   Jret
 )
 # jend
-# jfn WeaponProperties__m_setSpeed_1__pO 2
+# jfn WeaponProperties__m_setSpeed_1__pO__xBasicDecimal 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn TouchScreenTypeFactory__m_update_1__pO 2
+# jfn TouchScreenTypeFactory__m_update_1__pO__xActivity 2
 (|2.2
   JLocals 10
   JS 4 JL 3

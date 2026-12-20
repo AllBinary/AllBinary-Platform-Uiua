@@ -68,7 +68,7 @@
   Jret
 )
 # jend
-# jfn PropsTileMapPlacementVisitor__m_visit_2__pOA 3
+# jfn PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA 3
 (|2.2
   JLocals 17
   JS 5 JL 3
@@ -101,7 +101,7 @@
           ⨬(Jkeep|JBK) ¬ < JLa 11 JL 14
           ⨬(Jkeep|
             ⨬(
-              ◌ J {{f:jm_visit2_4__hAAII/5}} JAL 14 JAL 12 JAL 6 JAL 9 ¤ JL 2
+              ◌ J {{f:jm_visit2_4__hAAII__xintAA_intAA_int_int/5}} JAL 14 JAL 12 JAL 6 JAL 9 ¤ JL 2
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             |
               Jkeep
@@ -211,7 +211,7 @@
   Jret
 )
 # jend
-# jfn PropsTileMapPlacementVisitor__m_visit2_4__pAAII 5
+# jfn PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int 5
 (|2.2
   JLocals 23
   JS 7 JL 3

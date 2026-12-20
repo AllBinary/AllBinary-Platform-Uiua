@@ -156,7 +156,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_put_2__hOO/3}} ⊂⊙(J {{f:jr_newString1/1}} ¤ J {{f:jr_aget/2}} ˜⊂0 ¤ JL 13) ⊂⊙(J {{f:jr_newString1/1}} ¤ JL 12) ¤ JL 6
+        ◌ J {{f:jm_put_2__hOO__xString_String/3}} ⊂⊙(J {{f:jr_newString1/1}} ¤ J {{f:jr_aget/2}} ˜⊂0 ¤ JL 13) ⊂⊙(J {{f:jr_newString1/1}} ¤ JL 12) ¤ JL 6
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -189,7 +189,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_getFormData_1__hO/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:jm_getFormData_1__hO__xHashMap/2}} JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -219,7 +219,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:Initializer__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_getFormData_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_getFormData_1__hO__xHashMap/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -241,7 +241,7 @@
   Jret
 )
 # jend
-# jfn Initializer__m_getFormData_1__pO 2
+# jfn Initializer__m_getFormData_1__pO__xHashMap 2
 (|2.2
   JLocals 7
   JS 4 JL 3

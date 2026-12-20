@@ -83,7 +83,7 @@
   Jret
 )
 # jend
-# jfn PlatformTextureBaseFactory__m_load_6__pOIIOIZ 7
+# jfn PlatformTextureBaseFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean 7
 (|2.2
   JLocals 15
   JS 9 JL 3

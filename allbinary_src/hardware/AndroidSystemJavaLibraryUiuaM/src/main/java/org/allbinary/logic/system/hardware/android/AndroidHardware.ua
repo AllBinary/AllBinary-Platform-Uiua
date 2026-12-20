@@ -174,7 +174,7 @@
       JS 7 J {{f:jm_readLine_0/1}} ¤ JL 6
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:UnknownHardware__new_1/1}} ¤ JL 7) ¤ J {{f:AndroidHardware__uget_componentInterfaceVector/1}} ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xUnknownHardware/2}} ⊂⊙(J {{f:UnknownHardware__new_1/1}} ¤ JL 7) ¤ J {{f:AndroidHardware__uget_componentInterfaceVector/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | ⨬(≠ 0 JL 7|Jno) JNZ
@@ -244,7 +244,7 @@
   Jret
 )
 # jend
-# jfn AndroidHardware__m_compareTo_1__pO 2
+# jfn AndroidHardware__m_compareTo_1__pO__xHardwareInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -255,7 +255,7 @@
   Jret
 )
 # jend
-# jfn AndroidHardware__m_difference_1__pO 2
+# jfn AndroidHardware__m_difference_1__pO__xHardwareInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

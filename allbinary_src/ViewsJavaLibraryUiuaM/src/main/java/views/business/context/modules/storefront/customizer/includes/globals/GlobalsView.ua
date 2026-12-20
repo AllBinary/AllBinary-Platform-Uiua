@@ -73,7 +73,7 @@
 # jfn GlobalsView__m_addDomNodeInterfaces_0 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:jm_addDomNodeInterface_1__hO/2}} ⊂⊙(J {{f:GlobalsView__uget_globalsValidation/1}} ¤ JL 2) ¤ JL 2
+  ◌ J {{f:jm_addDomNodeInterface_1__hO__xDomNodeInterface/2}} ⊂⊙(J {{f:GlobalsView__uget_globalsValidation/1}} ¤ JL 2) ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -81,12 +81,12 @@
   Jret
 )
 # jend
-# jfn GlobalsView__m_toXmlNode_1__pO 2
+# jfn GlobalsView__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   ⍢(
-    JR J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ J {{f:GlobalsView__uget_globalsValidation/1}} ¤ JL 2
+    JR J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ J {{f:GlobalsView__uget_globalsValidation/1}} ¤ JL 2
     ⨬(Jkeep|
       JBK
     ) JZ

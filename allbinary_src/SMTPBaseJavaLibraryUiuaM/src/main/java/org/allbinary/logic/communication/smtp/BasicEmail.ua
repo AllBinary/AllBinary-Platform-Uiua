@@ -121,11 +121,11 @@
   Jret
 )
 # jend
-# jfn BasicEmail__m_toXmlNode_1__pO 2
+# jfn BasicEmail__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ J {{f:BasicEmail__uget_email/1}} ¤ JL 2
+  JR J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ J {{f:BasicEmail__uget_email/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ

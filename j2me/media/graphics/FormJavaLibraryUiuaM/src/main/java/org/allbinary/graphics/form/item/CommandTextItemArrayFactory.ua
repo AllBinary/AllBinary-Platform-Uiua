@@ -67,7 +67,7 @@
   Jret
 )
 # jend
-# jfn CommandTextItemArrayFactory__m_getInstance_3__pOOO 4
+# jfn CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor 4
 (|2.2
   JLocals 22
   JS 6 JL 3
@@ -76,7 +76,7 @@
   JS 9 J {{f:VectorUtil__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    JS 10 J {{f:jm_getSize_1__hO/2}} JAL 6 ¤ JL 9
+    JS 10 J {{f:jm_getSize_1__hO__xAny/2}} JAL 6 ¤ JL 9
     JX
   ) JZ
   ⨬(Jkeep|
@@ -103,14 +103,14 @@
       JS 17 0
       ⨬(Jkeep|JBK) ¬ < JLa 10 JL 16
       ⨬(Jkeep|
-        JS 15 J {{f:jm_elementAt_2__hOI/3}} JAL 16 JAL 6 ¤ JL 9
+        JS 15 J {{f:jm_elementAt_2__hOI__xAny_int/3}} JAL 16 JAL 6 ¤ JL 9
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
         ⨬(
           Jkeep
         |
-          JS 18 J {{f:jm_visit_1__hO/2}} JAL 15 ¤ J {{f:CommandTextItemArrayFactory__uget_visitorInterface/1}} ¤ JL 2
+          JS 18 J {{f:jm_visit_1__hO__xCommand/2}} JAL 15 ¤ J {{f:CommandTextItemArrayFactory__uget_visitorInterface/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
             ⨬(
@@ -119,7 +119,7 @@
               JS 11 J {{f:CommandTextItem__new_5/5}} JAL 8 JAL 7 ⊂⊙(J {{f:jgetf_EMPTY_STRING/1}} ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ⊂⊙(J {{f:LcduiImageItem__sget_LAYOUT_DEFAULT/0}} []) ¤ JL 15
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ⨬(Jkeep|
-                ◌ J {{f:jm_add_1__hO/2}} JAL 11 ¤ J {{f:CommandTextItemArrayFactory__uget_list/1}} ¤ JL 2
+                ◌ J {{f:jm_add_1__hO__xCommandTextItem/2}} JAL 11 ¤ J {{f:CommandTextItemArrayFactory__uget_list/1}} ¤ JL 2
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
             ) ≠0 J {{f:jm_booleanValue_0/1}} ¤ JL 18

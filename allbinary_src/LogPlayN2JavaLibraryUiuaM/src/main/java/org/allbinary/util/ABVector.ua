@@ -101,33 +101,33 @@
   Jret
 )
 # jend
-# jfn ABVector__m_contains_1__pO 2
+# jfn ABVector__m_contains_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:Vector__m_contains_1__hO/2}} JAL 4 ¤ JL 2
+  JR J {{f:Vector__m_contains_1__hO__xAny/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ABVector__m_indexOf_1__pO 2
+# jfn ABVector__m_indexOf_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:Vector__m_indexOf_1__hO/2}} JAL 4 ¤ JL 2
+  JR J {{f:Vector__m_indexOf_1__hO__xAny/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ABVector__m_lastIndexOf_1__pO 2
+# jfn ABVector__m_lastIndexOf_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:Vector__m_lastIndexOf_1__hO/2}} JAL 4 ¤ JL 2
+  JR J {{f:Vector__m_lastIndexOf_1__hO__xAny/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -165,12 +165,12 @@
   Jret
 )
 # jend
-# jfn ABVector__m_setElementAt_2__pOI 3
+# jfn ABVector__m_setElementAt_2__pOI__xE_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:Vector__m_setElementAt_2__hOI/3}} JAL 6 JAL 5 ¤ JL 2
+  ◌ J {{f:Vector__m_setElementAt_2__hOI__xE_int/3}} JAL 6 JAL 5 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -190,11 +190,11 @@
   Jret
 )
 # jend
-# jfn ABVector__m_addElement_1__pO 2
+# jfn ABVector__m_addElement_1__pO__xE 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:Vector__m_addElement_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:Vector__m_addElement_1__hO__xE/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -202,12 +202,12 @@
   Jret
 )
 # jend
-# jfn ABVector__m_insertElementAt_2__pOI 3
+# jfn ABVector__m_insertElementAt_2__pOI__xE_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:Vector__m_insertElementAt_2__hOI/3}} JAL 6 JAL 5 ¤ JL 2
+  ◌ J {{f:Vector__m_insertElementAt_2__hOI__xE_int/3}} JAL 6 JAL 5 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -215,11 +215,11 @@
   Jret
 )
 # jend
-# jfn ABVector__m_removeElement_1__pO 2
+# jfn ABVector__m_removeElement_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:Vector__m_removeElement_1__hO/2}} JAL 4 ¤ JL 2
+  JR J {{f:Vector__m_removeElement_1__hO__xAny/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -257,46 +257,46 @@
   Jret
 )
 # jend
-# jfn ABVector__m_set_2__pIO 3
+# jfn ABVector__m_set_2__pIO__xint_E 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  JR J {{f:Vector__m_set_2__hIO/3}} JAL 6 JAL 5 ¤ JL 2
+  JR J {{f:Vector__m_set_2__hIO__xint_E/3}} JAL 6 JAL 5 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ABVector__m_add_1__pO 2
+# jfn ABVector__m_add_1__pO__xE 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:Vector__m_add_1__hO/2}} JAL 4 ¤ JL 2
+  JR J {{f:Vector__m_add_1__hO__xE/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ABVector__m_remove_1__pO 2
+# jfn ABVector__m_remove_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:Vector__m_remove_1__hO/2}} JAL 4 ¤ JL 2
+  JR J {{f:Vector__m_remove_1__hO__xAny/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ABVector__m_add_2__pIO 3
+# jfn ABVector__m_add_2__pIO__xint_E 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:Vector__m_add_2__hIO/3}} JAL 6 JAL 5 ¤ JL 2
+  ◌ J {{f:Vector__m_add_2__hIO__xint_E/3}} JAL 6 JAL 5 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -326,11 +326,11 @@
   Jret
 )
 # jend
-# jfn ABVector__m_equals_1__pO 2
+# jfn ABVector__m_equals_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:Vector__m_equals_1__hO/2}} JAL 4 ¤ JL 2
+  JR J {{f:Vector__m_equals_1__hO__xAny/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ

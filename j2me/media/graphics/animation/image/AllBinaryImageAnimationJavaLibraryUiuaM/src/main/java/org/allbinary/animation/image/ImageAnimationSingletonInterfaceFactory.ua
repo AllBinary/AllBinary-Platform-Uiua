@@ -41,7 +41,7 @@
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:SingletonAnimationInterfaceFactory__init_1/2}} ⊂⊙(J {{f:ImageAnimation__new_2/2}} ⊂⊙(J {{f:AnimationBehavior__s_getInstance_0/0}} []) ¤ J {{f:jm_getInstanceWH_3__hIIO/4}} JAL 6 JAL 8 JAL 7 ¤ J {{f:AnimationFrameToImageUtil__s_getInstance_0/0}} []) ¤ JL 2
+  ◌ J {{f:SingletonAnimationInterfaceFactory__init_1/2}} ⊂⊙(J {{f:ImageAnimation__new_2/2}} ⊂⊙(J {{f:AnimationBehavior__s_getInstance_0/0}} []) ¤ J {{f:jm_getInstanceWH_3__hIIO__xint_int_Animation/4}} JAL 6 JAL 8 JAL 7 ¤ J {{f:AnimationFrameToImageUtil__s_getInstance_0/0}} []) ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:ImageAnimationSingletonInterfaceFactory__initFields/1}} ¤ JL 2

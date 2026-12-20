@@ -44,7 +44,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:Item__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setData_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setData_1__hO__xHashMap/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -103,7 +103,7 @@
   Jret
 )
 # jend
-# jfn Item__m_setData_1__pO 2
+# jfn Item__m_setData_1__pO__xHashMap 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -195,7 +195,7 @@
   Jret
 )
 # jend
-# jfn Item__m_setShippingAddress_1__pO 2
+# jfn Item__m_setShippingAddress_1__pO__xStreetAddress 2
 (|2.2
   JLocals 5
   JS 4 JL 3

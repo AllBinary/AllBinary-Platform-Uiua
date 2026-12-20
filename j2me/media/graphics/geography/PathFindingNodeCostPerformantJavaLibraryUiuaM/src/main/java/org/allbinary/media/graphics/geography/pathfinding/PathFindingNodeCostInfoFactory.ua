@@ -61,7 +61,7 @@
   Jret
 )
 # jend
-# jfn PathFindingNodeCostInfoFactory__m_create_5__pOOOLL 6
+# jfn PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long 6
 (|2.2
   JLocals 13
   JS 8 JL 3
@@ -73,16 +73,16 @@
   Jret
 )
 # jend
-# jfn PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO 4
+# jfn PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition 4
 (|2.2
   JLocals 13
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  JS 9 J {{f:jm_getCellTypeAt_1__hO/2}} JAL 7 ¤ JL 6
+  JS 9 J {{f:jm_getCellTypeAt_1__hO__xGeographicMapCellPosition/2}} JAL 7 ¤ JL 6
   JX
   ⨬(Jkeep|
-    JS 10 J {{f:jm_getCellTypeAt_1__hO/2}} JAL 8 ¤ JL 6
+    JS 10 J {{f:jm_getCellTypeAt_1__hO__xGeographicMapCellPosition/2}} JAL 8 ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|

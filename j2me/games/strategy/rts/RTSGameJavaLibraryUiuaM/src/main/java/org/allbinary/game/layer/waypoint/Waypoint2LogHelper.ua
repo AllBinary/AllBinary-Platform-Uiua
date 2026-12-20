@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn Waypoint2LogHelper__m_initRange_3__pOII 4
+# jfn Waypoint2LogHelper__m_initRange_3__pOII__xPathFindingLayerInterface_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ 7
+# jfn Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int_boolean_boolean 7
 (|2.2
   JLocals 15
   JS 9 JL 3
@@ -112,7 +112,7 @@
   Jret
 )
 # jend
-# jfn Waypoint2LogHelper__m_processSetTarget_4__pOOOI 5
+# jfn Waypoint2LogHelper__m_processSetTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -123,7 +123,7 @@
   Jret
 )
 # jend
-# jfn Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI 5
+# jfn Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -134,7 +134,7 @@
   Jret
 )
 # jend
-# jfn Waypoint2LogHelper__m_setTarget_4__pOOOI 5
+# jfn Waypoint2LogHelper__m_setTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -145,7 +145,7 @@
   Jret
 )
 # jend
-# jfn Waypoint2LogHelper__m_setTargetPath_1__pO 2
+# jfn Waypoint2LogHelper__m_setTargetPath_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -153,7 +153,7 @@
   Jret
 )
 # jend
-# jfn Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO 3
+# jfn Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -162,7 +162,7 @@
   Jret
 )
 # jend
-# jfn Waypoint2LogHelper__m_processWaypoint_4__pOOOI 5
+# jfn Waypoint2LogHelper__m_processWaypoint_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -173,7 +173,7 @@
   Jret
 )
 # jend
-# jfn Waypoint2LogHelper__m_processWaypointTracked_2__pOO 3
+# jfn Waypoint2LogHelper__m_processWaypointTracked_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -182,7 +182,7 @@
   Jret
 )
 # jend
-# jfn Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO 3
+# jfn Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO__xPathFindingLayerInterface_GeographicMapCellPosition 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -191,7 +191,7 @@
   Jret
 )
 # jend
-# jfn Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS 3
+# jfn Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS__xPathFindingLayerInterface_String 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -200,7 +200,7 @@
   Jret
 )
 # jend
-# jfn Waypoint2LogHelper__m_wander_1__pO 2
+# jfn Waypoint2LogHelper__m_wander_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -208,7 +208,7 @@
   Jret
 )
 # jend
-# jfn Waypoint2LogHelper__m_targetDestroyed_1__pO 2
+# jfn Waypoint2LogHelper__m_targetDestroyed_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -216,7 +216,7 @@
   Jret
 )
 # jend
-# jfn Waypoint2LogHelper__m_processTargeting_3__pOII 4
+# jfn Waypoint2LogHelper__m_processTargeting_3__pOII__xPathFindingLayerInterface_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -226,7 +226,7 @@
   Jret
 )
 # jend
-# jfn Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII 4
+# jfn Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII__xPathFindingLayerInterface_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -236,7 +236,7 @@
   Jret
 )
 # jend
-# jfn Waypoint2LogHelper__m_removeWaypoint_4__pOOOS 5
+# jfn Waypoint2LogHelper__m_removeWaypoint_4__pOOOS__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_String 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -247,7 +247,7 @@
   Jret
 )
 # jend
-# jfn Waypoint2LogHelper__m_removeWaypointList_3__pOOO 4
+# jfn Waypoint2LogHelper__m_removeWaypointList_3__pOOO__xPathFindingLayerInterface_WaypointBehaviorBase_BasicArrayList 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -257,7 +257,7 @@
   Jret
 )
 # jend
-# jfn Waypoint2LogHelper__m_removeWaypointClear_1__pO 2
+# jfn Waypoint2LogHelper__m_removeWaypointClear_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -265,7 +265,7 @@
   Jret
 )
 # jend
-# jfn Waypoint2LogHelper__m_clearTarget_1__pO 2
+# jfn Waypoint2LogHelper__m_clearTarget_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -273,7 +273,7 @@
   Jret
 )
 # jend
-# jfn Waypoint2LogHelper__m_addWaypointFromUser_2__pOO 3
+# jfn Waypoint2LogHelper__m_addWaypointFromUser_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -282,7 +282,7 @@
   Jret
 )
 # jend
-# jfn Waypoint2LogHelper__m_targetMovedSoRetarget_1__pO 2
+# jfn Waypoint2LogHelper__m_targetMovedSoRetarget_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

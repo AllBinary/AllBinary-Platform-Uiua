@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn ImageCompleteUtil__m_waitForImage_2__pOS 3
+# jfn ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String 3
 (|2.2
   JLocals 7
   JS 5 JL 3

@@ -78,7 +78,7 @@
   Jret
 )
 # jend
-# jfn PopupMenuInputProcessor__m_init_1__pO 2
+# jfn PopupMenuInputProcessor__m_init_1__pO__xRectangle 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -203,7 +203,7 @@
       JS 4 J {{f:jr_aget/2}} JAL 3 ¤ J {{f:jgetf_objectArray/1}} ¤ J {{f:PopupMenuInputProcessor__uget_motionGestureEventList/1}} ¤ JL 2
       JX
       ⨬(Jkeep|
-        ◌ J {{f:jm_processMotionInput_1__hO/2}} JAL 4 ¤ JL 2
+        ◌ J {{f:jm_processMotionInput_1__hO__xMotionGestureEvent/2}} JAL 4 ¤ JL 2
         JX
       ) JZ
     ) ≥ 0 JL 3
@@ -221,7 +221,7 @@
   Jret
 )
 # jend
-# jfn PopupMenuInputProcessor__m_processMotionInput_1__pO 2
+# jfn PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent 2
 (|2.2
   JLocals 10
   JS 4 JL 3

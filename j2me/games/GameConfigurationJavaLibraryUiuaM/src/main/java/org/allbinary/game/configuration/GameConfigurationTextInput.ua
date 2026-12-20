@@ -148,7 +148,7 @@
   JS 4 J {{f:jm_getLabel_0/1}} ¤ JL 3
   JX
   ⨬(Jkeep|
-    JS 5 J {{f:jm_get_1__hO/2}} JAL 4 ¤ J {{f:GameConfigurationTextInput__sget_hashtable/0}} []
+    JS 5 J {{f:jm_get_1__hO__xAny/2}} JAL 4 ¤ J {{f:GameConfigurationTextInput__sget_hashtable/0}} []
     JX
   ) JZ
   ⨬(Jkeep|

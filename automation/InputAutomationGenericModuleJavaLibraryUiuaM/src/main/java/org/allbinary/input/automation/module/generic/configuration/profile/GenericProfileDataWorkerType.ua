@@ -184,11 +184,11 @@
   Jret
 )
 # jend
-# jfn GenericProfileDataWorkerType__m_toXmlNode_1__pO 2
+# jfn GenericProfileDataWorkerType__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  JS 5 J {{f:ModDomHelper__s_createTextNode_3__hOSS/3}} ⊂⊙(J {{f:GenericProfileDataWorkerType__uget_name/1}} ¤ JL 2) ⊂⊙(J {{f:GenericProfileDataWorkerData__sget_NAME/0}} []) ¤ JL 4
+  JS 5 J {{f:ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String/3}} ⊂⊙(J {{f:GenericProfileDataWorkerType__uget_name/1}} ¤ JL 2) ⊂⊙(J {{f:GenericProfileDataWorkerData__sget_NAME/0}} []) ¤ JL 4
   JX
   ⨬(Jkeep|
     JR JL 5
@@ -214,7 +214,7 @@
   JLocals 5
   ◌ J {{f:GenericProfileDataWorkerType__clinit/0}} []
   JS 3 JL 2
-  JS 4 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 3
+  JS 4 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 3
   JX
   ⨬(Jkeep|
     JR J {{f:jm_get_1__hS/2}} JAL 4 ¤ J {{f:GenericProfileDataWorkerType__sget_hashMap/0}} []

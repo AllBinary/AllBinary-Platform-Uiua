@@ -84,18 +84,18 @@
   Jret
 )
 # jend
-# jfn RaceTrackPickupLayer__m_setTiledLayer_1__pO 2
+# jfn RaceTrackPickupLayer__m_setTiledLayer_1__pO__xAllBinaryTiledLayer 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 J {{f:jm_getViewPosition_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_setTiledLayer_1__hO/2}} JAL 4 ¤ JL 5
+    ◌ J {{f:jm_setTiledLayer_1__hO__xAllBinaryTiledLayer/2}} JAL 4 ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addListener_1__hO/2}} JAL 2 ¤ J {{f:RaceTrackPickupLayer__uget_viewPositionEventHandler/1}} ¤ JL 2
+    ◌ J {{f:jm_addListener_1__hO__xAllBinaryLayer/2}} JAL 2 ¤ J {{f:RaceTrackPickupLayer__uget_viewPositionEventHandler/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

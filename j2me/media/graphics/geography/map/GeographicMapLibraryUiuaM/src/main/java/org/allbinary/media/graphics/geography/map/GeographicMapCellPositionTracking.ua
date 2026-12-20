@@ -77,7 +77,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO 2
+# jfn GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO__xBasicGeographicMap 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -85,7 +85,7 @@
   ⨬(
     Jkeep
   |
-    ◌ J {{f:GeographicMapCellPositionTracking__uset_currentCellType/2}} ⊂⊙(J {{f:jm_getCellTypeAt_1__hO/2}} JAL 5 ¤ JL 4) ¤ JL 2
+    ◌ J {{f:GeographicMapCellPositionTracking__uset_currentCellType/2}} ⊂⊙(J {{f:jm_getCellTypeAt_1__hO__xGeographicMapCellPosition/2}} JAL 5 ¤ JL 4) ¤ JL 2
     JX
   ) ≠ ⊙(J {{f:GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition/1}} ¤ JL 2) JL 5
   ⨬(Jkeep|
@@ -97,7 +97,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellPositionTracking__m_updateStart_2__pOO 3
+# jfn GeographicMapCellPositionTracking__m_updateStart_2__pOO__xAllBinaryGameCanvasInterface_AllBinaryLayer 3
 (|2.2
   JLocals 9
   JS 5 JL 3

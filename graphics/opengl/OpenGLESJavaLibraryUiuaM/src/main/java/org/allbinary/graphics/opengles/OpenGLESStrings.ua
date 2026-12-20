@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESStrings__m_set_1__pO 2
+# jfn OpenGLESStrings__m_set_1__pO__xGL10 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -71,7 +71,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESStrings__m_initFont_3__pOII 4
+# jfn OpenGLESStrings__m_initFont_3__pOII__xGL10_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -85,7 +85,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESStrings__m_update_3__pOII 4
+# jfn OpenGLESStrings__m_update_3__pOII__xGL10_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESStrings__m_drawChar_6__pOOCIII 7
+# jfn OpenGLESStrings__m_drawChar_6__pOOCIII__xGL10_Graphics_char_int_int_int 7
 (|2.2
   JLocals 15
   JS 9 JL 3
@@ -116,7 +116,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESStrings__m_drawChars_8__pOOAIIIII 9
+# jfn OpenGLESStrings__m_drawChars_8__pOOAIIIII__xGL10_Graphics_charA_int_int_int_int_int 9
 (|2.2
   JLocals 19
   JS 11 JL 3
@@ -135,7 +135,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESStrings__m_drawString_6__pOOSIII 7
+# jfn OpenGLESStrings__m_drawString_6__pOOSIII__xGL10_Graphics_String_int_int_int 7
 (|2.2
   JLocals 15
   JS 9 JL 3
@@ -152,7 +152,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESStrings__m_drawSubstring_8__pOOSIIIII 9
+# jfn OpenGLESStrings__m_drawSubstring_8__pOOSIIIII__xGL10_Graphics_String_int_int_int_int_int 9
 (|2.2
   JLocals 19
   JS 11 JL 3
@@ -183,7 +183,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESStrings__m_charsWidth_3__pAII 4
+# jfn OpenGLESStrings__m_charsWidth_3__pAII__xcharA_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3

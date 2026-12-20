@@ -102,7 +102,7 @@
   Jret
 )
 # jend
-# jfn WebCommandProcessor__m_process_3__pOOO 4
+# jfn WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas 4
 (|2.2
   JLocals 11
   JS 6 JL 3
@@ -112,7 +112,7 @@
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_browse_1__hO/2}} ⊂⊙(J {{f:URI__new_1/1}} ¤ J {{f:jm_removeAt_1__hI/2}} ˜⊂0 ¤ J {{f:WebCommandProcessor__uget_list/1}} ¤ JL 2) ¤ J {{f:Desktop__s_getDesktop_0/0}} []
+      ◌ J {{f:jm_browse_1__hO__xURI/2}} ⊂⊙(J {{f:URI__new_1/1}} ¤ J {{f:jm_removeAt_1__hI/2}} ˜⊂0 ¤ J {{f:WebCommandProcessor__uget_list/1}} ¤ JL 2) ¤ J {{f:Desktop__s_getDesktop_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) ⨬(Jno|≠0 J {{f:jm_isSupported_1__hU/2}} ⊂⊙(J {{f:jgetf_BROWSE/1}} ¤ J {{f:Desktop__sget_Action/0}} []) ¤ J {{f:Desktop__s_getDesktop_0/0}} []) ≠0 J {{f:Desktop__s_isDesktopSupported_0/0}} []
     ⨬(Jkeep|

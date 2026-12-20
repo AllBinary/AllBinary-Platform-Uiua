@@ -183,7 +183,7 @@
       JS 9 0
       ⨬(Jkeep|JBK) ¬ > ⊙(J {{f:jr_alen/1}} ¤ JL 4) JL 8
       ⨬(Jkeep|
-        JS 10 J {{f:jm_remove_1__hO/2}} JAL 6 ¤ JL 7
+        JS 10 J {{f:jm_remove_1__hO__xBufferedImageInfo/2}} JAL 6 ¤ JL 7
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|

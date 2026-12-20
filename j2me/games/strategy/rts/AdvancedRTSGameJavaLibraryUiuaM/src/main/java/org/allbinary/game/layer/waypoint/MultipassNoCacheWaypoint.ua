@@ -68,11 +68,11 @@
   Jret
 )
 # jend
-# jfn MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO 2
+# jfn MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:WaypointBase__m_setAllBinaryGameLayerManager_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -87,12 +87,12 @@
   Jret
 )
 # jend
-# jfn MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO 2
+# jfn MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 14
   JS 4 JL 3
   JS 5 JL 4
-  JS 6 J {{f:jm_getEndGeographicMapCellPosition_1__hO/2}} JAL 5 ¤ JL 2
+  JS 6 J {{f:jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition/2}} JAL 5 ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(Jkeep|JR J {{f:PathFindingInfo__sget_NULL_PATH_FINDING_INFO/0}} []) ˜= 0 JL 6
@@ -140,7 +140,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 13 J {{f:jm_getInstancePathFindingInfo_2__hOA/3}} JAL 12 JAL 9 ¤ J {{f:PathFindingInfoFactory__s_getInstance_0/0}} []
+    JS 13 J {{f:jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA/3}} JAL 12 JAL 9 ¤ J {{f:PathFindingInfoFactory__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -152,7 +152,7 @@
   Jret
 )
 # jend
-# jfn MultipassNoCacheWaypoint__m_getPathsList_3__pOOO 4
+# jfn MultipassNoCacheWaypoint__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState 4
 (|2.2
   JLocals 14
   JS 6 JL 3
@@ -174,7 +174,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 11 J {{f:jm_createN_4__hOOIO/5}} JAL 8 ˜⊂2 JAL 7 JAL 10 ¤ J {{f:PathGenerator__s_getInstance_0/0}} []
+      JS 11 J {{f:jm_createN_4__hOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState/5}} JAL 8 ˜⊂2 JAL 7 JAL 10 ¤ J {{f:PathGenerator__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -227,14 +227,14 @@
   Jret
 )
 # jend
-# jfn MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO 2
+# jfn MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 9
   JS 4 JL 3
   JS 5 J {{f:jm_getEndGeographicMapCellPositionList_0/1}} ¤ J {{f:MultipassNoCacheWaypoint__uget_ownerLayer/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JS 6 J {{f:jm_getRandom_1__hO/2}} JAL 5 ¤ J {{f:BasicArrayListUtil__s_getInstance_0/0}} []
+    JS 6 J {{f:jm_getRandom_1__hO__xBasicArrayList/2}} JAL 5 ¤ J {{f:BasicArrayListUtil__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -269,7 +269,7 @@
   Jret
 )
 # jend
-# jfn MultipassNoCacheWaypoint__m_onEvent_1__pO 2
+# jfn MultipassNoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -281,7 +281,7 @@
   Jret
 )
 # jend
-# jfn MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO 2
+# jfn MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -300,7 +300,7 @@
   Jret
 )
 # jend
-# jfn MultipassNoCacheWaypoint__m_visit_1__pO 2
+# jfn MultipassNoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -324,14 +324,14 @@
               ◌ J {{f:jm_handleCost_1__hO/2}} ⊂⊙(J {{f:MultipassNoCacheWaypoint__uget_ownerLayer/1}} ¤ JL 2) ¤ JL 4
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ⨬(Jkeep|
-                ◌ J {{f:jm_insertWaypoint_2__hIO/3}} JAL 7 ˜⊂0 ¤ JL 6
+                ◌ J {{f:jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer/3}} JAL 7 ˜⊂0 ¤ JL 6
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
               ⨬(Jkeep|
                 JBK
               ) JZ
             |
-              ◌ J {{f:jm_remove_1__hO/2}} JAL 7 ¤ J {{f:jm_getConnectedWaypointList_0/1}} ¤ JL 2
+              ◌ J {{f:jm_remove_1__hO__xCollidableDestroyableDamageableLayer/2}} JAL 7 ¤ J {{f:jm_getConnectedWaypointList_0/1}} ¤ JL 2
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) ≠0 J {{f:jm_isDestroyed_0/1}} ¤ JL 7
           ) JZ

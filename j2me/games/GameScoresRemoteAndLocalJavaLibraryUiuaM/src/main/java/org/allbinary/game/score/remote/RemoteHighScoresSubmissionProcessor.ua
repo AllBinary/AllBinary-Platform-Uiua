@@ -73,7 +73,7 @@
   Jret
 )
 # jend
-# jfn RemoteHighScoresSubmissionProcessor__m_process_3__pOOO 4
+# jfn RemoteHighScoresSubmissionProcessor__m_process_3__pOOO__xRemoteHighScores_AbeClientInformationInterface_HighScore 4
 (|2.2
   JLocals 14
   JS 6 JL 3
@@ -133,7 +133,7 @@
         JS 12 J {{f:jm_get_2__hOO/3}} ⊂⊙(J {{f:RemoteHighScoresSubmissionProcessor__uget_noCrypt/1}} ¤ JL 2) JAL 10 ¤ J {{f:XmlRpcRemoteHighScoresClient__new_3/3}} ˜⊂{{l:jls_d5d919af30061021}} ˜⊂{{l:jls_f52db56ff5dcf223}} ¤ JL 7
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
-          ◌ J {{f:jm_update_1__hO/2}} JAL 12 ¤ JL 6
+          ◌ J {{f:jm_update_1__hO__xABHashtable/2}} JAL 12 ¤ JL 6
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
       ) ≠0 J {{f:XmlRpcAbeClient__sget_isOnline/0}} []

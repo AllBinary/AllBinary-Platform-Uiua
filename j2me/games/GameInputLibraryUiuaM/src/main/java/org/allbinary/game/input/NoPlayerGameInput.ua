@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn NoPlayerGameInput__m_onDownGameKeyEvent_1__pO 2
+# jfn NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn NoPlayerGameInput__m_onUpGameKeyEvent_1__pO 2
+# jfn NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -71,7 +71,7 @@
   ◌ J {{f:ColorChooser__uset_jColorChooser1/2}} ⊂⊙(J {{f:JColorChooser__new_0/0}} []) ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:ColorChooser__u_setLayout_1__hO/2}} ⊂⊙(J {{f:BorderLayout__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:ColorChooser__u_setLayout_1__hO__xBorderLayout/2}} ⊂⊙(J {{f:BorderLayout__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn MidletActivityBase__m_onGameFeatureChange_1__pO 2
+# jfn MidletActivityBase__m_onGameFeatureChange_1__pO__xGameFeatureEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -67,7 +67,7 @@
   Jret
 )
 # jend
-# jfn MidletActivityBase__m_onEvent_1__pO 2
+# jfn MidletActivityBase__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -75,7 +75,7 @@
   Jret
 )
 # jend
-# jfn MidletActivityBase__m_onGameInitialized_1__pO 2
+# jfn MidletActivityBase__m_onGameInitialized_1__pO__xGameInitializedEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -92,7 +92,7 @@
   Jret
 )
 # jend
-# jfn MidletActivityBase__m_onDismissProgress_1__pA 2
+# jfn MidletActivityBase__m_onDismissProgress_1__pA__xintA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -100,7 +100,7 @@
   Jret
 )
 # jend
-# jfn MidletActivityBase__m_onShowProgress_2__pZA 3
+# jfn MidletActivityBase__m_onShowProgress_2__pZA__xboolean_intA 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -131,7 +131,7 @@
   Jret
 )
 # jend
-# jfn MidletActivityBase__m_setKeyInputView_1__pO 2
+# jfn MidletActivityBase__m_setKeyInputView_1__pO__xView 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -139,7 +139,7 @@
   Jret
 )
 # jend
-# jfn MidletActivityBase__m_onGenericMotionEvent_1__pO 2
+# jfn MidletActivityBase__m_onGenericMotionEvent_1__pO__xMotionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3

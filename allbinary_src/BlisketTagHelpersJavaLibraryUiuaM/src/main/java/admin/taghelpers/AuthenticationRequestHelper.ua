@@ -193,7 +193,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_update_2__hSO/3}} JAL 8 JAL 3 ¤ J {{f:UserEntityFactory__s_getInstance_0/0}} []
+      ◌ J {{f:jm_update_2__hSO__xString_HashMap/3}} JAL 8 JAL 3 ¤ J {{f:UserEntityFactory__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -334,7 +334,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_update_2__hSO/3}} JAL 12 JAL 3 ¤ J {{f:UserEntityFactory__s_getInstance_0/0}} []
+          ◌ J {{f:jm_update_2__hSO__xString_HashMap/3}} JAL 12 JAL 3 ¤ J {{f:UserEntityFactory__s_getInstance_0/0}} []
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -389,7 +389,7 @@
   Jret
 )
 # jend
-# jfn AuthenticationRequestHelper__m_isRoleValid_3__pSSO 4
+# jfn AuthenticationRequestHelper__m_isRoleValid_3__pSSO__xString_String_BasicArrayList 4
 (|2.2
   JLocals 18
   JS 6 JL 3
@@ -437,7 +437,7 @@
           ⨬(
             Jkeep
           |
-            ◌ J {{f:jm_validateSession_1__hO/2}} ⊂⊙(J {{f:AuthenticationRequestHelper__uget_weblisketSession/1}} ¤ JL 2) ¤ JL 10
+            ◌ J {{f:jm_validateSession_1__hO__xWeblisketSessionInterface/2}} ⊂⊙(J {{f:AuthenticationRequestHelper__uget_weblisketSession/1}} ¤ JL 2) ¤ JL 10
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ⨬(Jkeep|
               ◌ J {{f:jm_removeAttribute_1__hS/2}} ⊂⊙(J {{f:WeblisketSessionData__sget_REMOVABLEUSERNAME/0}} []) ¤ J {{f:AuthenticationRequestHelper__uget_request/1}} ¤ JL 2
@@ -450,7 +450,7 @@
             ⨬(Jkeep|
               JR 1
             ) JZ
-          ) ≠0 J {{f:jm_equals_1__hO/2}} JAL 15 ¤ J {{f:jm_getBasicUserRole_0/1}} ¤ J {{f:jm_getRole_0/1}} ¤ JL 10
+          ) ≠0 J {{f:jm_equals_1__hO__xBasicUserRole/2}} JAL 15 ¤ J {{f:jm_getBasicUserRole_0/1}} ¤ J {{f:jm_getRole_0/1}} ¤ JL 10
         ) JZ
       | JZ
       )

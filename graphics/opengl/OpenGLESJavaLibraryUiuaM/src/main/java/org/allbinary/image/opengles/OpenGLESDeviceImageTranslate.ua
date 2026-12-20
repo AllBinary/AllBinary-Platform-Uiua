@@ -76,14 +76,14 @@
   Jret
 )
 # jend
-# jfn OpenGLESDeviceImageTranslate__m_translate_4__pOODD 5
+# jfn OpenGLESDeviceImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_translate_3__hODD/4}} ⊂⊙(JrFloat + ⊙(JrFloat × ⊙(JL 10) J {{f:jgetf_scaleY/1}} ¤ J {{f:jgetf_openGLESImageProperties/1}} ¤ JL 8) J {{f:OpenGLESDeviceImageTranslate__uget_translateY/1}} ¤ JL 2) ⊂⊙(JrFloat + ⊙(JrFloat × ⊙(JL 9) J {{f:jgetf_scaleX/1}} ¤ J {{f:jgetf_openGLESImageProperties/1}} ¤ JL 8) J {{f:OpenGLESDeviceImageTranslate__uget_translateX/1}} ¤ JL 2) JAL 7 ¤ J {{f:jgetf_imageProcessor/1}} ¤ JL 8
+  ◌ J {{f:jm_translate_3__hODD__xGL10_float_float/4}} ⊂⊙(JrFloat + ⊙(JrFloat × ⊙(JL 10) J {{f:jgetf_scaleY/1}} ¤ J {{f:jgetf_openGLESImageProperties/1}} ¤ JL 8) J {{f:OpenGLESDeviceImageTranslate__uget_translateY/1}} ¤ JL 2) ⊂⊙(JrFloat + ⊙(JrFloat × ⊙(JL 9) J {{f:jgetf_scaleX/1}} ¤ J {{f:jgetf_openGLESImageProperties/1}} ¤ JL 8) J {{f:OpenGLESDeviceImageTranslate__uget_translateX/1}} ¤ JL 2) JAL 7 ¤ J {{f:jgetf_imageProcessor/1}} ¤ JL 8
   JX
   ⨬(Jkeep|
     JR 0
@@ -91,12 +91,12 @@
   Jret
 )
 # jend
-# jfn OpenGLESDeviceImageTranslate__m_translate2_2__pOO 3
+# jfn OpenGLESDeviceImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_translate_3__hODD/4}} ⊂⊙(J {{f:OpenGLESDeviceImageTranslate__uget_translateY2/1}} ¤ JL 2) ⊂⊙(J {{f:OpenGLESDeviceImageTranslate__uget_translateX2/1}} ¤ JL 2) JAL 5 ¤ J {{f:jgetf_imageProcessor/1}} ¤ JL 6
+  ◌ J {{f:jm_translate_3__hODD__xGL10_float_float/4}} ⊂⊙(J {{f:OpenGLESDeviceImageTranslate__uget_translateY2/1}} ¤ JL 2) ⊂⊙(J {{f:OpenGLESDeviceImageTranslate__uget_translateX2/1}} ¤ JL 2) JAL 5 ¤ J {{f:jgetf_imageProcessor/1}} ¤ JL 6
   JX
   ⨬(Jkeep|
     JR 0

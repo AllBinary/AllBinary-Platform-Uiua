@@ -114,7 +114,7 @@
   Jret
 )
 # jend
-# jfn ExceptionUtil__m_getStackTrace_1__pO 2
+# jfn ExceptionUtil__m_getStackTrace_1__pO__xThrowable 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -128,7 +128,7 @@
       JX
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_printStackTrace_1__hO/2}} JAL 6 ¤ JL 4
+      ◌ J {{f:jm_printStackTrace_1__hO__xPrintStream/2}} JAL 6 ¤ JL 4
       JX
     ) JZ
     ⨬(Jkeep|

@@ -45,7 +45,7 @@
   ⨬(Jkeep|
     ◌ J {{f:BufferedImageCacheable__initFields/1}} ¤ JL 2
     ◌ J {{f:BufferedImageCacheable__uset_key/2}} JAL 4 ¤ JL 2
-    ◌ J {{f:jm_setBufferedImage_1__hO/2}} ⊂⊙(J {{f:BufferedImage__new_3/3}} ⊂⊙(J {{f:jm_getType_0/1}} ¤ JL 4) ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 4) ¤ J {{f:jm_getWidth_0/1}} ¤ JL 4) ¤ JL 2
+    ◌ J {{f:jm_setBufferedImage_1__hO__xBufferedImage/2}} ⊂⊙(J {{f:BufferedImage__new_3/3}} ⊂⊙(J {{f:jm_getType_0/1}} ¤ JL 4) ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 4) ¤ J {{f:jm_getWidth_0/1}} ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -87,7 +87,7 @@
   Jret
 )
 # jend
-# jfn BufferedImageCacheable__m_setBufferedImage_1__pO 2
+# jfn BufferedImageCacheable__m_setBufferedImage_1__pO__xBufferedImage 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -95,7 +95,7 @@
   Jret
 )
 # jend
-# jfn CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO 3
+# jfn CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface 3
 (|2.2
   JLocals 11
   JS 5 JL 3
@@ -128,7 +128,7 @@
   Jret
 )
 # jend
-# jfn CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO 3
+# jfn CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface 3
 (|2.2
   JLocals 11
   JS 5 JL 3
@@ -153,7 +153,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JR J {{f:jm_getTransformInfoObjectConfigComponentNodes_1__hO/2}} JAL 10 ¤ JL 2
+    JR J {{f:jm_getTransformInfoObjectConfigComponentNodes_1__hO__xTransformInfoInterface/2}} JAL 10 ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -161,7 +161,7 @@
   Jret
 )
 # jend
-# jfn CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO 2
+# jfn CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO__xTransformInfoInterface 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -184,7 +184,7 @@
   Jret
 )
 # jend
-# jfn CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO 2
+# jfn CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO__xTransformInfoInterface 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -207,7 +207,7 @@
   Jret
 )
 # jend
-# jfn CustomizerUtil__m_insert_2__pOO 3
+# jfn CustomizerUtil__m_insert_2__pOO__xTransformInfoInterface_DomNodeInterface 3
 (|2.2
   JLocals 19
   JS 5 JL 3
@@ -223,7 +223,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 8 J {{f:jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO/2}} JAL 5 ¤ JL 2
+    JS 8 J {{f:jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO__xTransformInfoInterface/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -231,11 +231,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 9 ¤ JL 6) ¤ JL 9
+    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 9 ¤ JL 6) ¤ JL 9
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 10 J {{f:XmlDocumentHelper__s_toString_1__hO/1}} ¤ JL 9
+    JS 10 J {{f:XmlDocumentHelper__s_toString_1__hO__xDocument/1}} ¤ JL 9
     JX
   ) JZ
   ⨬(Jkeep|
@@ -359,7 +359,7 @@
             ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_VIEW/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_write_2__hOS/3}} JAL 10 JAL 18 ¤ JL 2
+            ◌ J {{f:jm_write_2__hOS__xTransformInfoInterface_String/3}} JAL 10 JAL 18 ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         |
@@ -402,7 +402,7 @@
   Jret
 )
 # jend
-# jfn CustomizerUtil__m_write_2__pOS 3
+# jfn CustomizerUtil__m_write_2__pOS__xTransformInfoInterface_String 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -431,7 +431,7 @@
   Jret
 )
 # jend
-# jfn CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO 2
+# jfn CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO__xTransformInfoInterface 2
 (|2.2
   JLocals 15
   JS 4 JL 3

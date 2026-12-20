@@ -74,7 +74,7 @@
   Jret
 )
 # jend
-# jfn SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO 2
+# jfn SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -85,7 +85,7 @@
   Jret
 )
 # jend
-# jfn SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO 2
+# jfn SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties 2
 (|2.2
   JLocals 5
   JS 4 JL 3

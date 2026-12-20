@@ -66,7 +66,7 @@
   JS 4 J {{f:OrientationData__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    JS 5 J {{f:jm_get_1__hO/2}} ⊂⊙(J {{f:jgetf_ORIENTATION_SENSOR_INPUT/1}} ¤ JL 4) ¤ J {{f:jm_get_0/1}} ¤ J {{f:GameFeatureChoiceGroups__s_getExclusiveInstance_0/0}} []
+    JS 5 J {{f:jm_get_1__hO__xAny/2}} ⊂⊙(J {{f:jgetf_ORIENTATION_SENSOR_INPUT/1}} ¤ JL 4) ¤ J {{f:jm_get_0/1}} ¤ J {{f:GameFeatureChoiceGroups__s_getExclusiveInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -77,7 +77,7 @@
     ⨬(
       Jkeep
     |
-      JS 7 J {{f:jm_get_1__hO/2}} ⊂⊙(J {{f:jgetf_ORIENTATION_SENSOR_INPUT/1}} ¤ JL 4) ¤ J {{f:jm_get_0/1}} ¤ JL 6
+      JS 7 J {{f:jm_get_1__hO__xAny/2}} ⊂⊙(J {{f:jgetf_ORIENTATION_SENSOR_INPUT/1}} ¤ JL 4) ¤ J {{f:jm_get_0/1}} ¤ JL 6
       JX
       ⨬(Jkeep|
         ⨬(
@@ -122,7 +122,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_2__hSO/3}} JAL 10 JAL 3 ¤ JL 6
+        ◌ J {{f:jm_add_2__hSO__xString_BasicArrayList/3}} JAL 10 JAL 3 ¤ JL 6
         JX
       ) JZ
     ) ⨬(≠0 J {{f:jm_isFeature_1__hU/2}} ⊂⊙(J {{f:jgetf_HIDE_SCREEN_BUTTONS/1}} ¤ J {{f:TouchFeatureFactory__s_getInstance_0/0}} []) ¤ JL 9|Jyes) ⨬(≠0 J {{f:jm_isFeature_1__hU/2}} ⊂⊙(J {{f:jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS/1}} ¤ J {{f:TouchFeatureFactory__s_getInstance_0/0}} []) ¤ JL 9|Jyes) ≠0 J {{f:jm_isFeature_1__hU/2}} ⊂⊙(J {{f:jgetf_SHOW_SCREEN_BUTTONS/1}} ¤ J {{f:TouchFeatureFactory__s_getInstance_0/0}} []) ¤ JL 9
@@ -151,7 +151,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_2__hSO/3}} JAL 4 ⊂⊙(J {{f:jgetf_ORIENTATION_SENSOR_INPUT/1}} ¤ JL 3) ¤ J {{f:InGameFeatureChoiceGroups__s_getExclusiveInstance_0/0}} []
+    ◌ J {{f:jm_add_2__hSO__xString_BasicArrayList/3}} JAL 4 ⊂⊙(J {{f:jgetf_ORIENTATION_SENSOR_INPUT/1}} ¤ JL 3) ¤ J {{f:InGameFeatureChoiceGroups__s_getExclusiveInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -173,7 +173,7 @@
     ⨬(Jkeep|JR 1) ⨬(≠0 J {{f:jm_isFeature_1__hU/2}} ⊂⊙(J {{f:jgetf_HIDE_SCREEN_BUTTONS/1}} ¤ JL 4) ¤ JL 3|Jyes) ⨬(≠0 J {{f:jm_isFeature_1__hU/2}} ⊂⊙(J {{f:jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS/1}} ¤ JL 4) ¤ JL 3|Jyes) ≠0 J {{f:jm_isFeature_1__hU/2}} ⊂⊙(J {{f:jgetf_SHOW_SCREEN_BUTTONS/1}} ¤ JL 4) ¤ JL 3
   ) JZ
   ⨬(Jkeep|
-    JS 5 J {{f:jm_get_1__hO/2}} ⊂⊙(J {{f:jgetf_ORIENTATION_SENSOR_INPUT/1}} ¤ J {{f:OrientationData__s_getInstance_0/0}} []) ¤ J {{f:jm_get_0/1}} ¤ J {{f:GameFeatureChoiceGroups__s_getExclusiveInstance_0/0}} []
+    JS 5 J {{f:jm_get_1__hO__xAny/2}} ⊂⊙(J {{f:jgetf_ORIENTATION_SENSOR_INPUT/1}} ¤ J {{f:OrientationData__s_getInstance_0/0}} []) ¤ J {{f:jm_get_0/1}} ¤ J {{f:GameFeatureChoiceGroups__s_getExclusiveInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|

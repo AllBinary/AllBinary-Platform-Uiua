@@ -109,14 +109,14 @@
   Jret
 )
 # jend
-# jfn LockedFeatureNotificationUtil__m_fireWithColor_1__pO 2
+# jfn LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ◌ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:ErrorSound__s_getInstance_0/0}} []) ¤ J {{f:PrimaryPlayerQueueFactory__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 4 ¤ J {{f:LockedFeatureNotificationUtil__uget_gameNotificationEvent/1}} ¤ JL 2
+    ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ J {{f:LockedFeatureNotificationUtil__uget_gameNotificationEvent/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

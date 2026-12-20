@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn AndroidImageUtil__m_paintBitmap_3__pOOO 4
+# jfn AndroidImageUtil__m_paintBitmap_3__pOOO__xBitmap_Bitmap_Paint 4
 (|2.2
   JLocals 10
   JS 6 JL 3
@@ -102,11 +102,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setBitmap_1__hO/2}} JAL 6 ¤ JL 9
+    ◌ J {{f:jm_setBitmap_1__hO__xBitmap/2}} JAL 6 ¤ JL 9
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_drawBitmap_4__hODDO/5}} JAL 8 ˜⊂0.0 ˜⊂0.0 JAL 7 ¤ JL 9
+    ◌ J {{f:jm_drawBitmap_4__hODDO__xBitmap_float_float_Paint/5}} JAL 8 ˜⊂0.0 ˜⊂0.0 JAL 7 ¤ JL 9
     JX
   ) JZ
   ⨬(Jkeep|
@@ -115,7 +115,7 @@
   Jret
 )
 # jend
-# jfn AndroidImageUtil__m_paint_3__pOOO 4
+# jfn AndroidImageUtil__m_paint_3__pOOO__xImage_Image_Paint 4
 (|2.2
   JLocals 12
   JS 6 JL 3
@@ -139,7 +139,7 @@
   Jret
 )
 # jend
-# jfn AndroidImageUtil__m_rotate_4__pOOOO 5
+# jfn AndroidImageUtil__m_rotate_4__pOOOO__xImage_Image_Matrix_Paint 5
 (|2.2
   JLocals 14
   JS 7 JL 3
@@ -154,7 +154,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_concat_1__hO/2}} JAL 9 ¤ JL 12
+    ◌ J {{f:jm_concat_1__hO__xMatrix/2}} JAL 9 ¤ JL 12
     JX
   ) JZ
   ⨬(Jkeep|

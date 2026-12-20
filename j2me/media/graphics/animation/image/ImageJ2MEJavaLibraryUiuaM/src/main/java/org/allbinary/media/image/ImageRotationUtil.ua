@@ -95,7 +95,7 @@
   Jret
 )
 # jend
-# jfn ImageRotationUtil__m_createRotatedImage_2__pOI 3
+# jfn ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3

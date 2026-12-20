@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn VelocityBehaviorBase__m_reduce_3__pOII 4
+# jfn VelocityBehaviorBase__m_reduce_3__pOII__xBasicVelocityProperties_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -69,7 +69,7 @@
   Jret
 )
 # jend
-# jfn VelocityBehaviorBase__m_reduceX_3__pOII 4
+# jfn VelocityBehaviorBase__m_reduceX_3__pOII__xBasicVelocityProperties_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -79,7 +79,7 @@
   Jret
 )
 # jend
-# jfn VelocityBehaviorBase__m_reduceY_3__pOII 4
+# jfn VelocityBehaviorBase__m_reduceY_3__pOII__xBasicVelocityProperties_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3

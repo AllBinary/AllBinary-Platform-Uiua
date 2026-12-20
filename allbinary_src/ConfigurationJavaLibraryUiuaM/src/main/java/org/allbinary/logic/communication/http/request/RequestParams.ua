@@ -149,7 +149,7 @@
   Jret
 )
 # jend
-# jfn RequestParams__m_setMap_1__pO 2
+# jfn RequestParams__m_setMap_1__pO__xMap 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -168,7 +168,7 @@
   Jret
 )
 # jend
-# jfn RequestParams__m_toXmlNode_1__pO 2
+# jfn RequestParams__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 15
   JS 4 JL 3
@@ -228,7 +228,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_4__hOSOO/4}} ⊂⊙(J {{f:jr_newString1/1}} ¤ J {{f:jr_aget/2}} ˜⊂0 ¤ JL 13) ⊂⊙(J {{f:jr_newString1/1}} ¤ JL 12) ⊂⊙(J {{f:RequestData__sget_PARAMETER/0}} []) ¤ JL 4) ¤ JL 5
+          ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_4__hOSOO__xDocument_String_String_String/4}} ⊂⊙(J {{f:jr_newString1/1}} ¤ J {{f:jr_aget/2}} ˜⊂0 ¤ JL 13) ⊂⊙(J {{f:jr_newString1/1}} ¤ JL 12) ⊂⊙(J {{f:RequestData__sget_PARAMETER/0}} []) ¤ JL 4) ¤ JL 5
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
       | JZ
@@ -301,7 +301,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_put_2__hOO/3}} ⊂⊙(J {{f:jr_newString1/1}} ¤ J {{f:jr_aget/2}} ˜⊂0 ¤ JL 11) ⊂⊙(J {{f:jr_newString1/1}} ¤ JL 10) ¤ JL 3
+        ◌ J {{f:jm_put_2__hOO__xString_String/3}} ⊂⊙(J {{f:jr_newString1/1}} ¤ J {{f:jr_aget/2}} ˜⊂0 ¤ JL 11) ⊂⊙(J {{f:jr_newString1/1}} ¤ JL 10) ¤ JL 3
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

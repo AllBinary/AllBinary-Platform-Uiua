@@ -97,7 +97,7 @@
 # jfn TerrainEventCircularStaticPool__m_init_0 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:jm_initAllBinaryEventCircularPool_1__hO/2}} ⊂⊙(J {{f:TerrainEventFactory__new_0/0}} []) ¤ J {{f:TerrainEventCircularStaticPool__uget_EVENT_POOL/1}} ¤ JL 2
+  ◌ J {{f:jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory/2}} ⊂⊙(J {{f:TerrainEventFactory__new_0/0}} []) ¤ J {{f:TerrainEventCircularStaticPool__uget_EVENT_POOL/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -105,14 +105,14 @@
   Jret
 )
 # jend
-# jfn TerrainEventCircularStaticPool__m_getNext_1__pO 2
+# jfn TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 J {{f:jm_getNextInstance_0/1}} ¤ J {{f:TerrainEventCircularStaticPool__uget_EVENT_POOL/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_setBasicTerrainInfoForCircularStaticPool_1__hO/2}} JAL 4 ¤ JL 5
+    ◌ J {{f:jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo/2}} JAL 4 ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|

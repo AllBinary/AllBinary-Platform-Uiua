@@ -69,7 +69,7 @@
   Jret
 )
 # jend
-# jfn BaseDropCellPositionGenerator__m_update_2__pOO 3
+# jfn BaseDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -78,7 +78,7 @@
   Jret
 )
 # jend
-# jfn BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO 2
+# jfn BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn BaseDropCellPositionGenerator__m_processTick_1__pO 2
+# jfn BaseDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager 2
 (|2.2
   JLocals 5
   JS 4 JL 3

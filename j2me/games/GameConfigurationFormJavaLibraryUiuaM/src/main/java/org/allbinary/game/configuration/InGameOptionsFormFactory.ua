@@ -106,7 +106,7 @@
   Jret
 )
 # jend
-# jfn InGameOptionsFormFactory__m_init_5__pOOSOO 6
+# jfn InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor 6
 (|2.2
   JLocals 15
   JS 8 JL 3

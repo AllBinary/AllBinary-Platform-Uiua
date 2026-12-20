@@ -80,7 +80,7 @@
   Jret
 )
 # jend
-# jfn CategoryAbstractFactory__m_getRootInstance_1__pO 2
+# jfn CategoryAbstractFactory__m_getRootInstance_1__pO__xAbPath 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -92,7 +92,7 @@
   Jret
 )
 # jend
-# jfn CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO 2
+# jfn CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO__xNode 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -154,7 +154,7 @@
   Jret
 )
 # jend
-# jfn CategoryAbstractFactory__m_getInstance_3__pOOS 4
+# jfn CategoryAbstractFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String 4
 (|2.2
   JLocals 11
   JS 6 JL 3
@@ -206,7 +206,7 @@
   Jret
 )
 # jend
-# jfn CategoryAbstractFactory__m_getInstance_1__pO 2
+# jfn CategoryAbstractFactory__m_getInstance_1__pO__xNode 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -256,7 +256,7 @@
   Jret
 )
 # jend
-# jfn CategoryAbstractFactory__m_getInstance_3__pOOO 4
+# jfn CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_Node 4
 (|2.2
   JLocals 11
   JS 6 JL 3
@@ -308,7 +308,7 @@
   Jret
 )
 # jend
-# jfn CategoryAbstractFactory__m_getInstance_3__pOOO 4
+# jfn CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_HashMap 4
 (|2.2
   JLocals 11
   JS 6 JL 3

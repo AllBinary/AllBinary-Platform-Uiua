@@ -244,14 +244,14 @@
   Jret
 )
 # jend
-# jfn FeaturedResourceFactory__m_add_1__pO 2
+# jfn FeaturedResourceFactory__m_add_1__pO__xGameFeatureControlledInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_ADD/1}} ¤ J {{f:FeaturedResourceFactory__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 4 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_START_LABEL/1}} ¤ J {{f:CommonLabels__s_getInstance_0/0}} []) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:FeaturedResourceFactory__uget_logUtil/1}} ¤ JL 2
+  ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_ADD/1}} ¤ J {{f:FeaturedResourceFactory__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xGameFeatureControlledInterface/2}} JAL 4 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_START_LABEL/1}} ¤ J {{f:CommonLabels__s_getInstance_0/0}} []) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:FeaturedResourceFactory__uget_logUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:FeaturedResourceFactory__uget_list/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xGameFeatureControlledInterface/2}} JAL 4 ¤ J {{f:FeaturedResourceFactory__uget_list/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

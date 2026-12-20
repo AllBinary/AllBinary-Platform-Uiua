@@ -147,7 +147,7 @@
   Jret
 )
 # jend
-# jfn SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA 2
+# jfn SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA__xintA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -187,7 +187,7 @@
   Jret
 )
 # jend
-# jfn SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII 4
+# jfn SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 12
   JS 6 JL 3
@@ -201,7 +201,7 @@
     JS 11 0
     ⨬(Jkeep|JBK) ¬ < JLa 9 JL 10
     ⨬(Jkeep|
-      ◌ J {{f:jm_paintXY_3__hOII/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:jr_aget/2}} JAL 10 ¤ J {{f:SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray/1}} ¤ JL 2
+      ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:jr_aget/2}} JAL 10 ¤ J {{f:SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
   | JZ
@@ -214,7 +214,7 @@
   Jret
 )
 # jend
-# jfn SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII 5
+# jfn SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int 5
 (|2.2
   JLocals 14
   JS 7 JL 3
@@ -229,7 +229,7 @@
     JS 13 0
     ⨬(Jkeep|JBK) ¬ < JLa 11 JL 12
     ⨬(Jkeep|
-      ◌ J {{f:jm_paintThreedXYZ_4__hOIII/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:jr_aget/2}} JAL 12 ¤ J {{f:SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray/1}} ¤ JL 2
+      ◌ J {{f:jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:jr_aget/2}} JAL 12 ¤ J {{f:SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
   | JZ
@@ -252,7 +252,7 @@
   Jret
 )
 # jend
-# jfn SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA 2
+# jfn SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA 2
 (|2.2
   JLocals 5
   JS 4 JL 3

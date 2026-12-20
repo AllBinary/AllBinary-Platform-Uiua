@@ -44,7 +44,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:InputAutomationRobotService__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setInputRobotInterfaceArray_1__hA/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setInputRobotInterfaceArray_1__hA__xInputRobotInterfaceA/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -76,7 +76,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationRobotService__m_setInputRobotInterfaceArray_1__pA 2
+# jfn InputAutomationRobotService__m_setInputRobotInterfaceArray_1__pA__xInputRobotInterfaceA 2
 (|2.2
   JLocals 5
   JS 4 JL 3

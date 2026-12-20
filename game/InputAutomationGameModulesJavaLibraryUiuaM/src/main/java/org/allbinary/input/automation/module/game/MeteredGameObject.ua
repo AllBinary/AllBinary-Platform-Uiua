@@ -67,19 +67,19 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:MeteredGameObject__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setRatios_1__hA/2}} ⊂⊙(J {{f:jr_newArray/1}} ¤ J {{f:jr_alen/1}} ¤ JL 7) ¤ JL 2
+    ◌ J {{f:jm_setRatios_1__hA__xDoubleA/2}} ⊂⊙(J {{f:jr_newArray/1}} ¤ J {{f:jr_alen/1}} ¤ JL 7) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMinX_1__hO/2}} JAL 8 ¤ JL 2
+    ◌ J {{f:jm_setMinX_1__hO__xInteger/2}} JAL 8 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMaxX_1__hO/2}} JAL 9 ¤ JL 2
+    ◌ J {{f:jm_setMaxX_1__hO__xInteger/2}} JAL 9 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setY_1__hO/2}} JAL 10 ¤ JL 2
+    ◌ J {{f:jm_setY_1__hO__xInteger/2}} JAL 10 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -265,7 +265,7 @@
   Jret
 )
 # jend
-# jfn MeteredGameObject__m_setRatios_1__pA 2
+# jfn MeteredGameObject__m_setRatios_1__pA__xDoubleA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -284,7 +284,7 @@
   Jret
 )
 # jend
-# jfn MeteredGameObject__m_setMinX_1__pO 2
+# jfn MeteredGameObject__m_setMinX_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -303,7 +303,7 @@
   Jret
 )
 # jend
-# jfn MeteredGameObject__m_setMaxX_1__pO 2
+# jfn MeteredGameObject__m_setMaxX_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -322,7 +322,7 @@
   Jret
 )
 # jend
-# jfn MeteredGameObject__m_setY_1__pO 2
+# jfn MeteredGameObject__m_setY_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -341,7 +341,7 @@
   Jret
 )
 # jend
-# jfn MeteredGameObject__m_setSize_1__pO 2
+# jfn MeteredGameObject__m_setSize_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3

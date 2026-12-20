@@ -104,7 +104,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_insert_1__hO/2}} JAL 5 ¤ J {{f:UniqueIdGenerator__uget_idGeneratorEntity/1}} ¤ JL 2
+      ◌ J {{f:jm_insert_1__hO__xBasicArrayList/2}} JAL 5 ¤ J {{f:UniqueIdGenerator__uget_idGeneratorEntity/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -159,7 +159,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_update_2__hSO/3}} JAL 4 ⊂⊙(J {{f:UniqueIdGenerator__uget_name/1}} ¤ JL 2) ¤ J {{f:UniqueIdGenerator__uget_idGeneratorEntity/1}} ¤ JL 2
+      ◌ J {{f:jm_update_2__hSO__xString_Long/3}} JAL 4 ⊂⊙(J {{f:UniqueIdGenerator__uget_name/1}} ¤ JL 2) ¤ J {{f:UniqueIdGenerator__uget_idGeneratorEntity/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

@@ -164,7 +164,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendChild_1__hO/2}} JAL 9 ¤ JL 8
+        ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 9 ¤ JL 8
         JX
       ) JZ
       ⨬(Jkeep|
@@ -172,7 +172,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 5 ¤ JL 10) ¤ JL 9
+        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 5 ¤ JL 10) ¤ JL 9
         JX
       ) JZ
     |
@@ -190,12 +190,12 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_removeChild_1__hO/2}} JAL 7 ¤ JL 5
+          ◌ J {{f:jm_removeChild_1__hO__xNode/2}} JAL 7 ¤ JL 5
           JX
         ) ≠ 0 JL 7
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 5 ¤ J {{f:TransformInfoDomNodeView__new_1/1}} ¤ JL 4) ¤ J {{f:jm_item_1__hI/2}} ˜⊂0 ¤ JL 6
+        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 5 ¤ J {{f:TransformInfoDomNodeView__new_1/1}} ¤ JL 4) ¤ J {{f:jm_item_1__hI/2}} ˜⊂0 ¤ JL 6
         JX
       ) JZ
     ) ⨬(Jno|> 0 J {{f:jm_getLength_0/1}} ¤ JL 6) ≠ 0 JL 6

@@ -102,7 +102,7 @@
   Jret
 )
 # jend
-# jfn DestroyedLayerProcessor__m_process_1__pO 2
+# jfn DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager 2
 (|2.2
   JLocals 15
   JS 4 JL 3
@@ -139,14 +139,14 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         |
           JS 10 JL 13
-          ◌ J {{f:jm_remove_1__hO/2}} JAL 10 ¤ JL 4
+          ◌ J {{f:jm_remove_1__hO__xAllBinaryLayer/2}} JAL 10 ¤ JL 4
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
-            JS 9 J {{f:jm_getInstanceForLayer_1__hO/2}} JAL 10 ¤ JL 8
+            JS 9 J {{f:jm_getInstanceForLayer_1__hO__xAllBinaryLayer/2}} JAL 10 ¤ JL 8
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 9 ¤ JL 7
+            ◌ J {{f:jm_fireEvent_1__hO__xDestroyedEvent/2}} JAL 9 ¤ JL 7
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         ) ≠ 0 JL 13

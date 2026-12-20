@@ -137,7 +137,7 @@
   Jret
 )
 # jend
-# jfn ProgressCanvas__m_updateMeasurement_1__pO 2
+# jfn ProgressCanvas__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -157,7 +157,7 @@
   Jret
 )
 # jend
-# jfn ProgressCanvas__m_init_1__pO 2
+# jfn ProgressCanvas__m_init_1__pO__xAllBinaryMidlet 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -166,7 +166,7 @@
   Jret
 )
 # jend
-# jfn ProgressCanvas__m_update_1__pO 2
+# jfn ProgressCanvas__m_update_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -174,7 +174,7 @@
   Jret
 )
 # jend
-# jfn ProgressCanvas__m_initCommands_1__pO 2
+# jfn ProgressCanvas__m_initCommands_1__pO__xCommandListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -428,11 +428,11 @@
   Jret
 )
 # jend
-# jfn ProgressCanvas__m_paint_1__pO 2
+# jfn ProgressCanvas__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:ProgressCanvas__uget_paintable/1}} ¤ JL 2
+  ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:ProgressCanvas__uget_paintable/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -440,11 +440,11 @@
   Jret
 )
 # jend
-# jfn ProgressCanvas__m_paint2_1__pO 2
+# jfn ProgressCanvas__m_paint2_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_process_1__hO/2}} JAL 4 ¤ J {{f:ProgressCanvas__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:ProgressCanvas__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_setColor_1__hI/2}} ⊂⊙(J {{f:jm_intValue_0/1}} ¤ J {{f:ProgressCanvas__uget_backgroundBasicColor/1}} ¤ JL 2) ¤ JL 4
@@ -455,7 +455,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paintXY_3__hOII/4}} ˜⊂0 ˜⊂0 JAL 4 ¤ J {{f:ProgressCanvas__uget_gauge/1}} ¤ JL 2
+    ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} ˜⊂0 ˜⊂0 JAL 4 ¤ J {{f:ProgressCanvas__uget_gauge/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -465,7 +465,7 @@
   Jret
 )
 # jend
-# jfn ProgressCanvas__m_paintThreed_1__pO 2
+# jfn ProgressCanvas__m_paintThreed_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3

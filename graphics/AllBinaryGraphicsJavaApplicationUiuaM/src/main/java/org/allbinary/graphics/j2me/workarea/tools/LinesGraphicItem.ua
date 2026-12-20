@@ -285,7 +285,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 11 J {{f:jm_searchNodeList_2__hSO/3}} JAL 10 ⊂⊙(J {{f:jgetf_POINTONE/1}} ¤ J {{f:PointsDomUtil__s_getInstance_0/0}} []) ¤ J {{f:DomHelper__s_getInstance_0/0}} []
+        JS 11 J {{f:jm_searchNodeList_2__hSO__xString_BasicArrayList/3}} JAL 10 ⊂⊙(J {{f:jgetf_POINTONE/1}} ¤ J {{f:PointsDomUtil__s_getInstance_0/0}} []) ¤ J {{f:DomHelper__s_getInstance_0/0}} []
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -296,7 +296,7 @@
         ⨬(
           Jkeep
         |
-          JS 12 J {{f:jm_searchNodeList_2__hSO/3}} JAL 10 ⊂⊙(J {{f:jgetf_POINTTWO/1}} ¤ J {{f:PointsDomUtil__s_getInstance_0/0}} []) ¤ J {{f:DomHelper__s_getInstance_0/0}} []
+          JS 12 J {{f:jm_searchNodeList_2__hSO__xString_BasicArrayList/3}} JAL 10 ⊂⊙(J {{f:jgetf_POINTTWO/1}} ¤ J {{f:PointsDomUtil__s_getInstance_0/0}} []) ¤ J {{f:DomHelper__s_getInstance_0/0}} []
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
             ◌ J {{f:jm_addPoint_1__hU/2}} ⊂⊙(J {{f:jm_getChildNodes_0/1}} ¤ JL 12) ¤ JL 2
@@ -473,14 +473,14 @@
   Jret
 )
 # jend
-# jfn LinesGraphicItem__m_addPoint_1__pO 2
+# jfn LinesGraphicItem__m_addPoint_1__pO__xNodeList 2
 (|2.2
   JLocals 13
   JS 4 JL 3
-  JS 5 J {{f:jm_getWithoutTextNodes_1__hO/2}} JAL 4 ¤ J {{f:DomHelper__s_getInstance_0/0}} []
+  JS 5 J {{f:jm_getWithoutTextNodes_1__hO__xNodeList/2}} JAL 4 ¤ J {{f:DomHelper__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    JS 6 J {{f:jm_searchNodeList_2__hSO/3}} JAL 5 ⊂⊙(J {{f:jgetf_X/1}} ¤ J {{f:PositionStrings__s_getInstance_0/0}} []) ¤ J {{f:DomHelper__s_getInstance_0/0}} []
+    JS 6 J {{f:jm_searchNodeList_2__hSO__xString_BasicArrayList/3}} JAL 5 ⊂⊙(J {{f:jgetf_X/1}} ¤ J {{f:PositionStrings__s_getInstance_0/0}} []) ¤ J {{f:DomHelper__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -492,7 +492,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 9 J {{f:jm_searchNodeList_2__hSO/3}} JAL 5 ⊂⊙(J {{f:jgetf_Y/1}} ¤ J {{f:PositionStrings__s_getInstance_0/0}} []) ¤ J {{f:DomHelper__s_getInstance_0/0}} []
+    JS 9 J {{f:jm_searchNodeList_2__hSO__xString_BasicArrayList/3}} JAL 5 ⊂⊙(J {{f:jgetf_Y/1}} ¤ J {{f:PositionStrings__s_getInstance_0/0}} []) ¤ J {{f:DomHelper__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -508,7 +508,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addPoint_1__hO/2}} JAL 12 ¤ JL 2
+    ◌ J {{f:jm_addPoint_1__hO__xGPoint/2}} JAL 12 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -517,22 +517,22 @@
   Jret
 )
 # jend
-# jfn LinesGraphicItem__m_addPoint_1__pO 2
+# jfn LinesGraphicItem__m_addPoint_1__pO__xGPoint 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:jm_getPoints_0/1}} ¤ J {{f:LinesGraphicItem__uget_points/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xGPoint/2}} JAL 4 ¤ J {{f:jm_getPoints_0/1}} ¤ J {{f:LinesGraphicItem__uget_points/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_0607a4efa73341c5}} JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 4) ¤ J {{f:LinesGraphicItem__uget_logUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:DefaultMutableTreeNode__new_1/1}} ¤ J {{f:jm_toString_0/1}} ¤ JL 4) ¤ J {{f:LinesGraphicItem__uget_pointTreeNodeVector/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xDefaultMutableTreeNode/2}} ⊂⊙(J {{f:DefaultMutableTreeNode__new_1/1}} ¤ J {{f:jm_toString_0/1}} ¤ JL 4) ¤ J {{f:LinesGraphicItem__uget_pointTreeNodeVector/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} ⊂⊙(Ji - 1 J {{f:jm_size_0/1}} ¤ J {{f:LinesGraphicItem__uget_pointTreeNodeVector/1}} ¤ JL 2) ¤ J {{f:LinesGraphicItem__uget_pointTreeNodeVector/1}} ¤ JL 2) ¤ J {{f:LinesGraphicItem__uget_treeNode/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xDefaultMutableTreeNode/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} ⊂⊙(Ji - 1 J {{f:jm_size_0/1}} ¤ J {{f:LinesGraphicItem__uget_pointTreeNodeVector/1}} ¤ JL 2) ¤ J {{f:LinesGraphicItem__uget_pointTreeNodeVector/1}} ¤ JL 2) ¤ J {{f:LinesGraphicItem__uget_treeNode/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -562,7 +562,7 @@
       ⨬(
         Jkeep
       |
-        ◌ J {{f:jm_remove_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} JAL 5 ¤ J {{f:LinesGraphicItem__uget_pointTreeNodeVector/1}} ¤ JL 2) ¤ J {{f:LinesGraphicItem__uget_treeNode/1}} ¤ JL 2
+        ◌ J {{f:jm_remove_1__hO__xDefaultMutableTreeNode/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} JAL 5 ¤ J {{f:LinesGraphicItem__uget_pointTreeNodeVector/1}} ¤ JL 2) ¤ J {{f:LinesGraphicItem__uget_treeNode/1}} ¤ JL 2
         JX
         ⨬(Jkeep|
           ◌ J {{f:jm_removeAt_1/2}} JAL 5 ¤ J {{f:LinesGraphicItem__uget_pointTreeNodeVector/1}} ¤ JL 2
@@ -606,7 +606,7 @@
   Jret
 )
 # jend
-# jfn LinesGraphicItem__m_duplicatePoints_1__pO 2
+# jfn LinesGraphicItem__m_duplicatePoints_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -630,11 +630,11 @@
           ◌ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_createXY_2__hII/3}} ⊂⊙(J {{f:jm_getY_0/1}} ¤ JL 8) ⊂⊙(J {{f:jm_getX_0/1}} ¤ JL 8) ¤ J {{f:PointFactory__s_getInstance_0/0}} []) ¤ J {{f:jm_getPoints_0/1}} ¤ J {{f:LinesGraphicItem__uget_points/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
-            ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:DefaultMutableTreeNode__new_1/1}} ¤ J {{f:jm_toString_0/1}} ¤ JL 8) ¤ J {{f:LinesGraphicItem__uget_pointTreeNodeVector/1}} ¤ JL 2
+            ◌ J {{f:jm_add_1__hO__xDefaultMutableTreeNode/2}} ⊂⊙(J {{f:DefaultMutableTreeNode__new_1/1}} ¤ J {{f:jm_toString_0/1}} ¤ JL 8) ¤ J {{f:LinesGraphicItem__uget_pointTreeNodeVector/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} ⊂⊙(Ji - 1 J {{f:jm_size_0/1}} ¤ J {{f:LinesGraphicItem__uget_pointTreeNodeVector/1}} ¤ JL 2) ¤ J {{f:LinesGraphicItem__uget_pointTreeNodeVector/1}} ¤ JL 2) ¤ J {{f:LinesGraphicItem__uget_treeNode/1}} ¤ JL 2
+            ◌ J {{f:jm_add_1__hO__xDefaultMutableTreeNode/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} ⊂⊙(Ji - 1 J {{f:jm_size_0/1}} ¤ J {{f:LinesGraphicItem__uget_pointTreeNodeVector/1}} ¤ JL 2) ¤ J {{f:LinesGraphicItem__uget_pointTreeNodeVector/1}} ¤ JL 2) ¤ J {{f:LinesGraphicItem__uget_treeNode/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         ) ≠ 0 JL 8
@@ -682,7 +682,7 @@
   Jret
 )
 # jend
-# jfn LinesGraphicItem__m_setFulcrumPoint_1__pO 2
+# jfn LinesGraphicItem__m_setFulcrumPoint_1__pO__xGPoint 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -691,7 +691,7 @@
   Jret
 )
 # jend
-# jfn LinesGraphicItem__m_paint_5__pOOOII 6
+# jfn LinesGraphicItem__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int 6
 (|2.2
   JLocals 21
   JS 8 JL 3
@@ -704,7 +704,7 @@
     ◌ J {{f:jm_setColor_1__hO/2}} ⊂⊙(J {{f:LinesGraphicItem__u_getColor_0/1}} ¤ JL 2) ¤ JL 13
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jm_setStroke_1__hO/2}} ⊂⊙(J {{f:BasicStroke__new_1/1}} ¤ JL 11) ¤ JL 13
+      ◌ J {{f:jm_setStroke_1__hO__xBasicStroke/2}} ⊂⊙(J {{f:BasicStroke__new_1/1}} ¤ JL 11) ¤ JL 13
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -786,7 +786,7 @@
   Jret
 )
 # jend
-# jfn LinesGraphicItem__m_toDom_1__pO 2
+# jfn LinesGraphicItem__m_toDom_1__pO__xCanvasDom 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -817,7 +817,7 @@
   Jret
 )
 # jend
-# jfn LinesGraphicItem__m_setPointsInterface_1__pO 2
+# jfn LinesGraphicItem__m_setPointsInterface_1__pO__xPoints 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -836,7 +836,7 @@
   Jret
 )
 # jend
-# jfn LinesGraphicItem__m_setColor_1__pO 2
+# jfn LinesGraphicItem__m_setColor_1__pO__xColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -845,7 +845,7 @@
   Jret
 )
 # jend
-# jfn LinesGraphicItem__m_mouseClicked_3__pOII 4
+# jfn LinesGraphicItem__m_mouseClicked_3__pOII__xMouseEvent_int_int 4
 (|2.2
   JLocals 12
   JS 6 JL 3
@@ -874,7 +874,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_addPoint_1__hO/2}} JAL 10 ¤ JL 2
+          ◌ J {{f:jm_addPoint_1__hO__xGPoint/2}} JAL 10 ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
       ) ˜= ⊙(J {{f:jgetf_BUTTON1_MASK/1}} ¤ JL 6) JrAnd °⊟₂ ⊂⊙(J {{f:jgetf_BUTTON1_MASK/1}} ¤ JL 6) ¤ J {{f:jm_getModifiers_0/1}} ¤ JL 6
@@ -903,7 +903,7 @@
   Jret
 )
 # jend
-# jfn LinesGraphicItem__m_mouseEntered_1__pO 2
+# jfn LinesGraphicItem__m_mouseEntered_1__pO__xMouseEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -911,7 +911,7 @@
   Jret
 )
 # jend
-# jfn LinesGraphicItem__m_mouseExited_1__pO 2
+# jfn LinesGraphicItem__m_mouseExited_1__pO__xMouseEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -919,7 +919,7 @@
   Jret
 )
 # jend
-# jfn LinesGraphicItem__m_mousePressed_3__pOII 4
+# jfn LinesGraphicItem__m_mousePressed_3__pOII__xMouseEvent_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -929,7 +929,7 @@
   Jret
 )
 # jend
-# jfn LinesGraphicItem__m_mouseReleased_3__pOII 4
+# jfn LinesGraphicItem__m_mouseReleased_3__pOII__xMouseEvent_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -939,7 +939,7 @@
   Jret
 )
 # jend
-# jfn LinesGraphicItem__m_mouseDragged_3__pOII 4
+# jfn LinesGraphicItem__m_mouseDragged_3__pOII__xMouseEvent_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -949,7 +949,7 @@
   Jret
 )
 # jend
-# jfn LinesGraphicItem__m_mouseMoved_3__pOII 4
+# jfn LinesGraphicItem__m_mouseMoved_3__pOII__xMouseEvent_int_int 4
 (|2.2
   JLocals 12
   JS 6 JL 3
@@ -986,7 +986,7 @@
   Jret
 )
 # jend
-# jfn LinesGraphicItem__m_keyPressed_1__pO 2
+# jfn LinesGraphicItem__m_keyPressed_1__pO__xAwtKeyEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -1048,7 +1048,7 @@
   Jret
 )
 # jend
-# jfn LinesGraphicItem__m_keyReleased_1__pO 2
+# jfn LinesGraphicItem__m_keyReleased_1__pO__xAwtKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1056,7 +1056,7 @@
   Jret
 )
 # jend
-# jfn LinesGraphicItem__m_keyTyped_1__pO 2
+# jfn LinesGraphicItem__m_keyTyped_1__pO__xAwtKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3

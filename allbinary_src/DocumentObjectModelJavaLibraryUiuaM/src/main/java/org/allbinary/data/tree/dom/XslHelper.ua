@@ -51,7 +51,7 @@
 # jfn XslHelper__initFields 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:XslHelper__uset_processor/2}} ⊂⊙(J {{f:Processor__sget_JAXP/0}} []) ¤ JL 2
+  ◌ J {{f:XslHelper__uset_processor/2}} ⊂⊙(J {{f:XslHelper_Processor__sget_JAXP/0}} []) ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -69,11 +69,11 @@
   Jret
 )
 # jend
-# jfn XslHelper__m_setProcessor_1__pO 2
+# jfn XslHelper__m_setProcessor_1__pO__xXslHelper_Processor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:XslHelper__uset_processor/2}} ⊂⊙(J {{f:Objects__s_requireNonNull_1__hO/1}} ¤ JL 4) ¤ JL 2
+  ◌ J {{f:XslHelper__uset_processor/2}} ⊂⊙(J {{f:Objects__s_requireNonNull_1__hO__xXslHelper_Processor/1}} ¤ JL 4) ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -127,7 +127,7 @@
   Jret
 )
 # jend
-# jfn XslHelper__m_translate_3__pOOO 4
+# jfn XslHelper__m_translate_3__pOOO__xStreamSource_StreamSource_StreamResult 4
 (|2.2
   JLocals 12
   JS 6 JL 3
@@ -137,11 +137,11 @@
     JS 9 J {{f:jm_newTransformerFactory_0/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      JS 10 J {{f:jm_newTransformer_1__hO/2}} JAL 6 ¤ JL 9
+      JS 10 J {{f:jm_newTransformer_1__hO__xStreamSource/2}} JAL 6 ¤ JL 9
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_transform_2__hOO/3}} JAL 8 JAL 7 ¤ JL 10
+      ◌ J {{f:jm_transform_2__hOO__xStreamSource_StreamResult/3}} JAL 8 JAL 7 ¤ JL 10
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -172,7 +172,7 @@
   Jret
 )
 # jend
-# jfn XslHelper__m_translate_4__pOOOO 5
+# jfn XslHelper__m_translate_4__pOOOO__xURIResolver_StreamSource_StreamSource_StreamResult 5
 (|2.2
   JLocals 14
   JS 7 JL 3
@@ -183,15 +183,15 @@
     JS 11 J {{f:jm_newTransformerFactory_0/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jm_setURIResolver_1__hO/2}} JAL 7 ¤ JL 11
+      ◌ J {{f:jm_setURIResolver_1__hO__xURIResolver/2}} JAL 7 ¤ JL 11
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 12 J {{f:jm_newTransformer_1__hO/2}} JAL 8 ¤ JL 11
+      JS 12 J {{f:jm_newTransformer_1__hO__xStreamSource/2}} JAL 8 ¤ JL 11
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_transform_2__hOO/3}} JAL 10 JAL 9 ¤ JL 12
+      ◌ J {{f:jm_transform_2__hOO__xStreamSource_StreamResult/3}} JAL 10 JAL 9 ¤ JL 12
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -222,7 +222,7 @@
   Jret
 )
 # jend
-# jfn XslHelper__m_translateTemplate_2__pOO 3
+# jfn XslHelper__m_translateTemplate_2__pOO__xTemplates_StreamSource 3
 (|2.2
   JLocals 10
   JS 5 JL 3
@@ -235,7 +235,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_transform_2__hOO/3}} JAL 8 JAL 6 ¤ J {{f:jm_newTransformer_0/1}} ¤ JL 5
+      ◌ J {{f:jm_transform_2__hOO__xStreamSource_StreamResult/3}} JAL 8 JAL 6 ¤ J {{f:jm_newTransformer_0/1}} ¤ JL 5
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -266,7 +266,7 @@
   Jret
 )
 # jend
-# jfn XslHelper__m_translate_2__pOO 3
+# jfn XslHelper__m_translate_2__pOO__xStreamSource_Document 3
 (|2.2
   JLocals 9
   JS 5 JL 3
@@ -275,7 +275,7 @@
     JS 7 J {{f:ByteArrayOutputStream__new_0/0}} []
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      JR J {{f:jm_toString_0/1}} ¤ J {{f:jm_translate_3__hOOO/4}} ⊂⊙(J {{f:StreamResult__new_1/1}} ¤ JL 7) ⊂⊙(J {{f:StreamSource__new_1/1}} ¤ J {{f:StringBufferInputStream__new_1/1}} ¤ J {{f:XmlDocumentHelper__s_toString_1__hO/1}} ¤ JL 6) JAL 5 ¤ JL 2
+      JR J {{f:jm_toString_0/1}} ¤ J {{f:jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult/4}} ⊂⊙(J {{f:StreamResult__new_1/1}} ¤ JL 7) ⊂⊙(J {{f:StreamSource__new_1/1}} ¤ J {{f:StringBufferInputStream__new_1/1}} ¤ J {{f:XmlDocumentHelper__s_toString_1__hO__xDocument/1}} ¤ JL 6) JAL 5 ¤ JL 2
     ) JZ
     ⨬(Jkeep|
       JBK
@@ -302,7 +302,7 @@
   Jret
 )
 # jend
-# jfn XslHelper__m_translate_2__pOO 3
+# jfn XslHelper__m_translate_2__pOO__xStreamSource_StreamSource 3
 (|2.2
   JLocals 9
   JS 5 JL 3
@@ -311,7 +311,7 @@
     JS 7 J {{f:ByteArrayOutputStream__new_0/0}} []
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      JR J {{f:jm_toString_0/1}} ¤ J {{f:jm_translate_3__hOOO/4}} ⊂⊙(J {{f:StreamResult__new_1/1}} ¤ JL 7) JAL 6 JAL 5 ¤ JL 2
+      JR J {{f:jm_toString_0/1}} ¤ J {{f:jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult/4}} ⊂⊙(J {{f:StreamResult__new_1/1}} ¤ JL 7) JAL 6 JAL 5 ¤ JL 2
     ) JZ
     ⨬(Jkeep|
       JBK
@@ -338,7 +338,7 @@
   Jret
 )
 # jend
-# jfn XslHelper__m_translate_3__pOOO 4
+# jfn XslHelper__m_translate_3__pOOO__xURIResolver_StreamSource_StreamSource 4
 (|2.2
   JLocals 11
   JS 6 JL 3
@@ -348,7 +348,7 @@
     JS 9 J {{f:ByteArrayOutputStream__new_0/0}} []
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      JR J {{f:jm_toString_0/1}} ¤ J {{f:jm_translate_4__hOOOO/5}} ⊂⊙(J {{f:StreamResult__new_1/1}} ¤ JL 9) JAL 8 JAL 7 JAL 6 ¤ JL 2
+      JR J {{f:jm_toString_0/1}} ¤ J {{f:jm_translate_4__hOOOO__xURIResolver_StreamSource_StreamSource_StreamResult/5}} ⊂⊙(J {{f:StreamResult__new_1/1}} ¤ JL 9) JAL 8 JAL 7 JAL 6 ¤ JL 2
     ) JZ
     ⨬(Jkeep|
       JBK
@@ -375,7 +375,7 @@
   Jret
 )
 # jend
-# jfn XslHelper__m_export_3__pOSO 4
+# jfn XslHelper__m_export_3__pOSO__xFile_String_Document 4
 (|2.2
   JLocals 10
   JS 6 JL 3
@@ -385,7 +385,7 @@
     ◌ J {{f:jm_createNewFile_0/1}} ¤ JL 6
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jm_translate_3__hOOO/4}} ⊂⊙(J {{f:StreamResult__new_1/1}} ¤ JL 6) ⊂⊙(J {{f:StreamSource__new_1/1}} ¤ J {{f:StringBufferInputStream__new_1/1}} ¤ J {{f:XmlDocumentHelper__s_toString_1__hO/1}} ¤ JL 8) ⊂⊙(J {{f:StreamSource__new_1/1}} ¤ JL 7) ¤ JL 2
+      ◌ J {{f:jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult/4}} ⊂⊙(J {{f:StreamResult__new_1/1}} ¤ JL 6) ⊂⊙(J {{f:StreamSource__new_1/1}} ¤ J {{f:StringBufferInputStream__new_1/1}} ¤ J {{f:XmlDocumentHelper__s_toString_1__hO__xDocument/1}} ¤ JL 8) ⊂⊙(J {{f:StreamSource__new_1/1}} ¤ JL 7) ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -411,163 +411,163 @@
   Jret
 )
 # jend
-# jclass Processor extends Object
-# jfield Processor name factory
-# jouter Processor XslHelper
-# jglobal Processor__sinit 0
-# jglobal Processor__sv_QUIXSLT_FACTORY_PROPERTY 0
-# jfn Processor__sget_QUIXSLT_FACTORY_PROPERTY 0
+# jclass XslHelper_Processor extends Object
+# jfield XslHelper_Processor name factory
+# jouter XslHelper_Processor XslHelper
+# jglobal XslHelper_Processor__sinit 0
+# jglobal XslHelper_Processor__sv_QUIXSLT_FACTORY_PROPERTY 0
+# jfn XslHelper_Processor__sget_QUIXSLT_FACTORY_PROPERTY 0
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:Processor__clinit/0}} []
-  JR JG {{g:Processor__sv_QUIXSLT_FACTORY_PROPERTY}}
+  ◌ J {{f:XslHelper_Processor__clinit/0}} []
+  JR JG {{g:XslHelper_Processor__sv_QUIXSLT_FACTORY_PROPERTY}}
   Jret
 )
 # jend
-# jfn Processor__sset_QUIXSLT_FACTORY_PROPERTY 1
+# jfn XslHelper_Processor__sset_QUIXSLT_FACTORY_PROPERTY 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:Processor__clinit/0}} []
-  JGS {{g:Processor__sv_QUIXSLT_FACTORY_PROPERTY}} JL 2
+  ◌ J {{f:XslHelper_Processor__clinit/0}} []
+  JGS {{g:XslHelper_Processor__sv_QUIXSLT_FACTORY_PROPERTY}} JL 2
   JR JL 2
   Jret
 )
 # jend
-# jglobal Processor__sv_GAE 0
-# jfn Processor__sget_GAE 0
+# jglobal XslHelper_Processor__sv_GAE 0
+# jfn XslHelper_Processor__sget_GAE 0
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:Processor__clinit/0}} []
-  JR JG {{g:Processor__sv_GAE}}
+  ◌ J {{f:XslHelper_Processor__clinit/0}} []
+  JR JG {{g:XslHelper_Processor__sv_GAE}}
   Jret
 )
 # jend
-# jfn Processor__sset_GAE 1
+# jfn XslHelper_Processor__sset_GAE 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:Processor__clinit/0}} []
-  JGS {{g:Processor__sv_GAE}} JL 2
+  ◌ J {{f:XslHelper_Processor__clinit/0}} []
+  JGS {{g:XslHelper_Processor__sv_GAE}} JL 2
   JR JL 2
   Jret
 )
 # jend
-# jglobal Processor__sv_JAXP 0
-# jfn Processor__sget_JAXP 0
+# jglobal XslHelper_Processor__sv_JAXP 0
+# jfn XslHelper_Processor__sget_JAXP 0
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:Processor__clinit/0}} []
-  JR JG {{g:Processor__sv_JAXP}}
+  ◌ J {{f:XslHelper_Processor__clinit/0}} []
+  JR JG {{g:XslHelper_Processor__sv_JAXP}}
   Jret
 )
 # jend
-# jfn Processor__sset_JAXP 1
+# jfn XslHelper_Processor__sset_JAXP 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:Processor__clinit/0}} []
-  JGS {{g:Processor__sv_JAXP}} JL 2
+  ◌ J {{f:XslHelper_Processor__clinit/0}} []
+  JGS {{g:XslHelper_Processor__sv_JAXP}} JL 2
   JR JL 2
   Jret
 )
 # jend
-# jglobal Processor__sv_JDK_XSLTC 0
-# jfn Processor__sget_JDK_XSLTC 0
+# jglobal XslHelper_Processor__sv_JDK_XSLTC 0
+# jfn XslHelper_Processor__sget_JDK_XSLTC 0
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:Processor__clinit/0}} []
-  JR JG {{g:Processor__sv_JDK_XSLTC}}
+  ◌ J {{f:XslHelper_Processor__clinit/0}} []
+  JR JG {{g:XslHelper_Processor__sv_JDK_XSLTC}}
   Jret
 )
 # jend
-# jfn Processor__sset_JDK_XSLTC 1
+# jfn XslHelper_Processor__sset_JDK_XSLTC 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:Processor__clinit/0}} []
-  JGS {{g:Processor__sv_JDK_XSLTC}} JL 2
+  ◌ J {{f:XslHelper_Processor__clinit/0}} []
+  JGS {{g:XslHelper_Processor__sv_JDK_XSLTC}} JL 2
   JR JL 2
   Jret
 )
 # jend
-# jglobal Processor__sv_SAXON 0
-# jfn Processor__sget_SAXON 0
+# jglobal XslHelper_Processor__sv_SAXON 0
+# jfn XslHelper_Processor__sget_SAXON 0
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:Processor__clinit/0}} []
-  JR JG {{g:Processor__sv_SAXON}}
+  ◌ J {{f:XslHelper_Processor__clinit/0}} []
+  JR JG {{g:XslHelper_Processor__sv_SAXON}}
   Jret
 )
 # jend
-# jfn Processor__sset_SAXON 1
+# jfn XslHelper_Processor__sset_SAXON 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:Processor__clinit/0}} []
-  JGS {{g:Processor__sv_SAXON}} JL 2
+  ◌ J {{f:XslHelper_Processor__clinit/0}} []
+  JGS {{g:XslHelper_Processor__sv_SAXON}} JL 2
   JR JL 2
   Jret
 )
 # jend
-# jglobal Processor__sv_XALAN 0
-# jfn Processor__sget_XALAN 0
+# jglobal XslHelper_Processor__sv_XALAN 0
+# jfn XslHelper_Processor__sget_XALAN 0
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:Processor__clinit/0}} []
-  JR JG {{g:Processor__sv_XALAN}}
+  ◌ J {{f:XslHelper_Processor__clinit/0}} []
+  JR JG {{g:XslHelper_Processor__sv_XALAN}}
   Jret
 )
 # jend
-# jfn Processor__sset_XALAN 1
+# jfn XslHelper_Processor__sset_XALAN 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:Processor__clinit/0}} []
-  JGS {{g:Processor__sv_XALAN}} JL 2
+  ◌ J {{f:XslHelper_Processor__clinit/0}} []
+  JGS {{g:XslHelper_Processor__sv_XALAN}} JL 2
   JR JL 2
   Jret
 )
 # jend
-# jglobal Processor__sv_QUIXSLT 0
-# jfn Processor__sget_QUIXSLT 0
+# jglobal XslHelper_Processor__sv_QUIXSLT 0
+# jfn XslHelper_Processor__sget_QUIXSLT 0
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:Processor__clinit/0}} []
-  JR JG {{g:Processor__sv_QUIXSLT}}
+  ◌ J {{f:XslHelper_Processor__clinit/0}} []
+  JR JG {{g:XslHelper_Processor__sv_QUIXSLT}}
   Jret
 )
 # jend
-# jfn Processor__sset_QUIXSLT 1
+# jfn XslHelper_Processor__sset_QUIXSLT 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:Processor__clinit/0}} []
-  JGS {{g:Processor__sv_QUIXSLT}} JL 2
+  ◌ J {{f:XslHelper_Processor__clinit/0}} []
+  JGS {{g:XslHelper_Processor__sv_QUIXSLT}} JL 2
   JR JL 2
   Jret
 )
 # jend
-# jfn Processor__clinit 0
+# jfn XslHelper_Processor__clinit 0
 (|2.2
   ⊂[0 0]
-  ⨬(Jkeep|JR 0) ≠ 0 JG {{g:Processor__sinit}}
+  ⨬(Jkeep|JR 0) ≠ 0 JG {{g:XslHelper_Processor__sinit}}
   ⨬(Jkeep|
-    JGS {{g:Processor__sinit}} 1
+    JGS {{g:XslHelper_Processor__sinit}} 1
     ◌ J {{f:Object__clinit/0}} []
-    JGS {{g:Processor__sv_QUIXSLT_FACTORY_PROPERTY}} {{l:jls_176c4c69c40289aa}}
-    JGS {{g:Processor__sv_GAE}} J {{f:Processor__s_named_2__hSS/2}} ˜⊂{{l:jls_0220020c94875557}} ¤ {{l:jls_b274066182a3e418}}
-    JGS {{g:Processor__sv_JAXP}} J {{f:Processor__new_2/2}} ⊂⊙(J {{f:jr_unsupported/0}} []) ¤ {{l:jls_1aebdd1dfcccfc07}}
-    JGS {{g:Processor__sv_JDK_XSLTC}} J {{f:Processor__s_named_2__hSS/2}} ˜⊂{{l:jls_dec199e8979de457}} ¤ {{l:jls_908d1e7109e6a80f}}
-    JGS {{g:Processor__sv_SAXON}} J {{f:Processor__s_named_2__hSS/2}} ˜⊂{{l:jls_9b23ec96c32063aa}} ¤ {{l:jls_de4ec1f36bbac833}}
-    JGS {{g:Processor__sv_XALAN}} J {{f:Processor__s_named_2__hSS/2}} ˜⊂{{l:jls_8f7e6c9094ce30ac}} ¤ {{l:jls_36223348070d4c13}}
-    JGS {{g:Processor__sv_QUIXSLT}} J {{f:Processor__new_2/2}} ⊂⊙(J {{f:jr_unsupported/0}} []) ¤ {{l:jls_0fc16a544f94881d}}
+    JGS {{g:XslHelper_Processor__sv_QUIXSLT_FACTORY_PROPERTY}} {{l:jls_176c4c69c40289aa}}
+    JGS {{g:XslHelper_Processor__sv_GAE}} J {{f:XslHelper_Processor__s_named_2__hSS/2}} ˜⊂{{l:jls_0220020c94875557}} ¤ {{l:jls_b274066182a3e418}}
+    JGS {{g:XslHelper_Processor__sv_JAXP}} J {{f:XslHelper_Processor__new_2/2}} ⊂⊙(J {{f:jr_unsupported/0}} []) ¤ {{l:jls_1aebdd1dfcccfc07}}
+    JGS {{g:XslHelper_Processor__sv_JDK_XSLTC}} J {{f:XslHelper_Processor__s_named_2__hSS/2}} ˜⊂{{l:jls_dec199e8979de457}} ¤ {{l:jls_908d1e7109e6a80f}}
+    JGS {{g:XslHelper_Processor__sv_SAXON}} J {{f:XslHelper_Processor__s_named_2__hSS/2}} ˜⊂{{l:jls_9b23ec96c32063aa}} ¤ {{l:jls_de4ec1f36bbac833}}
+    JGS {{g:XslHelper_Processor__sv_XALAN}} J {{f:XslHelper_Processor__s_named_2__hSS/2}} ˜⊂{{l:jls_8f7e6c9094ce30ac}} ¤ {{l:jls_36223348070d4c13}}
+    JGS {{g:XslHelper_Processor__sv_QUIXSLT}} J {{f:XslHelper_Processor__new_2/2}} ⊂⊙(J {{f:jr_unsupported/0}} []) ¤ {{l:jls_0fc16a544f94881d}}
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn Processor__initFields 1
+# jfn XslHelper_Processor__initFields 1
 (|2.2
   ⊂[0 0]
   JR 0
   Jret
 )
 # jend
-# jfn Processor__init_2 3
+# jfn XslHelper_Processor__init_2 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -575,20 +575,20 @@
   ◌ J {{f:Object__init_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:Processor__initFields/1}} ¤ JL 2
-    ◌ J {{f:Processor__uset_name/2}} JAL 5 ¤ JL 2
-    ◌ J {{f:Processor__uset_factory/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:XslHelper_Processor__initFields/1}} ¤ JL 2
+    ◌ J {{f:XslHelper_Processor__uset_name/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:XslHelper_Processor__uset_factory/2}} JAL 6 ¤ JL 2
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn Processor__new_2 2
+# jfn XslHelper_Processor__new_2 2
 (|2.2
   JLocals 5
-  ◌ J {{f:Processor__clinit/0}} []
-  JS 4 JnewL ˜⊂{{s:Processor}} ¤ {{c:Processor}}
-  ◌ J {{f:Processor__init_2/3}} JAL 3 JAL 2 ¤ JL 4
+  ◌ J {{f:XslHelper_Processor__clinit/0}} []
+  JS 4 JnewL ˜⊂{{s:XslHelper_Processor}} ¤ {{c:XslHelper_Processor}}
+  ◌ J {{f:XslHelper_Processor__init_2/3}} JAL 3 JAL 2 ¤ JL 4
   JX
   ⨬(Jkeep|
     JR JL 4
@@ -596,23 +596,23 @@
   Jret
 )
 # jend
-# jfn Processor__s_named_2__pSS 2
+# jfn XslHelper_Processor__s_named_2__pSS 2
 (|2.2
   JLocals 6
-  ◌ J {{f:Processor__clinit/0}} []
+  ◌ J {{f:XslHelper_Processor__clinit/0}} []
   JS 4 JL 2
   JS 5 JL 3
-  JR J {{f:Processor__new_2/2}} ⊂⊙(J {{f:jr_unsupported/0}} []) ¤ JL 4
+  JR J {{f:XslHelper_Processor__new_2/2}} ⊂⊙(J {{f:jr_unsupported/0}} []) ¤ JL 4
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn Processor__s_loadFactory_1__pS 1
+# jfn XslHelper_Processor__s_loadFactory_1__pS 1
 (|2.2
   JLocals 4
-  ◌ J {{f:Processor__clinit/0}} []
+  ◌ J {{f:XslHelper_Processor__clinit/0}} []
   JS 3 JL 2
   JR J {{f:TransformerFactory__s_newInstance_2__hSU/2}} ⊂⊙(J {{f:jm_getContextClassLoader_0/1}} ¤ J {{f:Thread__s_currentThread_0/0}} []) ¤ JL 3
   ⨬(Jkeep|
@@ -621,22 +621,22 @@
   Jret
 )
 # jend
-# jfn Processor__s_newQuiXsltFactory_0 0
+# jfn XslHelper_Processor__s_newQuiXsltFactory_0 0
 (|2.2
   JLocals 3
-  ◌ J {{f:Processor__clinit/0}} []
-  JS 2 J {{f:jm_trim_0/1}} ¤ J {{f:System__s_getProperty_2__hSS/2}} ˜⊂{{l:jls_d41d8cd98f00b204}} ¤ J {{f:Processor__uget_QUIXSLT_FACTORY_PROPERTY/1}} ¤ 0
+  ◌ J {{f:XslHelper_Processor__clinit/0}} []
+  JS 2 J {{f:jm_trim_0/1}} ¤ J {{f:System__s_getProperty_2__hSS/2}} ˜⊂{{l:jls_d41d8cd98f00b204}} ¤ J {{f:XslHelper_Processor__uget_QUIXSLT_FACTORY_PROPERTY/1}} ¤ 0
   JX
   ⨬(Jkeep|
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jthrow/1}} ¤ J {{f:TransformerFactoryConfigurationError__new_1/1}} ¤ J {{f:jr_concat/2}} ˜⊂{{l:jls_62acc7c1fe1fd5b7}} ¤ J {{f:jr_concat/2}} ⊂⊙(J {{f:Processor__uget_QUIXSLT_FACTORY_PROPERTY/1}} ¤ 0) ¤ {{l:jls_844320c0312e7031}}
+      ◌ J {{f:jthrow/1}} ¤ J {{f:TransformerFactoryConfigurationError__new_1/1}} ¤ J {{f:jr_concat/2}} ˜⊂{{l:jls_62acc7c1fe1fd5b7}} ¤ J {{f:jr_concat/2}} ⊂⊙(J {{f:XslHelper_Processor__uget_QUIXSLT_FACTORY_PROPERTY/1}} ¤ 0) ¤ {{l:jls_844320c0312e7031}}
       JX
     ) ≠0 J {{f:jm_isEmpty_0/1}} ¤ JL 2
   ) JZ
   ⨬(Jkeep|
-    JR J {{f:Processor__s_loadFactory_1__hS/1}} ¤ JL 2
+    JR J {{f:XslHelper_Processor__s_loadFactory_1__hS/1}} ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -644,20 +644,20 @@
   Jret
 )
 # jend
-# jfn Processor__m_newTransformerFactory_0 1
+# jfn XslHelper_Processor__m_newTransformerFactory_0 1
 (|2.2
   ⊂[0 0]
-  JR J {{f:jm_get_0/1}} ¤ J {{f:Processor__uget_factory/1}} ¤ JL 2
+  JR J {{f:jm_get_0/1}} ¤ J {{f:XslHelper_Processor__uget_factory/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn Processor__m_toString_0 1
+# jfn XslHelper_Processor__m_toString_0 1
 (|2.2
   ⊂[0 0]
-  JR J {{f:Processor__uget_name/1}} ¤ JL 2
+  JR J {{f:XslHelper_Processor__uget_name/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -714,7 +714,7 @@
   Jret
 )
 # jend
-# jfn TemplatesCache__m_get_1__pO 2
+# jfn TemplatesCache__m_get_1__pO__xCallable 2
 (|2.2
   JLocals 7
   JS 4 JL 3

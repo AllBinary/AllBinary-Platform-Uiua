@@ -110,7 +110,7 @@
   Jret
 )
 # jend
-# jfn AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII 6
+# jfn AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int 6
 (|2.2
   JLocals 24
   JS 8 JL 3
@@ -124,10 +124,10 @@
     JS 14 0
     JS 15 0
     ⨬(
-      JS 15 J {{f:jm_addImage_1__hO/2}} JAL 8 ¤ J {{f:AnimationFactorySpriteScaleUtil__uget_openGLUtil/1}} ¤ JL 2
+      JS 15 J {{f:jm_addImage_1__hO__xImage/2}} JAL 8 ¤ J {{f:AnimationFactorySpriteScaleUtil__uget_openGLUtil/1}} ¤ JL 2
       JX
       ⨬(Jkeep|
-        JS 14 J {{f:jm_createSprite_3__hOII/4}} JAL 10 JAL 9 JAL 15 ¤ JL 13
+        JS 14 J {{f:jm_createSprite_3__hOII__xImage_int_int/4}} JAL 10 JAL 9 JAL 15 ¤ JL 13
         JX
       ) JZ
     |
@@ -153,20 +153,20 @@
             ⨬(Jkeep|JS 16 JrTrunc JrFloat × 2.35 JL 16) < JLa 9 JL 11
             ⨬(Jkeep|JS 17 JrTrunc JrFloat × 2.35 JL 17) < JLa 10 JL 12
           ) JZ
-        ) ≠0 J {{f:jm_isCustomScaling_1__hO/2}} JAL 8 ¤ J {{f:AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil/1}} ¤ JL 2
+        ) ≠0 J {{f:jm_isCustomScaling_1__hO__xImage/2}} JAL 8 ¤ J {{f:AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil/1}} ¤ JL 2
         ⨬(Jkeep|
           JS 15 J {{f:jm_createImage2_7__hOODDDDZ/8}} ˜⊂1 ˜⊂1.0 JAL 17 ˜⊂1.0 JAL 16 JAL 8 ⊂⊙(J {{f:AnimationFactorySpriteScaleUtil__uget_imageCache/1}} ¤ JL 2) ¤ J {{f:AnimationFactorySpriteScaleUtil__uget_imageScaleUtil/1}} ¤ JL 2
           JX
         ) JZ
         ⨬(Jkeep|
-          JS 14 J {{f:jm_createSprite_3__hOII/4}} ⊂⊙(JrDtoi JrFloat × ⊙(JL 17) JrFloat JL 10) ⊂⊙(JrDtoi JrFloat × ⊙(JL 16) JrFloat JL 9) JAL 15 ¤ JL 13
+          JS 14 J {{f:jm_createSprite_3__hOII__xImage_int_int/4}} ⊂⊙(JrDtoi JrFloat × ⊙(JL 17) JrFloat JL 10) ⊂⊙(JrDtoi JrFloat × ⊙(JL 16) JrFloat JL 9) JAL 15 ¤ JL 13
           JX
         ) JZ
       |
-        JS 15 J {{f:jm_addImage_1__hO/2}} JAL 8 ¤ J {{f:AnimationFactorySpriteScaleUtil__uget_openGLUtil/1}} ¤ JL 2
+        JS 15 J {{f:jm_addImage_1__hO__xImage/2}} JAL 8 ¤ J {{f:AnimationFactorySpriteScaleUtil__uget_openGLUtil/1}} ¤ JL 2
         JX
         ⨬(Jkeep|
-          JS 14 J {{f:jm_createSprite_3__hOII/4}} JAL 10 JAL 9 JAL 15 ¤ JL 13
+          JS 14 J {{f:jm_createSprite_3__hOII__xImage_int_int/4}} JAL 10 JAL 9 JAL 15 ¤ JL 13
           JX
         ) JZ
       ) ↥ ⊙(↥ ⊙(˜= 0.0 JL 17) ˜= 0.0 JL 16) × ⊙(˜= 1.0 JL 17) ˜= 1.0 JL 16

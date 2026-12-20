@@ -115,11 +115,11 @@
         JS 8 J {{f:jm_getInstanceForInput_2__hOO/3}} JAL 7 ⊂⊙(J {{f:GameCanvasInputProcessor__uget_allBinaryGameCanvas/1}} ¤ JL 2) ¤ J {{f:GameCanvasInputProcessor__uget_gameKeyEventFactory/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
-          ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 8 ¤ J {{f:GameCanvasInputProcessor__uget_downGameKeyEventHandler/1}} ¤ JL 2
+          ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 8 ¤ J {{f:GameCanvasInputProcessor__uget_downGameKeyEventHandler/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 8 ¤ J {{f:jm_getInstanceForDevice_1__hI/2}} JAL 6 ¤ J {{f:GameCanvasInputProcessor__uget_downGameKeyEventHandler/1}} ¤ JL 2
+          ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 8 ¤ J {{f:jm_getInstanceForDevice_1__hI/2}} JAL 6 ¤ J {{f:GameCanvasInputProcessor__uget_downGameKeyEventHandler/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
       ) ≠ ⊙(J {{f:GameCanvasInputProcessor__uget_NONE/1}} ¤ JL 2) JL 7
@@ -129,11 +129,11 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_fireEventI_1__hO/2}} JAL 9 ¤ J {{f:GameCanvasInputProcessor__uget_downKeyEventHandler/1}} ¤ JL 2
+      ◌ J {{f:jm_fireEventI_1__hO__xInteger/2}} JAL 9 ¤ J {{f:GameCanvasInputProcessor__uget_downKeyEventHandler/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_fireEventI_1__hO/2}} JAL 9 ¤ J {{f:jm_getInstanceForDevice_1__hI/2}} JAL 6 ¤ J {{f:GameCanvasInputProcessor__uget_downKeyEventHandler/1}} ¤ JL 2
+      ◌ J {{f:jm_fireEventI_1__hO__xInteger/2}} JAL 9 ¤ J {{f:jm_getInstanceForDevice_1__hI/2}} JAL 6 ¤ J {{f:GameCanvasInputProcessor__uget_downKeyEventHandler/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -159,13 +159,13 @@
   Jret
 )
 # jend
-# jfn GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII 4
+# jfn GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_removeGameKeyEvent_4__hOIIZ/5}} ˜⊂0 JAL 8 JAL 7 JAL 6 ¤ JL 2
+  ◌ J {{f:jm_removeGameKeyEvent_4__hOIIZ__xCanvas_int_int_boolean/5}} ˜⊂0 JAL 8 JAL 7 JAL 6 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -173,7 +173,7 @@
   Jret
 )
 # jend
-# jfn GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ 5
+# jfn GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ__xCanvas_int_int_boolean 5
 (|2.2
   JLocals 15
   JS 7 JL 3
@@ -181,7 +181,7 @@
   JS 9 JL 5
   JS 10 JL 6
   ⍢(
-    JS 11 J {{f:jm_getInstanceForCanvas_2__hOI/3}} JAL 8 JAL 7 ¤ J {{f:GameCanvasInputProcessor__uget_inputToGameKeyMapping/1}} ¤ JL 2
+    JS 11 J {{f:jm_getInstanceForCanvas_2__hOI__xCanvas_int/3}} JAL 8 JAL 7 ¤ J {{f:GameCanvasInputProcessor__uget_inputToGameKeyMapping/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       ⨬(
@@ -189,14 +189,14 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       |
         JS 12 JL 7
-        JS 13 J {{f:jm_getInstanceForInput_2__hOO/3}} JAL 11 JAL 12 ¤ J {{f:GameCanvasInputProcessor__uget_gameKeyEventFactory/1}} ¤ JL 2
+        JS 13 J {{f:jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey/3}} JAL 11 JAL 12 ¤ J {{f:GameCanvasInputProcessor__uget_gameKeyEventFactory/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
-          ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 13 ¤ J {{f:GameCanvasInputProcessor__uget_upGameKeyEventHandler/1}} ¤ JL 2
+          ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 13 ¤ J {{f:GameCanvasInputProcessor__uget_upGameKeyEventHandler/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 13 ¤ J {{f:jm_getInstanceForDevice_1__hI/2}} JAL 9 ¤ J {{f:GameCanvasInputProcessor__uget_upGameKeyEventHandler/1}} ¤ JL 2
+          ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 13 ¤ J {{f:jm_getInstanceForDevice_1__hI/2}} JAL 9 ¤ J {{f:GameCanvasInputProcessor__uget_upGameKeyEventHandler/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
       ) ≠ ⊙(J {{f:GameCanvasInputProcessor__uget_NONE/1}} ¤ JL 2) JL 11

@@ -91,7 +91,7 @@
   Jret
 )
 # jend
-# jfn GameNotification__m_add_3__pSOO 4
+# jfn GameNotification__m_add_3__pSOO__xString_Integer_BasicColor 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -103,11 +103,11 @@
     ◌ J {{f:jm_add_1__hS/2}} JAL 6 ¤ J {{f:GameNotification__uget_stringList/1}} ¤ JL 2
     JX
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 7 ¤ J {{f:GameNotification__uget_timeList/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xInteger/2}} JAL 7 ¤ J {{f:GameNotification__uget_timeList/1}} ¤ JL 2
       JX
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 8 ¤ J {{f:GameNotification__uget_colorList/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xBasicColor/2}} JAL 8 ¤ J {{f:GameNotification__uget_colorList/1}} ¤ JL 2
       JX
     ) JZ
   ) ˜=0 J {{f:jm_contains_1__hS/2}} JAL 6 ¤ J {{f:GameNotification__uget_stringList/1}} ¤ JL 2

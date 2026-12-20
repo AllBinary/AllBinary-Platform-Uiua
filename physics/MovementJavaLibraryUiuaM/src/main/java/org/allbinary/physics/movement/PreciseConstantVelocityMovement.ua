@@ -53,7 +53,7 @@
   Jret
 )
 # jend
-# jfn PreciseConstantVelocityMovement__m_init_3__pOII 4
+# jfn PreciseConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -63,7 +63,7 @@
   Jret
 )
 # jend
-# jfn PreciseConstantVelocityMovement__m_process_1__pO 2
+# jfn PreciseConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer 2
 (|2.2
   JLocals 7
   JS 4 JL 3

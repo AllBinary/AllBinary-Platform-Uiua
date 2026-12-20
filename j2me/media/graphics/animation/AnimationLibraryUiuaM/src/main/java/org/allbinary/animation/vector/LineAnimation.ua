@@ -56,7 +56,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:LineAnimation__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -135,7 +135,7 @@
   Jret
 )
 # jend
-# jfn LineAnimation__m_paintXY_3__pOII 4
+# jfn LineAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 10
   JS 6 JL 3
@@ -171,11 +171,11 @@
   Jret
 )
 # jend
-# jfn LineAnimation__m_setBasicColorP_1__pO 2
+# jfn LineAnimation__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:Animation__m_setBasicColorP_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:Animation__m_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

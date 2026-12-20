@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn ThreadUtil__m_isRunning_1__pO 2
+# jfn ThreadUtil__m_isRunning_1__pO__xThread 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -109,7 +109,7 @@
   Jret
 )
 # jend
-# jfn ThreadUtil__m_join_1__pO 2
+# jfn ThreadUtil__m_join_1__pO__xThread 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -122,7 +122,7 @@
       ◌ J {{f:jm_join_0/1}} ¤ JL 4
       JX
     ) JZ
-  ) ≠0 J {{f:jm_isRunning_1__hO/2}} JAL 4 ¤ J {{f:ThreadUtil__s_getInstance_0/0}} []
+  ) ≠0 J {{f:jm_isRunning_1__hO__xThread/2}} JAL 4 ¤ J {{f:ThreadUtil__s_getInstance_0/0}} []
   ⨬(Jkeep|
     JR 0
   ) JZ

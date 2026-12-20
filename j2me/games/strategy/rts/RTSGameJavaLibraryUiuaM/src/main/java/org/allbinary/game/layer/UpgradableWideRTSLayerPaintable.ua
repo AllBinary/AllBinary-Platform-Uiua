@@ -66,11 +66,11 @@
   Jret
 )
 # jend
-# jfn UpgradableWideRTSLayerPaintable__m_update_1__pO 2
+# jfn UpgradableWideRTSLayerPaintable__m_update_1__pO__xRTSLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:RTSLayerCompositePaintable__m_update_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_setCost_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hU/2}} ⊂⊙(J {{f:jm_getDownGradeCost_0/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_SPACE/1}} ¤ J {{f:CommonSeps__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hU/2}} ⊂⊙(J {{f:jm_getUpgradeCost_0/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []) ¤ JL 2
@@ -82,7 +82,7 @@
   Jret
 )
 # jend
-# jfn UpgradableWideRTSLayerPaintable__m_paint_1__pO 2
+# jfn UpgradableWideRTSLayerPaintable__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3

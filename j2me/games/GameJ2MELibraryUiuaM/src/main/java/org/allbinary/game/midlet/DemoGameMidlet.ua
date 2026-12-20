@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn DemoGameMidlet__m_createGameCanvasRunnable_1__pO 2
+# jfn DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -149,7 +149,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_runTask_1__hO/2}} ⊂⊙(J {{f:DemoRunnable__new_1/1}} ¤ JL 2) ¤ J {{f:PrimaryThreadPool__s_getInstance_0/0}} []
+    ◌ J {{f:jm_runTask_1__hO__xDemoRunnable/2}} ⊂⊙(J {{f:DemoRunnable__new_1/1}} ¤ JL 2) ¤ J {{f:PrimaryThreadPool__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -181,7 +181,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_runTask_1__hO/2}} ⊂⊙(J {{f:CreateGameRunnable__new_2/2}} JAL 5 ¤ JL 2) ¤ J {{f:PrimaryThreadPool__s_getInstance_0/0}} []
+    ◌ J {{f:jm_runTask_1__hO__xCreateGameRunnable/2}} ⊂⊙(J {{f:CreateGameRunnable__new_2/2}} JAL 5 ¤ JL 2) ¤ J {{f:PrimaryThreadPool__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|

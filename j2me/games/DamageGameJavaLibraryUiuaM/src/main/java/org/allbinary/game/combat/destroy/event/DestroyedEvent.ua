@@ -52,7 +52,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:DestroyedEvent__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setAllBinaryGameCanvas_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -94,7 +94,7 @@
   Jret
 )
 # jend
-# jfn DestroyedEvent__m_setAllBinaryGameCanvas_1__pO 2
+# jfn DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -103,7 +103,7 @@
   Jret
 )
 # jend
-# jfn DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO 2
+# jfn DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3

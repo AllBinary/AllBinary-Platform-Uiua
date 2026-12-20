@@ -62,7 +62,7 @@
   Jret
 )
 # jend
-# jfn UniformTextureOpenGLProcessor__m_process_3__pOOI 4
+# jfn UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3

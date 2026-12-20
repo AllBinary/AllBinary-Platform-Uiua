@@ -74,7 +74,7 @@
   Jret
 )
 # jend
-# jfn ShippingMethodsView__m_toXmlNode_1__pO 2
+# jfn ShippingMethodsView__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 23
   JS 4 JL 3
@@ -122,11 +122,11 @@
         ) JZ
         ⨬(Jkeep|
           JS 16 JL 15
-          ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ JL 16) ¤ JL 14
+          ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ JL 16) ¤ JL 14
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          JS 17 J {{f:jm_getCost_1__hO/2}} JAL 6 ¤ JL 15
+          JS 17 J {{f:jm_getCost_1__hO__xOrderInterface/2}} JAL 6 ¤ JL 15
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -134,7 +134,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          JS 19 J {{f:jm_getTaxRate_2__hOO/3}} ⊂⊙(J {{f:ShippingMethodsView__uget_storeFrontInterface/1}} ¤ JL 2) JAL 9 ¤ J {{f:jm_getInstance_2__hUO/3}} ⊂⊙(J {{f:ShippingMethodsView__uget_storeFrontInterface/1}} ¤ JL 2) ⊂⊙(J {{f:ShippingMethodsView__uget_abeClientInformation/1}} ¤ JL 2) ¤ J {{f:TaxFactory__s_getInstance_0/0}} []
+          JS 19 J {{f:jm_getTaxRate_2__hOO__xStreetAddress_StoreFrontInterface/3}} ⊂⊙(J {{f:ShippingMethodsView__uget_storeFrontInterface/1}} ¤ JL 2) JAL 9 ¤ J {{f:jm_getInstance_2__hUO/3}} ⊂⊙(J {{f:ShippingMethodsView__uget_storeFrontInterface/1}} ¤ JL 2) ⊂⊙(J {{f:ShippingMethodsView__uget_abeClientInformation/1}} ¤ JL 2) ¤ J {{f:TaxFactory__s_getInstance_0/0}} []
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -158,7 +158,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_multiply_1__hO/2}} JAL 19 ¤ JL 20
+          ◌ J {{f:jm_multiply_1__hO__xFloat/2}} JAL 19 ¤ JL 20
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -166,15 +166,15 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS/3}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 17) ⊂⊙(J {{f:ShippingMethodsData__sget_SHIPPINGCOST/0}} []) ¤ JL 4) ¤ JL 14
+          ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String/3}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 17) ⊂⊙(J {{f:ShippingMethodsData__sget_SHIPPINGCOST/0}} []) ¤ JL 4) ¤ JL 14
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS/3}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 19) ⊂⊙(J {{f:ShippingMethodsData__sget_TAXRATE/0}} []) ¤ JL 4) ¤ JL 14
+          ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String/3}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 19) ⊂⊙(J {{f:ShippingMethodsData__sget_TAXRATE/0}} []) ¤ JL 4) ¤ JL 14
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS/3}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 18) ⊂⊙(J {{f:ShippingMethodsData__sget_SUBTOTAL/0}} []) ¤ JL 4) ¤ JL 14
+          ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String/3}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 18) ⊂⊙(J {{f:ShippingMethodsData__sget_SUBTOTAL/0}} []) ¤ JL 4) ¤ JL 14
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -182,15 +182,15 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS/3}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 21) ⊂⊙(J {{f:ShippingMethodsData__sget_TOTAL/0}} []) ¤ JL 4) ¤ JL 14
+          ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String/3}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 21) ⊂⊙(J {{f:ShippingMethodsData__sget_TOTAL/0}} []) ¤ JL 4) ¤ JL 14
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS/3}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ J {{f:jm_getDefault_0/1}} ¤ J {{f:ShippingMethodsView__uget_shippingMethods/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_DEFAULT/1}} ¤ J {{f:EntryData__s_getInstance_0/0}} []) ¤ JL 4) ¤ JL 14
+          ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String/3}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ J {{f:jm_getDefault_0/1}} ¤ J {{f:ShippingMethodsView__uget_shippingMethods/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_DEFAULT/1}} ¤ J {{f:EntryData__s_getInstance_0/0}} []) ¤ JL 4) ¤ JL 14
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_appendChild_1__hO/2}} JAL 14 ¤ JL 5
+          ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 14 ¤ JL 5
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
       | JZ
@@ -237,7 +237,7 @@
 # jfn ShippingMethodsView__m_addDomNodeInterfaces_0 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:jm_addDomNodeInterface_1__hO/2}} JAL 2 ¤ JL 2
+  ◌ J {{f:jm_addDomNodeInterface_1__hO__xDomNodeInterface/2}} JAL 2 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

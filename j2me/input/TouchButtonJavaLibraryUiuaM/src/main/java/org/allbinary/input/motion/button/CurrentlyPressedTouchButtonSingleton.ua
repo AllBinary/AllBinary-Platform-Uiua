@@ -116,11 +116,11 @@
   Jret
 )
 # jend
-# jfn CurrentlyPressedTouchButtonSingleton__m_remove_1__pO 2
+# jfn CurrentlyPressedTouchButtonSingleton__m_remove_1__pO__xTouchButtonInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:CurrentlyPressedTouchButtonSingleton__uget_list/1}} ¤ JL 2
+  JR J {{f:jm_remove_1__hO__xTouchButtonInput/2}} JAL 4 ¤ J {{f:CurrentlyPressedTouchButtonSingleton__uget_list/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -138,22 +138,22 @@
   Jret
 )
 # jend
-# jfn CurrentlyPressedTouchButtonSingleton__m_contains_1__pO 2
+# jfn CurrentlyPressedTouchButtonSingleton__m_contains_1__pO__xTouchButtonInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:CurrentlyPressedTouchButtonSingleton__uget_list/1}} ¤ JL 2
+  JR J {{f:jm_contains_1__hO__xTouchButtonInput/2}} JAL 4 ¤ J {{f:CurrentlyPressedTouchButtonSingleton__uget_list/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn CurrentlyPressedTouchButtonSingleton__m_add_1__pO 2
+# jfn CurrentlyPressedTouchButtonSingleton__m_add_1__pO__xTouchButtonInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:CurrentlyPressedTouchButtonSingleton__uget_list/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xTouchButtonInput/2}} JAL 4 ¤ J {{f:CurrentlyPressedTouchButtonSingleton__uget_list/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

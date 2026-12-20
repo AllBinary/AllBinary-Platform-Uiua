@@ -92,11 +92,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 6 J {{f:jm_getConstructor_1__hA/2}} JAL 4 ¤ JL 5
+    JS 6 J {{f:jm_getConstructor_1__hA__xClassA/2}} JAL 4 ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:NativeLibraryHelperWrapper__uset_anyType/2}} ⊂⊙(J {{f:jm_newInstance_1__hA/2}} JAL 3 ¤ JL 6) ¤ JL 2
+    ◌ J {{f:NativeLibraryHelperWrapper__uset_anyType/2}} ⊂⊙(J {{f:jm_newInstance_1__hA__xAnyA/2}} JAL 3 ¤ JL 6) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

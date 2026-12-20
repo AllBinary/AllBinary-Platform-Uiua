@@ -89,7 +89,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JR J {{f:jm_createAnimation_1__hA/2}} JAL 6 ¤ JL 2
+    JR J {{f:jm_createAnimation_1__hA__xAnimationA/2}} JAL 6 ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -108,7 +108,7 @@
   Jret
 )
 # jend
-# jfn CompoundAnimationInterfaceFactory__m_createAnimation_1__pA 2
+# jfn CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -129,7 +129,7 @@
   Jret
 )
 # jend
-# jfn CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO 2
+# jfn CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -141,7 +141,7 @@
     JS 7 0
     ⨬(Jkeep|JBK) ¬ < JLa 5 JL 6
     ⨬(Jkeep|
-      ◌ J {{f:jm_setInitialScale_1__hO/2}} JAL 4 ¤ J {{f:jr_aget/2}} JAL 6 ¤ J {{f:CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP/1}} ¤ JL 2
+      ◌ J {{f:jm_setInitialScale_1__hO__xScaleProperties/2}} JAL 4 ¤ J {{f:jr_aget/2}} JAL 6 ¤ J {{f:CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
   | JZ

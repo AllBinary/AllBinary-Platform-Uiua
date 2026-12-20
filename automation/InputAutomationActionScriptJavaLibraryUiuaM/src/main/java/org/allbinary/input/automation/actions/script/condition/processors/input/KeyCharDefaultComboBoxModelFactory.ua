@@ -86,7 +86,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 8 J {{f:KeyStrokeMap__s_getChar_1__hO/1}} ¤ JL 7
+        JS 8 J {{f:KeyStrokeMap__s_getChar_1__hO__xKeyStroke/1}} ¤ JL 7
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|

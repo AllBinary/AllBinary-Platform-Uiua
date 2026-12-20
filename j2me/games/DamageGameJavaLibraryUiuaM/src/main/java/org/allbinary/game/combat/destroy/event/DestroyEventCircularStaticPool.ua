@@ -95,11 +95,11 @@
   Jret
 )
 # jend
-# jfn DestroyEventCircularStaticPool__m_init_1__pO 2
+# jfn DestroyEventCircularStaticPool__m_init_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_initAllBinaryEventCircularPool_1__hO/2}} ⊂⊙(J {{f:DestroyEventFactory__new_1/1}} ¤ JL 4) ¤ J {{f:DestroyEventCircularStaticPool__uget_EVENT_POOL/1}} ¤ JL 2
+  ◌ J {{f:jm_initAllBinaryEventCircularPool_1__hO__xDestroyEventFactory/2}} ⊂⊙(J {{f:DestroyEventFactory__new_1/1}} ¤ JL 4) ¤ J {{f:DestroyEventCircularStaticPool__uget_EVENT_POOL/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -107,14 +107,14 @@
   Jret
 )
 # jend
-# jfn DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO 2
+# jfn DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 J {{f:jm_getNextInstance_0/1}} ¤ J {{f:DestroyEventCircularStaticPool__uget_EVENT_POOL/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayerInterfaceForCircularStaticPool_1__hO/2}} JAL 4 ¤ JL 5
+    ◌ J {{f:jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|

@@ -117,7 +117,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 7 J {{f:jm_read_1__hA/2}} JAL 6 ¤ JL 5
+      JS 7 J {{f:jm_read_1__hA__xcharA/2}} JAL 6 ¤ JL 5
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

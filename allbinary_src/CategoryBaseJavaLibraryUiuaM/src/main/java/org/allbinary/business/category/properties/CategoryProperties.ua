@@ -94,7 +94,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:CategoryProperties__initFields/1}} ¤ JL 2
-    ◌ J {{f:CategoryProperties__uset_category/2}} ⊂⊙(J {{f:CategoryUtil__s_getNameFromNode_1__hO/1}} ¤ JL 4) ¤ JL 2
+    ◌ J {{f:CategoryProperties__uset_category/2}} ⊂⊙(J {{f:CategoryUtil__s_getNameFromNode_1__hO__xNode/1}} ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -186,7 +186,7 @@
   Jret
 )
 # jend
-# jfn CategoryProperties__m_getPath_1__pO 2
+# jfn CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface 2
 (|2.2
   JLocals 13
   JS 4 JL 3
@@ -383,7 +383,7 @@
   Jret
 )
 # jend
-# jfn CategoryProperties__m_toValidationInfoNode_1__pO 2
+# jfn CategoryProperties__m_toValidationInfoNode_1__pO__xDocument 2
 (|2.2
   JLocals 5
   JS 4 JL 3

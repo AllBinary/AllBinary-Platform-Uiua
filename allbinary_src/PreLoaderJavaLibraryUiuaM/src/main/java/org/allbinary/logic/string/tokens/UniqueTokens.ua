@@ -161,7 +161,7 @@
   Jret
 )
 # jend
-# jfn UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO 2
+# jfn UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 20
   JS 4 JL 3
@@ -182,7 +182,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          JS 10 J {{f:jm_getTokensFromString_2__hSO/3}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) JAL 8 ¤ JL 9
+          JS 10 J {{f:jm_getTokensFromString_2__hSO__xString_BasicArrayListD/3}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) JAL 8 ¤ JL 9
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -219,7 +219,7 @@
                 JS 14 J {{f:Tokenizer__new_1/1}} ¤ J {{f:jgetf_SPACE/1}} ¤ JL 7
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                 ⨬(Jkeep|
-                  JS 15 J {{f:jm_getTokensFromString_2__hSO/3}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) JAL 13 ¤ JL 14
+                  JS 15 J {{f:jm_getTokensFromString_2__hSO__xString_BasicArrayListD/3}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) JAL 13 ¤ JL 14
                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                 ) JZ
                 ⨬(Jkeep|
@@ -334,7 +334,7 @@
     JS 6 0
     ⨬(Jkeep|JBK) ¬ > ⊙(J {{f:jm_size_0/1}} ¤ J {{f:UniqueTokens__uget_specialCharacters/1}} ¤ JL 2) JL 5
     ⨬(Jkeep|
-      ⨬(Jkeep|JR 1) ˜= 0 J {{f:jm_compareTo_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} JAL 5 ¤ J {{f:UniqueTokens__uget_specialCharacters/1}} ¤ JL 2) ¤ JL 4
+      ⨬(Jkeep|JR 1) ˜= 0 J {{f:jm_compareTo_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} JAL 5 ¤ J {{f:UniqueTokens__uget_specialCharacters/1}} ¤ JL 2) ¤ JL 4
     ) JZ
   | JZ
   )

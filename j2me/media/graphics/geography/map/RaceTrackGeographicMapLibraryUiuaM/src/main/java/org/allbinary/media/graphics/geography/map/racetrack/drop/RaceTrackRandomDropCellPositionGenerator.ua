@@ -111,12 +111,12 @@
   Jret
 )
 # jend
-# jfn RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO 3
+# jfn RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap 3
 (|2.2
   JLocals 8
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:RaceTrackDropCellPositionGenerator__m_update_2__hOO/3}} JAL 6 JAL 5 ¤ JL 2
+  ◌ J {{f:RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap/3}} JAL 6 JAL 5 ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 7 J {{f:jm_getAllBinaryTiledLayer_0/1}} ¤ JL 6
@@ -136,7 +136,7 @@
   Jret
 )
 # jend
-# jfn RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI 3
+# jfn RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int 3
 (|2.2
   JLocals 17
   JS 5 JL 3
@@ -176,11 +176,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 16 J {{f:jm_getInstanceXYZ_4__hOIII/5}} ⊂⊙(Ji + 3 J {{f:jm_getZP_0/1}} ¤ JL 15) JAL 13 JAL 12 JAL 14 ¤ J {{f:PickupLayerCircularStaticPool__s_getInstance_0/0}} []
+    JS 16 J {{f:jm_getInstanceXYZ_4__hOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int/5}} ⊂⊙(Ji + 3 J {{f:jm_getZP_0/1}} ¤ JL 15) JAL 13 JAL 12 JAL 14 ¤ J {{f:PickupLayerCircularStaticPool__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setTiledLayer_1__hO/2}} JAL 15 ¤ JL 16
+    ◌ J {{f:jm_setTiledLayer_1__hO__xAllBinaryTiledLayer/2}} JAL 15 ¤ JL 16
     JX
   ) JZ
   ⨬(Jkeep|

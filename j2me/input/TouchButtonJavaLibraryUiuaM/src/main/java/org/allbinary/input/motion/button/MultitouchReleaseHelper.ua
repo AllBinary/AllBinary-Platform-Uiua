@@ -61,12 +61,12 @@
   Jret
 )
 # jend
-# jfn MultitouchReleaseHelper__m_release_2__pOI 3
+# jfn MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int 3
 (|2.2
   JLocals 12
   JS 5 JL 3
   JS 6 JL 4
-  JS 7 J {{f:jm_getCancel_1__hO/2}} JAL 5 ¤ J {{f:CancelTouchButtonInputFactory__s_getInstance_0/0}} []
+  JS 7 J {{f:jm_getCancel_1__hO__xTouchButtonInput/2}} JAL 5 ¤ J {{f:CancelTouchButtonInputFactory__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
     JS 8 0
@@ -88,11 +88,11 @@
           JS 9 J {{f:jm_getGameKeyEvent_0/1}} ¤ JL 8
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
-            ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 9 ¤ J {{f:jgetf_upGameKeyEventHandler/1}} ¤ J {{f:MultitouchReleaseHelper__uget_touchButtonRecognizer/1}} ¤ JL 2
+            ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 9 ¤ J {{f:jgetf_upGameKeyEventHandler/1}} ¤ J {{f:MultitouchReleaseHelper__uget_touchButtonRecognizer/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 9 ¤ J {{f:jm_getInstanceForDevice_1__hI/2}} JAL 6 ¤ J {{f:jgetf_upGameKeyEventHandler/1}} ¤ J {{f:MultitouchReleaseHelper__uget_touchButtonRecognizer/1}} ¤ JL 2
+            ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 9 ¤ J {{f:jm_getInstanceForDevice_1__hI/2}} JAL 6 ¤ J {{f:jgetf_upGameKeyEventHandler/1}} ¤ J {{f:MultitouchReleaseHelper__uget_touchButtonRecognizer/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|

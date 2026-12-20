@@ -173,7 +173,7 @@
   Jret
 )
 # jend
-# jfn Money__m_add_1__pO 2
+# jfn Money__m_add_1__pO__xMoney 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -209,7 +209,7 @@
   Jret
 )
 # jend
-# jfn Money__m_multiply_1__pO 2
+# jfn Money__m_multiply_1__pO__xFloat 2
 (|2.2
   JLocals 5
   JS 4 JL 3

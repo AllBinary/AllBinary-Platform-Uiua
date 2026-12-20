@@ -190,12 +190,12 @@
   Jret
 )
 # jend
-# jfn GitProcessHelper__m_isTracked_1__pO 2
+# jfn GitProcessHelper__m_isTracked_1__pO__xAbFile 2
 (|2.2
   JLocals 9
   JS 4 JL 3
   ⍢(
-    JS 5 J {{f:AbFileNativeUtil__s_get_1__hO/1}} ¤ JL 4
+    JS 5 J {{f:AbFileNativeUtil__s_get_1__hO__xAbFile/1}} ¤ JL 4
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       JS 6 J {{f:jm_getParentFile_0/1}} ¤ JL 5

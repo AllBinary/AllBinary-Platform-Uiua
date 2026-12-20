@@ -69,7 +69,7 @@
   Jret
 )
 # jend
-# jfn BasePathFinderGraphVisitor__m_visit_3__pOOO 4
+# jfn BasePathFinderGraphVisitor__m_visit_3__pOOO__xSimpleWeightedGraph_BasicArrayList_BasicArrayList 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -79,7 +79,7 @@
   Jret
 )
 # jend
-# jfn BasePathFinderGraphVisitor__m_fixPath_3__pOOO 4
+# jfn BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList 4
 (|2.2
   JLocals 12
   JS 6 JL 3
@@ -113,7 +113,7 @@
   Jret
 )
 # jend
-# jfn BasePathFinderGraphVisitor__m_isValid_1__pO 2
+# jfn BasePathFinderGraphVisitor__m_isValid_1__pO__xGraphPath 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -124,7 +124,7 @@
   Jret
 )
 # jend
-# jfn BasePathFinderGraphVisitor__m_getInvalidReason_1__pO 2
+# jfn BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xGraphPath 2
 (|2.2
   JLocals 6
   JS 4 JL 3

@@ -60,7 +60,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:UsersValidationView__uset_userVector/2}} ⊂⊙(J {{f:jm_getUsersWithRole_1__hO/2}} JAL 7 ¤ J {{f:UserEntityFactory__s_getInstance_0/0}} []) ¤ JL 2
+    ◌ J {{f:UsersValidationView__uset_userVector/2}} ⊂⊙(J {{f:jm_getUsersWithRole_1__hO__xUserRole/2}} JAL 7 ¤ J {{f:UserEntityFactory__s_getInstance_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -166,7 +166,7 @@
   Jret
 )
 # jend
-# jfn UsersValidationView__m_toValidationInfoNode_1__pO 2
+# jfn UsersValidationView__m_toValidationInfoNode_1__pO__xDocument 2
 (|2.2
   JLocals 5
   JS 4 JL 3

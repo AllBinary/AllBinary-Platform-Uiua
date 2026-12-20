@@ -127,11 +127,11 @@
   Jret
 )
 # jend
-# jfn OverrideStoreTransformInfoObjectConfig__m_generate_1__pO 2
+# jfn OverrideStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  JS 5 J {{f:GenericStoreTransformInfoObjectConfig__m_generate_1__hO/2}} JAL 4 ¤ JL 2
+  JS 5 J {{f:GenericStoreTransformInfoObjectConfig__m_generate_1__hO__xDocument/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR JL 5

@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_setBasicColorP_1__pO 2
+# jfn ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -106,14 +106,14 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_setColor_4__pOOIO 5
+# jfn ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor 5
 (|2.2
   JLocals 27
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  JS 11 J {{f:jm_getBufferedImage_1__hO/2}} JAL 8 ¤ J {{f:ImageModifierUtil__uget_imageUtil/1}} ¤ JL 2
+  JS 11 J {{f:jm_getBufferedImage_1__hO__xImage/2}} JAL 8 ¤ J {{f:ImageModifierUtil__uget_imageUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 12 J {{f:jgetf_red/1}} ¤ JL 10
@@ -155,19 +155,19 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            JS 19 J {{f:jm_getAlpha_1__hO/2}} JAL 18 ¤ JL 17
+            JS 19 J {{f:jm_getAlpha_1__hO__xAny/2}} JAL 18 ¤ JL 17
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            JS 20 J {{f:jm_getRed_1__hO/2}} JAL 18 ¤ JL 17
+            JS 20 J {{f:jm_getRed_1__hO__xAny/2}} JAL 18 ¤ JL 17
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            JS 21 J {{f:jm_getGreen_1__hO/2}} JAL 18 ¤ JL 17
+            JS 21 J {{f:jm_getGreen_1__hO__xAny/2}} JAL 18 ¤ JL 17
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            JS 22 J {{f:jm_getBlue_1__hO/2}} JAL 18 ¤ JL 17
+            JS 22 J {{f:jm_getBlue_1__hO__xAny/2}} JAL 18 ¤ JL 17
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
@@ -194,14 +194,14 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_changeColor_4__pOOIO 5
+# jfn ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor 5
 (|2.2
   JLocals 28
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  JS 11 J {{f:jm_getBufferedImage_1__hO/2}} JAL 8 ¤ J {{f:ImageModifierUtil__uget_imageUtil/1}} ¤ JL 2
+  JS 11 J {{f:jm_getBufferedImage_1__hO__xImage/2}} JAL 8 ¤ J {{f:ImageModifierUtil__uget_imageUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 12 255.0
@@ -244,19 +244,19 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            JS 20 J {{f:jm_getAlpha_1__hO/2}} JAL 19 ¤ JL 18
+            JS 20 J {{f:jm_getAlpha_1__hO__xAny/2}} JAL 19 ¤ JL 18
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            JS 21 J {{f:jm_getRed_1__hO/2}} JAL 19 ¤ JL 18
+            JS 21 J {{f:jm_getRed_1__hO__xAny/2}} JAL 19 ¤ JL 18
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            JS 22 J {{f:jm_getGreen_1__hO/2}} JAL 19 ¤ JL 18
+            JS 22 J {{f:jm_getGreen_1__hO__xAny/2}} JAL 19 ¤ JL 18
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            JS 23 J {{f:jm_getBlue_1__hO/2}} JAL 19 ¤ JL 18
+            JS 23 J {{f:jm_getBlue_1__hO__xAny/2}} JAL 19 ¤ JL 18
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
@@ -282,7 +282,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_setAlpha_4__pOOII 5
+# jfn ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int 5
 (|2.2
   JLocals 20
   JS 7 JL 3
@@ -290,7 +290,7 @@
   JS 9 JL 5
   JS 10 JL 6
   JS 11 JrByte JL 10
-  JS 12 J {{f:jm_getBufferedImage_1__hO/2}} JAL 8 ¤ J {{f:ImageModifierUtil__uget_imageUtil/1}} ¤ JL 2
+  JS 12 J {{f:jm_getBufferedImage_1__hO__xImage/2}} JAL 8 ¤ J {{f:ImageModifierUtil__uget_imageUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 13 J {{f:jm_getWidth_0/1}} ¤ JL 8
@@ -346,7 +346,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_getImageArray_1__pA 2
+# jfn ImageModifierUtil__m_getImageArray_1__pA__xImageA 2
 (|2.2
   JLocals 13
   JS 4 JL 3
@@ -371,7 +371,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_drawImage_4__hOIII/5}} ⊂⊙(J {{f:Anchor__sget_TOP_LEFT/0}} []) ˜⊂0 ˜⊂0 JAL 7 ¤ J {{f:jm_getGraphics_0/1}} ¤ JL 10
+          ◌ J {{f:jm_drawImage_4__hOIII__xImage_int_int_int/5}} ⊂⊙(J {{f:Anchor__sget_TOP_LEFT/0}} []) ˜⊂0 ˜⊂0 JAL 7 ¤ J {{f:jm_getGraphics_0/1}} ¤ JL 10
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -418,7 +418,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_handleImage_3__pAIO 4
+# jfn ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image 4
 (|2.2
   JLocals 9
   JS 6 JL 3

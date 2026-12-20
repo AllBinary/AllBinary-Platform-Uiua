@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESImageProcessor__m_translate_3__pODD 4
+# jfn OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESImageProcessor__m_rotate_2__pOD 3
+# jfn OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -108,7 +108,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESImageProcessor__m_scale_3__pODD 4
+# jfn OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -118,7 +118,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESImageProcessor__m_colorMask_5__pODDDD 6
+# jfn OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float 6
 (|2.2
   JLocals 13
   JS 8 JL 3

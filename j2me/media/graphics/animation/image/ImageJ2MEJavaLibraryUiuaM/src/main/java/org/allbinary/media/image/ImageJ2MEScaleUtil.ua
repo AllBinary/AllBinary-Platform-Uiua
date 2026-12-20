@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn ImageJ2MEScaleUtil__m_scaleArray_3__pAII 4
+# jfn ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int 4
 (|2.2
   JLocals 12
   JS 6 JL 3
@@ -122,7 +122,7 @@
   Jret
 )
 # jend
-# jfn ImageJ2MEScaleUtil__m_scale_3__pOII 4
+# jfn ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int 4
 (|2.2
   JLocals 23
   JS 6 JL 3
@@ -139,7 +139,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_getRGB_7__hAIIIIII/8}} ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 6) ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 6) ˜⊂0 ˜⊂0 ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 6) ˜⊂0 JAL 11 ¤ JL 6
+    ◌ J {{f:jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int/8}} ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 6) ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 6) ˜⊂0 ˜⊂0 ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 6) ˜⊂0 JAL 11 ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
@@ -180,7 +180,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 22 J {{f:Image__s_createRGBImage_4__hAIIZ/4}} ˜⊂1 JAL 8 JAL 7 ¤ JL 12
+    JS 22 J {{f:Image__s_createRGBImage_4__hAIIZ__xintA_int_int_boolean/4}} ˜⊂1 JAL 8 JAL 7 ¤ JL 12
     JX
   ) JZ
   ⨬(Jkeep|

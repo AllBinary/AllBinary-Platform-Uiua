@@ -127,7 +127,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_position_2__hOI/3}} ˜⊂0 JAL 10 ¤ JL 2
+    ◌ J {{f:jm_position_2__hOI__xFloatBuffer_int/3}} ˜⊂0 JAL 10 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -173,7 +173,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_position_2__hOI/3}} ˜⊂0 JAL 12 ¤ JL 2
+    ◌ J {{f:jm_position_2__hOI__xFloatBuffer_int/3}} ˜⊂0 JAL 12 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -185,7 +185,7 @@
   Jret
 )
 # jend
-# jfn GLUtil__m_makeFloatBuffer_1__pO 2
+# jfn GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -216,7 +216,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_position_2__hOI/3}} ˜⊂0 JAL 6 ¤ JL 2
+    ◌ J {{f:jm_position_2__hOI__xFloatBuffer_int/3}} ˜⊂0 JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -228,7 +228,7 @@
   Jret
 )
 # jend
-# jfn GLUtil__m_position_2__pOI 3
+# jfn GLUtil__m_position_2__pOI__xBuffer_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -240,7 +240,7 @@
   Jret
 )
 # jend
-# jfn GLUtil__m_rotateUVs_4__pADDD 5
+# jfn GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float 5
 (|2.2
   JLocals 22
   JS 7 JL 3

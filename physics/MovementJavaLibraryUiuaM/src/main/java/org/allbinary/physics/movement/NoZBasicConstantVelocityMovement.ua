@@ -53,7 +53,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:NoZBasicConstantVelocityMovement__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setSpeedBasicDecimal_1__hO/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_setSpeedBasicDecimal_1__hO__xBasicDecimal/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -76,7 +76,7 @@
   Jret
 )
 # jend
-# jfn NoZBasicConstantVelocityMovement__m_init_3__pOII 4
+# jfn NoZBasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int 4
 (|2.2
   JLocals 10
   JS 6 JL 3
@@ -95,7 +95,7 @@
   Jret
 )
 # jend
-# jfn NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII 5
+# jfn NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int 5
 (|2.2
   JLocals 14
   JS 7 JL 3
@@ -122,7 +122,7 @@
   Jret
 )
 # jend
-# jfn NoZBasicConstantVelocityMovement__m_process_1__pO 2
+# jfn NoZBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -165,7 +165,7 @@
   Jret
 )
 # jend
-# jfn NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO 2
+# jfn NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -174,7 +174,7 @@
   Jret
 )
 # jend
-# jfn NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO 2
+# jfn NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal 2
 (|2.2
   JLocals 5
   JS 4 JL 3

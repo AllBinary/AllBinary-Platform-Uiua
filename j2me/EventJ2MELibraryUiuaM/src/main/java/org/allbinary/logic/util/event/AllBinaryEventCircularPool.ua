@@ -69,7 +69,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO 2
+# jfn AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface 2
 (|2.2
   JLocals 8
   JS 4 JL 3

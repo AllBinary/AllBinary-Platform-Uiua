@@ -172,7 +172,7 @@
             ⨬(
               Jkeep
             |
-              ◌ J {{f:jm_add_1__hO/2}} JAL 11 ¤ JL 4
+              ◌ J {{f:jm_add_1__hO__xMotionRectangle/2}} JAL 11 ¤ JL 4
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) × ⊙(≥ JLa 17 JL 15) × ⊙(≥ JLa 16 JL 14) ⨬(Jno|≥ ⊙(J {{f:jgetf_y/1}} ¤ JL 13) J {{f:jgetf_y/1}} ¤ JL 12) ≥ ⊙(J {{f:jgetf_x/1}} ¤ JL 13) J {{f:jgetf_x/1}} ¤ JL 12
           ) JZ
@@ -187,7 +187,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_remove_1__hO__xBasicArrayList/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -196,7 +196,7 @@
   Jret
 )
 # jend
-# jfn ConsolidateMotionRectangles__m_remove_1__pO 2
+# jfn ConsolidateMotionRectangles__m_remove_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 9
   JS 4 JL 3

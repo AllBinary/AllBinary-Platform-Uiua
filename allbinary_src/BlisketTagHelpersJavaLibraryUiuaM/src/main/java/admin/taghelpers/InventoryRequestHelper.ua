@@ -57,7 +57,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 8 J {{f:jm_getInventoryItemView_1__hO/2}} JAL 7 ¤ J {{f:InventoryItemViewParentTagHelper__s_getInstance_0/0}} []
+    JS 8 J {{f:jm_getInventoryItemView_1__hO__xHelperTag/2}} JAL 7 ¤ J {{f:InventoryItemViewParentTagHelper__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -94,7 +94,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_insert_1__hO/2}} JAL 4 ¤ J {{f:jm_getInventoryEntityInstance_0/1}} ¤ J {{f:InventoryEntityFactory__s_getInstance_0/0}} []
+      ◌ J {{f:jm_insert_1__hO__xBasicArrayList/2}} JAL 4 ¤ J {{f:jm_getInventoryEntityInstance_0/1}} ¤ J {{f:InventoryEntityFactory__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

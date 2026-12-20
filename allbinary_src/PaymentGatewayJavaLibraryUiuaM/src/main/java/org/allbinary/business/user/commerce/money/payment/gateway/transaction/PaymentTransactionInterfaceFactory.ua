@@ -95,7 +95,7 @@
   Jret
 )
 # jend
-# jfn PaymentTransactionInterfaceFactory__m_getInstance_1__pO 2
+# jfn PaymentTransactionInterfaceFactory__m_getInstance_1__pO__xOrderHistory 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -113,7 +113,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          JS 8 J {{f:jm_getInstance_1__hO/2}} JAL 4 ¤ JL 7
+          JS 8 J {{f:jm_getInstance_1__hO__xOrderHistory/2}} JAL 4 ¤ JL 7
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|

@@ -75,7 +75,7 @@
   Jret
 )
 # jend
-# jfn InterfaceCastProxy__m_invoke_3__pOOA 4
+# jfn InterfaceCastProxy__m_invoke_3__pOOA__xAny_Method_AnyA 4
 (|2.2
   JLocals 11
   JS 6 JL 3

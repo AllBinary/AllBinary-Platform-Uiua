@@ -98,15 +98,15 @@
   Jret
 )
 # jend
-# jfn WaypointCellPositionHistory__m_add_2__pOO 3
+# jfn WaypointCellPositionHistory__m_add_2__pOO__xCellPosition_AllBinaryLayer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_add_1__hO/2}} JAL 5 ¤ J {{f:WaypointCellPositionHistory__uget_positionList/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xCellPosition/2}} JAL 5 ¤ J {{f:WaypointCellPositionHistory__uget_positionList/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 6 ¤ J {{f:WaypointCellPositionHistory__uget_layerList/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xAllBinaryLayer/2}} JAL 6 ¤ J {{f:WaypointCellPositionHistory__uget_layerList/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -115,7 +115,7 @@
   Jret
 )
 # jend
-# jfn WaypointCellPositionHistory__m_addList_2__pOO 3
+# jfn WaypointCellPositionHistory__m_addList_2__pOO__xBasicArrayList_AllBinaryLayer 3
 (|2.2
   JLocals 9
   JS 5 JL 3
@@ -127,7 +127,7 @@
     JS 8 0
     ⨬(Jkeep|JBK) ¬ ≥ 0 JL 7
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_2__hOO/3}} JAL 6 ⊂⊙(J {{f:jm_get_1__hI/2}} JAL 7 ¤ JL 5) ¤ JL 2
+      ◌ J {{f:jm_add_2__hOO__xCellPosition_AllBinaryLayer/3}} JAL 6 ⊂⊙(J {{f:jm_get_1__hI/2}} JAL 7 ¤ JL 5) ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
   | JZ
@@ -140,11 +140,11 @@
   Jret
 )
 # jend
-# jfn WaypointCellPositionHistory__m_remove_1__pO 2
+# jfn WaypointCellPositionHistory__m_remove_1__pO__xCellPosition 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  JS 5 J {{f:jm_indexOf_1__hO/2}} JAL 4 ¤ J {{f:WaypointCellPositionHistory__uget_positionList/1}} ¤ JL 2
+  JS 5 J {{f:jm_indexOf_1__hO__xCellPosition/2}} JAL 4 ¤ J {{f:WaypointCellPositionHistory__uget_positionList/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(
@@ -164,13 +164,13 @@
   Jret
 )
 # jend
-# jfn WaypointCellPositionHistory__m_removeLayer_1__pO 2
+# jfn WaypointCellPositionHistory__m_removeLayer_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 0
   ⍢(
-    JS 5 J {{f:jm_indexOf_1__hO/2}} JAL 4 ¤ J {{f:WaypointCellPositionHistory__uget_layerList/1}} ¤ JL 2
+    JS 5 J {{f:jm_indexOf_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ J {{f:WaypointCellPositionHistory__uget_layerList/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       ⨬(
@@ -209,18 +209,18 @@
   Jret
 )
 # jend
-# jfn WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO 2
+# jfn WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO__xCellPosition 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:WaypointCellPositionHistory__uget_positionList/1}} ¤ JL 2
+  JR J {{f:jm_contains_1__hO__xCellPosition/2}} JAL 4 ¤ J {{f:WaypointCellPositionHistory__uget_positionList/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO 2
+# jfn WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -231,7 +231,7 @@
     JS 6 0
     ⨬(Jkeep|JBK) ¬ ≥ 0 JL 5
     ⨬(Jkeep|
-      ⨬(Jkeep|JR 1) ≠0 J {{f:jm_isCellPositionWithDrop_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} JAL 5 ¤ JL 4) ¤ JL 2
+      ⨬(Jkeep|JR 1) ≠0 J {{f:jm_isCellPositionWithDrop_1__hO__xCellPosition/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} JAL 5 ¤ JL 4) ¤ JL 2
     ) JZ
   | JZ
   )
@@ -248,11 +248,11 @@
   Jret
 )
 # jend
-# jfn WaypointCellPositionHistory__m_getLayerInterface_1__pO 2
+# jfn WaypointCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  JS 5 J {{f:jm_indexOf_1__hO/2}} JAL 4 ¤ J {{f:WaypointCellPositionHistory__uget_positionList/1}} ¤ JL 2
+  JS 5 J {{f:jm_indexOf_1__hO__xCellPosition/2}} JAL 4 ¤ J {{f:WaypointCellPositionHistory__uget_positionList/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(JR J {{f:AllBinaryLayer__sget_NULL_ALLBINARY_LAYER/0}} []|JR J {{f:jm_get_1__hI/2}} JAL 5 ¤ J {{f:WaypointCellPositionHistory__uget_layerList/1}} ¤ JL 2) ≥ 0 JL 5

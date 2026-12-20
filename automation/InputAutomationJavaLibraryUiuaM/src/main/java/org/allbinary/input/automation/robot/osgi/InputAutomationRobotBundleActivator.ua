@@ -84,7 +84,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationRobotBundleActivator__m_registerAsService_1__pO 2
+# jfn InputAutomationRobotBundleActivator__m_registerAsService_1__pO__xBundleContext 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -96,7 +96,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__pO 2
+# jfn InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__pO__xBundleContext 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -110,7 +110,7 @@
         JR 0
       ) JZ
     |
-      JS 6 J {{f:jm_getService_1__hO/2}} JAL 5 ¤ JL 4
+      JS 6 J {{f:jm_getService_1__hO__xServiceReference/2}} JAL 5 ¤ JL 4
       JX
       ⨬(Jkeep|
         ⨬(
@@ -131,7 +131,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationRobotBundleActivator__m_addRobots_1__pO 2
+# jfn InputAutomationRobotBundleActivator__m_addRobots_1__pO__xBundleContext 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -139,7 +139,7 @@
     ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_88f8a73fff5adfbd}} JAL 2 ⊂⊙(J {{f:jgetf_START/1}} ¤ J {{f:InputAutomationRobotBundleActivator__uget_commonStrings/1}} ¤ JL 2) ¤ J {{f:InputAutomationRobotBundleActivator__uget_logUtil/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      JS 5 J {{f:jm_getInputAutomationRobotChangeListener_1__hO/2}} JAL 4 ¤ JL 2
+      JS 5 J {{f:jm_getInputAutomationRobotChangeListener_1__hO__xBundleContext/2}} JAL 4 ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -157,7 +157,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_onAdd_1__hO/2}} JAL 8 ¤ JL 5
+            ◌ J {{f:jm_onAdd_1__hO__xInputAutomationRobotChangeEvent/2}} JAL 8 ¤ JL 5
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         | JZ
@@ -189,7 +189,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationRobotBundleActivator__m_removeRobots_1__pO 2
+# jfn InputAutomationRobotBundleActivator__m_removeRobots_1__pO__xBundleContext 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -197,7 +197,7 @@
     ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_451716f4e48eafaf}} JAL 2 ⊂⊙(J {{f:jgetf_START/1}} ¤ J {{f:InputAutomationRobotBundleActivator__uget_commonStrings/1}} ¤ JL 2) ¤ J {{f:InputAutomationRobotBundleActivator__uget_logUtil/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      JS 5 J {{f:jm_getInputAutomationRobotChangeListener_1__hO/2}} JAL 4 ¤ JL 2
+      JS 5 J {{f:jm_getInputAutomationRobotChangeListener_1__hO__xBundleContext/2}} JAL 4 ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -215,7 +215,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_onRemove_1__hO/2}} JAL 8 ¤ JL 5
+            ◌ J {{f:jm_onRemove_1__hO__xInputAutomationRobotChangeEvent/2}} JAL 8 ¤ JL 5
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         | JZ
@@ -247,18 +247,18 @@
   Jret
 )
 # jend
-# jfn InputAutomationRobotBundleActivator__m_start_1__pO 2
+# jfn InputAutomationRobotBundleActivator__m_start_1__pO__xBundleContext 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_START/1}} ¤ J {{f:InputAutomationRobotBundleActivator__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jgetf_START/1}} ¤ J {{f:InputAutomationRobotBundleActivator__uget_commonStrings/1}} ¤ JL 2) ¤ J {{f:InputAutomationRobotBundleActivator__uget_logUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_addRobots_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_addRobots_1__hO__xBundleContext/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_registerAsService_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_registerAsService_1__hO__xBundleContext/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -267,14 +267,14 @@
   Jret
 )
 # jend
-# jfn InputAutomationRobotBundleActivator__m_stop_1__pO 2
+# jfn InputAutomationRobotBundleActivator__m_stop_1__pO__xBundleContext 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_START/1}} ¤ J {{f:InputAutomationRobotBundleActivator__uget_commonStrings/1}} ¤ JL 2) JAL 2 ˜⊂{{l:jls_c08517d2de686fb9}} ¤ J {{f:InputAutomationRobotBundleActivator__uget_logUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_removeRobots_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_removeRobots_1__hO__xBundleContext/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -293,7 +293,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationRobotBundleActivator__m_setServiceFactory_1__pO 2
+# jfn InputAutomationRobotBundleActivator__m_setServiceFactory_1__pO__xServiceFactory 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -312,7 +312,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationRobotBundleActivator__m_setInputRobotInterface_1__pA 2
+# jfn InputAutomationRobotBundleActivator__m_setInputRobotInterface_1__pA__xInputRobotInterfaceA 2
 (|2.2
   JLocals 5
   JS 4 JL 3

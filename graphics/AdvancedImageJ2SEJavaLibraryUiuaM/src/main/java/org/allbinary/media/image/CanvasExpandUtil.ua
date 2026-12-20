@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn CanvasExpandUtil__m_process_4__pOIIO 5
+# jfn CanvasExpandUtil__m_process_4__pOIIO__xImageProcessorInput_int_int_ImageProcessedVisitor 5
 (|2.2
   JLocals 18
   JS 7 JL 3
@@ -129,7 +129,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createBufferedImage_4__hOIIZ/5}} ˜⊂0 ⊂⊙(Ji + JLa 9 J {{f:jm_getHeight_0/1}} ¤ JL 15) ⊂⊙(Ji + JLa 8 J {{f:jm_getWidth_0/1}} ¤ JL 15) JAL 15 ¤ JL 11) JAL 16 ¤ JL 13
+        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean/5}} ˜⊂0 ⊂⊙(Ji + JLa 9 J {{f:jm_getHeight_0/1}} ¤ JL 15) ⊂⊙(Ji + JLa 8 J {{f:jm_getWidth_0/1}} ¤ JL 15) JAL 15 ¤ JL 11) JAL 16 ¤ JL 13
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|

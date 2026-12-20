@@ -61,11 +61,11 @@
   Jret
 )
 # jend
-# jfn StoreThemeCategoryPathView__m_toXmlNode_1__pO 2
+# jfn StoreThemeCategoryPathView__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 13
   JS 4 JL 3
-  JS 5 J {{f:CategoryView__m_toXmlNode_1__hO/2}} JAL 4 ¤ JL 2
+  JS 5 J {{f:CategoryView__m_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 6 J {{f:jm_getCategoryInterface_0/1}} ¤ JL 2
@@ -92,7 +92,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ JL 12) ¤ JL 5
+        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ JL 12) ¤ JL 5
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

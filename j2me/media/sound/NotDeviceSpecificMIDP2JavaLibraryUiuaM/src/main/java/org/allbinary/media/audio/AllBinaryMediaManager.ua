@@ -172,7 +172,7 @@
       JS 4 J {{f:jm_getResourceAsStream_1__hS/2}} JAL 3 ¤ J {{f:ResourceUtil__s_getInstance_0/0}} []
       JX
       ⨬(Jkeep|
-        JR J {{f:jm_createPlayerFromInputStream_2__hOS/3}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ J {{f:jgetf_MIME_AUDIO_WAV/1}} ¤ J {{f:AudioContentTypeDataFactory__s_getInstance_0/0}} []) JAL 4 ¤ J {{f:MIDPUtil__s_getInstance_0/0}} []
+        JR J {{f:jm_createPlayerFromInputStream_2__hOS__xInputStream_String/3}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ J {{f:jgetf_MIME_AUDIO_WAV/1}} ¤ J {{f:AudioContentTypeDataFactory__s_getInstance_0/0}} []) JAL 4 ¤ J {{f:MIDPUtil__s_getInstance_0/0}} []
       ) JZ
     |
       JR J {{f:Manager__s_createPlayer_1__hS/1}} ¤ JL 3

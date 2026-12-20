@@ -87,7 +87,7 @@
   Jret
 )
 # jend
-# jfn StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO 6
+# jfn StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface 6
 (|2.2
   JLocals 27
   JS 8 JL 3
@@ -135,7 +135,7 @@
       ) JZ
       ⨬(Jkeep|
         JS 21 Ji ˜- ⊙(Ji J {{f:jldiv/2}} ⊂⊙(J {{f:jgetf_SCALE/1}} ¤ J {{f:StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable/1}} ¤ JL 2) ¤ JL 20) 0
-        JS 22 J {{f:jm_getInstanceWeaponLayer_8__hOIIIIIOO/9}} JAL 12 JAL 11 JAL 10 JAL 9 ˜⊂0 ⊂⊙(Ji + JLa 21 JL 17) ⊂⊙(Ji + JLa 19 JL 16) JAL 13 ¤ J {{f:StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool/1}} ¤ JL 2
+        JS 22 J {{f:jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface/9}} JAL 12 JAL 11 JAL 10 JAL 9 ˜⊂0 ⊂⊙(Ji + JLa 21 JL 17) ⊂⊙(Ji + JLa 19 JL 16) JAL 13 ¤ J {{f:StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|

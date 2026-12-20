@@ -69,11 +69,11 @@
   JS 3 J {{f:DomDocumentHelper__s_create_0/0}} []
   JX
   ⨬(Jkeep|
-    JS 4 J {{f:jm_toXmlNode_1__hO/2}} JAL 3 ¤ J {{f:UserConfigurationView__new_1/1}} ¤ J {{f:UserConfigurationDomDocumentMapping__uget_userConfigurationInterface/1}} ¤ JL 2
+    JS 4 J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 3 ¤ J {{f:UserConfigurationView__new_1/1}} ¤ J {{f:UserConfigurationDomDocumentMapping__uget_userConfigurationInterface/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 4 ¤ JL 3
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 4 ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|

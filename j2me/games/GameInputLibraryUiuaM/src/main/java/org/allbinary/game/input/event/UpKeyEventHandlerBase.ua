@@ -103,16 +103,16 @@
   Jret
 )
 # jend
-# jfn UpKeyEventHandlerBase__m_addListener_1__pO 2
+# jfn UpKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ⨬(
     Jkeep
   |
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:UpKeyEventHandlerBase__uget_list/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xPlayerGameInput/2}} JAL 4 ¤ J {{f:UpKeyEventHandlerBase__uget_list/1}} ¤ JL 2
     JX
-  ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:UpKeyEventHandlerBase__uget_list/1}} ¤ JL 2
+  ) ˜=0 J {{f:jm_contains_1__hO__xPlayerGameInput/2}} JAL 4 ¤ J {{f:UpKeyEventHandlerBase__uget_list/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -134,14 +134,14 @@
   Jret
 )
 # jend
-# jfn UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO 2
+# jfn UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:UpKeyEventHandlerBase__uget_list/1}} ¤ JL 2
+  ◌ J {{f:jm_remove_1__hO__xEventListenerInterface/2}} JAL 4 ¤ J {{f:UpKeyEventHandlerBase__uget_list/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:BasicEventHandler__m_removeListenerSingleThreaded_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -150,14 +150,14 @@
   Jret
 )
 # jend
-# jfn UpKeyEventHandlerBase__m_removeListener_1__pO 2
+# jfn UpKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:UpKeyEventHandlerBase__uget_list/1}} ¤ JL 2
+  ◌ J {{f:jm_remove_1__hO__xEventListenerInterface/2}} JAL 4 ¤ J {{f:UpKeyEventHandlerBase__uget_list/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:BasicEventHandler__m_removeListener_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -166,7 +166,7 @@
   Jret
 )
 # jend
-# jfn UpKeyEventHandlerBase__m_fireEventForInteger_1__pO 2
+# jfn UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -180,7 +180,7 @@
         JS 7 J {{f:jr_aget/2}} JAL 5 ¤ J {{f:jgetf_objectArray/1}} ¤ J {{f:UpKeyEventHandlerBase__uget_list/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
-          ◌ J {{f:jm_onUpKeyEvent_1__hO/2}} JAL 4 ¤ JL 7
+          ◌ J {{f:jm_onUpKeyEvent_1__hO__xInteger/2}} JAL 4 ¤ JL 7
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -213,7 +213,7 @@
         JS 9 J {{f:jm_get_1__hI/2}} JAL 5 ¤ J {{f:UpKeyEventHandlerBase__uget_eventListenerInterfaceList/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
-          ◌ J {{f:jm_processForInteger_2__hOO/3}} JAL 9 JAL 4 ¤ JL 2
+          ◌ J {{f:jm_processForInteger_2__hOO__xInteger_EventListenerInterface/3}} JAL 9 JAL 4 ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -247,13 +247,13 @@
   Jret
 )
 # jend
-# jfn UpKeyEventHandlerBase__m_processForInteger_2__pOO 3
+# jfn UpKeyEventHandlerBase__m_processForInteger_2__pOO__xInteger_EventListenerInterface 3
 (|2.2
   JLocals 8
   JS 5 JL 3
   JS 6 JL 4
   JS 7 JL 6
-  ◌ J {{f:jm_onUpKeyEvent_1__hO/2}} JAL 5 ¤ JL 7
+  ◌ J {{f:jm_onUpKeyEvent_1__hO__xInteger/2}} JAL 5 ¤ JL 7
   JX
   ⨬(Jkeep|
     JR 0

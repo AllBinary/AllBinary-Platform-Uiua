@@ -186,7 +186,7 @@
   Jret
 )
 # jend
-# jfn TouchScreenFactory__m_setTouchScreenType_1__pO 2
+# jfn TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType 2
 (|2.2
   JLocals 5
   JS 4 JL 3

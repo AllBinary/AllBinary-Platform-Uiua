@@ -101,7 +101,7 @@
   Jret
 )
 # jend
-# jfn DemoGameBehavior__m_pause_1__pO 2
+# jfn DemoGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -109,7 +109,7 @@
   Jret
 )
 # jend
-# jfn DemoGameBehavior__m_unPause_1__pO 2
+# jfn DemoGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -117,7 +117,7 @@
   Jret
 )
 # jend
-# jfn DemoGameBehavior__m_updateTouch_1__pO 2
+# jfn DemoGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -125,7 +125,7 @@
   Jret
 )
 # jend
-# jfn DemoGameBehavior__m_updateScreenButtonPaintable_1__pO 2
+# jfn DemoGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -137,7 +137,7 @@
   Jret
 )
 # jend
-# jfn DemoGameBehavior__m_setGameState_1__pO 2
+# jfn DemoGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -145,7 +145,7 @@
   Jret
 )
 # jend
-# jfn DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO 2
+# jfn DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -153,7 +153,7 @@
   Jret
 )
 # jend
-# jfn DemoGameBehavior__m_updateEndGameProcessor_1__pO 2
+# jfn DemoGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -161,7 +161,7 @@
   Jret
 )
 # jend
-# jfn DemoGameBehavior__m_buildGame_1__pO 2
+# jfn DemoGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -169,7 +169,7 @@
   Jret
 )
 # jend
-# jfn DemoGameBehavior__m_run_1__pO 2
+# jfn DemoGameBehavior__m_run_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -185,7 +185,7 @@
   Jret
 )
 # jend
-# jfn DemoGameBehavior__m_setHighScore_6__pOOSLZZ 7
+# jfn DemoGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean 7
 (|2.2
   JLocals 15
   JS 9 JL 3

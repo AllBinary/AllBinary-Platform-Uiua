@@ -61,7 +61,7 @@
   Jret
 )
 # jend
-# jfn TopULayerBounds__m_visit_1__pO 2
+# jfn TopULayerBounds__m_visit_1__pO__xBoundsVisitorInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

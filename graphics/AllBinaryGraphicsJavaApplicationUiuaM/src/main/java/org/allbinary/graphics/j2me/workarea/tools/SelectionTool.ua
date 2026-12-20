@@ -106,7 +106,7 @@
   Jret
 )
 # jend
-# jfn SelectionTool__m_setColor_1__pO 2
+# jfn SelectionTool__m_setColor_1__pO__xColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -134,7 +134,7 @@
   Jret
 )
 # jend
-# jfn SelectionTool__m_setPointsInterface_1__pO 2
+# jfn SelectionTool__m_setPointsInterface_1__pO__xPoints 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -176,7 +176,7 @@
   Jret
 )
 # jend
-# jfn SelectionTool__m_setFulcrumPoint_1__pO 2
+# jfn SelectionTool__m_setFulcrumPoint_1__pO__xGPoint 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -360,7 +360,7 @@
   Jret
 )
 # jend
-# jfn SelectionTool__m_paint_5__pOOOII 6
+# jfn SelectionTool__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int 6
 (|2.2
   JLocals 17
   JS 8 JL 3
@@ -396,7 +396,7 @@
   Jret
 )
 # jend
-# jfn SelectionTool__m_toDom_1__pO 2
+# jfn SelectionTool__m_toDom_1__pO__xCanvasDom 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -417,7 +417,7 @@
   Jret
 )
 # jend
-# jfn SelectionTool__m_addPoint_1__pO 2
+# jfn SelectionTool__m_addPoint_1__pO__xGPoint 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -446,7 +446,7 @@
   Jret
 )
 # jend
-# jfn SelectionTool__m_mouseClicked_3__pOII 4
+# jfn SelectionTool__m_mouseClicked_3__pOII__xMouseEvent_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -456,7 +456,7 @@
   Jret
 )
 # jend
-# jfn SelectionTool__m_mouseMoved_3__pOII 4
+# jfn SelectionTool__m_mouseMoved_3__pOII__xMouseEvent_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -466,7 +466,7 @@
   Jret
 )
 # jend
-# jfn SelectionTool__m_mouseEntered_1__pO 2
+# jfn SelectionTool__m_mouseEntered_1__pO__xMouseEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -474,7 +474,7 @@
   Jret
 )
 # jend
-# jfn SelectionTool__m_mouseExited_1__pO 2
+# jfn SelectionTool__m_mouseExited_1__pO__xMouseEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -482,7 +482,7 @@
   Jret
 )
 # jend
-# jfn SelectionTool__m_mousePressed_3__pOII 4
+# jfn SelectionTool__m_mousePressed_3__pOII__xMouseEvent_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -501,7 +501,7 @@
   Jret
 )
 # jend
-# jfn SelectionTool__m_mouseReleased_3__pOII 4
+# jfn SelectionTool__m_mouseReleased_3__pOII__xMouseEvent_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -524,7 +524,7 @@
   Jret
 )
 # jend
-# jfn SelectionTool__m_mouseDragged_3__pOII 4
+# jfn SelectionTool__m_mouseDragged_3__pOII__xMouseEvent_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -538,7 +538,7 @@
   Jret
 )
 # jend
-# jfn SelectionTool__m_keyPressed_1__pO 2
+# jfn SelectionTool__m_keyPressed_1__pO__xAwtKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -547,7 +547,7 @@
   Jret
 )
 # jend
-# jfn SelectionTool__m_keyReleased_1__pO 2
+# jfn SelectionTool__m_keyReleased_1__pO__xAwtKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -556,7 +556,7 @@
   Jret
 )
 # jend
-# jfn SelectionTool__m_keyTyped_1__pO 2
+# jfn SelectionTool__m_keyTyped_1__pO__xAwtKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3

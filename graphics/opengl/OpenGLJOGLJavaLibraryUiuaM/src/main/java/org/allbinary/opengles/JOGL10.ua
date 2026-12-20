@@ -268,14 +268,14 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glColorPointer_4__pIIIO 5
+# jfn JOGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_glColorPointer_4__hIIIO/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glColorPointer_4__hIIIO__xint_int_int_Buffer/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -283,7 +283,7 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glCompressedTexImage2D_8__pIIIIIIIO 9
+# jfn JOGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer 9
 (|2.2
   JLocals 19
   JS 11 JL 3
@@ -294,7 +294,7 @@
   JS 16 JL 8
   JS 17 JL 9
   JS 18 JL 10
-  ◌ J {{f:jm_glCompressedTexImage2D_8__hIIIIIIIO/9}} JAL 18 JAL 17 JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 JAL 11 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glCompressedTexImage2D_8__hIIIIIIIO__xint_int_int_int_int_int_int_Buffer/9}} JAL 18 JAL 17 JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 JAL 11 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -302,7 +302,7 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO 10
+# jfn JOGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer 10
 (|2.2
   JLocals 21
   JS 12 JL 3
@@ -314,7 +314,7 @@
   JS 18 JL 9
   JS 19 JL 10
   JS 20 JL 11
-  ◌ J {{f:jm_glCompressedTexSubImage2D_9__hIIIIIIIIO/10}} JAL 20 JAL 19 JAL 18 JAL 17 JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glCompressedTexSubImage2D_9__hIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer/10}} JAL 20 JAL 19 JAL 18 JAL 17 JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -372,13 +372,13 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glDeleteTextures_3__pIAI 4
+# jfn JOGL10__m_glDeleteTextures_3__pIAI__xint_intA_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glDeleteTextures_3__hIAI/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glDeleteTextures_3__hIAI__xint_intA_int/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -386,12 +386,12 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glDeleteTextures_2__pIO 3
+# jfn JOGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_glDeleteTextures_2__hIO/3}} JAL 6 JAL 5 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glDeleteTextures_2__hIO__xint_IntBuffer/3}} JAL 6 JAL 5 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -474,14 +474,14 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glDrawElements_4__pIIIO 5
+# jfn JOGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_glDrawElements_4__hIIIO/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glDrawElements_4__hIIIO__xint_int_int_Buffer/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -548,13 +548,13 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glFogfv_3__pIAI 4
+# jfn JOGL10__m_glFogfv_3__pIAI__xint_floatA_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glFogfv_3__hIAI/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glFogfv_3__hIAI__xint_floatA_int/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -562,12 +562,12 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glFogfv_2__pIO 3
+# jfn JOGL10__m_glFogfv_2__pIO__xint_FloatBuffer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_glFogfv_2__hIO/3}} JAL 6 JAL 5 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glFogfv_2__hIO__xint_FloatBuffer/3}} JAL 6 JAL 5 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -604,13 +604,13 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glGenTextures_3__pIAI 4
+# jfn JOGL10__m_glGenTextures_3__pIAI__xint_intA_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glGenTextures_3__hIAI/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glGenTextures_3__hIAI__xint_intA_int/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -618,12 +618,12 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glGenTextures_2__pIO 3
+# jfn JOGL10__m_glGenTextures_2__pIO__xint_IntBuffer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_glGenTextures_2__hIO/3}} JAL 6 JAL 5 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glGenTextures_2__hIO__xint_IntBuffer/3}} JAL 6 JAL 5 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -641,13 +641,13 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glGetIntegerv_3__pIAI 4
+# jfn JOGL10__m_glGetIntegerv_3__pIAI__xint_intA_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glGetIntegerv_3__hIAI/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glGetIntegerv_3__hIAI__xint_intA_int/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -655,12 +655,12 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glGetIntegerv_2__pIO 3
+# jfn JOGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_glGetIntegerv_2__hIO/3}} JAL 6 JAL 5 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glGetIntegerv_2__hIO__xint_IntBuffer/3}} JAL 6 JAL 5 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -705,13 +705,13 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glLightModelfv_3__pIAI 4
+# jfn JOGL10__m_glLightModelfv_3__pIAI__xint_floatA_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glLightModelfv_3__hIAI/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glLightModelfv_3__hIAI__xint_floatA_int/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -719,12 +719,12 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glLightModelfv_2__pIO 3
+# jfn JOGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_glLightModelfv_2__hIO/3}} JAL 6 JAL 5 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glLightModelfv_2__hIO__xint_FloatBuffer/3}} JAL 6 JAL 5 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -746,14 +746,14 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glLightfv_4__pIIAI 5
+# jfn JOGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_glLightfv_4__hIIAI/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glLightfv_4__hIIAI__xint_int_floatA_int/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -761,13 +761,13 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glLightfv_3__pIIO 4
+# jfn JOGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glLightfv_3__hIIO/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glLightfv_3__hIIO__xint_int_FloatBuffer/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -798,12 +798,12 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glLoadMatrixf_2__pAI 3
+# jfn JOGL10__m_glLoadMatrixf_2__pAI__xfloatA_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_glLoadMatrixf_2__hAI/3}} JAL 6 JAL 5 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glLoadMatrixf_2__hAI__xfloatA_int/3}} JAL 6 JAL 5 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -811,11 +811,11 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glLoadMatrixf_1__pO 2
+# jfn JOGL10__m_glLoadMatrixf_1__pO__xFloatBuffer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_glLoadMatrixf_1__hO/2}} JAL 4 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glLoadMatrixf_1__hO__xFloatBuffer/2}} JAL 4 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -849,14 +849,14 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glMaterialfv_4__pIIAI 5
+# jfn JOGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_glMaterialfv_4__hIIAI/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glMaterialfv_4__hIIAI__xint_int_floatA_int/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -864,13 +864,13 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glMaterialfv_3__pIIO 4
+# jfn JOGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glMaterialfv_3__hIIO/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glMaterialfv_3__hIIO__xint_int_FloatBuffer/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -890,12 +890,12 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glMultMatrixf_2__pAI 3
+# jfn JOGL10__m_glMultMatrixf_2__pAI__xfloatA_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_glMultMatrixf_2__hAI/3}} JAL 6 JAL 5 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glMultMatrixf_2__hAI__xfloatA_int/3}} JAL 6 JAL 5 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -903,11 +903,11 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glMultMatrixf_1__pO 2
+# jfn JOGL10__m_glMultMatrixf_1__pO__xFloatBuffer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_glMultMatrixf_1__hO/2}} JAL 4 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glMultMatrixf_1__hO__xFloatBuffer/2}} JAL 4 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -945,13 +945,13 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glNormalPointer_3__pIIO 4
+# jfn JOGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glNormalPointer_3__hIIO/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glNormalPointer_3__hIIO__xint_int_Buffer/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1036,7 +1036,7 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glReadPixels_7__pIIIIIIO 8
+# jfn JOGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer 8
 (|2.2
   JLocals 17
   JS 10 JL 3
@@ -1046,7 +1046,7 @@
   JS 14 JL 7
   JS 15 JL 8
   JS 16 JL 9
-  ◌ J {{f:jm_glReadPixels_7__hIIIIIIO/8}} JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 JAL 11 JAL 10 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glReadPixels_7__hIIIIIIO__xint_int_int_int_int_int_Buffer/8}} JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 JAL 11 JAL 10 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1192,14 +1192,14 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glTexCoordPointer_4__pIIIO 5
+# jfn JOGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_glTexCoordPointer_4__hIIIO/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glTexCoordPointer_4__hIIIO__xint_int_int_Buffer/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1221,14 +1221,14 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glTexEnvfv_4__pIIAI 5
+# jfn JOGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_glTexEnvfv_4__hIIAI/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glTexEnvfv_4__hIIAI__xint_int_floatA_int/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1236,13 +1236,13 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glTexEnvfv_3__pIIO 4
+# jfn JOGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glTexEnvfv_3__hIIO/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glTexEnvfv_3__hIIO__xint_int_FloatBuffer/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1250,7 +1250,7 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glTexImage2D_9__pIIIIIIIIO 10
+# jfn JOGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer 10
 (|2.2
   JLocals 21
   JS 12 JL 3
@@ -1262,7 +1262,7 @@
   JS 18 JL 9
   JS 19 JL 10
   JS 20 JL 11
-  ◌ J {{f:jm_glTexImage2D_9__hIIIIIIIIO/10}} JAL 20 JAL 19 JAL 18 JAL 17 JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glTexImage2D_9__hIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer/10}} JAL 20 JAL 19 JAL 18 JAL 17 JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1298,7 +1298,7 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glTexSubImage2D_9__pIIIIIIIIO 10
+# jfn JOGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer 10
 (|2.2
   JLocals 21
   JS 12 JL 3
@@ -1310,7 +1310,7 @@
   JS 18 JL 9
   JS 19 JL 10
   JS 20 JL 11
-  ◌ J {{f:jm_glTexSubImage2D_9__hIIIIIIIIO/10}} JAL 20 JAL 19 JAL 18 JAL 17 JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glTexSubImage2D_9__hIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer/10}} JAL 20 JAL 19 JAL 18 JAL 17 JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1332,14 +1332,14 @@
   Jret
 )
 # jend
-# jfn JOGL10__m_glVertexPointer_4__pIIIO 5
+# jfn JOGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_glVertexPointer_4__hIIIO/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
+  ◌ J {{f:jm_glVertexPointer_4__hIIIO__xint_int_int_Buffer/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL10__uget_gl10/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

@@ -119,7 +119,7 @@
   Jret
 )
 # jend
-# jfn TouchButtonFactory__m_toggle_2__pZO 3
+# jfn TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -145,7 +145,7 @@
   Jret
 )
 # jend
-# jfn TouchButtonFactory__m_setList_1__pO 2
+# jfn TouchButtonFactory__m_setList_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 5
   JS 4 JL 3

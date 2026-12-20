@@ -75,11 +75,11 @@
           JX
         ) ≠0 J {{f:jm_isFeature_1__hU/2}} ⊂⊙(J {{f:jgetf_NO_ORIENTATION/1}} ¤ JL 3) ¤ J {{f:Features__s_getInstance_0/0}} []
       |
-        ◌ J {{f:jm_setCompleteMotionGestureInputEventListener_1__hO/2}} ⊂⊙(J {{f:SingleKeyPressGameKeyFromMotionGestureEventListener__new_0/0}} []) ¤ J {{f:AccelerometerSensorFactory__s_getInstance_0/0}} []
+        ◌ J {{f:jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener/2}} ⊂⊙(J {{f:SingleKeyPressGameKeyFromMotionGestureEventListener__new_0/0}} []) ¤ J {{f:AccelerometerSensorFactory__s_getInstance_0/0}} []
         JX
       ) ≠0 J {{f:jm_isFeature_1__hU/2}} ⊂⊙(J {{f:jgetf_SIMULATED_ORIENTATION_SENSORS/1}} ¤ JL 3) ¤ J {{f:Features__s_getInstance_0/0}} []
     |
-      ◌ J {{f:jm_setCompleteMotionGestureInputEventListener_1__hO/2}} ⊂⊙(J {{f:SingleKeyPressGameKeyFromMotionGestureEventListener__new_0/0}} []) ¤ J {{f:AccelerometerSensorFactory__s_getInstance_0/0}} []
+      ◌ J {{f:jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener/2}} ⊂⊙(J {{f:SingleKeyPressGameKeyFromMotionGestureEventListener__new_0/0}} []) ¤ J {{f:AccelerometerSensorFactory__s_getInstance_0/0}} []
       JX
     ) ≠0 J {{f:jm_isFeature_1__hU/2}} ⊂⊙(J {{f:jgetf_ORIENTATION_SENSORS/1}} ¤ JL 3) ¤ J {{f:Features__s_getInstance_0/0}} []
   ) JZ

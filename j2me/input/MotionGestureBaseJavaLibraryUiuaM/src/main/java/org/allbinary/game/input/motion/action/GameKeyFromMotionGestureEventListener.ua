@@ -68,7 +68,7 @@
   Jret
 )
 # jend
-# jfn GameKeyFromMotionGestureEventListener__m_onEvent_1__pO 2
+# jfn GameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -80,7 +80,7 @@
   Jret
 )
 # jend
-# jfn GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO 2
+# jfn GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -103,7 +103,7 @@
           ⨬(
             Jkeep
           |
-            ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 6 ¤ J {{f:DownGameKeyEventHandler__s_getInstance_0/0}} []
+            ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 6 ¤ J {{f:DownGameKeyEventHandler__s_getInstance_0/0}} []
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) ⨬(Jno|≠ ⊙(J {{f:GameKeyEvent__sget_NONE/0}} []) JL 6) ≠ 0 JL 6
         ) JZ

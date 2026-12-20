@@ -75,11 +75,11 @@
   Jret
 )
 # jend
-# jfn CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO 2
+# jfn CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_setForegroundBasicColorP_1__hO/2}} JAL 4 ¤ J {{f:jm_getTextFieldItem_0/1}} ¤ J {{f:CustomTextBoxIndexedAnimation__uget_customTextBox/1}} ¤ JL 2
+  ◌ J {{f:jm_setForegroundBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ J {{f:jm_getTextFieldItem_0/1}} ¤ J {{f:CustomTextBoxIndexedAnimation__uget_customTextBox/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -87,11 +87,11 @@
   Jret
 )
 # jend
-# jfn CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO 2
+# jfn CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_setBackgroundBasicColorP_1__hO/2}} JAL 4 ¤ J {{f:jm_getTextFieldItem_0/1}} ¤ J {{f:CustomTextBoxIndexedAnimation__uget_customTextBox/1}} ¤ JL 2
+  ◌ J {{f:jm_setBackgroundBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ J {{f:jm_getTextFieldItem_0/1}} ¤ J {{f:CustomTextBoxIndexedAnimation__uget_customTextBox/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO 3
+# jfn CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -113,7 +113,7 @@
   Jret
 )
 # jend
-# jfn CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO 2
+# jfn CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -185,13 +185,13 @@
   Jret
 )
 # jend
-# jfn CustomTextBoxIndexedAnimation__m_paintXY_3__pOII 4
+# jfn CustomTextBoxIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_paintXY_3__hOII/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:CustomTextBoxIndexedAnimation__uget_customTextBox/1}} ¤ JL 2
+  ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:CustomTextBoxIndexedAnimation__uget_customTextBox/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -199,7 +199,7 @@
   Jret
 )
 # jend
-# jfn CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII 5
+# jfn CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3

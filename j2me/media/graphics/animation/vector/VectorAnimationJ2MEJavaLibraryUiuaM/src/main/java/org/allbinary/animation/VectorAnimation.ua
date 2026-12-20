@@ -93,11 +93,11 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:VectorAnimation__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setPoints_1__hA/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:jm_setPoints_1__hA__xintAAA/2}} JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 7 ¤ JL 2
+    ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 7 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -119,13 +119,13 @@
   Jret
 )
 # jend
-# jfn VectorAnimation__m_setBasicColorP_1__pO 2
+# jfn VectorAnimation__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 0
   ⨬(Jkeep|JS 5 1) ⨬(≠ ⊙(J {{f:jm_intValue_0/1}} ¤ JL 4) J {{f:jm_intValue_0/1}} ¤ J {{f:jm_getBasicColorP_0/1}} ¤ JL 2|Jyes) ˜= 0 J {{f:jm_getBasicColorP_0/1}} ¤ JL 2
-  ◌ J {{f:IndexedAnimation__m_setBasicColorP_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(
@@ -141,13 +141,13 @@
   Jret
 )
 # jend
-# jfn VectorAnimation__m_changeBasicColor_1__pO 2
+# jfn VectorAnimation__m_changeBasicColor_1__pO__xBasicColor 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 0
   ⨬(Jkeep|JS 5 1) ⨬(≠ ⊙(J {{f:jm_intValue_0/1}} ¤ JL 4) J {{f:jm_intValue_0/1}} ¤ J {{f:jm_getChangeBasicColor_0/1}} ¤ JL 2|Jyes) ˜= 0 J {{f:jm_getChangeBasicColor_0/1}} ¤ JL 2
-  ◌ J {{f:IndexedAnimation__m_changeBasicColor_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(
@@ -230,7 +230,7 @@
   Jret
 )
 # jend
-# jfn VectorAnimation__m_setSequence_1__pA 2
+# jfn VectorAnimation__m_setSequence_1__pA__xintA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -270,7 +270,7 @@
   Jret
 )
 # jend
-# jfn VectorAnimation__m_paintVectors_3__pOII 4
+# jfn VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 17
   JS 6 JL 3
@@ -337,7 +337,7 @@
   Jret
 )
 # jend
-# jfn VectorAnimation__m_paintXY_3__pOII 4
+# jfn VectorAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -346,7 +346,7 @@
   ◌ J {{f:jm_setBasicColorP_2__hOU/3}} ⊂⊙(J {{f:VectorAnimation__uget_basicColor/1}} ¤ JL 2) JAL 6 ¤ J {{f:VectorAnimation__uget_basicSetColorUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_paintVectors_3__hOII/4}} JAL 8 JAL 7 JAL 6 ¤ JL 2
+    ◌ J {{f:jm_paintVectors_3__hOII__xGraphics_int_int/4}} JAL 8 JAL 7 JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -388,7 +388,7 @@
   Jret
 )
 # jend
-# jfn VectorAnimation__m_setPoints_1__pA 2
+# jfn VectorAnimation__m_setPoints_1__pA__xintAAA 2
 (|2.2
   JLocals 5
   JS 4 JL 3

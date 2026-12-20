@@ -102,14 +102,14 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glBufferData_4__pIIOI 5
+# jfn JOGL11__m_glBufferData_4__pIIOI__xint_int_Buffer_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_glBufferData_4__hIIOI/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glBufferData_4__hIIOI__xint_int_Buffer_int/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -117,14 +117,14 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glBufferSubData_4__pIIIO 5
+# jfn JOGL11__m_glBufferSubData_4__pIIIO__xint_int_int_Buffer 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_glBufferSubData_4__hIIIO/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glBufferSubData_4__hIIIO__xint_int_int_Buffer/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -132,13 +132,13 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glClipPlanef_3__pIAI 4
+# jfn JOGL11__m_glClipPlanef_3__pIAI__xint_floatA_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glClipPlanef_3__hIAI/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glClipPlanef_3__hIAI__xint_floatA_int/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -146,12 +146,12 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glClipPlanef_2__pIO 3
+# jfn JOGL11__m_glClipPlanef_2__pIO__xint_FloatBuffer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_glClipPlanef_2__hIO/3}} JAL 6 JAL 5 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glClipPlanef_2__hIO__xint_FloatBuffer/3}} JAL 6 JAL 5 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -189,13 +189,13 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glDeleteBuffers_3__pIAI 4
+# jfn JOGL11__m_glDeleteBuffers_3__pIAI__xint_intA_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glDeleteBuffers_3__hIAI/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glDeleteBuffers_3__hIAI__xint_intA_int/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -203,12 +203,12 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glDeleteBuffers_2__pIO 3
+# jfn JOGL11__m_glDeleteBuffers_2__pIO__xint_IntBuffer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_glDeleteBuffers_2__hIO/3}} JAL 6 JAL 5 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glDeleteBuffers_2__hIO__xint_IntBuffer/3}} JAL 6 JAL 5 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -231,13 +231,13 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glGenBuffers_3__pIAI 4
+# jfn JOGL11__m_glGenBuffers_3__pIAI__xint_intA_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glGenBuffers_3__hIAI/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glGenBuffers_3__hIAI__xint_intA_int/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -245,12 +245,12 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glGenBuffers_2__pIO 3
+# jfn JOGL11__m_glGenBuffers_2__pIO__xint_IntBuffer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_glGenBuffers_2__hIO/3}} JAL 6 JAL 5 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glGenBuffers_2__hIO__xint_IntBuffer/3}} JAL 6 JAL 5 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -258,14 +258,14 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glGetBufferParameteriv_4__pIIAI 5
+# jfn JOGL11__m_glGetBufferParameteriv_4__pIIAI__xint_int_intA_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_glGetBufferParameteriv_4__hIIAI/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glGetBufferParameteriv_4__hIIAI__xint_int_intA_int/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -273,13 +273,13 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glGetBufferParameteriv_3__pIIO 4
+# jfn JOGL11__m_glGetBufferParameteriv_3__pIIO__xint_int_IntBuffer 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glGetBufferParameteriv_3__hIIO/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glGetBufferParameteriv_3__hIIO__xint_int_IntBuffer/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -287,13 +287,13 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glGetClipPlanef_3__pIAI 4
+# jfn JOGL11__m_glGetClipPlanef_3__pIAI__xint_floatA_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glGetClipPlanef_3__hIAI/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glGetClipPlanef_3__hIAI__xint_floatA_int/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -301,12 +301,12 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glGetClipPlanef_2__pIO 3
+# jfn JOGL11__m_glGetClipPlanef_2__pIO__xint_FloatBuffer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_glGetClipPlanef_2__hIO/3}} JAL 6 JAL 5 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glGetClipPlanef_2__hIO__xint_FloatBuffer/3}} JAL 6 JAL 5 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -314,13 +314,13 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glGetFloatv_3__pIAI 4
+# jfn JOGL11__m_glGetFloatv_3__pIAI__xint_floatA_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glGetFloatv_3__hIAI/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glGetFloatv_3__hIAI__xint_floatA_int/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -328,12 +328,12 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glGetFloatv_2__pIO 3
+# jfn JOGL11__m_glGetFloatv_2__pIO__xint_FloatBuffer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_glGetFloatv_2__hIO/3}} JAL 6 JAL 5 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glGetFloatv_2__hIO__xint_FloatBuffer/3}} JAL 6 JAL 5 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -341,14 +341,14 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glGetLightfv_4__pIIAI 5
+# jfn JOGL11__m_glGetLightfv_4__pIIAI__xint_int_floatA_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_glGetLightfv_4__hIIAI/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glGetLightfv_4__hIIAI__xint_int_floatA_int/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -356,13 +356,13 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glGetLightfv_3__pIIO 4
+# jfn JOGL11__m_glGetLightfv_3__pIIO__xint_int_FloatBuffer 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glGetLightfv_3__hIIO/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glGetLightfv_3__hIIO__xint_int_FloatBuffer/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -370,14 +370,14 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glGetMaterialfv_4__pIIAI 5
+# jfn JOGL11__m_glGetMaterialfv_4__pIIAI__xint_int_floatA_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_glGetMaterialfv_4__hIIAI/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glGetMaterialfv_4__hIIAI__xint_int_floatA_int/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -385,13 +385,13 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glGetMaterialfv_3__pIIO 4
+# jfn JOGL11__m_glGetMaterialfv_3__pIIO__xint_int_FloatBuffer 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glGetMaterialfv_3__hIIO/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glGetMaterialfv_3__hIIO__xint_int_FloatBuffer/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -399,14 +399,14 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glGetTexEnviv_4__pIIAI 5
+# jfn JOGL11__m_glGetTexEnviv_4__pIIAI__xint_int_intA_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_glGetTexEnviv_4__hIIAI/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glGetTexEnviv_4__hIIAI__xint_int_intA_int/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -414,13 +414,13 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glGetTexEnviv_3__pIIO 4
+# jfn JOGL11__m_glGetTexEnviv_3__pIIO__xint_int_IntBuffer 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glGetTexEnviv_3__hIIO/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glGetTexEnviv_3__hIIO__xint_int_IntBuffer/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -428,14 +428,14 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glGetTexParameterfv_4__pIIAI 5
+# jfn JOGL11__m_glGetTexParameterfv_4__pIIAI__xint_int_floatA_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_glGetTexParameterfv_4__hIIAI/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glGetTexParameterfv_4__hIIAI__xint_int_floatA_int/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -443,13 +443,13 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glGetTexParameterfv_3__pIIO 4
+# jfn JOGL11__m_glGetTexParameterfv_3__pIIO__xint_int_FloatBuffer 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glGetTexParameterfv_3__hIIO/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glGetTexParameterfv_3__hIIO__xint_int_FloatBuffer/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -457,14 +457,14 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glGetTexParameteriv_4__pIIAI 5
+# jfn JOGL11__m_glGetTexParameteriv_4__pIIAI__xint_int_intA_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_glGetTexParameteriv_4__hIIAI/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glGetTexParameteriv_4__hIIAI__xint_int_intA_int/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -472,13 +472,13 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glGetTexParameteriv_3__pIIO 4
+# jfn JOGL11__m_glGetTexParameteriv_3__pIIO__xint_int_IntBuffer 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glGetTexParameteriv_3__hIIO/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glGetTexParameteriv_3__hIIO__xint_int_IntBuffer/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -546,13 +546,13 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glPointParameterfv_3__pIAI 4
+# jfn JOGL11__m_glPointParameterfv_3__pIAI__xint_floatA_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glPointParameterfv_3__hIAI/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glPointParameterfv_3__hIAI__xint_floatA_int/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -560,12 +560,12 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glPointParameterfv_2__pIO 3
+# jfn JOGL11__m_glPointParameterfv_2__pIO__xint_FloatBuffer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_glPointParameterfv_2__hIO/3}} JAL 6 JAL 5 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glPointParameterfv_2__hIO__xint_FloatBuffer/3}} JAL 6 JAL 5 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -602,14 +602,14 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glTexEnviv_4__pIIAI 5
+# jfn JOGL11__m_glTexEnviv_4__pIIAI__xint_int_intA_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_glTexEnviv_4__hIIAI/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glTexEnviv_4__hIIAI__xint_int_intA_int/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -617,13 +617,13 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glTexEnviv_3__pIIO 4
+# jfn JOGL11__m_glTexEnviv_3__pIIO__xint_int_IntBuffer 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glTexEnviv_3__hIIO/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glTexEnviv_3__hIIO__xint_int_IntBuffer/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -631,14 +631,14 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glTexParameterfv_4__pIIAI 5
+# jfn JOGL11__m_glTexParameterfv_4__pIIAI__xint_int_floatA_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_glTexParameterfv_4__hIIAI/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glTexParameterfv_4__hIIAI__xint_int_floatA_int/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -646,13 +646,13 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glTexParameterfv_3__pIIO 4
+# jfn JOGL11__m_glTexParameterfv_3__pIIO__xint_int_FloatBuffer 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glTexParameterfv_3__hIIO/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glTexParameterfv_3__hIIO__xint_int_FloatBuffer/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -674,14 +674,14 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glTexParameteriv_4__pIIAI 5
+# jfn JOGL11__m_glTexParameteriv_4__pIIAI__xint_int_intA_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_glTexParameteriv_4__hIIAI/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glTexParameteriv_4__hIIAI__xint_int_intA_int/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -689,13 +689,13 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glTexParameteriv_3__pIIO 4
+# jfn JOGL11__m_glTexParameteriv_3__pIIO__xint_int_IntBuffer 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_glTexParameteriv_3__hIIO/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glTexParameteriv_3__hIIO__xint_int_IntBuffer/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -703,14 +703,14 @@
   Jret
 )
 # jend
-# jfn JOGL11__m_glTexParameterxv_4__pIIAI 5
+# jfn JOGL11__m_glTexParameterxv_4__pIIAI__xint_int_intA_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_glTexParameteriv_4__hIIAI/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
+  ◌ J {{f:jm_glTexParameteriv_4__hIIAI__xint_int_intA_int/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:JOGL11__uget_gl11/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

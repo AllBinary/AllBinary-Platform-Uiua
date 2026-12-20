@@ -146,11 +146,11 @@
   Jret
 )
 # jend
-# jfn IndexedBasicArrayListCache__m_addObject_1__pO 2
+# jfn IndexedBasicArrayListCache__m_addObject_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:IndexedBasicArrayListCache__uget_list/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xAny/2}} JAL 4 ¤ J {{f:IndexedBasicArrayListCache__uget_list/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -158,11 +158,11 @@
   Jret
 )
 # jend
-# jfn IndexedBasicArrayListCache__m_add_1__pO 2
+# jfn IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:IndexedBasicArrayListCache__uget_list/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xCacheableInterface/2}} JAL 4 ¤ J {{f:IndexedBasicArrayListCache__uget_list/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -170,7 +170,7 @@
   Jret
 )
 # jend
-# jfn IndexedBasicArrayListCache__m_addArray_1__pA 2
+# jfn IndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA 2
 (|2.2
   JLocals 5
   JS 4 JL 3

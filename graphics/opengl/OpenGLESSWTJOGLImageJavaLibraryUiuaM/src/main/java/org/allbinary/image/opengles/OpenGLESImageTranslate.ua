@@ -89,14 +89,14 @@
   Jret
 )
 # jend
-# jfn OpenGLESImageTranslate__m_translate_4__pOODD 5
+# jfn OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_translate_3__hODD/4}} JAL 10 JAL 9 JAL 7 ¤ J {{f:jgetf_imageProcessor/1}} ¤ JL 8
+  ◌ J {{f:jm_translate_3__hODD__xGL10_float_float/4}} JAL 10 JAL 9 JAL 7 ¤ J {{f:jgetf_imageProcessor/1}} ¤ JL 8
   JX
   ⨬(Jkeep|
     JR 0
@@ -104,7 +104,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESImageTranslate__m_translate2_2__pOO 3
+# jfn OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage 3
 (|2.2
   JLocals 7
   JS 5 JL 3

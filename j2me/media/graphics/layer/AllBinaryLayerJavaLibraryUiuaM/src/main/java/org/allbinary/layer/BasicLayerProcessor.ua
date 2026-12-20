@@ -88,23 +88,23 @@
   Jret
 )
 # jend
-# jfn BasicLayerProcessor__m_add_1__pO 2
+# jfn BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ⨬(
     Jkeep
   |
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:BasicLayerProcessor__uget_list/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ J {{f:BasicLayerProcessor__uget_list/1}} ¤ JL 2
     JX
-  ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:BasicLayerProcessor__uget_list/1}} ¤ JL 2
+  ) ˜=0 J {{f:jm_contains_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ J {{f:BasicLayerProcessor__uget_list/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn BasicLayerProcessor__m_process_1__pO 2
+# jfn BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager 2
 (|2.2
   JLocals 5
   JS 4 JL 3

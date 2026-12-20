@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO 2
+# jfn InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO__xHelperTag 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -141,7 +141,7 @@
   Jret
 )
 # jend
-# jfn InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO 2
+# jfn InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO__xHelperTag 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -193,7 +193,7 @@
   Jret
 )
 # jend
-# jfn InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO 2
+# jfn InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO__xHelperTag 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -245,7 +245,7 @@
   Jret
 )
 # jend
-# jfn InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO 2
+# jfn InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO__xAny 2
 (|2.2
   JLocals 6
   JS 4 JL 3

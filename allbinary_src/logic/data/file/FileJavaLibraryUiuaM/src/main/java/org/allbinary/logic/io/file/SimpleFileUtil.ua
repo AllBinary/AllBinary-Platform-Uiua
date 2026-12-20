@@ -147,20 +147,20 @@
   Jret
 )
 # jend
-# jfn SimpleFileUtil__m_loadFileAsList_3__pOIA 4
+# jfn SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  JR J {{f:jm_loadFileAsListReturnLine_4__hOIAI/5}} ˜⊂0 JAL 8 JAL 7 JAL 6 ¤ JL 2
+  JR J {{f:jm_loadFileAsListReturnLine_4__hOIAI__xInputStream_int_byteA_int/5}} ˜⊂0 JAL 8 JAL 7 JAL 6 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI 5
+# jfn SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int 5
 (|2.2
   JLocals 20
   JS 7 JL 3
@@ -178,11 +178,11 @@
       JS 13 J {{f:ByteArrayOutputStream__new_1/1}} ¤ JL 8
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
-        JS 12 J {{f:jm_getByteArray_3__hOOA/4}} JAL 9 JAL 13 JAL 7 ¤ J {{f:SimpleFileUtil__uget_streamUtil/1}} ¤ JL 2
+        JS 12 J {{f:jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA/4}} JAL 9 JAL 13 JAL 7 ¤ J {{f:SimpleFileUtil__uget_streamUtil/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_close_1__hO/2}} JAL 7 ¤ J {{f:SimpleFileUtil__uget_streamUtil/1}} ¤ JL 2
+        ◌ J {{f:jm_close_1__hO__xInputStream/2}} JAL 7 ¤ J {{f:SimpleFileUtil__uget_streamUtil/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -196,7 +196,7 @@
     |
       JS 14 JG {{g:jexc}}
       JGS {{g:jexc}} 0
-      ◌ J {{f:jm_close_1__hO/2}} JAL 7 ¤ J {{f:SimpleFileUtil__uget_streamUtil/1}} ¤ JL 2
+      ◌ J {{f:jm_close_1__hO__xInputStream/2}} JAL 7 ¤ J {{f:SimpleFileUtil__uget_streamUtil/1}} ¤ JL 2
       JX
       ⨬(Jkeep|
         ◌ J {{f:jm_put_4__hSOSU/5}} JAL 14 ⊂⊙(J {{f:jgetf_ADD/1}} ¤ J {{f:SimpleFileUtil__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jgetf_EXCEPTION/1}} ¤ J {{f:SimpleFileUtil__uget_commonStrings/1}} ¤ JL 2) ¤ J {{f:SimpleFileUtil__uget_logUtil/1}} ¤ JL 2
@@ -248,7 +248,7 @@
   Jret
 )
 # jend
-# jfn SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA 2
+# jfn SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA 2
 (|2.2
   JLocals 9
   JS 4 JL 3

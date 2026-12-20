@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn ZipFileUtil__m_create_2__pSO 3
+# jfn ZipFileUtil__m_create_2__pSO__xString_BasicArrayList 3
 (|2.2
   JLocals 19
   JS 5 JL 3
@@ -119,7 +119,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 8 J {{f:ZipOutputStream__new_1/1}} ¤ J {{f:AbFileOutputStream__s_createFromAbFile_1__hO/1}} ¤ JL 7
+      JS 8 J {{f:ZipOutputStream__new_1/1}} ¤ J {{f:AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile/1}} ¤ JL 7
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -176,14 +176,14 @@
               ) JZ
               ⨬(Jkeep|
                 ⍢(
-                  JS 12 J {{f:AbFileInputStream__s_createFromAbFile_1__hO/1}} ¤ JL 17
+                  JS 12 J {{f:AbFileInputStream__s_createFromAbFile_1__hO__xAbFile/1}} ¤ JL 17
                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                   ⨬(Jkeep|
-                    ◌ J {{f:jm_putNextEntry_1__hO/2}} ⊂⊙(J {{f:ZipEntry__new_1/1}} ¤ J {{f:jm_getPath_0/1}} ¤ JL 17) ¤ JL 8
+                    ◌ J {{f:jm_putNextEntry_1__hO__xZipEntry/2}} ⊂⊙(J {{f:ZipEntry__new_1/1}} ¤ J {{f:jm_getPath_0/1}} ¤ JL 17) ¤ JL 8
                     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                   ) JZ
                   ⨬(Jkeep|
-                    ◌ J {{f:jm_get_3__hOOA/4}} JAL 11 JAL 8 JAL 12 ¤ JL 9
+                    ◌ J {{f:jm_get_3__hOOA__xAbFileInputStream_ZipOutputStream_byteA/4}} JAL 11 JAL 8 JAL 12 ¤ JL 9
                     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                   ) JZ
                   ⨬(Jkeep|
@@ -191,7 +191,7 @@
                     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                   ) JZ
                   ⨬(Jkeep|
-                    ◌ J {{f:jm_close_1__hO/2}} JAL 12 ¤ JL 9
+                    ◌ J {{f:jm_close_1__hO__xAbFileInputStream/2}} JAL 12 ¤ JL 9
                     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                   ) JZ
                   ⨬(Jkeep|
@@ -226,7 +226,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_close_1__hO/2}} JAL 8 ¤ JL 9
+      ◌ J {{f:jm_close_1__hO__xZipOutputStream/2}} JAL 8 ¤ JL 9
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -252,7 +252,7 @@
   Jret
 )
 # jend
-# jfn ZipFileUtil__m_unzip_3__pSOS 4
+# jfn ZipFileUtil__m_unzip_3__pSOS__xString_AbFile_String 4
 (|2.2
   JLocals 18
   JS 6 JL 3
@@ -263,7 +263,7 @@
   ⨬(Jkeep|
     JS 10 0
     ⍢(
-      JS 10 J {{f:ZipInputStream__new_1/1}} ¤ J {{f:AbFileInputStream__s_createFromAbFile_1__hO/1}} ¤ JL 7
+      JS 10 J {{f:ZipInputStream__new_1/1}} ¤ J {{f:AbFileInputStream__s_createFromAbFile_1__hO__xAbFile/1}} ¤ JL 7
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
         JS 11 0
@@ -323,11 +323,11 @@
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
               ⨬(Jkeep|
-                JS 16 J {{f:jm_getInstanceForAbFile_1__hO/2}} JAL 15 ¤ J {{f:DataOutputStreamFactory__s_getInstance_0/0}} []
+                JS 16 J {{f:jm_getInstanceForAbFile_1__hO__xAbFile/2}} JAL 15 ¤ J {{f:DataOutputStreamFactory__s_getInstance_0/0}} []
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
               ⨬(Jkeep|
-                ◌ J {{f:jm_write_3__hOOA/4}} JAL 9 JAL 16 JAL 10 ¤ JL 13
+                ◌ J {{f:jm_write_3__hOOA__xZipInputStream_AbDataOutputStream_byteA/4}} JAL 9 JAL 16 JAL 10 ¤ JL 13
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
             |
@@ -351,7 +351,7 @@
     JCB
     JS 17 JG {{g:jexc}}
     JGS {{g:jexc}} 0
-    ◌ J {{f:jm_close_1__hO/2}} JAL 10 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
+    ◌ J {{f:jm_close_1__hO__xZipInputStream/2}} JAL 10 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|

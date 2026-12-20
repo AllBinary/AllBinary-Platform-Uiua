@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn BasicDirectionAIHelper__m_getAIKeyPressed_1__pO 2
+# jfn BasicDirectionAIHelper__m_getAIKeyPressed_1__pO__xInteger 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -105,7 +105,7 @@
   Jret
 )
 # jend
-# jfn BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO 2
+# jfn BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO__xDirection 2
 (|2.2
   JLocals 8
   JS 4 JL 3

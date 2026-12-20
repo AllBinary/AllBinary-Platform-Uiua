@@ -89,7 +89,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 5 J {{f:jm_addImage_1__hO/2}} JAL 5 ¤ JL 6
+    JS 5 J {{f:jm_addImage_1__hO__xImage/2}} JAL 5 ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|

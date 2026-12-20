@@ -321,7 +321,7 @@
   Jret
 )
 # jend
-# jfn Email__m_init_8__pSOAAAASA 9
+# jfn Email__m_init_8__pSOAAAASA__xString_Authenticator_InternetAddressA_InternetAddressA_InternetAddressA_InternetAddressA_String_MimeBodyPartA 9
 (|2.2
   JLocals 26
   JS 11 JL 3
@@ -411,7 +411,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_setDebugOut_1__hO/2}} JAL 22 ¤ JL 21
+        ◌ J {{f:jm_setDebugOut_1__hO__xPrintStream/2}} JAL 22 ¤ JL 21
         JX
       ) JZ
     ) ≠0 J {{f:Email__uget_isDebug/1}} ¤ JL 2
@@ -421,19 +421,19 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addFrom_1__hA/2}} JAL 13 ¤ J {{f:Email__uget_msg/1}} ¤ JL 2
+    ◌ J {{f:jm_addFrom_1__hA__xInternetAddressA/2}} JAL 13 ¤ J {{f:Email__uget_msg/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setRecipients_2__hSA/3}} JAL 14 ⊂⊙(J {{f:jgetf_TO/1}} ¤ J {{f:Message__sget_RecipientType/0}} []) ¤ J {{f:Email__uget_msg/1}} ¤ JL 2
+    ◌ J {{f:jm_setRecipients_2__hSA__xString_InternetAddressA/3}} JAL 14 ⊂⊙(J {{f:jgetf_TO/1}} ¤ J {{f:Message__sget_RecipientType/0}} []) ¤ J {{f:Email__uget_msg/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setRecipients_2__hSA/3}} JAL 15 ⊂⊙(J {{f:jgetf_CC/1}} ¤ J {{f:Message__sget_RecipientType/0}} []) ¤ J {{f:Email__uget_msg/1}} ¤ JL 2
+    ◌ J {{f:jm_setRecipients_2__hSA__xString_InternetAddressA/3}} JAL 15 ⊂⊙(J {{f:jgetf_CC/1}} ¤ J {{f:Message__sget_RecipientType/0}} []) ¤ J {{f:Email__uget_msg/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setRecipients_2__hSA/3}} JAL 16 ⊂⊙(J {{f:jgetf_BCC/1}} ¤ J {{f:Message__sget_RecipientType/0}} []) ¤ J {{f:Email__uget_msg/1}} ¤ JL 2
+    ◌ J {{f:jm_setRecipients_2__hSA__xString_InternetAddressA/3}} JAL 16 ⊂⊙(J {{f:jgetf_BCC/1}} ¤ J {{f:Message__sget_RecipientType/0}} []) ¤ J {{f:Email__uget_msg/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -461,7 +461,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setContent_1__hO/2}} JAL 23 ¤ J {{f:Email__uget_msg/1}} ¤ JL 2
+    ◌ J {{f:jm_setContent_1__hO__xMimeMultipart/2}} JAL 23 ¤ J {{f:Email__uget_msg/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -507,7 +507,7 @@
     JS 3 J {{f:jm_createHashMap_0/1}} ¤ J {{f:StdUtil__s_getInstance_0/0}} []
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jm_put_2__hSO/3}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:Email__sget_SMTP_HOST/0}} []) ¤ J {{f:Email__uget_properties/1}} ¤ JL 2) ⊂⊙(J {{f:EmailData__sget_SERVER/0}} []) ¤ JL 3
+      ◌ J {{f:jm_put_2__hSO__xString_String/3}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:Email__sget_SMTP_HOST/0}} []) ¤ J {{f:Email__uget_properties/1}} ¤ JL 2) ⊂⊙(J {{f:EmailData__sget_SERVER/0}} []) ¤ JL 3
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -674,7 +674,7 @@
   Jret
 )
 # jend
-# jfn Email__m_toXmlNode_1__pO 2
+# jfn Email__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 6
   JS 4 JL 3

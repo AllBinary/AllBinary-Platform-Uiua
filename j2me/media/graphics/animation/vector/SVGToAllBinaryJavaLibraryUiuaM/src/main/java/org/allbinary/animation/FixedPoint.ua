@@ -80,7 +80,7 @@
   Jret
 )
 # jend
-# jfn FixedPoint__m_toFixed_1__pD 2
+# jfn FixedPoint__m_toFixed_1__pD__xdouble 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -91,7 +91,7 @@
   Jret
 )
 # jend
-# jfn FixedPoint__m_toFixed_1__pD 2
+# jfn FixedPoint__m_toFixed_1__pD__xfloat 2
 (|2.2
   JLocals 5
   JS 4 JL 3

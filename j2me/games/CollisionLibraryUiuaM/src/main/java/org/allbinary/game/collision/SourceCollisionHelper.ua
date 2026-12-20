@@ -61,7 +61,7 @@
   Jret
 )
 # jend
-# jfn SourceCollisionHelper__m_isCollidable_1__pO 2
+# jfn SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3

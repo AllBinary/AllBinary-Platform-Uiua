@@ -87,7 +87,7 @@
   Jret
 )
 # jend
-# jfn Sound__m_setPlayerP_1__pO 2
+# jfn Sound__m_setPlayerP_1__pO__xPlayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3

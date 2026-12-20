@@ -75,7 +75,7 @@
   Jret
 )
 # jend
-# jfn PolygonRasterizer__m_getPixelBuffer_6__pSAAAII 7
+# jfn PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int 7
 (|2.2
   JLocals 18
   JS 9 JL 3
@@ -84,7 +84,7 @@
   JS 12 JL 6
   JS 13 JL 7
   JS 14 JL 8
-  JS 15 J {{f:PathParser__s_parsePath_4__hSAAI/4}} ⊂⊙(J {{f:jr_alen/1}} ¤ JL 10) JAL 11 JAL 10 ¤ JL 9
+  JS 15 J {{f:PathParser__s_parsePath_4__hSAAI__xString_intA_intA_int/4}} ⊂⊙(J {{f:jr_alen/1}} ¤ JL 10) JAL 11 JAL 10 ¤ JL 9
   JX
   ⨬(Jkeep|
     JS 16 0
@@ -103,7 +103,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_fillPolygon_7__hAAIAIII/8}} ⊂⊙(Ji 4294902015) JAL 14 JAL 13 JAL 12 JAL 15 JAL 11 JAL 10 ¤ J {{f:PolygonRasterizer__s_getInstance_0/0}} []
+    ◌ J {{f:jm_fillPolygon_7__hAAIAIII__xintA_intA_int_intA_int_int_int/8}} ⊂⊙(Ji 4294902015) JAL 14 JAL 13 JAL 12 JAL 15 JAL 11 JAL 10 ¤ J {{f:PolygonRasterizer__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -115,7 +115,7 @@
   Jret
 )
 # jend
-# jfn PolygonRasterizer__m_fillPolygon_7__pAAIAIII 8
+# jfn PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int 8
 (|2.2
   JLocals 45
   JS 10 JL 3
@@ -319,7 +319,7 @@
   Jret
 )
 # jend
-# jfn PolygonRasterizer__m_main_1__pA 2
+# jfn PolygonRasterizer__m_main_1__pA__xStringA 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -337,7 +337,7 @@
   ) JZ
   ⨬(Jkeep|
     JS 10 {{l:jls_a672600a2b3c2d68}}
-    ◌ J {{f:jm_getPixelBuffer_6__hSAAAII/7}} JAL 6 JAL 5 JAL 9 JAL 8 JAL 7 JAL 10 ¤ J {{f:PolygonRasterizer__s_getInstance_0/0}} []
+    ◌ J {{f:jm_getPixelBuffer_6__hSAAAII__xString_intA_intA_intA_int_int/7}} JAL 6 JAL 5 JAL 9 JAL 8 JAL 7 JAL 10 ¤ J {{f:PolygonRasterizer__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|

@@ -126,7 +126,7 @@
   Jret
 )
 # jend
-# jfn SpriteSplitterUtil__m_process_9__pOIIIIIISO 10
+# jfn SpriteSplitterUtil__m_process_9__pOIIIIIISO__xImageProcessorInput_int_int_int_int_int_int_String_ImageProcessedVisitor 10
 (|2.2
   JLocals 49
   JS 12 JL 3
@@ -246,7 +246,7 @@
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
               ⨬(Jkeep|
-                ◌ J {{f:jm_setImageUnifierCell_1__hO/2}} JAL 39 ¤ JL 38
+                ◌ J {{f:jm_setImageUnifierCell_1__hO__xImageUnifierCell/2}} JAL 39 ¤ JL 38
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
               ⨬(Jkeep|
@@ -286,11 +286,11 @@
                     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                   ) JZ
                   ⨬(Jkeep|
-                    JS 43 J {{f:jm_getImage_2__hAO/3}} JAL 38 JAL 41 ¤ J {{f:ImageUnifierUtil__s_getInstance_0/0}} []
+                    JS 43 J {{f:jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties/3}} JAL 38 JAL 41 ¤ J {{f:ImageUnifierUtil__s_getInstance_0/0}} []
                     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                   ) JZ
                   ⨬(Jkeep|
-                    ◌ J {{f:jm_visit_3__hOSI/4}} JAL 24 JAL 31 JAL 43 ¤ JL 20
+                    ◌ J {{f:jm_visit_3__hOSI__xBufferedImage_String_int/4}} JAL 24 JAL 31 JAL 43 ¤ JL 20
                     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                   ) JZ
                 | JZ
@@ -397,7 +397,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_setImageUnifierCell_1__hO/2}} JAL 39 ¤ JL 38
+            ◌ J {{f:jm_setImageUnifierCell_1__hO__xImageUnifierCell/2}} JAL 39 ¤ JL 38
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
@@ -433,11 +433,11 @@
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
               ⨬(Jkeep|
-                JS 43 J {{f:jm_getImage_2__hAO/3}} JAL 38 JAL 41 ¤ J {{f:ImageUnifierUtil__s_getInstance_0/0}} []
+                JS 43 J {{f:jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties/3}} JAL 38 JAL 41 ¤ J {{f:ImageUnifierUtil__s_getInstance_0/0}} []
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
               ⨬(Jkeep|
-                ◌ J {{f:jm_visit_3__hOSI/4}} JAL 24 JAL 31 JAL 43 ¤ JL 20
+                ◌ J {{f:jm_visit_3__hOSI__xBufferedImage_String_int/4}} JAL 24 JAL 31 JAL 43 ¤ JL 20
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
             | JZ

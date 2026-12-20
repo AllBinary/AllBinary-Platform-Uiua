@@ -160,7 +160,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setDownloads_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_DOWNLOADS/1}} ¤ J {{f:BasicItem__uget_basicItemData/1}} ¤ JL 2) ¤ JL 4) ¤ JL 2
+    ◌ J {{f:jm_setDownloads_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_DOWNLOADS/1}} ¤ J {{f:BasicItem__uget_basicItemData/1}} ¤ JL 2) ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -456,7 +456,7 @@
   Jret
 )
 # jend
-# jfn BasicItem__m_setPrice_1__pO 2
+# jfn BasicItem__m_setPrice_1__pO__xMoney 2
 (|2.2
   JLocals 5
   JS 4 JL 3

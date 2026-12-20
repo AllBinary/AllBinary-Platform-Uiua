@@ -111,7 +111,7 @@
   Jret
 )
 # jend
-# jfn StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO 4
+# jfn StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO__xUserEmailEventNameData_AbeClientInformationInterface_StoreFrontInterface 4
 (|2.2
   JLocals 12
   JS 6 JL 3
@@ -124,7 +124,7 @@
     JX
   ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_EMAILLOGGING/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
   ⨬(Jkeep|
-    JS 9 J {{f:jm_get_1__hO/2}} JAL 6 ¤ J {{f:StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap/1}} ¤ JL 2
+    JS 9 J {{f:jm_get_1__hO__xUserEmailEventNameData/2}} JAL 6 ¤ J {{f:StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -146,15 +146,15 @@
         JX
       ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_EMAILLOGGING/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
       ⨬(Jkeep|
-        JS 10 J {{f:jm_getStoreManagers_1__hO/2}} JAL 8 ¤ J {{f:UserEntityFactory__s_getInstance_0/0}} []
+        JS 10 J {{f:jm_getStoreManagers_1__hO__xStoreFrontInterface/2}} JAL 8 ¤ J {{f:UserEntityFactory__s_getInstance_0/0}} []
         JX
       ) JZ
       ⨬(Jkeep|
-        JS 11 J {{f:jm_getEventHandler_3__hOOO/4}} JAL 10 JAL 6 JAL 7 ¤ J {{f:EmailEventHandlerUtil__s_getInstance_0/0}} []
+        JS 11 J {{f:jm_getEventHandler_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList/4}} JAL 10 JAL 6 JAL 7 ¤ J {{f:EmailEventHandlerUtil__s_getInstance_0/0}} []
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_put_2__hOO/3}} JAL 11 JAL 6 ¤ J {{f:StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap/1}} ¤ JL 2
+        ◌ J {{f:jm_put_2__hOO__xUserEmailEventNameData_UserEmailEventHandler/3}} JAL 11 JAL 6 ¤ J {{f:StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap/1}} ¤ JL 2
         JX
       ) JZ
       ⨬(Jkeep|

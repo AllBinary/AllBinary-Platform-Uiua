@@ -108,88 +108,88 @@
   Jret
 )
 # jend
-# jfn PlatformKeyFactory__m_isSubmission_1__pO 2
+# jfn PlatformKeyFactory__m_isSubmission_1__pO__xInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_isSubmission_1__hO/2}} JAL 4 ¤ J {{f:J2MEKeyFactory__s_getInstance_0/0}} []
+  JR J {{f:jm_isSubmission_1__hO__xInput/2}} JAL 4 ¤ J {{f:J2MEKeyFactory__s_getInstance_0/0}} []
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn PlatformKeyFactory__m_isDelete_1__pO 2
+# jfn PlatformKeyFactory__m_isDelete_1__pO__xInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_isDelete_1__hO/2}} JAL 4 ¤ J {{f:J2MEKeyFactory__s_getInstance_0/0}} []
+  JR J {{f:jm_isDelete_1__hO__xInput/2}} JAL 4 ¤ J {{f:J2MEKeyFactory__s_getInstance_0/0}} []
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn PlatformKeyFactory__m_isBackSpace_1__pO 2
+# jfn PlatformKeyFactory__m_isBackSpace_1__pO__xInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_isBackSpace_1__hO/2}} JAL 4 ¤ J {{f:J2MEKeyFactory__s_getInstance_0/0}} []
+  JR J {{f:jm_isBackSpace_1__hO__xInput/2}} JAL 4 ¤ J {{f:J2MEKeyFactory__s_getInstance_0/0}} []
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn PlatformKeyFactory__m_isLeft_1__pO 2
+# jfn PlatformKeyFactory__m_isLeft_1__pO__xInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_isLeft_1__hO/2}} JAL 4 ¤ J {{f:J2MEKeyFactory__s_getInstance_0/0}} []
+  JR J {{f:jm_isLeft_1__hO__xInput/2}} JAL 4 ¤ J {{f:J2MEKeyFactory__s_getInstance_0/0}} []
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn PlatformKeyFactory__m_isRight_1__pO 2
+# jfn PlatformKeyFactory__m_isRight_1__pO__xInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_isRight_1__hO/2}} JAL 4 ¤ J {{f:J2MEKeyFactory__s_getInstance_0/0}} []
+  JR J {{f:jm_isRight_1__hO__xInput/2}} JAL 4 ¤ J {{f:J2MEKeyFactory__s_getInstance_0/0}} []
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn PlatformKeyFactory__m_isUp_1__pO 2
+# jfn PlatformKeyFactory__m_isUp_1__pO__xInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_isUp_1__hO/2}} JAL 4 ¤ J {{f:J2MEKeyFactory__s_getInstance_0/0}} []
+  JR J {{f:jm_isUp_1__hO__xInput/2}} JAL 4 ¤ J {{f:J2MEKeyFactory__s_getInstance_0/0}} []
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn PlatformKeyFactory__m_isDown_1__pO 2
+# jfn PlatformKeyFactory__m_isDown_1__pO__xInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_isDown_1__hO/2}} JAL 4 ¤ J {{f:J2MEKeyFactory__s_getInstance_0/0}} []
+  JR J {{f:jm_isDown_1__hO__xInput/2}} JAL 4 ¤ J {{f:J2MEKeyFactory__s_getInstance_0/0}} []
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn PlatformKeyFactory__m_isEnter_1__pO 2
+# jfn PlatformKeyFactory__m_isEnter_1__pO__xInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_isEnter_1__hO/2}} JAL 4 ¤ J {{f:J2MEKeyFactory__s_getInstance_0/0}} []
+  JR J {{f:jm_isEnter_1__hO__xInput/2}} JAL 4 ¤ J {{f:J2MEKeyFactory__s_getInstance_0/0}} []
   ⨬(Jkeep|
     JR 0
   ) JZ

@@ -64,7 +64,7 @@
   Jret
 )
 # jend
-# jfn TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO 4
+# jfn TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -78,7 +78,7 @@
   Jret
 )
 # jend
-# jfn TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO 3
+# jfn TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -91,7 +91,7 @@
   Jret
 )
 # jend
-# jfn TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO 4
+# jfn TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document 4
 (|2.2
   JLocals 9
   JS 6 JL 3

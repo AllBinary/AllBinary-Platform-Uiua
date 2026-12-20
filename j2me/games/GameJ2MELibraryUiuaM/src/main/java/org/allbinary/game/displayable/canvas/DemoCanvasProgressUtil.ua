@@ -64,7 +64,7 @@
   JLocals 4
   ◌ J {{f:DemoCanvasProgressUtil__clinit/0}} []
   JS 3 JL 2
-  ◌ J {{f:DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ/2}} ˜⊂0 ¤ JL 3
+  ◌ J {{f:DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ__xDemoCanvas_boolean/2}} ˜⊂0 ¤ JL 3
   JX
   ⨬(Jkeep|
     JR 0
@@ -97,7 +97,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setDefaultPaintableInterface_1__hO/2}} ⊂⊙(J {{f:PaintableComposite__new_1/1}} ¤ JL 7) ¤ JL 4
+    ◌ J {{f:jm_setDefaultPaintableInterface_1__hO__xPaintableComposite/2}} ⊂⊙(J {{f:PaintableComposite__new_1/1}} ¤ JL 7) ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|

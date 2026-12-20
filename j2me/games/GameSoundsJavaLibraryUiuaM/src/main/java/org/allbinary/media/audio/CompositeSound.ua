@@ -64,7 +64,7 @@
 # jfn CompositeSound__m_init_0 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:jm_setPlayerP_1__hO/2}} ⊂⊙(J {{f:PlayerComposite__new_2/2}} ˜⊂570 ¤ J {{f:AllBinaryMediaManager__s_createPlayer_1__hU/1}} ¤ J {{f:jm_getResource_0/1}} ¤ JL 2) ¤ JL 2
+  ◌ J {{f:jm_setPlayerP_1__hO__xPlayerComposite/2}} ⊂⊙(J {{f:PlayerComposite__new_2/2}} ˜⊂570 ¤ J {{f:AllBinaryMediaManager__s_createPlayer_1__hU/1}} ¤ J {{f:jm_getResource_0/1}} ¤ JL 2) ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

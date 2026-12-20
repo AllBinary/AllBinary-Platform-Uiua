@@ -48,15 +48,15 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 6 J {{f:DomNodeHelper__s_getTextNodeValue_2__hSO/2}} JAL 5 ¤ J {{f:EmailServerConfigurationData__sget_SERVER/0}} []
+    JS 6 J {{f:DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList/2}} JAL 5 ¤ J {{f:EmailServerConfigurationData__sget_SERVER/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 7 J {{f:DomNodeHelper__s_getTextNodeValue_2__hSO/2}} JAL 5 ¤ J {{f:EmailServerConfigurationData__sget_ACCOUNT/0}} []
+    JS 7 J {{f:DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList/2}} JAL 5 ¤ J {{f:EmailServerConfigurationData__sget_ACCOUNT/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 8 J {{f:DomNodeHelper__s_getTextNodeValue_2__hSO/2}} JAL 5 ¤ J {{f:EmailServerConfigurationData__sget_PASSWORD/0}} []
+    JS 8 J {{f:DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList/2}} JAL 5 ¤ J {{f:EmailServerConfigurationData__sget_PASSWORD/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -119,7 +119,7 @@
   Jret
 )
 # jend
-# jfn EmailServerConfigurationView__m_toXmlNode_1__pO 2
+# jfn EmailServerConfigurationView__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -130,7 +130,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 7 J {{f:ModDomHelper__s_createNodeWithValueNodes_3__hOSO/3}} JAL 6 ⊂⊙(J {{f:EmailServerConfigurationData__sget_NAME/0}} []) ¤ JL 4
+    JS 7 J {{f:ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap/3}} JAL 6 ⊂⊙(J {{f:EmailServerConfigurationData__sget_NAME/0}} []) ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|

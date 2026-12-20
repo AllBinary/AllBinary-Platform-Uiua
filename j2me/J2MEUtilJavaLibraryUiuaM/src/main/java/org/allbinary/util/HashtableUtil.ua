@@ -94,7 +94,7 @@
   Jret
 )
 # jend
-# jfn HashtableUtil__m_putAll_2__pOO 3
+# jfn HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable 3
 (|2.2
   JLocals 10
   JS 5 JL 3
@@ -105,21 +105,21 @@
     JS 8 0
     JS 9 0
     ⍢(
-      JS 8 J {{f:jm_nextElement_1__hO/2}} JAL 7 ¤ J {{f:HashtableUtil__uget_enumerationUtil/1}} ¤ JL 2
+      JS 8 J {{f:jm_nextElement_1__hO__xEnumeration/2}} JAL 7 ¤ J {{f:HashtableUtil__uget_enumerationUtil/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
-        JS 9 J {{f:jm_get_1__hO/2}} JAL 8 ¤ JL 6
+        JS 9 J {{f:jm_get_1__hO__xAny/2}} JAL 8 ¤ JL 6
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
         ⨬(
-          ◌ J {{f:jm_put_2__hOO/3}} JAL 9 JAL 8 ¤ JL 6
+          ◌ J {{f:jm_put_2__hOO__xAny_Any/3}} JAL 9 JAL 8 ¤ JL 6
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         |
           Jkeep
         ) ˜= 0 JL 9
       ) JZ
-    | ⨬(≠0 J {{f:jm_hasMoreElements_1__hO/2}} JAL 7 ¤ J {{f:HashtableUtil__uget_enumerationUtil/1}} ¤ JL 2|Jno) JNZ
+    | ⨬(≠0 J {{f:jm_hasMoreElements_1__hO__xEnumeration/2}} JAL 7 ¤ J {{f:HashtableUtil__uget_enumerationUtil/1}} ¤ JL 2|Jno) JNZ
     )
     JCB
     JX
@@ -130,7 +130,7 @@
   Jret
 )
 # jend
-# jfn HashtableUtil__m_getKeysAsArray_1__pO 2
+# jfn HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -143,9 +143,9 @@
   ) JZ
   ⨬(Jkeep|
     ⍢(
-      ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_nextElement_1__hO/2}} JAL 7 ¤ J {{f:HashtableUtil__uget_enumerationUtil/1}} ¤ JL 2) ⊂⊙(JPostIncI 6) ¤ JL 5
+      ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_nextElement_1__hO__xEnumeration/2}} JAL 7 ¤ J {{f:HashtableUtil__uget_enumerationUtil/1}} ¤ JL 2) ⊂⊙(JPostIncI 6) ¤ JL 5
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
-    | ⨬(≠0 J {{f:jm_hasMoreElements_1__hO/2}} JAL 7 ¤ J {{f:HashtableUtil__uget_enumerationUtil/1}} ¤ JL 2|Jno) JNZ
+    | ⨬(≠0 J {{f:jm_hasMoreElements_1__hO__xEnumeration/2}} JAL 7 ¤ J {{f:HashtableUtil__uget_enumerationUtil/1}} ¤ JL 2|Jno) JNZ
     )
     JCB
     JX
@@ -159,7 +159,7 @@
   Jret
 )
 # jend
-# jfn HashtableUtil__m_getKeysAsList_1__pO 2
+# jfn HashtableUtil__m_getKeysAsList_1__pO__xABHashtable 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -171,9 +171,9 @@
   ) JZ
   ⨬(Jkeep|
     ⍢(
-      ◌ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_nextElement_1__hO/2}} JAL 6 ¤ J {{f:HashtableUtil__uget_enumerationUtil/1}} ¤ JL 2) ¤ JL 5
+      ◌ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_nextElement_1__hO__xEnumeration/2}} JAL 6 ¤ J {{f:HashtableUtil__uget_enumerationUtil/1}} ¤ JL 2) ¤ JL 5
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
-    | ⨬(≠0 J {{f:jm_hasMoreElements_1__hO/2}} JAL 6 ¤ J {{f:HashtableUtil__uget_enumerationUtil/1}} ¤ JL 2|Jno) JNZ
+    | ⨬(≠0 J {{f:jm_hasMoreElements_1__hO__xEnumeration/2}} JAL 6 ¤ J {{f:HashtableUtil__uget_enumerationUtil/1}} ¤ JL 2|Jno) JNZ
     )
     JCB
     JX

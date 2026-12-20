@@ -94,7 +94,7 @@
   Jret
 )
 # jend
-# jfn BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO 2
+# jfn BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -105,7 +105,7 @@
   Jret
 )
 # jend
-# jfn BuildingPropertiesFactory__m_getDamageFloaters_1__pO 2
+# jfn BuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -132,7 +132,7 @@
   Jret
 )
 # jend
-# jfn BuildingPropertiesFactory__m_getHealthBar_1__pO 2
+# jfn BuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -165,7 +165,7 @@
   Jret
 )
 # jend
-# jfn BuildingPropertiesFactory__m_getTrackingEvent_1__pO 2
+# jfn BuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3

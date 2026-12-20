@@ -99,7 +99,7 @@
       JS 5 J {{f:AnalogLocationInput__new_1/1}} ¤ JL 4
       JX
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} JAL 5 ¤ J {{f:AnalogLocationInputFactory__uget_list/1}} ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xAnalogLocationInput/2}} JAL 5 ¤ J {{f:AnalogLocationInputFactory__uget_list/1}} ¤ JL 2
         JX
       ) JZ
     ) ˜= ⊙(J {{f:AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT/0}} []) JL 5

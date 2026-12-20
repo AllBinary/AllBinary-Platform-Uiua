@@ -75,7 +75,7 @@
   Jret
 )
 # jend
-# jfn ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO 2
+# jfn ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO__xJPanel 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -94,7 +94,7 @@
   Jret
 )
 # jend
-# jfn ActionScriptItemJPanel__m_setRemoveJPanel_1__pO 2
+# jfn ActionScriptItemJPanel__m_setRemoveJPanel_1__pO__xJPanel 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -113,7 +113,7 @@
   Jret
 )
 # jend
-# jfn ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO 2
+# jfn ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO__xJPanel 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -132,7 +132,7 @@
   Jret
 )
 # jend
-# jfn ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO 2
+# jfn ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO__xJPanel 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -151,7 +151,7 @@
   Jret
 )
 # jend
-# jfn ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO 2
+# jfn ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO__xJPanel 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -182,7 +182,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂0 ¤ 1) ¤ J {{f:ActionScriptItemJPanel__uget_newActionScriptInputJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂0 ¤ 1) ¤ J {{f:ActionScriptItemJPanel__uget_newActionScriptInputJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -190,7 +190,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} JAL 3 ¤ J {{f:ActionScriptItemJPanel__uget_childActionScriptConditionJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGroupLayout/2}} JAL 3 ¤ J {{f:ActionScriptItemJPanel__uget_childActionScriptConditionJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -202,19 +202,19 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂0 ¤ 1) ¤ J {{f:ActionScriptItemJPanel__uget_newActionScriptConditionJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂0 ¤ 1) ¤ J {{f:ActionScriptItemJPanel__uget_newActionScriptConditionJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂1 ¤ 1) ¤ J {{f:ActionScriptItemJPanel__uget_scriptItemJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂1 ¤ 1) ¤ J {{f:ActionScriptItemJPanel__uget_scriptItemJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂1 ¤ 1) ¤ J {{f:ActionScriptItemJPanel__uget_removeJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂1 ¤ 1) ¤ J {{f:ActionScriptItemJPanel__uget_removeJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMinimumSize_1__hO/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂20 ¤ 30) ¤ J {{f:ActionScriptItemJPanel__uget_removeJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_setMinimumSize_1__hO__xDimension/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂20 ¤ 30) ¤ J {{f:ActionScriptItemJPanel__uget_removeJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -222,7 +222,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGroupLayout/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

@@ -80,7 +80,7 @@
   Jret
 )
 # jend
-# jfn BufferedImageUtil2__m_createSpriteImage_1__pA 2
+# jfn BufferedImageUtil2__m_createSpriteImage_1__pA__xBufferedImageA 2
 (|2.2
   JLocals 14
   JS 4 JL 3

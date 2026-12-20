@@ -53,7 +53,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:DamageWeaponLayer__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setCollidableInferface_1__hO/2}} ⊂⊙(J {{f:CollidableDamageWeaponBehavior__new_1/1}} ¤ 1) ¤ JL 2
+    ◌ J {{f:jm_setCollidableInferface_1__hO__xCollidableDamageWeaponBehavior/2}} ⊂⊙(J {{f:CollidableDamageWeaponBehavior__new_1/1}} ¤ 1) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

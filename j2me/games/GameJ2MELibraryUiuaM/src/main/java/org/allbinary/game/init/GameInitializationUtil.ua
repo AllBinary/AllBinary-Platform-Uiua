@@ -83,7 +83,7 @@
   Jret
 )
 # jend
-# jfn GameInitializationUtil__m_initDemo_3__pOOO 4
+# jfn GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory 4
 (|2.2
   JLocals 13
   JS 6 JL 3
@@ -119,7 +119,7 @@
             ) JZ
           ) ≠0 J {{f:jm_isFeature_1__hU/2}} ⊂⊙(J {{f:jgetf_LOAD_ONDEMAND/1}} ¤ JL 9) ¤ JL 11
         |
-          ◌ J {{f:jm_initGame_3__hOOO/4}} JAL 8 JAL 7 JAL 6 ¤ JL 2
+          ◌ J {{f:jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory/4}} JAL 8 JAL 7 JAL 6 ¤ JL 2
           JX
         ) ≠0 J {{f:jm_isFeature_1__hU/2}} ⊂⊙(J {{f:jgetf_LOAD_ALL/1}} ¤ JL 9) ¤ JL 11
       ) JZ
@@ -135,7 +135,7 @@
   Jret
 )
 # jend
-# jfn GameInitializationUtil__m_initGame_3__pOOO 4
+# jfn GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory 4
 (|2.2
   JLocals 11
   JS 6 JL 3

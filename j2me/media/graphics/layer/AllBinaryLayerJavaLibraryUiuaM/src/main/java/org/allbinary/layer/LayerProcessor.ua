@@ -67,7 +67,7 @@
   Jret
 )
 # jend
-# jfn LayerProcessor__m_processAt_3__pOOI 4
+# jfn LayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -81,7 +81,7 @@
   Jret
 )
 # jend
-# jfn LayerProcessor__m_isProcessorLayer_1__pO 2
+# jfn LayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -103,7 +103,7 @@
   Jret
 )
 # jend
-# jfn LayerProcessor__m_process_1__pO 2
+# jfn LayerProcessor__m_process_1__pO__xAllBinaryLayerManager 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -121,7 +121,7 @@
       JS 8 0
       ⨬(Jkeep|JBK) ¬ < JLa 6 JL 7
       ⨬(Jkeep|
-        ◌ J {{f:jm_processAt_3__hOOI/4}} JAL 7 ⊂⊙(J {{f:jm_getLayerAt_1__hI/2}} JAL 7 ¤ JL 5) JAL 4 ¤ JL 2
+        ◌ J {{f:jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int/4}} JAL 7 ⊂⊙(J {{f:jm_getLayerAt_1__hI/2}} JAL 7 ¤ JL 5) JAL 4 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

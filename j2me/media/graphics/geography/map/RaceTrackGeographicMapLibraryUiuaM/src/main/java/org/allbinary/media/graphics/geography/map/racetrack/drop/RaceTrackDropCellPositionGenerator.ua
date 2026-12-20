@@ -96,11 +96,11 @@
   Jret
 )
 # jend
-# jfn RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO 2
+# jfn RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 7
   JS 4 JL 3
-  JS 5 J {{f:jm_getCellTypeAt_1__hO/2}} JAL 4 ¤ J {{f:RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap/1}} ¤ JL 2
+  JS 5 J {{f:jm_getCellTypeAt_1__hO__xGeographicMapCellPosition/2}} JAL 4 ¤ J {{f:RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 6 J {{f:RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory/1}} ¤ JL 2
@@ -115,7 +115,7 @@
   Jret
 )
 # jend
-# jfn RaceTrackDropCellPositionGenerator__m_update_2__pOO 3
+# jfn RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap 3
 (|2.2
   JLocals 18
   JS 5 JL 3
@@ -162,7 +162,7 @@
           ⨬(
             Jkeep
           |
-            ◌ J {{f:jm_add_1__hO/2}} JAL 10 ¤ J {{f:RaceTrackDropCellPositionGenerator__uget_list/1}} ¤ JL 2
+            ◌ J {{f:jm_add_1__hO__xGeographicMapCellPosition/2}} JAL 10 ¤ J {{f:RaceTrackDropCellPositionGenerator__uget_list/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ⨬(Jkeep|
               JBK
@@ -172,7 +172,7 @@
             JS 13 Ji + 1 JL 13
             ⨬(Jkeep|JBK) > JLa 11 JL 13
           ) JZ
-        | ⨬(≠0 J {{f:jm_isDropAllowedAt_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} JAL 13 ¤ JL 9) ¤ JL 2|Jno) JNZ
+        | ⨬(≠0 J {{f:jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} JAL 13 ¤ JL 9) ¤ JL 2|Jno) JNZ
         )
         JCB
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
@@ -194,7 +194,7 @@
       JS 17 0
       ⨬(Jkeep|JBK) ¬ ≥ 0 JL 14
       ⨬(Jkeep|
-        ◌ J {{f:jm_drop_2__hOI/3}} JAL 14 JAL 5 ¤ JL 2
+        ◌ J {{f:jm_drop_2__hOI__xAllBinaryGameLayerManager_int/3}} JAL 14 JAL 5 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -208,7 +208,7 @@
   Jret
 )
 # jend
-# jfn RaceTrackDropCellPositionGenerator__m_processTick_1__pO 2
+# jfn RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -218,7 +218,7 @@
     JS 5 J {{f:jm_getRandomIndex_1__hO/2}} ⊂⊙(J {{f:RaceTrackDropCellPositionGenerator__uget_list/1}} ¤ JL 2) ¤ J {{f:RaceTrackDropCellPositionGenerator__uget_basicArrayListUtil/1}} ¤ JL 2
     JX
     ⨬(Jkeep|
-      ◌ J {{f:jm_drop_2__hOI/3}} JAL 5 JAL 4 ¤ JL 2
+      ◌ J {{f:jm_drop_2__hOI__xAllBinaryLayerManager_int/3}} JAL 5 JAL 4 ¤ JL 2
       JX
     ) JZ
   ) ≠0 J {{f:jm_isTime_1__hL/2}} ⊂⊙(J {{f:jgetf_startTime/1}} ¤ J {{f:GameTickTimeDelayHelperFactory__s_getInstance_0/0}} []) ¤ J {{f:RaceTrackDropCellPositionGenerator__uget_timeDelayHelper/1}} ¤ JL 2
@@ -228,7 +228,7 @@
   Jret
 )
 # jend
-# jfn RaceTrackDropCellPositionGenerator__m_drop_2__pOI 3
+# jfn RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3

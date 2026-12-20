@@ -81,7 +81,7 @@
   Jret
 )
 # jend
-# jfn AbTransformer__m_setInputStream_1__pO 2
+# jfn AbTransformer__m_setInputStream_1__pO__xInputStream 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn AbTransformer__m_setURIResolver_1__pO 2
+# jfn AbTransformer__m_setURIResolver_1__pO__xURIResolver 2
 (|2.2
   JLocals 5
   JS 4 JL 3

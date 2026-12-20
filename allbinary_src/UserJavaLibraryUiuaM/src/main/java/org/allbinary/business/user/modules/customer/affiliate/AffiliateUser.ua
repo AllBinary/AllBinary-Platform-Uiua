@@ -95,14 +95,14 @@
   Jret
 )
 # jend
-# jfn AffiliateUser__m_validateSession_1__pO 2
+# jfn AffiliateUser__m_validateSession_1__pO__xWeblisketSessionInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:User__m_validateSession_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:User__m_validateSession_1__hO__xWeblisketSessionInterface/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_updateSession_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_updateSession_1__hO__xWeblisketSessionInterface/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -111,7 +111,7 @@
   Jret
 )
 # jend
-# jfn AffiliateUser__m_updateSession_1__pO 2
+# jfn AffiliateUser__m_updateSession_1__pO__xWeblisketSessionInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

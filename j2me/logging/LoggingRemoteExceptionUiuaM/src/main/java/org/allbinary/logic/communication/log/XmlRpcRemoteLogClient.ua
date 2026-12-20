@@ -66,7 +66,7 @@
   Jret
 )
 # jend
-# jfn XmlRpcRemoteLogClient__m_get_1__pO 2
+# jfn XmlRpcRemoteLogClient__m_get_1__pO__xAny 2
 (|2.2
   JLocals 12
   JS 4 JL 3
@@ -90,7 +90,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_setClient_1__hO/2}} JAL 8 ¤ JL 2
+      ◌ J {{f:jm_setClient_1__hO__xXmlRpcClient/2}} JAL 8 ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -99,7 +99,7 @@
     ) JZ
     ⨬(Jkeep|
       JS 9 JL 4
-      ◌ J {{f:jm_add_1__hO/2}} JAL 9 ¤ JL 5
+      ◌ J {{f:jm_add_1__hO__xABHashtable/2}} JAL 9 ¤ JL 5
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -127,12 +127,12 @@
         |
           JS 11 JG {{g:jexc}}
           JGS {{g:jexc}} 0
-          JR J {{f:jm_tryAnother_1__hO/2}} JAL 4 ¤ JL 2
+          JR J {{f:jm_tryAnother_1__hO__xAny/2}} JAL 4 ¤ JL 2
         ) ⨬(Jno|≠0 J {{f:jr_catch/1}} ¤ {{c:Exception}}) ≠ 0 JG {{g:jexc}}
       |
         JS 11 JG {{g:jexc}}
         JGS {{g:jexc}} 0
-        JR J {{f:jm_tryAnother_1__hO/2}} JAL 4 ¤ JL 2
+        JR J {{f:jm_tryAnother_1__hO__xAny/2}} JAL 4 ¤ JL 2
       ) ⨬(Jno|≠0 J {{f:jr_catch/1}} ¤ {{c:XmlRpcException}}) ≠ 0 JG {{g:jexc}}
     |
       JS 11 JG {{g:jexc}}
@@ -144,7 +144,7 @@
           ◌ J {{f:jthrow/1}} ¤ J {{f:Exception__new_1/1}} ¤ J {{f:XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED_MSG/1}} ¤ JL 2
           JX
         |
-          JR J {{f:jm_tryAnother_1__hO/2}} JAL 4 ¤ JL 2
+          JR J {{f:jm_tryAnother_1__hO__xAny/2}} JAL 4 ¤ JL 2
         ) ˜=0 J {{f:jm_startsWith_1__hU/2}} ⊂⊙(J {{f:XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED/1}} ¤ JL 2) ¤ J {{f:jm_getMessage_0/1}} ¤ JL 11
       ) JZ
     ) ⨬(Jno|≠0 J {{f:jr_catch/1}} ¤ {{c:IOException}}) ≠ 0 JG {{g:jexc}}

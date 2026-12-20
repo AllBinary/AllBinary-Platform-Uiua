@@ -141,7 +141,7 @@
   Jret
 )
 # jend
-# jfn CommandForm__m_initCommands_1__pO 2
+# jfn CommandForm__m_initCommands_1__pO__xCommandListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -192,14 +192,14 @@
   Jret
 )
 # jend
-# jfn CommandForm__m_addCommand_1__pO 2
+# jfn CommandForm__m_addCommand_1__pO__xCommand 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_push_1__hO/2}} JAL 4 ¤ J {{f:CommandForm__uget_commandStack/1}} ¤ JL 2
+  ◌ J {{f:jm_push_1__hO__xCommand/2}} JAL 4 ¤ J {{f:CommandForm__uget_commandStack/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:Form__m_addCommand_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:Form__m_addCommand_1__hO__xCommand/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -221,7 +221,7 @@
       JS 5 0
       ⨬(Jkeep|JBK) ¬ < JLa 3 JL 4
       ⨬(Jkeep|
-        ◌ J {{f:Form__m_removeCommand_1__hO/2}} ⊂⊙(J {{f:jm_pop_0/1}} ¤ J {{f:CommandForm__uget_commandStack/1}} ¤ JL 2) ¤ JL 2
+        ◌ J {{f:Form__m_removeCommand_1__hO__xCommand/2}} ⊂⊙(J {{f:jm_pop_0/1}} ¤ J {{f:CommandForm__uget_commandStack/1}} ¤ JL 2) ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

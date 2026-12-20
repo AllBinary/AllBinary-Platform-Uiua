@@ -88,11 +88,11 @@
   Jret
 )
 # jend
-# jfn AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO 2
+# jfn AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  JS 5 J {{f:jm_createFakeRTSLayerHashtable_1__hO/2}} JAL 4 ¤ J {{f:RTSLayerUtil__s_getInstance_0/0}} []
+  JS 5 J {{f:jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap/2}} JAL 4 ¤ J {{f:RTSLayerUtil__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_put_2__hUU/3}} ⊂⊙(J {{f:jm_getAt_1__hI/2}} ˜⊂50 ¤ J {{f:SmallIntegerSingletonFactory__s_getInstance_0/0}} []) ⊂⊙(J {{f:WorkWaypoint__sget_ID/0}} []) ¤ JL 5

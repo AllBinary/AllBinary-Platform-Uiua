@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn ShaderUpdater__m_onSurfaceCreated_2__pOO 3
+# jfn ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig 3
 (|2.2
   JLocals 7
   JS 5 JL 3

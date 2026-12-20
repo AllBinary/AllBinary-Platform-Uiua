@@ -89,11 +89,11 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:UserEmailEventConfiguration__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setName_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserEmailEventConfigurationData__sget_NAME/0}} []) ¤ JL 4) ¤ JL 2
+    ◌ J {{f:jm_setName_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserEmailEventConfigurationData__sget_NAME/0}} []) ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setEventListenerClassPath_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH/0}} []) ¤ JL 4) ¤ JL 2
+    ◌ J {{f:jm_setEventListenerClassPath_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH/0}} []) ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

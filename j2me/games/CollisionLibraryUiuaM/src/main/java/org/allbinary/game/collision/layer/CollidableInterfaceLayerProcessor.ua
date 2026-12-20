@@ -60,7 +60,7 @@
   Jret
 )
 # jend
-# jfn CollidableInterfaceLayerProcessor__m_processAt_3__pOOI 4
+# jfn CollidableInterfaceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int 4
 (|2.2
   JLocals 10
   JS 6 JL 3
@@ -72,14 +72,14 @@
   |
     ◌ J {{f:jm_process_3__hUOI/4}} JAL 8 JAL 9 ⊂⊙(J {{f:jm_getLayerManager_0/1}} ¤ JL 2) ¤ J {{f:AllBinaryCollisionManager__s_getInstance_0/0}} []
     JX
-  ) ≠0 J {{f:jm_isCollidable_1__hO/2}} JAL 9 ¤ J {{f:jm_getCollidableInferface_0/1}} ¤ JL 9
+  ) ≠0 J {{f:jm_isCollidable_1__hO__xCollidableCompositeLayer/2}} JAL 9 ¤ J {{f:jm_getCollidableInferface_0/1}} ¤ JL 9
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO 2
+# jfn CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3

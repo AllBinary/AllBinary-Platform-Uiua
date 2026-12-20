@@ -83,7 +83,7 @@
   Jret
 )
 # jend
-# jfn TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO 2
+# jfn TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO__xMotionRectanglesResultsEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -99,11 +99,11 @@
   Jret
 )
 # jend
-# jfn TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO 2
+# jfn TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_onMotionRectanglesImageComparisonResultsEvent_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_onMotionRectanglesImageComparisonResultsEvent_1__hO__xMotionRectanglesResultsEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -187,7 +187,7 @@
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
             ⨬(Jkeep|
-              ◌ J {{f:jm_mouseMoveToTarget_1__hO/2}} JAL 6 ¤ JL 13
+              ◌ J {{f:jm_mouseMoveToTarget_1__hO__xRectangle/2}} JAL 6 ¤ JL 13
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
             ⨬(Jkeep|
@@ -299,7 +299,7 @@
     ) JZ
     ⨬(Jkeep|
       ◌ J {{f:TestInputForMotionRectanglesResultsWorker__uset_index/2}} ⊂⊙(˜Jladd 1 J {{f:TestInputForMotionRectanglesResultsWorker__uget_index/1}} ¤ JL 2) ¤ JL 2
-      ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:jm_getMotionRectanglesVector_0/1}} ¤ JL 2
+      ◌ J {{f:jm_remove_1__hO__xMotionRectangles/2}} JAL 4 ¤ J {{f:jm_getMotionRectanglesVector_0/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

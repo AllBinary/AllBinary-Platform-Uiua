@@ -63,14 +63,14 @@
   Jret
 )
 # jend
-# jfn VerticalItemIndexDx__m_getDx_4__pIOII 5
+# jfn VerticalItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  JR J {{f:jm_getXVerticalForm_4__hIOII/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:VerticalItemIndexDx__uget_scrollCurrentSelectionForm/1}} ¤ JL 2
+  JR J {{f:jm_getXVerticalForm_4__hIOII__xint_ABCustomItem_int_int/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:VerticalItemIndexDx__uget_scrollCurrentSelectionForm/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ

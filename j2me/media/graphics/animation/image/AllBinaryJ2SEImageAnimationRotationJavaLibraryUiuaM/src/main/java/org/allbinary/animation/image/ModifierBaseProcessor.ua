@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn ModifierBaseProcessor__m_updateColor_5__pOOOIO 6
+# jfn ModifierBaseProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor 6
 (|2.2
   JLocals 13
   JS 8 JL 3
@@ -101,7 +101,7 @@
   Jret
 )
 # jend
-# jfn ModifierBaseProcessor__m_updateAlpha_5__pOOOII 6
+# jfn ModifierBaseProcessor__m_updateAlpha_5__pOOOII__xImageModifierUtil_Image_Image_int_int 6
 (|2.2
   JLocals 13
   JS 8 JL 3

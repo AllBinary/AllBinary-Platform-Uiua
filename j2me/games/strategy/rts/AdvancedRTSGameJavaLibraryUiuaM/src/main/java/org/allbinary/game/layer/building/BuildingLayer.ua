@@ -83,11 +83,11 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:BuildingLayer__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setCollidableInferface_1__hO/2}} ⊂⊙(J {{f:CollidableRTSBehavior__new_1/1}} ¤ 1) ¤ JL 2
+    ◌ J {{f:jm_setCollidableInferface_1__hO__xCollidableRTSBehavior/2}} ⊂⊙(J {{f:CollidableRTSBehavior__new_1/1}} ¤ 1) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setWaypoint_1__hO/2}} ⊂⊙(J {{f:Waypoint__new_2/2}} ⊂⊙(J {{f:SelectSound__s_getInstance_0/0}} []) ¤ JL 2) ¤ J {{f:jm_getWaypointBehavior_0/1}} ¤ JL 2
+    ◌ J {{f:jm_setWaypoint_1__hO__xWaypoint/2}} ⊂⊙(J {{f:Waypoint__new_2/2}} ⊂⊙(J {{f:SelectSound__s_getInstance_0/0}} []) ¤ JL 2) ¤ J {{f:jm_getWaypointBehavior_0/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -147,7 +147,7 @@
   Jret
 )
 # jend
-# jfn BuildingLayer__m_initVisibility_1__pO 2
+# jfn BuildingLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -160,7 +160,7 @@
     JX
   ) ≠0 J {{f:jm_isLocalPlayer_0/1}} ¤ JL 5
   ⨬(Jkeep|
-    ◌ J {{f:AdvancedRTSGameLayer__m_initVisibility_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:AdvancedRTSGameLayer__m_initVisibility_1__hO__xRTSPlayerLayerInterface/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -169,11 +169,11 @@
   Jret
 )
 # jend
-# jfn BuildingLayer__m_construct_1__pO 2
+# jfn BuildingLayer__m_construct_1__pO__xRTSPlayerLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:AdvancedRTSGameLayer__m_construct_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_addListenerInterface_1__hO/2}} JAL 2 ¤ J {{f:TrackingEventHandler__s_getInstance_0/0}} []
@@ -185,7 +185,7 @@
   Jret
 )
 # jend
-# jfn BuildingLayer__m_onMovement_1__pO 2
+# jfn BuildingLayer__m_onMovement_1__pO__xTrackingEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -223,7 +223,7 @@
   Jret
 )
 # jend
-# jfn BuildingLayer__m_processBuiltTick_1__pO 2
+# jfn BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -235,7 +235,7 @@
   ) ≠0 J {{f:jm_isDamaged_0/1}} ¤ J {{f:jm_getHealthInterface_0/1}} ¤ JL 2
   ⨬(Jkeep|
     ⨬(
-      ◌ J {{f:AdvancedRTSGameLayer__m_processBuiltTick_1__hO/2}} JAL 4 ¤ JL 2
+      ◌ J {{f:AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager/2}} JAL 4 ¤ JL 2
       JX
     |
       ⨬(
@@ -507,14 +507,14 @@
               JS 10 J {{f:BasicArrayListS__new_1/1}} ¤ 1
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ⨬(Jkeep|
-                ◌ J {{f:jm_add_1__hO/2}} JAL 9 ¤ JL 10
+                ◌ J {{f:jm_add_1__hO__xGeographicMapCellPosition/2}} JAL 9 ¤ JL 10
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
               ⨬(Jkeep|
-                ◌ J {{f:jm_add_1__hO/2}} JAL 10 ¤ JL 7
+                ◌ J {{f:jm_add_1__hO__xBasicArrayList/2}} JAL 10 ¤ JL 7
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
-            ) ≠ JLa 5 J {{f:jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO/3}} JAL 8 JAL 9 ¤ JL 6
+            ) ≠ JLa 5 J {{f:jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition/3}} JAL 8 JAL 9 ¤ JL 6
           ) JZ
         | JZ
         )
@@ -522,7 +522,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_put_2__hOO/3}} JAL 7 JAL 8 ¤ J {{f:BuildingLayer__uget_pathsHashtable/1}} ¤ JL 2
+        ◌ J {{f:jm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList/3}} JAL 7 JAL 8 ¤ J {{f:BuildingLayer__uget_pathsHashtable/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -536,11 +536,11 @@
   Jret
 )
 # jend
-# jfn BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO 2
+# jfn BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  JS 5 J {{f:jm_get_1__hO/2}} JAL 4 ¤ J {{f:BuildingLayer__uget_pathsHashtable/1}} ¤ JL 2
+  JS 5 J {{f:jm_get_1__hO__xGeographicMapCellPosition/2}} JAL 4 ¤ J {{f:BuildingLayer__uget_pathsHashtable/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR JL 5
@@ -571,21 +571,21 @@
   Jret
 )
 # jend
-# jfn BuildingLayer__m_paint_1__pO 2
+# jfn BuildingLayer__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ⨬(
     Jkeep
   |
-    ◌ J {{f:AdvancedRTSGameLayer__m_paint_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:AdvancedRTSGameLayer__m_paint_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
     JX
     ⨬(Jkeep|
-      ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:BuildingLayer__uget_damageFloatersPaintableInterface/1}} ¤ JL 2
+      ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:BuildingLayer__uget_damageFloatersPaintableInterface/1}} ¤ JL 2
       JX
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:BuildingLayer__uget_healthBar/1}} ¤ JL 2
+      ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:BuildingLayer__uget_healthBar/1}} ¤ JL 2
       JX
     ) JZ
   ) ≠0 J {{f:jm_isVisible_0/1}} ¤ JL 2
@@ -638,7 +638,7 @@
   JS 4 J {{f:jm_getOccupyingGeographicMapCellPositionList_0/1}} ¤ JL 3
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_addStationaryCellPositions_1__hO/2}} JAL 4 ¤ J {{f:VisibleCellPositionsSingleton__s_getInstance_0/0}} []
+    ◌ J {{f:jm_addStationaryCellPositions_1__hO__xBasicArrayList/2}} JAL 4 ¤ J {{f:VisibleCellPositionsSingleton__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -646,7 +646,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addStationaryCellPositions_1__hO/2}} JAL 5 ¤ J {{f:VisibleCellPositionsSingleton__s_getInstance_0/0}} []
+    ◌ J {{f:jm_addStationaryCellPositions_1__hO__xBasicArrayList/2}} JAL 5 ¤ J {{f:VisibleCellPositionsSingleton__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -661,7 +661,7 @@
   JS 3 J {{f:jm_getOccupyingGeographicMapCellPositionList_0/1}} ¤ J {{f:BuildingLayer__uget_geographicMapCellPositionAreaBase/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_removeStationaryCellPositions_1__hO/2}} JAL 3 ¤ J {{f:VisibleCellPositionsSingleton__s_getInstance_0/0}} []
+    ◌ J {{f:jm_removeStationaryCellPositions_1__hO__xBasicArrayList/2}} JAL 3 ¤ J {{f:VisibleCellPositionsSingleton__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -669,7 +669,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_removeStationaryCellPositions_1__hO/2}} JAL 4 ¤ J {{f:VisibleCellPositionsSingleton__s_getInstance_0/0}} []
+    ◌ J {{f:jm_removeStationaryCellPositions_1__hO__xBasicArrayList/2}} JAL 4 ¤ J {{f:VisibleCellPositionsSingleton__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|

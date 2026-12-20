@@ -126,7 +126,7 @@
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_setOutputTypeName_1__hS/2}} ⊂⊙(J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 7) ¤ JL 2
+      ◌ J {{f:jm_setOutputTypeName_1__hS/2}} ⊂⊙(J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 7) ¤ JL 2
       JX
     ) ≠ 0 JL 7
   ) JZ
@@ -209,7 +209,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 9 ¤ JL 10
+    ◌ J {{f:jm_appendChild_1__hO__xAttr/2}} JAL 9 ¤ JL 10
     JX
   ) JZ
   ⨬(Jkeep|
@@ -274,7 +274,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 3 ¤ J {{f:TransformInfoObjectConfig__uget_document/1}} ¤ JL 2
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 3 ¤ J {{f:TransformInfoObjectConfig__uget_document/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -303,7 +303,7 @@
   Jret
 )
 # jend
-# jfn TransformInfoObjectConfig__m_setDocument_1__pO 2
+# jfn TransformInfoObjectConfig__m_setDocument_1__pO__xDocument 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -312,7 +312,7 @@
   Jret
 )
 # jend
-# jfn TransformInfoObjectConfig__m_containsView_1__pO 2
+# jfn TransformInfoObjectConfig__m_containsView_1__pO__xTransformInfoInterface 2
 (|2.2
   JLocals 13
   JS 4 JL 3
@@ -492,7 +492,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:TransformInfoDomNode__new_1/1}} ¤ JL 10) ¤ JL 5
+        ◌ J {{f:jm_add_1__hO__xTransformInfoDomNode/2}} ⊂⊙(J {{f:TransformInfoDomNode__new_1/1}} ¤ JL 10) ¤ JL 5
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -662,7 +662,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:TransformInfoDomNode__new_1/1}} ¤ JL 20) ¤ JL 5
+            ◌ J {{f:jm_add_1__hO__xTransformInfoDomNode/2}} ⊂⊙(J {{f:TransformInfoDomNode__new_1/1}} ¤ JL 20) ¤ JL 5
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         | JZ
@@ -756,7 +756,7 @@
   JS 3 J {{f:DomSearchHelper__s_getNode_2__hSU/2}} ⊂⊙(J {{f:jm_getChildNodes_0/1}} ¤ J {{f:jm_getRootNode_0/1}} ¤ JL 2) ¤ J {{f:jgetf_NAME/1}} ¤ J {{f:InputOutputTypeData__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    JR J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 3
+    JR J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 3
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -770,7 +770,7 @@
   JS 3 J {{f:DomSearchHelper__s_getNode_2__hSU/2}} ⊂⊙(J {{f:jm_getChildNodes_0/1}} ¤ J {{f:jm_getRootNode_0/1}} ¤ JL 2) ¤ J {{f:jgetf_FILE/1}} ¤ J {{f:InputOutputTypeData__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    JR J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 3
+    JR J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 3
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -784,7 +784,7 @@
   JS 3 J {{f:DomSearchHelper__s_getNode_2__hSU/2}} ⊂⊙(J {{f:jm_getChildNodes_0/1}} ¤ J {{f:jm_getRootNode_0/1}} ¤ JL 2) ¤ J {{f:jgetf_ROOT_IMPORT_URI/1}} ¤ J {{f:XslData__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    JR J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 3
+    JR J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 3
   ) JZ
   ⨬(Jkeep|
     JR 0

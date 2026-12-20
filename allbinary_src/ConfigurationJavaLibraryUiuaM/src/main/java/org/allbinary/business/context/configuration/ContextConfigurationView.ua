@@ -52,7 +52,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 6 J {{f:DomSearchHelper__s_getNode_2__hSO/2}} JAL 5 ¤ J {{f:EmailServerConfigurationData__sget_NAME/0}} []
+    JS 6 J {{f:DomSearchHelper__s_getNode_2__hSO__xString_NodeList/2}} JAL 5 ¤ J {{f:EmailServerConfigurationData__sget_NAME/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -60,7 +60,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setEmailServerConfigurationInterface_1__hO/2}} ⊂⊙(J {{f:jm_getEmailConfigurationInterface_0/1}} ¤ JL 7) ¤ J {{f:ContextConfigurationView__uget_contextConfigurationInterface/1}} ¤ JL 2
+    ◌ J {{f:jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface/2}} ⊂⊙(J {{f:jm_getEmailConfigurationInterface_0/1}} ¤ JL 7) ¤ J {{f:ContextConfigurationView__uget_contextConfigurationInterface/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -119,7 +119,7 @@
   Jret
 )
 # jend
-# jfn ContextConfigurationView__m_toXmlNode_1__pO 2
+# jfn ContextConfigurationView__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -130,7 +130,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ JL 6) ¤ JL 5
+    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ JL 6) ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|

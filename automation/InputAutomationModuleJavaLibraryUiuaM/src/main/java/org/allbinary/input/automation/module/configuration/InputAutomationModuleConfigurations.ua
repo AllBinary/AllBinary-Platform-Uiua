@@ -49,7 +49,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:InputAutomationModuleConfigurations__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setHashMap_1__hO/2}} ⊂⊙(J {{f:HashMap__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setHashMap_1__hO__xHashMap/2}} ⊂⊙(J {{f:HashMap__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -61,7 +61,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 9 J {{f:jm_read_1__hA/2}} JAL 7 ¤ JL 8
+    JS 9 J {{f:jm_read_1__hA__xbyteA/2}} JAL 7 ¤ JL 8
     JX
   ) JZ
   ⨬(Jkeep|
@@ -102,7 +102,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:InputAutomationModuleConfiguration__new_2/2}} JAL 17 ¤ JL 5) ¤ JL 2
+            ◌ J {{f:jm_add_1__hO__xInputAutomationModuleConfiguration/2}} ⊂⊙(J {{f:InputAutomationModuleConfiguration__new_2/2}} JAL 17 ¤ JL 5) ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         | JZ
@@ -140,7 +140,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:InputAutomationModuleConfigurations__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setHashMap_1__hO/2}} ⊂⊙(J {{f:HashMap__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setHashMap_1__hO__xHashMap/2}} ⊂⊙(J {{f:HashMap__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -163,7 +163,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:InputAutomationModuleConfiguration__new_2/2}} JAL 10 ¤ JL 5) ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xInputAutomationModuleConfiguration/2}} ⊂⊙(J {{f:InputAutomationModuleConfiguration__new_2/2}} JAL 10 ¤ JL 5) ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -198,7 +198,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:InputAutomationModuleConfigurations__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setHashMap_1__hO/2}} ⊂⊙(J {{f:HashMap__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setHashMap_1__hO__xHashMap/2}} ⊂⊙(J {{f:HashMap__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -218,7 +218,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} JAL 6 ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xInputAutomationModuleConfiguration/2}} JAL 6 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -252,7 +252,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:InputAutomationModuleConfigurations__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setHashMap_1__hO/2}} ⊂⊙(J {{f:HashMap__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setHashMap_1__hO__xHashMap/2}} ⊂⊙(J {{f:HashMap__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -274,11 +274,11 @@
   Jret
 )
 # jend
-# jfn InputAutomationModuleConfigurations__m_add_1__pO 2
+# jfn InputAutomationModuleConfigurations__m_add_1__pO__xInputAutomationModuleConfiguration 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_put_2__hSO/3}} JAL 4 ⊂⊙(J {{f:jm_getClassName_0/1}} ¤ JL 4) ¤ J {{f:jm_getHashMap_0/1}} ¤ JL 2
+  ◌ J {{f:jm_put_2__hSO__xString_InputAutomationModuleConfiguration/3}} JAL 4 ⊂⊙(J {{f:jm_getClassName_0/1}} ¤ JL 4) ¤ J {{f:jm_getHashMap_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -286,7 +286,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationModuleConfigurations__m_remove_1__pO 2
+# jfn InputAutomationModuleConfigurations__m_remove_1__pO__xInputAutomationModuleConfiguration 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -308,7 +308,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationModuleConfigurations__m_setHashMap_1__pO 2
+# jfn InputAutomationModuleConfigurations__m_setHashMap_1__pO__xHashMap 2
 (|2.2
   JLocals 5
   JS 4 JL 3

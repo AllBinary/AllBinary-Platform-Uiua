@@ -77,7 +77,7 @@
   Jret
 )
 # jend
-# jfn LayerBounds__m_visit_1__pO 2
+# jfn LayerBounds__m_visit_1__pO__xBoundsVisitorInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -85,7 +85,7 @@
   Jret
 )
 # jend
-# jfn LayerBounds__m_onEvent_1__pO 2
+# jfn LayerBounds__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -97,7 +97,7 @@
   Jret
 )
 # jend
-# jfn LayerBounds__m_onBoundsChangeEvent_1__pO 2
+# jfn LayerBounds__m_onBoundsChangeEvent_1__pO__xBoundsChangeEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3

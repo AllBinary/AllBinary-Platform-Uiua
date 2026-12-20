@@ -78,7 +78,7 @@
   Jret
 )
 # jend
-# jfn NullProgressActivity__m_runOnUiThread_1__pO 2
+# jfn NullProgressActivity__m_runOnUiThread_1__pO__xRunnable 2
 (|2.2
   JLocals 5
   JS 4 JL 3

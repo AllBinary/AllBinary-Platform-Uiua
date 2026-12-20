@@ -101,7 +101,7 @@
   Jret
 )
 # jend
-# jfn RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO 2
+# jfn RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO__xAbPath 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -158,7 +158,7 @@
   Jret
 )
 # jend
-# jfn RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO 2
+# jfn RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO__xCategoryHierarchyInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -170,7 +170,7 @@
   Jret
 )
 # jend
-# jfn RootCategoryPropertiesAbstract__m_getPath_1__pO 2
+# jfn RootCategoryPropertiesAbstract__m_getPath_1__pO__xCategoryHierarchyInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -247,7 +247,7 @@
   Jret
 )
 # jend
-# jfn RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO 2
+# jfn RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO__xDocument 2
 (|2.2
   JLocals 5
   JS 4 JL 3

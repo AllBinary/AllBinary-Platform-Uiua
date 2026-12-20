@@ -97,11 +97,11 @@
   Jret
 )
 # jend
-# jfn BasicGameDemoPaintable__m_paint_1__pO 2
+# jfn BasicGameDemoPaintable__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:jm_getCurrentStatePaintable_0/1}} ¤ JL 2
+  ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:jm_getCurrentStatePaintable_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -119,7 +119,7 @@
   Jret
 )
 # jend
-# jfn BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO 2
+# jfn BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable 2
 (|2.2
   JLocals 5
   JS 4 JL 3

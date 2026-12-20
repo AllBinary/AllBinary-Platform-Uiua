@@ -76,7 +76,7 @@
   Jret
 )
 # jend
-# jfn BasicArrayList__m_addAt_2__pIO 3
+# jfn BasicArrayList__m_addAt_2__pIO__xint_Any 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -126,7 +126,7 @@
   Jret
 )
 # jend
-# jfn BasicArrayList__m_add_1__pO 2
+# jfn BasicArrayList__m_add_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -201,7 +201,7 @@
   Jret
 )
 # jend
-# jfn BasicArrayList__m_remove_1__pO 2
+# jfn BasicArrayList__m_remove_1__pO__xAny 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -281,7 +281,7 @@
   Jret
 )
 # jend
-# jfn BasicArrayList__m_removeAll2_1__pO 2
+# jfn BasicArrayList__m_removeAll2_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -316,7 +316,7 @@
   Jret
 )
 # jend
-# jfn BasicArrayList__m_addAll2_1__pO 2
+# jfn BasicArrayList__m_addAll2_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -348,14 +348,14 @@
   Jret
 )
 # jend
-# jfn BasicArrayList__m_addAllList_1__pO 2
+# jfn BasicArrayList__m_addAllList_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 J {{f:jm_toArray_0/1}} ¤ JL 4
   JX
   ⨬(Jkeep|
-    JR J {{f:jm_addAll_1__hA/2}} JAL 5 ¤ JL 2
+    JR J {{f:jm_addAll_1__hA__xAnyA/2}} JAL 5 ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -363,7 +363,7 @@
   Jret
 )
 # jend
-# jfn BasicArrayList__m_addAll_1__pA 2
+# jfn BasicArrayList__m_addAll_1__pA__xAnyA 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -419,7 +419,7 @@
   Jret
 )
 # jend
-# jfn BasicArrayList__m_indexOf_1__pO 2
+# jfn BasicArrayList__m_indexOf_1__pO__xAny 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -465,7 +465,7 @@
   Jret
 )
 # jend
-# jfn BasicArrayList__m_lastIndexOf_1__pO 2
+# jfn BasicArrayList__m_lastIndexOf_1__pO__xAny 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -550,7 +550,7 @@
   Jret
 )
 # jend
-# jfn BasicArrayList__m_set_2__pIO 3
+# jfn BasicArrayList__m_set_2__pIO__xint_Any 3
 (|2.2
   JLocals 9
   JS 5 JL 3
@@ -642,11 +642,11 @@
   Jret
 )
 # jend
-# jfn BasicArrayList__m_contains_1__pO 2
+# jfn BasicArrayList__m_contains_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR ≥ 0 J {{f:jm_indexOf_1__hO/2}} JAL 4 ¤ JL 2
+  JR ≥ 0 J {{f:jm_indexOf_1__hO__xAny/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -663,7 +663,7 @@
   Jret
 )
 # jend
-# jfn BasicArrayList__m_toArrayType_1__pA 2
+# jfn BasicArrayList__m_toArrayType_1__pA__xAnyA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -711,7 +711,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} JAL 5 ¤ JL 4
+        ◌ J {{f:jm_add_1__hO__xAny/2}} JAL 5 ¤ JL 4
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

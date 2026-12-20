@@ -119,7 +119,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addThemes_1__hO/2}} JAL 8 ¤ JL 2
+    ◌ J {{f:jm_addThemes_1__hO__xNode/2}} JAL 8 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -158,7 +158,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addThemes_1__hO/2}} JAL 9 ¤ JL 2
+    ◌ J {{f:jm_addThemes_1__hO__xNode/2}} JAL 9 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -190,7 +190,7 @@
   Jret
 )
 # jend
-# jfn StoreThemeCategory__m_addThemes_1__pO 2
+# jfn StoreThemeCategory__m_addThemes_1__pO__xNode 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -215,7 +215,7 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:ThemeValidation__new_2/2}} JAL 9 ¤ JL 2) ¤ J {{f:StoreThemeCategory__uget_themeVector/1}} ¤ JL 2
+          ◌ J {{f:jm_add_1__hO__xThemeValidation/2}} ⊂⊙(J {{f:ThemeValidation__new_2/2}} JAL 9 ¤ JL 2) ¤ J {{f:StoreThemeCategory__uget_themeVector/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:ThemeData__s_getInstance_0/0}} []) ¤ J {{f:jm_getNodeName_0/1}} ¤ JL 9
       ) JZ
@@ -230,11 +230,11 @@
   Jret
 )
 # jend
-# jfn StoreThemeCategory__m_addTheme_1__pO 2
+# jfn StoreThemeCategory__m_addTheme_1__pO__xThemeValidation 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:StoreThemeCategory__uget_themeVector/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xThemeValidation/2}} JAL 4 ¤ J {{f:StoreThemeCategory__uget_themeVector/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

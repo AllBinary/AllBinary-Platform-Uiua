@@ -68,7 +68,7 @@
     ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_VIEW/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setTransformInfoInterface_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setTransformInfoInterface_1__hO__xTransformInfoInterface/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -114,7 +114,7 @@
   Jret
 )
 # jend
-# jfn CustomUriTransformView__m_setTransformInfoInterface_1__pO 2
+# jfn CustomUriTransformView__m_setTransformInfoInterface_1__pO__xTransformInfoInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -133,7 +133,7 @@
   Jret
 )
 # jend
-# jfn CustomUriTransformView__m_setTransformDocumentInterface_1__pO 2
+# jfn CustomUriTransformView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -165,7 +165,7 @@
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_appendChild_1__hO/2}} JAL 4 ¤ J {{f:jm_getBaseNode_0/1}} ¤ J {{f:jm_getTransformDocumentInterface_0/1}} ¤ JL 2
+      ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 4 ¤ J {{f:jm_getBaseNode_0/1}} ¤ J {{f:jm_getTransformDocumentInterface_0/1}} ¤ JL 2
       JX
     ) ≠ 0 JL 4
   ) JZ

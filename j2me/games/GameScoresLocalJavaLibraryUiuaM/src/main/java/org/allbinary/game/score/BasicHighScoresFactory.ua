@@ -74,7 +74,7 @@
   Jret
 )
 # jend
-# jfn BasicHighScoresFactory__m_fetchHighScores_2__pOO 3
+# jfn BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -82,7 +82,7 @@
   ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:BasicHighScoresFactory__uget_FETCH/1}} ¤ JL 2) JAL 2 ˜⊂{{l:jls_0ecc72e6000a2d22}} ¤ J {{f:BasicHighScoresFactory__uget_logUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_fetchHighScoresPreload_3__hOOZ/4}} ˜⊂1 JAL 6 JAL 5 ¤ JL 2
+    ◌ J {{f:jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean/4}} ˜⊂1 JAL 6 JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -91,7 +91,7 @@
   Jret
 )
 # jend
-# jfn BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ 4
+# jfn BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean 4
 (|2.2
   JLocals 10
   JS 6 JL 3

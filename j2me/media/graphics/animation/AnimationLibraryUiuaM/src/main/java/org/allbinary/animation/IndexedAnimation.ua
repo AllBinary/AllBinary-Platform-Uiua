@@ -152,7 +152,7 @@
   Jret
 )
 # jend
-# jfn IndexedAnimation__m_setSequence_1__pA 2
+# jfn IndexedAnimation__m_setSequence_1__pA__xintA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -170,7 +170,7 @@
   Jret
 )
 # jend
-# jfn IndexedAnimation__m_setState_1__pO 2
+# jfn IndexedAnimation__m_setState_1__pO__xIndexedAnimation 2
 (|2.2
   JLocals 5
   JS 4 JL 3

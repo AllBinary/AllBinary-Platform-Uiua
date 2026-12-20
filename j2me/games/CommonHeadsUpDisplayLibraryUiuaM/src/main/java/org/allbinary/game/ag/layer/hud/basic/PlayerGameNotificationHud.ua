@@ -133,12 +133,12 @@
   Jret
 )
 # jend
-# jfn PlayerGameNotificationHud__m_updateMeasurement_1__pO 2
+# jfn PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 9
   JS 4 JL 3
   ⍢(
-    ◌ J {{f:GameNotificationHud__m_updateMeasurement_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:GameNotificationHud__m_updateMeasurement_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       JS 5 J {{f:jm_getFont_0/1}} ¤ JL 4
@@ -211,7 +211,7 @@
   Jret
 )
 # jend
-# jfn PlayerGameNotificationHud__m_add_4__pSOOO 5
+# jfn PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -219,7 +219,7 @@
   JS 9 JL 5
   JS 10 JL 6
   ⨬(
-    ◌ J {{f:jm_add_3__hSOO/4}} JAL 9 JAL 8 JAL 7 ¤ J {{f:PlayerGameNotificationHud__uget_gameNotification/1}} ¤ JL 2
+    ◌ J {{f:jm_add_3__hSOO__xString_Integer_BasicColor/4}} JAL 9 JAL 8 JAL 7 ¤ J {{f:PlayerGameNotificationHud__uget_gameNotification/1}} ¤ JL 2
     JX
   |
     ⨬(
@@ -230,7 +230,7 @@
       JX
     ) ≠ JLa 7 J {{f:PlayerGameNotificationHud__uget_lastString/1}} ¤ JL 2
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_3__hSOO/4}} JAL 9 JAL 8 JAL 7 ¤ J {{f:PlayerGameNotificationHud__uget_permanentGameNotification/1}} ¤ JL 2
+      ◌ J {{f:jm_add_3__hSOO__xString_Integer_BasicColor/4}} JAL 9 JAL 8 JAL 7 ¤ J {{f:PlayerGameNotificationHud__uget_permanentGameNotification/1}} ¤ JL 2
       JX
     ) JZ
     ⨬(Jkeep|
@@ -309,7 +309,7 @@
   ⨬(Jkeep|
     ⨬(Jkeep|JS 4 500) ˜= 0 JL 4
     ◌ J {{f:jsetf_delay/2}} JAL 4 ¤ J {{f:PlayerGameNotificationHud__uget_timeDelayHelper/1}} ¤ JL 2
-    ◌ J {{f:jm_setBasicColorP_1__hO/2}} ⊂⊙(J {{f:jm_removeAt_1__hI/2}} ˜⊂0 ¤ J {{f:jgetf_colorList/1}} ¤ J {{f:PlayerGameNotificationHud__uget_gameNotification/1}} ¤ JL 2) ¤ JL 2
+    ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} ⊂⊙(J {{f:jm_removeAt_1__hI/2}} ˜⊂0 ¤ J {{f:jgetf_colorList/1}} ¤ J {{f:PlayerGameNotificationHud__uget_gameNotification/1}} ¤ JL 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -360,7 +360,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setBasicColorP_1__hO/2}} ⊂⊙(J {{f:jr_aget/2}} JAL 3 ¤ J {{f:jgetf_objectArray/1}} ¤ J {{f:jgetf_colorList/1}} ¤ J {{f:PlayerGameNotificationHud__uget_permanentGameNotification/1}} ¤ JL 2) ¤ JL 2
+    ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} ⊂⊙(J {{f:jr_aget/2}} JAL 3 ¤ J {{f:jgetf_objectArray/1}} ¤ J {{f:jgetf_colorList/1}} ¤ J {{f:PlayerGameNotificationHud__uget_permanentGameNotification/1}} ¤ JL 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -388,14 +388,14 @@
   Jret
 )
 # jend
-# jfn PlayerGameNotificationHud__m_paint_1__pO 2
+# jfn PlayerGameNotificationHud__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_process_1__hO/2}} JAL 4 ¤ J {{f:PlayerGameNotificationHud__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:PlayerGameNotificationHud__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:GameNotificationHud__m_paintString_2__hOS/3}} ⊂⊙(J {{f:PlayerGameNotificationHud__uget_string/1}} ¤ JL 2) JAL 4 ¤ JL 2
+    ◌ J {{f:GameNotificationHud__m_paintString_2__hOS__xGraphics_String/3}} ⊂⊙(J {{f:PlayerGameNotificationHud__uget_string/1}} ¤ JL 2) JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

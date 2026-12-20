@@ -92,14 +92,14 @@
   Jret
 )
 # jend
-# jfn AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO 2
+# jfn AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO__xRTSLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_unitsList/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_unitsList/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -108,14 +108,14 @@
   Jret
 )
 # jend
-# jfn AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO 2
+# jfn AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO__xRTSLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_waypointsList/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_waypointsList/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -124,18 +124,18 @@
   Jret
 )
 # jend
-# jfn AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO 2
+# jfn AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO__xRTSLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_baseList/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_baseList/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_buildingList/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_buildingList/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -144,18 +144,18 @@
   Jret
 )
 # jend
-# jfn AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO 2
+# jfn AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO__xRTSLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_garrisonList/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_garrisonList/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_buildingList/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_buildingList/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -164,18 +164,18 @@
   Jret
 )
 # jend
-# jfn AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO 2
+# jfn AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO__xRTSLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_houseList/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_houseList/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_buildingList/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_buildingList/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -184,18 +184,18 @@
   Jret
 )
 # jend
-# jfn AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO 2
+# jfn AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO__xRTSLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_labList/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_labList/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_buildingList/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_buildingList/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -204,34 +204,18 @@
   Jret
 )
 # jend
-# jfn AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO 2
+# jfn AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO__xRTSLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_factoryList/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_factoryList/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_buildingList/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_buildingList/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
-    JX
-  ) JZ
-  ⨬(Jkeep|
-    JR 0
-  ) JZ
-  Jret
-)
-# jend
-# jfn AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO 2
-(|2.2
-  JLocals 5
-  JS 4 JL 3
-  ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_unitsList/1}} ¤ JL 2
-  JX
-  ⨬(Jkeep|
-    ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xRTSLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -240,14 +224,30 @@
   Jret
 )
 # jend
-# jfn AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO 2
+# jfn AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO__xAllBinaryGameLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_waypointsList/1}} ¤ JL 2
+  ◌ J {{f:jm_remove_1__hO__xAllBinaryGameLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_unitsList/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
+    ◌ J {{f:jm_remove_1__hO__xAllBinaryGameLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
+    JX
+  ) JZ
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO__xAllBinaryGameLayer 2
+(|2.2
+  JLocals 5
+  JS 4 JL 3
+  ◌ J {{f:jm_remove_1__hO__xAllBinaryGameLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_waypointsList/1}} ¤ JL 2
+  JX
+  ⨬(Jkeep|
+    ◌ J {{f:jm_remove_1__hO__xAllBinaryGameLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -336,11 +336,11 @@
   Jret
 )
 # jend
-# jfn AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO 2
+# jfn AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO__xAllBinaryGameLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_buildingList/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xAllBinaryGameLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_buildingList/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(
@@ -350,25 +350,25 @@
             ⨬(
               Jkeep
             |
-              ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
+              ◌ J {{f:jm_remove_1__hO__xAllBinaryGameLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
               JX
-            ) ≠0 J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:jm_getHouseList_0/1}} ¤ JL 2
+            ) ≠0 J {{f:jm_remove_1__hO__xAllBinaryGameLayer/2}} JAL 4 ¤ J {{f:jm_getHouseList_0/1}} ¤ JL 2
           |
-            ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
+            ◌ J {{f:jm_remove_1__hO__xAllBinaryGameLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
             JX
-          ) ≠0 J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:jm_getLabList_0/1}} ¤ JL 2
+          ) ≠0 J {{f:jm_remove_1__hO__xAllBinaryGameLayer/2}} JAL 4 ¤ J {{f:jm_getLabList_0/1}} ¤ JL 2
         |
-          ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
+          ◌ J {{f:jm_remove_1__hO__xAllBinaryGameLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
           JX
-        ) ≠0 J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:jm_getGarrisonList_0/1}} ¤ JL 2
+        ) ≠0 J {{f:jm_remove_1__hO__xAllBinaryGameLayer/2}} JAL 4 ¤ J {{f:jm_getGarrisonList_0/1}} ¤ JL 2
       |
-        ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
+        ◌ J {{f:jm_remove_1__hO__xAllBinaryGameLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
         JX
-      ) ≠0 J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:jm_getFactoryList_0/1}} ¤ JL 2
+      ) ≠0 J {{f:jm_remove_1__hO__xAllBinaryGameLayer/2}} JAL 4 ¤ J {{f:jm_getFactoryList_0/1}} ¤ JL 2
     |
-      ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
+      ◌ J {{f:jm_remove_1__hO__xAllBinaryGameLayer/2}} JAL 4 ¤ J {{f:AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList/1}} ¤ JL 2
       JX
-    ) ≠0 J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:jm_getBaseList_0/1}} ¤ JL 2
+    ) ≠0 J {{f:jm_remove_1__hO__xAllBinaryGameLayer/2}} JAL 4 ¤ J {{f:jm_getBaseList_0/1}} ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0

@@ -80,14 +80,14 @@
   Jret
 )
 # jend
-# jfn GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO 2
+# jfn GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 J {{f:jm_getFont_0/1}} ¤ JL 4
   JX
   ⨬(Jkeep|
-    ◌ J {{f:GamePerformanceInitUpdatePaintable__uset_defaultStringWidth/2}} ⊂⊙(J {{f:MyFontProcessor__s_defaultStringWidth_2__hOI/2}} ˜⊂2 ¤ JL 5) ¤ JL 2
+    ◌ J {{f:GamePerformanceInitUpdatePaintable__uset_defaultStringWidth/2}} ⊂⊙(J {{f:MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int/2}} ˜⊂2 ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -118,11 +118,11 @@
   Jret
 )
 # jend
-# jfn GamePerformanceInitUpdatePaintable__m_paint_1__pO 2
+# jfn GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 12
   JS 4 JL 3
-  ◌ J {{f:jm_process_1__hO/2}} JAL 4 ¤ J {{f:GamePerformanceInitUpdatePaintable__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:GamePerformanceInitUpdatePaintable__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_setColor_1__hI/2}} ⊂⊙(J {{f:GamePerformanceInitUpdatePaintable__uget_RED/1}} ¤ JL 2) ¤ JL 4
@@ -151,11 +151,11 @@
       ⨬(Jkeep|
         JS 7 J {{f:jr_alen/1}} ¤ JL 5
         JS 8 J {{f:jr_alen/1}} ¤ JL 6
-        ◌ J {{f:jm_drawChars_6__hAIIIII/7}} ˜⊂0 ⊂⊙(J {{f:jr_aget/2}} JAL 10 ¤ J {{f:GamePerformanceInitUpdatePaintable__uget_yArray/1}} ¤ JL 2) ˜⊂0 JAL 7 ˜⊂0 JAL 5 ¤ JL 4
+        ◌ J {{f:jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int/7}} ˜⊂0 ⊂⊙(J {{f:jr_aget/2}} JAL 10 ¤ J {{f:GamePerformanceInitUpdatePaintable__uget_yArray/1}} ¤ JL 2) ˜⊂0 JAL 7 ˜⊂0 JAL 5 ¤ JL 4
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_drawChars_6__hAIIIII/7}} ˜⊂0 ⊂⊙(J {{f:jr_aget/2}} ⊂⊙(Ji + 1 JL 10) ¤ J {{f:GamePerformanceInitUpdatePaintable__uget_yArray/1}} ¤ JL 2) ⊂⊙(Ji JrImul °⊟₂ ⊂⊙(J {{f:GamePerformanceInitUpdatePaintable__uget_defaultStringWidth/1}} ¤ JL 2) ¤ JL 7) JAL 8 ˜⊂0 JAL 6 ¤ JL 4
+        ◌ J {{f:jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int/7}} ˜⊂0 ⊂⊙(J {{f:jr_aget/2}} ⊂⊙(Ji + 1 JL 10) ¤ J {{f:GamePerformanceInitUpdatePaintable__uget_yArray/1}} ¤ JL 2) ⊂⊙(Ji JrImul °⊟₂ ⊂⊙(J {{f:GamePerformanceInitUpdatePaintable__uget_defaultStringWidth/1}} ¤ JL 2) ¤ JL 7) JAL 8 ˜⊂0 JAL 6 ¤ JL 4
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

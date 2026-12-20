@@ -95,7 +95,7 @@
   Jret
 )
 # jend
-# jfn TransformInfoPropertiesFactory__m_getInstance_1__pO 2
+# jfn TransformInfoPropertiesFactory__m_getInstance_1__pO__xNode 2
 (|2.2
   JLocals 21
   JS 4 JL 3
@@ -126,44 +126,44 @@
     ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_VIEW/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
   ) JZ
   ⨬(Jkeep|
-    JS 10 J {{f:DomSearchHelper__s_getNodeNoThrow_2__hSO/2}} JAL 5 ¤ J {{f:jgetf_LABEL/1}} ¤ JL 6
+    JS 10 J {{f:DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList/2}} JAL 5 ¤ J {{f:jgetf_LABEL/1}} ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 11 J {{f:DomNodeHelper__s_getTextNodesValue_1__hO/1}} ¤ JL 10
+    JS 11 J {{f:DomNodeHelper__s_getTextNodesValue_1__hO__xNode/1}} ¤ JL 10
     JX
   ) JZ
   ⨬(Jkeep|
     ⨬(Jkeep|JS 11 JL 9) ˜= 0 JL 11
-    JS 12 J {{f:DomSearchHelper__s_getNode_2__hSO/2}} JAL 5 ¤ J {{f:jgetf_DESCRIPTION/1}} ¤ JL 6
+    JS 12 J {{f:DomSearchHelper__s_getNode_2__hSO__xString_NodeList/2}} JAL 5 ¤ J {{f:jgetf_DESCRIPTION/1}} ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 13 J {{f:DomNodeHelper__s_getTextNodesValue_1__hO/1}} ¤ JL 12
+    JS 13 J {{f:DomNodeHelper__s_getTextNodesValue_1__hO__xNode/1}} ¤ JL 12
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 14 J {{f:DomSearchHelper__s_getNode_2__hSO/2}} JAL 5 ¤ J {{f:jgetf_OBJECTFILENAME/1}} ¤ JL 6
+    JS 14 J {{f:DomSearchHelper__s_getNode_2__hSO__xString_NodeList/2}} JAL 5 ¤ J {{f:jgetf_OBJECTFILENAME/1}} ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 15 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 14
+    JS 15 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 14
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 16 J {{f:DomSearchHelper__s_getNode_2__hSO/2}} JAL 5 ¤ J {{f:jgetf_OBJECTCONFIGFILENAME/1}} ¤ JL 6
+    JS 16 J {{f:DomSearchHelper__s_getNode_2__hSO__xString_NodeList/2}} JAL 5 ¤ J {{f:jgetf_OBJECTCONFIGFILENAME/1}} ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 17 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 16
+    JS 17 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 16
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 18 J {{f:DomSearchHelper__s_getNode_2__hSO/2}} JAL 5 ¤ J {{f:jgetf_TEMPLATEFILENAME/1}} ¤ JL 6
+    JS 18 J {{f:DomSearchHelper__s_getNode_2__hSO__xString_NodeList/2}} JAL 5 ¤ J {{f:jgetf_TEMPLATEFILENAME/1}} ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 19 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 18
+    JS 19 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 18
     JX
   ) JZ
   ⨬(Jkeep|

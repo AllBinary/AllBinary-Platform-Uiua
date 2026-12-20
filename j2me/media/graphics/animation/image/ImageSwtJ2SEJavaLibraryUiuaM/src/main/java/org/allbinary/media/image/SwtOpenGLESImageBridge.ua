@@ -52,7 +52,7 @@
   ◌ J {{f:SwtOpenGLESImageBridge__clinit/0}} []
   JS 4 JL 2
   JS 5 JL 3
-  JR J {{f:jm_addImage_1__hO/2}} JAL 5 ¤ JL 4
+  JR J {{f:jm_addImage_1__hO__xImage/2}} JAL 5 ¤ JL 4
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -65,7 +65,7 @@
   ◌ J {{f:SwtOpenGLESImageBridge__clinit/0}} []
   JS 4 JL 2
   JS 5 JL 3
-  JR J {{f:jm_isCustomScaling_1__hO/2}} JAL 5 ¤ JL 4
+  JR J {{f:jm_isCustomScaling_1__hO__xImage/2}} JAL 5 ¤ JL 4
   ⨬(Jkeep|
     JR 0
   ) JZ

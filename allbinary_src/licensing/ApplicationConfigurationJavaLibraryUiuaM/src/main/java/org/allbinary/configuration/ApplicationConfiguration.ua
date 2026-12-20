@@ -281,7 +281,7 @@
   ⨬(Jkeep|
     JS 8 JG {{g:jexc}}
     JGS {{g:jexc}} 0
-    ◌ J {{f:jm_close_1__hO/2}} JAL 3 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
+    ◌ J {{f:jm_close_1__hO__xCloseable/2}} JAL 3 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -294,7 +294,7 @@
   Jret
 )
 # jend
-# jfn ApplicationConfiguration__m_update_1__pO 2
+# jfn ApplicationConfiguration__m_update_1__pO__xFeature 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -326,7 +326,7 @@
             JX
           ) JZ
         ) ˜=0 J {{f:jm_isFullscreen_0/1}} ¤ JL 2
-      ) ≠0 J {{f:jm_isFeature_1__hO/2}} JAL 4 ¤ JL 5
+      ) ≠0 J {{f:jm_isFeature_1__hO__xFeature/2}} JAL 4 ¤ JL 5
     ) JZ
   ) ˜= ⊙(J {{f:jgetf_FULL_SCREEN/1}} ¤ J {{f:MainFeatureFactory__s_getInstance_0/0}} []) JL 4
   ⨬(Jkeep|

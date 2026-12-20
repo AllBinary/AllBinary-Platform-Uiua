@@ -44,7 +44,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:StoreTransformer__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setURIResolver_1__hO/2}} ⊂⊙(J {{f:StoreUriResolver__new_2/2}} ⊂⊙(J {{f:jm_getURIResolver_0/1}} ¤ JL 2) ¤ J {{f:jm_getTransformInfoInterface_0/1}} ¤ JL 2) ¤ JL 2
+    ◌ J {{f:jm_setURIResolver_1__hO__xURIResolver/2}} ⊂⊙(J {{f:StoreUriResolver__new_2/2}} ⊂⊙(J {{f:jm_getURIResolver_0/1}} ¤ JL 2) ¤ J {{f:jm_getTransformInfoInterface_0/1}} ¤ JL 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

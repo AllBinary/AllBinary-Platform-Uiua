@@ -59,13 +59,13 @@
   Jret
 )
 # jend
-# jfn BasicRandomAIFactory__m_getInstance_3__pOOO 4
+# jfn BasicRandomAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput 4
 (|2.2
   JLocals 11
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  JS 9 J {{f:jm_get_1__hO/2}} ⊂⊙(J {{f:BasicAI__sget_AI_VISITOR/0}} []) ¤ JL 6
+  JS 9 J {{f:jm_get_1__hO__xAny/2}} ⊂⊙(J {{f:BasicAI__sget_AI_VISITOR/0}} []) ¤ JL 6
   JX
   ⨬(Jkeep|
     ⨬(
@@ -76,7 +76,7 @@
     ) ˜= 0 JL 9
   ) JZ
   ⨬(Jkeep|
-    JS 10 J {{f:jm_get_1__hO/2}} ⊂⊙(J {{f:InputProbability__sget_INPUT_PROBABILITY/0}} []) ¤ JL 6
+    JS 10 J {{f:jm_get_1__hO__xAny/2}} ⊂⊙(J {{f:InputProbability__sget_INPUT_PROBABILITY/0}} []) ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|

@@ -95,7 +95,7 @@
   Jret
 )
 # jend
-# jfn CaptionAnimationHelperBase__m_update_2__pSO 3
+# jfn CaptionAnimationHelperBase__m_update_2__pSO__xString_BasicColor 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -104,7 +104,7 @@
   Jret
 )
 # jend
-# jfn CaptionAnimationHelperBase__m_paintXY_3__pOII 4
+# jfn CaptionAnimationHelperBase__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3

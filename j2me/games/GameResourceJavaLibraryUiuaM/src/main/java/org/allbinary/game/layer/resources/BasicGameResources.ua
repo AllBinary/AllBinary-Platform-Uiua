@@ -92,7 +92,7 @@
   Jret
 )
 # jend
-# jfn BasicGameResources__m_init_2__pSA 3
+# jfn BasicGameResources__m_init_2__pSA__xString_StringA 3
 (|2.2
   JLocals 10
   JS 5 JL 3

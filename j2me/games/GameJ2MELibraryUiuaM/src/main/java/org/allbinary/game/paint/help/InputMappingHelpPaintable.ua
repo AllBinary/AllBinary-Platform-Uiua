@@ -171,7 +171,7 @@
   Jret
 )
 # jend
-# jfn InputMappingHelpPaintable__m_updateMeasurement_1__pO 2
+# jfn InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 19
   JS 4 JL 3
@@ -232,7 +232,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 11 J {{f:jm_get_1__hO/2}} JAL 10 ¤ JL 2
+        JS 11 J {{f:jm_get_1__hO__xBasicArrayList/2}} JAL 10 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -332,7 +332,7 @@
   ) JZ
   ⨬(Jkeep|
     ◌ J {{f:InputMappingHelpPaintable__uset_updateMyFontProperties/2}} JAL 6 ¤ JL 2
-    ◌ J {{f:HelpPaintable__m_updateMeasurement_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:HelpPaintable__m_updateMeasurement_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -341,7 +341,7 @@
   Jret
 )
 # jend
-# jfn InputMappingHelpPaintable__m_update_2__pOO 3
+# jfn InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input 3
 (|2.2
   JLocals 23
   JS 5 JL 3
@@ -349,7 +349,7 @@
   JS 7 J {{f:StringMaker__new_0/0}} []
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_UPDATE/1}} ¤ J {{f:InputMappingHelpPaintable__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 6 ¤ J {{f:InputMappingHelpPaintable__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_585714383829d4ee}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 5 ¤ J {{f:InputMappingHelpPaintable__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_57a7651715cc2aa9}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_START_LABEL/1}} ¤ J {{f:CommonLabels__s_getInstance_0/0}} []) ¤ JL 7) ¤ J {{f:InputMappingHelpPaintable__uget_logUtil/1}} ¤ JL 2
+    ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_UPDATE/1}} ¤ J {{f:InputMappingHelpPaintable__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xInput/2}} JAL 6 ¤ J {{f:InputMappingHelpPaintable__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_585714383829d4ee}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xGameKey/2}} JAL 5 ¤ J {{f:InputMappingHelpPaintable__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_57a7651715cc2aa9}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_START_LABEL/1}} ¤ J {{f:CommonLabels__s_getInstance_0/0}} []) ¤ JL 7) ¤ J {{f:InputMappingHelpPaintable__uget_logUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -392,7 +392,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 16 J {{f:jm_getMappedInput_1__hO/2}} JAL 15 ¤ J {{f:jm_getInputMapping_0/1}} ¤ JL 8
+        JS 16 J {{f:jm_getMappedInput_1__hO__xGameKey/2}} JAL 15 ¤ J {{f:jm_getInputMapping_0/1}} ¤ JL 8
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -427,7 +427,7 @@
           ◌ J {{f:jm_delete_2__hII/3}} ⊂⊙(J {{f:jm_length_0/1}} ¤ JL 7) ˜⊂0 ¤ JL 7
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
-            ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_UPDATE/1}} ¤ J {{f:InputMappingHelpPaintable__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 5 ¤ J {{f:InputMappingHelpPaintable__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_d6ed514c794b536e}} ¤ JL 7) ¤ J {{f:InputMappingHelpPaintable__uget_logUtil/1}} ¤ JL 2
+            ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_UPDATE/1}} ¤ J {{f:InputMappingHelpPaintable__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xGameKey/2}} JAL 5 ¤ J {{f:InputMappingHelpPaintable__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_d6ed514c794b536e}} ¤ JL 7) ¤ J {{f:InputMappingHelpPaintable__uget_logUtil/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
@@ -435,7 +435,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            JS 22 J {{f:jm_indexOf_1__hO/2}} JAL 6 ¤ JL 16
+            JS 22 J {{f:jm_indexOf_1__hO__xInput/2}} JAL 6 ¤ JL 16
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
@@ -445,7 +445,7 @@
               ◌ J {{f:jm_delete_2__hII/3}} ⊂⊙(J {{f:jm_length_0/1}} ¤ JL 7) ˜⊂0 ¤ JL 7
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ⨬(Jkeep|
-                ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_UPDATE/1}} ¤ J {{f:InputMappingHelpPaintable__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 6 ¤ J {{f:InputMappingHelpPaintable__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_915838030b0ada29}} ¤ JL 7) ¤ J {{f:InputMappingHelpPaintable__uget_logUtil/1}} ¤ JL 2
+                ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_UPDATE/1}} ¤ J {{f:InputMappingHelpPaintable__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xInput/2}} JAL 6 ¤ J {{f:InputMappingHelpPaintable__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_915838030b0ada29}} ¤ JL 7) ¤ J {{f:InputMappingHelpPaintable__uget_logUtil/1}} ¤ JL 2
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
               ⨬(Jkeep|
@@ -473,7 +473,7 @@
     ◌ J {{f:InputMappingHelpPaintable__uset_keyMappingArray/2}} JAL 11 ¤ JL 2
     ◌ J {{f:InputMappingHelpPaintable__uset_actionBasicColor/2}} JAL 12 ¤ JL 2
     ◌ J {{f:InputMappingHelpPaintable__uset_inputBasicColorArray/2}} JAL 13 ¤ JL 2
-    ◌ J {{f:HelpPaintable__m_setInputInfoP_1__hA/2}} JAL 10 ¤ JL 2
+    ◌ J {{f:HelpPaintable__m_setInputInfoP_1__hA__xStringA/2}} JAL 10 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -483,7 +483,7 @@
   Jret
 )
 # jend
-# jfn InputMappingHelpPaintable__m_get_1__pO 2
+# jfn InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -541,11 +541,11 @@
   Jret
 )
 # jend
-# jfn InputMappingHelpPaintable__m_paint_1__pO 2
+# jfn InputMappingHelpPaintable__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 20
   JS 4 JL 3
-  ◌ J {{f:jm_process_1__hO/2}} JAL 4 ¤ J {{f:InputMappingHelpPaintable__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:InputMappingHelpPaintable__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 5 J {{f:jm_getLastHalfWidth_0/1}} ¤ J {{f:InputMappingHelpPaintable__uget_displayInfo/1}} ¤ JL 2

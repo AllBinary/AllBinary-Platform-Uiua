@@ -147,11 +147,11 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_receiveEmailInfo_2__hOO/3}} JAL 7 JAL 9 ¤ JL 11
+      ◌ J {{f:jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo/3}} JAL 7 JAL 9 ¤ JL 11
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_receiveEmailInfo_2__hOO/3}} JAL 8 JAL 9 ¤ JL 10
+      ◌ J {{f:jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo/3}} JAL 8 JAL 9 ¤ JL 10
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -216,7 +216,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_receiveEmailInfo_2__hOO/3}} JAL 6 JAL 7 ¤ JL 8
+      ◌ J {{f:jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo/3}} JAL 6 JAL 7 ¤ JL 8
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

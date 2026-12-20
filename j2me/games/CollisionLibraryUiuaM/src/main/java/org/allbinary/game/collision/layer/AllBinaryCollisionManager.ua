@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryCollisionManager__m_process_3__pOOI 4
+# jfn AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int 4
 (|2.2
   JLocals 13
   JS 6 JL 3
@@ -110,7 +110,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_collide_3__hOOO/4}} JAL 12 JAL 7 JAL 6 ¤ JL 2
+        ◌ J {{f:jm_collide_3__hOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface/4}} JAL 12 JAL 7 JAL 6 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -124,7 +124,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryCollisionManager__m_collide_3__pOOO 4
+# jfn AllBinaryCollisionManager__m_collide_3__pOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface 4
 (|2.2
   JLocals 11
   JS 6 JL 3
@@ -143,14 +143,14 @@
       ⨬(
         Jkeep
       |
-        ◌ J {{f:jm_collideInterface_2__hOO/3}} JAL 8 JAL 7 ¤ JL 10
+        ◌ J {{f:jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface/3}} JAL 8 JAL 7 ¤ JL 10
         JX
         ⨬(Jkeep|
-          ◌ J {{f:jm_collideInterface_2__hOO/3}} JAL 7 JAL 7 ¤ JL 9
+          ◌ J {{f:jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface/3}} JAL 7 JAL 7 ¤ JL 9
           JX
         ) JZ
-      ) ≠0 J {{f:jm_isCollisionInterface_2__hOO/3}} JAL 8 JAL 7 ¤ JL 10
-    ) ≠0 J {{f:jm_isCollidable_1__hO/2}} JAL 7 ¤ JL 9
+      ) ≠0 J {{f:jm_isCollisionInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface/3}} JAL 8 JAL 7 ¤ JL 10
+    ) ≠0 J {{f:jm_isCollidable_1__hO__xCollidableCompositeLayer/2}} JAL 7 ¤ JL 9
   ) JZ
   ⨬(Jkeep|
     JR 0

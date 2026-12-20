@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn FullScreenUtil__m_initOnRun_2__pOO 3
+# jfn FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -100,7 +100,7 @@
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_init_1__hO/2}} JAL 5 ¤ JL 2
+      ◌ J {{f:jm_init_1__hO__xCanvas/2}} JAL 5 ¤ JL 2
       JX
     ) ≠ 0 JL 6
   ) JZ
@@ -110,7 +110,7 @@
   Jret
 )
 # jend
-# jfn FullScreenUtil__m_init_1__pO 2
+# jfn FullScreenUtil__m_init_1__pO__xCanvas 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -157,7 +157,7 @@
   Jret
 )
 # jend
-# jfn FullScreenUtil__m_isScreenChangeCanvas_1__pO 2
+# jfn FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3

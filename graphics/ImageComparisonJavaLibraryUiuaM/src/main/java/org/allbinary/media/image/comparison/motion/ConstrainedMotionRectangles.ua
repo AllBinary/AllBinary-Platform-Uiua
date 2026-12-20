@@ -68,7 +68,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:ConstrainedMotionRectangles__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setMotionRectangleConstraintsInterface_1__hO/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_setMotionRectangleConstraintsInterface_1__hO__xMotionRectangleConstraintsInterface/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO 2
+# jfn ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO__xMotionRectangles 2
 (|2.2
   JLocals 18
   JS 4 JL 3
@@ -132,21 +132,21 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 14 J {{f:jm_isTooSmall_1__hO/2}} JAL 13 ¤ J {{f:jm_getMotionRectangleConstraintsInterface_0/1}} ¤ JL 2
+        JS 14 J {{f:jm_isTooSmall_1__hO__xRectangle/2}} JAL 13 ¤ J {{f:jm_getMotionRectangleConstraintsInterface_0/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
         ⨬(Jkeep|JCT) ≠0 JL 14
       ) JZ
       ⨬(Jkeep|
-        JS 15 J {{f:jm_isAreaTooSmall_1__hO/2}} JAL 13 ¤ J {{f:jm_getMotionRectangleConstraintsInterface_0/1}} ¤ JL 2
+        JS 15 J {{f:jm_isAreaTooSmall_1__hO__xRectangle/2}} JAL 13 ¤ J {{f:jm_getMotionRectangleConstraintsInterface_0/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
         ⨬(Jkeep|JCT) ≠0 JL 15
       ) JZ
       ⨬(Jkeep|
-        JS 16 J {{f:jm_isTooBig_1__hO/2}} JAL 13 ¤ J {{f:jm_getMotionRectangleConstraintsInterface_0/1}} ¤ JL 2
+        JS 16 J {{f:jm_isTooBig_1__hO__xRectangle/2}} JAL 13 ¤ J {{f:jm_getMotionRectangleConstraintsInterface_0/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -163,7 +163,7 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_add_1__hO/2}} JAL 12 ¤ JL 7
+          ◌ J {{f:jm_add_1__hO__xMotionRectangle/2}} JAL 12 ¤ JL 7
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) × ⊙(≠0 JL 17) × ⊙(˜=0 JL 16) × ⊙(˜=0 JL 15) ˜=0 JL 14
       ) JZ
@@ -174,7 +174,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setVector_1__hO/2}} JAL 7 ¤ JL 2
+    ◌ J {{f:jm_setVector_1__hO__xBasicArrayList/2}} JAL 7 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -193,7 +193,7 @@
   Jret
 )
 # jend
-# jfn ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO 2
+# jfn ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO__xMotionRectangleConstraintsInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

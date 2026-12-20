@@ -113,7 +113,7 @@
   JS 4 JL 3
   JS 5 0
   ⍢(
-    ◌ J {{f:jm_init_2__hOS/3}} JAL 4 JAL 5 ¤ JL 2
+    ◌ J {{f:jm_init_2__hOS__xLineNumberReader_String/3}} JAL 4 JAL 5 ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       JBK
@@ -146,7 +146,7 @@
   Jret
 )
 # jend
-# jfn Cpu__m_init_2__pOS 3
+# jfn Cpu__m_init_2__pOS__xLineNumberReader_String 3
 (|2.2
   JLocals 16
   JS 5 JL 3
@@ -392,7 +392,7 @@
   Jret
 )
 # jend
-# jfn Cpu__m_compareTo_1__pO 2
+# jfn Cpu__m_compareTo_1__pO__xCpuInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -403,7 +403,7 @@
   Jret
 )
 # jend
-# jfn Cpu__m_compareTo_1__pO 2
+# jfn Cpu__m_compareTo_1__pO__xHardwareComponentInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

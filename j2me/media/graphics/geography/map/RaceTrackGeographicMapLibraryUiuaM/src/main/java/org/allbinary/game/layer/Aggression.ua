@@ -58,15 +58,15 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:Aggression__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setRam_1__hO/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:jm_setRam_1__hO__xInteger/2}} JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setProjectile_1__hO/2}} JAL 7 ¤ JL 2
+    ◌ J {{f:jm_setProjectile_1__hO__xInteger/2}} JAL 7 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setDrops_1__hO/2}} JAL 8 ¤ JL 2
+    ◌ J {{f:jm_setDrops_1__hO__xInteger/2}} JAL 8 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn Aggression__m_setRam_1__pO 2
+# jfn Aggression__m_setRam_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -117,7 +117,7 @@
   Jret
 )
 # jend
-# jfn Aggression__m_setProjectile_1__pO 2
+# jfn Aggression__m_setProjectile_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -136,7 +136,7 @@
   Jret
 )
 # jend
-# jfn Aggression__m_setDrops_1__pO 2
+# jfn Aggression__m_setDrops_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3

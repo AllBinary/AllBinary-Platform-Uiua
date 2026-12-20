@@ -80,7 +80,7 @@
   Jret
 )
 # jend
-# jfn ThreadObjectUtil__m_notifyObject_1__pO 2
+# jfn ThreadObjectUtil__m_notifyObject_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -88,7 +88,7 @@
   Jret
 )
 # jend
-# jfn ThreadObjectUtil__m_waitObject_1__pO 2
+# jfn ThreadObjectUtil__m_waitObject_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -96,7 +96,7 @@
   Jret
 )
 # jend
-# jfn ThreadObjectUtil__m_waitObjectFor_2__pOL 3
+# jfn ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -105,7 +105,7 @@
   Jret
 )
 # jend
-# jfn ThreadObjectUtil__m_processThread_1__pO 2
+# jfn ThreadObjectUtil__m_processThread_1__pO__xRunnable 2
 (|2.2
   JLocals 5
   JS 4 JL 3

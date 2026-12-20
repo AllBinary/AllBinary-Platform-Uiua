@@ -129,7 +129,7 @@
   Jret
 )
 # jend
-# jfn HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO 3
+# jfn HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo 3
 (|2.2
   JLocals 11
   JS 5 JL 3
@@ -148,7 +148,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_delete_3__hOOI/4}} ⊂⊙(J {{f:jm_intValue_0/1}} ¤ JL 10) JAL 6 JAL 5 ¤ JL 2
+        ◌ J {{f:jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int/4}} ⊂⊙(J {{f:jm_intValue_0/1}} ¤ JL 10) JAL 6 JAL 5 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -166,18 +166,18 @@
   Jret
 )
 # jend
-# jfn HighScoreNamePersistanceSingleton__m_getRecordId_1__pO 2
+# jfn HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_getRecordId_2__hOS/3}} ⊂⊙(J {{f:HighScoreNamePersistanceSingleton__uget_RECORD_ID/1}} ¤ JL 2) JAL 4 ¤ J {{f:HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil/1}} ¤ JL 2
+  JR J {{f:jm_getRecordId_2__hOS__xAbeClientInformationInterface_String/3}} ⊂⊙(J {{f:HighScoreNamePersistanceSingleton__uget_RECORD_ID/1}} ¤ JL 2) JAL 4 ¤ J {{f:HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn HighScoreNamePersistanceSingleton__m_delete_3__pOOI 4
+# jfn HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int 4
 (|2.2
   JLocals 12
   JS 6 JL 3
@@ -188,7 +188,7 @@
     ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_delete/1}} ¤ J {{f:HighScoreNamePersistanceSingleton__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_appendint_1__hI/2}} JAL 8 ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_6385df43bc4b0c73}} ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:HighScoreNamePersistanceSingleton__uget_logUtil/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      JS 9 J {{f:RecordStore__s_openRecordStore_2__hOZ/2}} ˜⊂1 ¤ J {{f:jm_getRecordId_1__hO/2}} JAL 6 ¤ JL 2
+      JS 9 J {{f:RecordStore__s_openRecordStore_2__hOZ/2}} ˜⊂1 ¤ J {{f:jm_getRecordId_1__hO__xAbeClientInformationInterface/2}} JAL 6 ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -243,7 +243,7 @@
   Jret
 )
 # jend
-# jfn HighScoreNamePersistanceSingleton__m_load_2__pOO 3
+# jfn HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo 3
 (|2.2
   JLocals 17
   JS 5 JL 3
@@ -254,7 +254,7 @@
       Jkeep
     |
       JS 8 {{l:jls_4d41178d8c7b5adc}}
-      JS 7 J {{f:RecordStore__s_openRecordStore_2__hOZ/2}} ˜⊂1 ¤ J {{f:jm_getRecordId_1__hO/2}} JAL 5 ¤ JL 2
+      JS 7 J {{f:RecordStore__s_openRecordStore_2__hOZ/2}} ˜⊂1 ¤ J {{f:jm_getRecordId_1__hO__xAbeClientInformationInterface/2}} JAL 5 ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
         JS 9 J {{f:jm_enumerateRecords_3__hUUZ/4}} ˜⊂1 ⊂⊙(J {{f:NullRecordComparator__sget_NULL_RECORD_COMPARATOR/0}} []) ⊂⊙(J {{f:NullRecordFilter__sget_NULL_RECORD_FILTER/0}} []) ¤ JL 7
@@ -276,7 +276,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            JS 11 J {{f:jm_getRecord_2__hOI/3}} JAL 14 JAL 7 ¤ J {{f:HighScoreNamePersistanceSingleton__uget_tsUtil/1}} ¤ JL 2
+            JS 11 J {{f:jm_getRecord_2__hOI__xRecordStore_int/3}} JAL 14 JAL 7 ¤ J {{f:HighScoreNamePersistanceSingleton__uget_tsUtil/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
@@ -317,7 +317,7 @@
   |
     JS 15 JG {{g:jexc}}
     JGS {{g:jexc}} 0
-    ◌ J {{f:jm_save_3__hOOS/4}} ⊂⊙(J {{f:HighScoreNamePersistanceSingleton__uget_name/1}} ¤ JL 2) JAL 6 JAL 5 ¤ JL 2
+    ◌ J {{f:jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String/4}} ⊂⊙(J {{f:HighScoreNamePersistanceSingleton__uget_name/1}} ¤ JL 2) JAL 6 JAL 5 ¤ JL 2
     JX
     ⨬(Jkeep|
       ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_LOAD/1}} ¤ J {{f:HighScoreNamePersistanceSingleton__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_getStackTrace_1__hU/2}} JAL 15 ¤ J {{f:ExceptionUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_EXCEPTION_LABEL/1}} ¤ J {{f:HighScoreNamePersistanceSingleton__uget_commonStrings/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:HighScoreNamePersistanceSingleton__uget_logUtil/1}} ¤ JL 2
@@ -369,7 +369,7 @@
   Jret
 )
 # jend
-# jfn HighScoreNamePersistanceSingleton__m_save_3__pOOS 4
+# jfn HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String 4
 (|2.2
   JLocals 15
   JS 6 JL 3
@@ -380,7 +380,7 @@
     ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_SAVE/1}} ¤ J {{f:HighScoreNamePersistanceSingleton__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} JAL 8 ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_efc14d861a9870f1}} ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:HighScoreNamePersistanceSingleton__uget_logUtil/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      JS 9 J {{f:RecordStore__s_openRecordStore_2__hOZ/2}} ˜⊂1 ¤ J {{f:jm_getRecordId_1__hO/2}} JAL 6 ¤ JL 2
+      JS 9 J {{f:RecordStore__s_openRecordStore_2__hOZ/2}} ˜⊂1 ¤ J {{f:jm_getRecordId_1__hO__xAbeClientInformationInterface/2}} JAL 6 ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -400,7 +400,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_addRecord_3__hAII/4}} ⊂⊙(J {{f:jr_alen/1}} ¤ JL 12) ˜⊂0 JAL 12 ¤ JL 9
+      ◌ J {{f:jm_addRecord_3__hAII__xbyteA_int_int/4}} ⊂⊙(J {{f:jr_alen/1}} ¤ JL 12) ˜⊂0 JAL 12 ¤ JL 9
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

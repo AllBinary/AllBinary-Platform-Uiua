@@ -115,7 +115,7 @@
   Jret
 )
 # jend
-# jfn ImageScaleUtil__m_createImage2_7__pOODDDDZ 8
+# jfn ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean 8
 (|2.2
   JLocals 17
   JS 10 JL 3
@@ -125,14 +125,14 @@
   JS 14 JL 7
   JS 15 JL 8
   JS 16 JL 9
-  JR J {{f:jm_createImage3_8__hOODDDDZZ/9}} ˜⊂1 JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 JAL 11 JAL 10 ¤ JL 2
+  JR J {{f:jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean/9}} ˜⊂1 JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 JAL 11 JAL 10 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ImageScaleUtil__m_createImage3_8__pOODDDDZZ 9
+# jfn ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean 9
 (|2.2
   JLocals 24
   JS 11 JL 3
@@ -163,7 +163,7 @@
   ⨬(Jkeep|
     JS 21 JrTrunc JrFloat ˜÷ ⊙(JL 14) JL 13
     JS 22 JrTrunc JrFloat ˜÷ ⊙(JL 16) JL 15
-    JS 23 J {{f:jm_createImageWH_4__hOIIZ/5}} JAL 18 ⊂⊙(JrDtoi JrFloat × ⊙(JrFloat JL 20) JL 22) ⊂⊙(JrDtoi JrFloat × ⊙(JrFloat JL 19) JL 21) JAL 12 ¤ J {{f:ImageScaleUtil__uget_imageCopyUtil/1}} ¤ JL 2
+    JS 23 J {{f:jm_createImageWH_4__hOIIZ__xImage_int_int_boolean/5}} JAL 18 ⊂⊙(JrDtoi JrFloat × ⊙(JrFloat JL 20) JL 22) ⊂⊙(JrDtoi JrFloat × ⊙(JrFloat JL 19) JL 21) JAL 12 ¤ J {{f:ImageScaleUtil__uget_imageCopyUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -175,7 +175,7 @@
   Jret
 )
 # jend
-# jfn ImageScaleUtil__m_scale2_8__pOAAIDDDD 9
+# jfn ImageScaleUtil__m_scale2_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float 9
 (|2.2
   JLocals 19
   JS 11 JL 3
@@ -186,7 +186,7 @@
   JS 16 JL 8
   JS 17 JL 9
   JS 18 JL 10
-  ◌ J {{f:jm_scale_9__hOAAIDDDDZ/10}} ˜⊂1 JAL 18 JAL 17 JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 JAL 11 ¤ JL 2
+  ◌ J {{f:jm_scale_9__hOAAIDDDDZ__xImage_ImageA_ImageA_int_float_float_float_float_boolean/10}} ˜⊂1 JAL 18 JAL 17 JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 JAL 11 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -194,7 +194,7 @@
   Jret
 )
 # jend
-# jfn ImageScaleUtil__m_scale_9__pOAAIDDDDZ 10
+# jfn ImageScaleUtil__m_scale_9__pOAAIDDDDZ__xImage_ImageA_ImageA_int_float_float_float_float_boolean 10
 (|2.2
   JLocals 24
   JS 12 JL 3
@@ -213,7 +213,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 23 J {{f:jm_createImageWH_4__hOIIZ/5}} JAL 20 ⊂⊙(JrDtoi JrFloat × ⊙(JrFloat JL 22) JL 17) ⊂⊙(JrDtoi JrFloat × ⊙(JrFloat JL 21) JL 16) JAL 12 ¤ J {{f:ImageScaleUtil__uget_imageCopyUtil/1}} ¤ JL 2
+    JS 23 J {{f:jm_createImageWH_4__hOIIZ__xImage_int_int_boolean/5}} JAL 20 ⊂⊙(JrDtoi JrFloat × ⊙(JrFloat JL 22) JL 17) ⊂⊙(JrDtoi JrFloat × ⊙(JrFloat JL 21) JL 16) JAL 12 ¤ J {{f:ImageScaleUtil__uget_imageCopyUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

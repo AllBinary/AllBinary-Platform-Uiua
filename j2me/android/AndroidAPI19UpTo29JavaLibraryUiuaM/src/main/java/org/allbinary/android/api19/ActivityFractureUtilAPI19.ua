@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn ActivityFractureUtilAPI19__m_setFullScreen_1__pO 2
+# jfn ActivityFractureUtilAPI19__m_setFullScreen_1__pO__xActivity 2
 (|2.2
   JLocals 7
   JS 4 JL 3

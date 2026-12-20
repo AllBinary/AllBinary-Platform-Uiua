@@ -81,7 +81,7 @@
   Jret
 )
 # jend
-# jfn HighScoresPaintable__m_updateMeasurement_1__pO 2
+# jfn HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -101,7 +101,7 @@
   Jret
 )
 # jend
-# jfn HighScoresPaintable__m_onEvent_1__pO 2
+# jfn HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -114,11 +114,11 @@
   Jret
 )
 # jend
-# jfn HighScoresPaintable__m_paint_1__pO 2
+# jfn HighScoresPaintable__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 19
   JS 4 JL 3
-  ◌ J {{f:jm_process_1__hO/2}} JAL 4 ¤ J {{f:HighScoresPaintable__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:HighScoresPaintable__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 5 J {{f:jm_getLastWidth_0/1}} ¤ J {{f:HighScoresPaintable__uget_displayInfoSingleton/1}} ¤ JL 2
@@ -218,7 +218,7 @@
   Jret
 )
 # jend
-# jfn HighScoresPaintable__m_setBasicColorP_1__pO 2
+# jfn HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -237,7 +237,7 @@
   Jret
 )
 # jend
-# jfn HighScoresPaintable__m_setHighScores_1__pO 2
+# jfn HighScoresPaintable__m_setHighScores_1__pO__xHighScores 2
 (|2.2
   JLocals 5
   JS 4 JL 3

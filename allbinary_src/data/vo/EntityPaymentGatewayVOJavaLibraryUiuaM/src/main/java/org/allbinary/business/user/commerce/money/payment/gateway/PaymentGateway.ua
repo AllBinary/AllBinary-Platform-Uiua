@@ -44,7 +44,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:PaymentGateway__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_getFormData_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_getFormData_1__hO__xHashMap/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -66,7 +66,7 @@
   Jret
 )
 # jend
-# jfn PaymentGateway__m_getFormData_1__pO 2
+# jfn PaymentGateway__m_getFormData_1__pO__xHashMap 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -82,27 +82,27 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:PaymentGateway__uset_enable/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jgetf_ENABLE/1}} ¤ J {{f:EntryData__s_getInstance_0/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:PaymentGateway__uset_enable/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jgetf_ENABLE/1}} ¤ J {{f:EntryData__s_getInstance_0/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:PaymentGateway__uset_paymentMethod/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:PaymentData__sget_METHOD/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:PaymentGateway__uset_paymentMethod/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:PaymentData__sget_METHOD/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:PaymentGateway__uset_mode/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:PaymentGatewayData__sget_MODE/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:PaymentGateway__uset_mode/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:PaymentGatewayData__sget_MODE/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:PaymentGateway__uset_testProtocol/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:PaymentGatewayData__sget_TESTPROTOCOL/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:PaymentGateway__uset_testProtocol/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:PaymentGatewayData__sget_TESTPROTOCOL/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:PaymentGateway__uset_testServer/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:PaymentGatewayData__sget_TESTSERVER/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:PaymentGateway__uset_testServer/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:PaymentGatewayData__sget_TESTSERVER/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:PaymentGateway__uset_testPort/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:PaymentGatewayData__sget_TESTPORT/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:PaymentGateway__uset_testPort/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:PaymentGatewayData__sget_TESTPORT/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

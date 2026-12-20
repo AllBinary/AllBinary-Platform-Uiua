@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn AlphaBaseProcessor__m_setAlpha_4__pOOOI 5
+# jfn AlphaBaseProcessor__m_setAlpha_4__pOOOI__xImageModifierUtil_Image_Image_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3

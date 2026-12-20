@@ -103,19 +103,19 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 7 ¤ JL 3
+      ◌ J {{f:jm_add_1__hO__xTouchButton/2}} JAL 7 ¤ JL 3
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 9 ¤ JL 3
+      ◌ J {{f:jm_add_1__hO__xTouchButton/2}} JAL 9 ¤ JL 3
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 10 ¤ JL 3
+      ◌ J {{f:jm_add_1__hO__xTouchButton/2}} JAL 10 ¤ JL 3
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 8 ¤ JL 3
+      ◌ J {{f:jm_add_1__hO__xTouchButton/2}} JAL 8 ¤ JL 3
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

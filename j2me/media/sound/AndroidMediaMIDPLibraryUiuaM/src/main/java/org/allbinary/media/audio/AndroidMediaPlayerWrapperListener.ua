@@ -167,7 +167,7 @@
   Jret
 )
 # jend
-# jfn MediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI 3
+# jfn MediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI__xMediaPlayer_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -224,7 +224,7 @@
   Jret
 )
 # jend
-# jfn MediaPlayerOnPreparedListener__m_onPrepared_1__pO 2
+# jfn MediaPlayerOnPreparedListener__m_onPrepared_1__pO__xMediaPlayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -280,7 +280,7 @@
   Jret
 )
 # jend
-# jfn MediaPlayerOnErrorListener__m_onError_3__pOII 4
+# jfn MediaPlayerOnErrorListener__m_onError_3__pOII__xMediaPlayer_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -341,7 +341,7 @@
   Jret
 )
 # jend
-# jfn MediaPlayerOnCompletionListener__m_onCompletion_1__pO 2
+# jfn MediaPlayerOnCompletionListener__m_onCompletion_1__pO__xMediaPlayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -404,7 +404,7 @@
   Jret
 )
 # jend
-# jfn AndroidMediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI 3
+# jfn AndroidMediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI__xMediaPlayer_int 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -480,7 +480,7 @@
   Jret
 )
 # jend
-# jfn AndroidMediaPlayerOnPreparedListener__m_onPrepared_1__pO 2
+# jfn AndroidMediaPlayerOnPreparedListener__m_onPrepared_1__pO__xMediaPlayer 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -559,7 +559,7 @@
   Jret
 )
 # jend
-# jfn AndroidMediaPlayerOnErrorListener__m_onError_3__pOII 4
+# jfn AndroidMediaPlayerOnErrorListener__m_onError_3__pOII__xMediaPlayer_int_int 4
 (|2.2
   JLocals 10
   JS 6 JL 3
@@ -639,7 +639,7 @@
   Jret
 )
 # jend
-# jfn AndroidMediaPlayerOnCompletionListener__m_onCompletion_1__pO 2
+# jfn AndroidMediaPlayerOnCompletionListener__m_onCompletion_1__pO__xMediaPlayer 2
 (|2.2
   JLocals 7
   JS 4 JL 3

@@ -94,7 +94,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:URLGLOBALS__s_init_1__hO/1}} ¤ JL 3
+      ◌ J {{f:URLGLOBALS__s_init_1__hO__xAppUrlGlobals/1}} ¤ JL 3
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

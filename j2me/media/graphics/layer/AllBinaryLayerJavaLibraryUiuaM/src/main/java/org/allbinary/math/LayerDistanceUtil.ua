@@ -94,7 +94,7 @@
   Jret
 )
 # jend
-# jfn LayerDistanceUtil__m_getDistance_2__pOO 3
+# jfn LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer 3
 (|2.2
   JLocals 9
   JS 5 JL 3
@@ -114,7 +114,7 @@
   Jret
 )
 # jend
-# jfn LayerDistanceUtil__m_getDistance3D_2__pOO 3
+# jfn LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer 3
 (|2.2
   JLocals 10
   JS 5 JL 3
@@ -138,7 +138,7 @@
   Jret
 )
 # jend
-# jfn LayerDistanceUtil__m_getDistanceAt_2__pOO 3
+# jfn LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint 3
 (|2.2
   JLocals 9
   JS 5 JL 3

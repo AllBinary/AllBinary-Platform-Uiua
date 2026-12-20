@@ -134,20 +134,20 @@
   Jret
 )
 # jend
-# jfn BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO 4
+# jfn BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction 4
 (|2.2
   JLocals 11
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  JS 9 J {{f:jm_getAngle_1__hO/2}} JAL 7 ¤ J {{f:BasicVelocityProperties__uget_directionUtil/1}} ¤ JL 2
+  JS 9 J {{f:jm_getAngle_1__hO__xDirection/2}} JAL 7 ¤ J {{f:BasicVelocityProperties__uget_directionUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JS 10 J {{f:jm_getAngle_1__hO/2}} JAL 8 ¤ J {{f:BasicVelocityProperties__uget_directionUtil/1}} ¤ JL 2
+    JS 10 J {{f:jm_getAngle_1__hO__xDirection/2}} JAL 8 ¤ J {{f:BasicVelocityProperties__uget_directionUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setVelocityWithBigDecimal_3__hOOO/4}} JAL 10 JAL 9 JAL 6 ¤ JL 2
+    ◌ J {{f:jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle/4}} JAL 10 JAL 9 JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -156,20 +156,20 @@
   Jret
 )
 # jend
-# jfn BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO 4
+# jfn BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction 4
 (|2.2
   JLocals 11
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  JS 9 J {{f:jm_getAngle_1__hO/2}} JAL 7 ¤ J {{f:BasicVelocityProperties__uget_directionUtil/1}} ¤ JL 2
+  JS 9 J {{f:jm_getAngle_1__hO__xDirection/2}} JAL 7 ¤ J {{f:BasicVelocityProperties__uget_directionUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JS 10 J {{f:jm_getAngle_1__hO/2}} JAL 8 ¤ J {{f:BasicVelocityProperties__uget_directionUtil/1}} ¤ JL 2
+    JS 10 J {{f:jm_getAngle_1__hO__xDirection/2}} JAL 8 ¤ J {{f:BasicVelocityProperties__uget_directionUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setVelocity_3__hLOO/4}} JAL 10 JAL 9 JAL 6 ¤ JL 2
+    ◌ J {{f:jm_setVelocity_3__hLOO__xlong_Angle_Angle/4}} JAL 10 JAL 9 JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -178,20 +178,20 @@
   Jret
 )
 # jend
-# jfn BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO 4
+# jfn BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction 4
 (|2.2
   JLocals 11
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  JS 9 J {{f:jm_getAngle_1__hO/2}} JAL 7 ¤ J {{f:BasicVelocityProperties__uget_directionUtil/1}} ¤ JL 2
+  JS 9 J {{f:jm_getAngle_1__hO__xDirection/2}} JAL 7 ¤ J {{f:BasicVelocityProperties__uget_directionUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JS 10 J {{f:jm_getAngle_1__hO/2}} JAL 8 ¤ J {{f:BasicVelocityProperties__uget_directionUtil/1}} ¤ JL 2
+    JS 10 J {{f:jm_getAngle_1__hO__xDirection/2}} JAL 8 ¤ J {{f:BasicVelocityProperties__uget_directionUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addVelocityWithBigDecimal_3__hOOO/4}} JAL 10 JAL 9 JAL 6 ¤ JL 2
+    ◌ J {{f:jm_addVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle/4}} JAL 10 JAL 9 JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -200,20 +200,20 @@
   Jret
 )
 # jend
-# jfn BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO 4
+# jfn BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction 4
 (|2.2
   JLocals 11
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  JS 9 J {{f:jm_getAngle_1__hO/2}} JAL 7 ¤ J {{f:BasicVelocityProperties__uget_directionUtil/1}} ¤ JL 2
+  JS 9 J {{f:jm_getAngle_1__hO__xDirection/2}} JAL 7 ¤ J {{f:BasicVelocityProperties__uget_directionUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JS 10 J {{f:jm_getAngle_1__hO/2}} JAL 8 ¤ J {{f:BasicVelocityProperties__uget_directionUtil/1}} ¤ JL 2
+    JS 10 J {{f:jm_getAngle_1__hO__xDirection/2}} JAL 8 ¤ J {{f:BasicVelocityProperties__uget_directionUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addVelocity_3__hLOO/4}} JAL 10 JAL 9 JAL 6 ¤ JL 2
+    ◌ J {{f:jm_addVelocity_3__hLOO__xlong_Angle_Angle/4}} JAL 10 JAL 9 JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -222,7 +222,7 @@
   Jret
 )
 # jend
-# jfn BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO 4
+# jfn BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle 4
 (|2.2
   JLocals 10
   JS 6 JL 3
@@ -231,7 +231,7 @@
   JS 9 J {{f:jm_getUnscaled_0/1}} ¤ JL 6
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_setVelocity_3__hLOO/4}} JAL 8 JAL 7 JAL 9 ¤ JL 2
+    ◌ J {{f:jm_setVelocity_3__hLOO__xlong_Angle_Angle/4}} JAL 8 JAL 7 JAL 9 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -240,7 +240,7 @@
   Jret
 )
 # jend
-# jfn BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO 4
+# jfn BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle 4
 (|2.2
   JLocals 10
   JS 6 JL 3
@@ -249,7 +249,7 @@
   JS 9 J {{f:jm_getUnscaled_0/1}} ¤ JL 6
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_addVelocity_3__hLOO/4}} JAL 8 JAL 7 JAL 9 ¤ JL 2
+    ◌ J {{f:jm_addVelocity_3__hLOO__xlong_Angle_Angle/4}} JAL 8 JAL 7 JAL 9 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -258,7 +258,7 @@
   Jret
 )
 # jend
-# jfn BasicVelocityProperties__m_setVelocity_3__pLOO 4
+# jfn BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -272,7 +272,7 @@
   Jret
 )
 # jend
-# jfn BasicVelocityProperties__m_addVelocity_3__pLOO 4
+# jfn BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle 4
 (|2.2
   JLocals 9
   JS 6 JL 3

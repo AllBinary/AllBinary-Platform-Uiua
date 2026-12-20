@@ -65,7 +65,7 @@
   Jret
 )
 # jend
-# jfn GameAdState__m_onVirtualKeyboardEvent_1__pO 2
+# jfn GameAdState__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -73,11 +73,11 @@
   Jret
 )
 # jend
-# jfn GameAdState__m_onEvent_1__pO 2
+# jfn GameAdState__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:GameAdStateBase__m_onEvent_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

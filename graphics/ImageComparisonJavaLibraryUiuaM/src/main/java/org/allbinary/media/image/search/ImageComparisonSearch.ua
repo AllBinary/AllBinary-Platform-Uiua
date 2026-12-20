@@ -62,7 +62,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setBufferedImages_1__hA/2}} ⊂⊙(J {{f:jr_newArray/1}} ¤ 2) ¤ JL 2
+    ◌ J {{f:jm_setBufferedImages_1__hA__xBufferedImageA/2}} ⊂⊙(J {{f:jr_newArray/1}} ¤ 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -118,11 +118,11 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_CONSTRUCTOR/1}} ¤ J {{f:ImageComparisonSearch__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jr_concat/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 6 ¤ JL 9) ¤ {{l:jls_ff0b9da417c2a626}}) ¤ J {{f:ImageComparisonSearch__uget_logUtil/1}} ¤ JL 2
+        ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_CONSTRUCTOR/1}} ¤ J {{f:ImageComparisonSearch__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jr_concat/2}} ⊂⊙(J {{f:jm_toString_1__hO__xBufferedImage/2}} JAL 6 ¤ JL 9) ¤ {{l:jls_ff0b9da417c2a626}}) ¤ J {{f:ImageComparisonSearch__uget_logUtil/1}} ¤ JL 2
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_CONSTRUCTOR/1}} ¤ J {{f:ImageComparisonSearch__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jr_concat/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 7 ¤ JL 9) ¤ {{l:jls_ffef5143d1b0528b}}) ¤ J {{f:ImageComparisonSearch__uget_logUtil/1}} ¤ JL 2
+        ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_CONSTRUCTOR/1}} ¤ J {{f:ImageComparisonSearch__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jr_concat/2}} ⊂⊙(J {{f:jm_toString_1__hO__xBufferedImage/2}} JAL 7 ¤ JL 9) ¤ {{l:jls_ffef5143d1b0528b}}) ¤ J {{f:ImageComparisonSearch__uget_logUtil/1}} ¤ JL 2
         JX
       ) JZ
     ) ⨬(˜=0 J {{f:ImageComparisonSearch__uget_isSameHeight/1}} ¤ JL 2|Jyes) ˜=0 J {{f:ImageComparisonSearch__uget_isSameWidth/1}} ¤ JL 2
@@ -157,11 +157,11 @@
   Jret
 )
 # jend
-# jfn ImageComparisonSearch__m_add_1__pO 2
+# jfn ImageComparisonSearch__m_add_1__pO__xPixelDelta 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:ImageComparisonSearch__uget_nonMatchingPixelVector/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xPixelDelta/2}} JAL 4 ¤ J {{f:ImageComparisonSearch__uget_nonMatchingPixelVector/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -199,7 +199,7 @@
   Jret
 )
 # jend
-# jfn ImageComparisonSearch__m_setBufferedImages_1__pA 2
+# jfn ImageComparisonSearch__m_setBufferedImages_1__pA__xBufferedImageA 2
 (|2.2
   JLocals 5
   JS 4 JL 3

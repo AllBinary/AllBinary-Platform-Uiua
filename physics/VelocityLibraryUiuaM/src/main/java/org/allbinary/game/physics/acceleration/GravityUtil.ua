@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn GravityUtil__m_process_2__pOI 3
+# jfn GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3

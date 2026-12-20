@@ -72,7 +72,7 @@
   Jret
 )
 # jend
-# jfn EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO 3
+# jfn EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig 3
 (|2.2
   JLocals 10
   JS 5 JL 3

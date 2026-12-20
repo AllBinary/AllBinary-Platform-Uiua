@@ -66,7 +66,7 @@
   Jret
 )
 # jend
-# jfn CollidableVehicleBehavior__m_collide_2__pOO 3
+# jfn CollidableVehicleBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
 (|2.2
   JLocals 10
   JS 5 JL 3
@@ -74,21 +74,21 @@
   JS 7 J {{f:CollisionTypeFactory__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    JS 8 J {{f:jm_getCollisionTypeWith_1__hO/2}} JAL 5 ¤ J {{f:jm_getCollidableInferface_0/1}} ¤ JL 6
+    JS 8 J {{f:jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer/2}} JAL 5 ¤ J {{f:jm_getCollidableInferface_0/1}} ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
     ⨬(
       ⨬(
-        ◌ J {{f:jm_collideVehicle_2__hOO/3}} JAL 6 JAL 5 ¤ JL 2
+        ◌ J {{f:jm_collideVehicle_2__hOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface/3}} JAL 6 JAL 5 ¤ JL 2
         JX
       |
-        ◌ J {{f:CollidableDestroyableDamageableBehavior__m_collide_2__hOO/3}} JAL 6 JAL 5 ¤ JL 2
+        ◌ J {{f:CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer/3}} JAL 6 JAL 5 ¤ JL 2
         JX
       ) ˜= ⊙(J {{f:jgetf_COLLISION/1}} ¤ JL 7) JL 8
     |
       JS 9 JL 5
-      ◌ J {{f:jm_doPickupLayer_1__hO/2}} JAL 6 ¤ J {{f:jm_getPickupBehavior_0/1}} ¤ JL 9
+      ◌ J {{f:jm_doPickupLayer_1__hO__xPickedUpLayerInterface/2}} JAL 6 ¤ J {{f:jm_getPickupBehavior_0/1}} ¤ JL 9
       JX
     ) ˜= ⊙(J {{f:jgetf_PICKUP/1}} ¤ JL 7) JL 8
   ) JZ
@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn CollidableVehicleBehavior__m_collideInterface_2__pOO 3
+# jfn CollidableVehicleBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -111,7 +111,7 @@
   Jret
 )
 # jend
-# jfn CollidableVehicleBehavior__m_collideVehicle_2__pOO 3
+# jfn CollidableVehicleBehavior__m_collideVehicle_2__pOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface 3
 (|2.2
   JLocals 12
   JS 5 JL 3
@@ -158,11 +158,11 @@
     ) ≠ 0 JL 11
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_collideFriction_1__hO/2}} JAL 7 ¤ JL 2
+    ◌ J {{f:jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface/2}} JAL 7 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_collideFriction_1__hO/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface/2}} JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -172,7 +172,7 @@
   Jret
 )
 # jend
-# jfn CollidableVehicleBehavior__m_collideFriction_1__pO 2
+# jfn CollidableVehicleBehavior__m_collideFriction_1__pO__xVehiclePropertiesCompositeInterface 2
 (|2.2
   JLocals 6
   JS 4 JL 3

@@ -79,7 +79,7 @@
   Jret
 )
 # jend
-# jfn ImageAnalysisResults__m_setImageColorRangeResults_1__pO 2
+# jfn ImageAnalysisResults__m_setImageColorRangeResults_1__pO__xImageColorRangeResults 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -117,7 +117,7 @@
   Jret
 )
 # jend
-# jfn ImageAnalysisResults__m_setImageColorResults_1__pO 2
+# jfn ImageAnalysisResults__m_setImageColorResults_1__pO__xImageColorResults 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -103,7 +103,7 @@
   Jret
 )
 # jend
-# jfn TrackballGameInputMotionEventProcessor__m_process_1__pO 2
+# jfn TrackballGameInputMotionEventProcessor__m_process_1__pO__xMotionEvent 2
 (|2.2
   JLocals 8
   JS 4 JL 3

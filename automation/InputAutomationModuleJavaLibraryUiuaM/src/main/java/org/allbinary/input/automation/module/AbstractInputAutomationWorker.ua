@@ -70,7 +70,7 @@
   Jret
 )
 # jend
-# jfn AbstractInputAutomationWorker__m_setThread_1__pO 2
+# jfn AbstractInputAutomationWorker__m_setThread_1__pO__xThread 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -252,7 +252,7 @@
   Jret
 )
 # jend
-# jfn AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO 2
+# jfn AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO__xInputAutomationActionInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -271,7 +271,7 @@
   Jret
 )
 # jend
-# jfn AbstractInputAutomationWorker__m_setCaptureWorker_1__pO 2
+# jfn AbstractInputAutomationWorker__m_setCaptureWorker_1__pO__xCaptureWorkerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -290,7 +290,7 @@
   Jret
 )
 # jend
-# jfn AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO 2
+# jfn AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO__xImageComparisonWorker 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -309,7 +309,7 @@
   Jret
 )
 # jend
-# jfn AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO 2
+# jfn AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO__xMotionRectanglesWorker 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -45,7 +45,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:ImageComparisonResultsEvent__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setImageComparisonResult_1__hO/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:jm_setImageComparisonResult_1__hO__xImageComparisonResult/2}} JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -77,7 +77,7 @@
   Jret
 )
 # jend
-# jfn ImageComparisonResultsEvent__m_setImageComparisonResult_1__pO 2
+# jfn ImageComparisonResultsEvent__m_setImageComparisonResult_1__pO__xImageComparisonResult 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -74,7 +74,7 @@
     JS 4 J {{f:StoreThemeCategoryFactory__new_1/1}} ¤ J {{f:jm_getTransformInfoInterface_0/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      JS 5 J {{f:CategoryLoaderFactory__s_getInstance_1__hO/1}} ¤ JL 4
+      JS 5 J {{f:CategoryLoaderFactory__s_getInstance_1__hO__xCategoryFactoryInterface/1}} ¤ JL 4
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -82,7 +82,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 7 J {{f:jm_getAll_1__hO/2}} JAL 6 ¤ JL 5
+      JS 7 J {{f:jm_getAll_1__hO__xCategoryInterface/2}} JAL 6 ¤ JL 5
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -99,11 +99,11 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 9 ¤ JL 8) ¤ JL 9
+      ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 9 ¤ JL 8) ¤ JL 9
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 10 J {{f:XmlDocumentHelper__s_toString_1__hO/1}} ¤ JL 9
+      JS 10 J {{f:XmlDocumentHelper__s_toString_1__hO__xDocument/1}} ¤ JL 9
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -208,7 +208,7 @@
   Jret
 )
 # jend
-# jfn EditThemeValidationView__m_toValidationInfoNode_1__pO 2
+# jfn EditThemeValidationView__m_toValidationInfoNode_1__pO__xDocument 2
 (|2.2
   JLocals 5
   JS 4 JL 3

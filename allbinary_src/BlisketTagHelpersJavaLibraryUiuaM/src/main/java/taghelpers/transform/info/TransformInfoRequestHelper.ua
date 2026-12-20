@@ -79,7 +79,7 @@
     JS 4 J {{f:jm_toHashMap_0/1}} ¤ J {{f:TransformInfoRequestHelper__uget_transformInfoInterface/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jm_update_1__hO/2}} JAL 4 ¤ J {{f:TransformInfoEntityBuilder__s_getInstance_0/0}} []
+      ◌ J {{f:jm_update_1__hO__xHashMap/2}} JAL 4 ¤ J {{f:TransformInfoEntityBuilder__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -134,7 +134,7 @@
     JS 4 J {{f:jm_toVector_0/1}} ¤ J {{f:TransformInfoRequestHelper__uget_transformInfoInterface/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jm_insert_1__hO/2}} JAL 4 ¤ J {{f:TransformInfoEntityBuilder__s_getInstance_0/0}} []
+      ◌ J {{f:jm_insert_1__hO__xBasicArrayList/2}} JAL 4 ¤ J {{f:TransformInfoEntityBuilder__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -186,7 +186,7 @@
   JLocals 6
   ⍢(
     JS 3 {{l:jls_c4230c6bef3d55bd}}
-    ◌ J {{f:jm_delete_1__hO/2}} ⊂⊙(J {{f:jm_getKey_0/1}} ¤ J {{f:TransformInfoRequestHelper__uget_transformInfoInterface/1}} ¤ JL 2) ¤ J {{f:TransformInfoEntityBuilder__s_getInstance_0/0}} []
+    ◌ J {{f:jm_delete_1__hO__xString/2}} ⊂⊙(J {{f:jm_getKey_0/1}} ¤ J {{f:TransformInfoRequestHelper__uget_transformInfoInterface/1}} ¤ JL 2) ¤ J {{f:TransformInfoEntityBuilder__s_getInstance_0/0}} []
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       ⨬(

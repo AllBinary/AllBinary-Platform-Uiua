@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn ImageCompleteUtil__m_waitForImage_2__pOS 3
+# jfn ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -115,7 +115,7 @@
   Jret
 )
 # jend
-# jfn ImageCompleteUtil__m_isReady_3__pOSO 4
+# jfn ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper 4
 (|2.2
   JLocals 10
   JS 6 JL 3
@@ -144,7 +144,7 @@
   Jret
 )
 # jend
-# jfn ImageCompleteUtil__m_waitForATime_3__pOSO 4
+# jfn ImageCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper 4
 (|2.2
   JLocals 10
   JS 6 JL 3
@@ -178,7 +178,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 4 J {{f:jm_getKeysAsArray_1__hO/2}} JAL 3 ¤ J {{f:HashtableUtil__s_getInstance_0/0}} []
+    JS 4 J {{f:jm_getKeysAsArray_1__hO__xHashtable/2}} JAL 3 ¤ J {{f:HashtableUtil__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|

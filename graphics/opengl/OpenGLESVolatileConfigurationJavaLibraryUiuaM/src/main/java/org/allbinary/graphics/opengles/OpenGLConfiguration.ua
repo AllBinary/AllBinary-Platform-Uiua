@@ -207,7 +207,7 @@
   Jret
 )
 # jend
-# jfn OpenGLConfiguration__m_update_2__pOZ 3
+# jfn OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean 3
 (|2.2
   JLocals 10
   JS 5 JL 3
@@ -243,7 +243,7 @@
             JS 9 1
           ) JZ
         ) ˜=0 J {{f:jm_isOpenGL_0/1}} ¤ JL 2
-      ) ≠0 J {{f:jm_isFeature_1__hO/2}} JAL 5 ¤ JL 7
+      ) ≠0 J {{f:jm_isFeature_1__hO__xFeature/2}} JAL 5 ¤ JL 7
     ) ˜= ⊙(J {{f:jgetf_OPENGL/1}} ¤ JL 8) JL 5
   ) JZ
   ⨬(Jkeep|
@@ -256,13 +256,13 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_setType_1__hO/2}} JAL 5 ¤ JL 2
+          ◌ J {{f:jm_setType_1__hO__xOpenGLFeature/2}} JAL 5 ¤ JL 2
           JX
           ⨬(Jkeep|
             JS 9 1
           ) JZ
         ) ≠ ⊙(J {{f:jm_getType_0/1}} ¤ JL 2) JL 5
-      ) ≠0 J {{f:jm_isFeature_1__hO/2}} JAL 5 ¤ JL 7
+      ) ≠0 J {{f:jm_isFeature_1__hO__xFeature/2}} JAL 5 ¤ JL 7
     ) ⨬(˜= ⊙(J {{f:jgetf_OPENGL_AS_GAME_THREAD/1}} ¤ JL 8) JL 5|Jyes) ˜= ⊙(J {{f:jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS/1}} ¤ JL 8) JL 5
   ) JZ
   ⨬(Jkeep|
@@ -275,7 +275,7 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_setImageColor_1__hO/2}} JAL 5 ¤ JL 2
+          ◌ J {{f:jm_setImageColor_1__hO__xOpenGLFeature/2}} JAL 5 ¤ JL 2
           JX
           ⨬(Jkeep|
             ⨬(
@@ -303,7 +303,7 @@
             JS 9 1
           ) JZ
         ) ≠ JLa 5 J {{f:jm_getImageColor_0/1}} ¤ JL 2
-      ) ≠0 J {{f:jm_isFeature_1__hO/2}} JAL 5 ¤ JL 7
+      ) ≠0 J {{f:jm_isFeature_1__hO__xFeature/2}} JAL 5 ¤ JL 7
     ) ⨬(˜= ⊙(J {{f:jgetf_IMAGE_COLOR_DEPTH_8888/1}} ¤ JL 8) JL 5|Jyes) ⨬(˜= ⊙(J {{f:jgetf_IMAGE_COLOR_DEPTH_565/1}} ¤ JL 8) JL 5|Jyes) ˜= ⊙(J {{f:jgetf_IMAGE_COLOR_DEPTH_4444/1}} ¤ JL 8) JL 5
   ) JZ
   ⨬(Jkeep|
@@ -316,13 +316,13 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_setColor_1__hO/2}} JAL 5 ¤ JL 2
+          ◌ J {{f:jm_setColor_1__hO__xOpenGLFeature/2}} JAL 5 ¤ JL 2
           JX
           ⨬(Jkeep|
             JS 9 1
           ) JZ
         ) ≠ JLa 5 J {{f:jm_getColor_0/1}} ¤ JL 2
-      ) ≠0 J {{f:jm_isFeature_1__hO/2}} JAL 5 ¤ JL 7
+      ) ≠0 J {{f:jm_isFeature_1__hO__xFeature/2}} JAL 5 ¤ JL 7
     ) ⨬(˜= ⊙(J {{f:jgetf_OPENGL_COLOR_DEPTH_8888/1}} ¤ JL 8) JL 5|Jyes) ⨬(˜= ⊙(J {{f:jgetf_OPENGL_COLOR_DEPTH_565/1}} ¤ JL 8) JL 5|Jyes) ˜= ⊙(J {{f:jgetf_OPENGL_COLOR_DEPTH_4444/1}} ¤ JL 8) JL 5
   ) JZ
   ⨬(Jkeep|
@@ -332,9 +332,9 @@
       ⨬(
         Jkeep
       |
-        ◌ J {{f:jm_setVersionSelector_1__hO/2}} JAL 5 ¤ JL 2
+        ◌ J {{f:jm_setVersionSelector_1__hO__xOpenGLFeature/2}} JAL 5 ¤ JL 2
         JX
-      ) ≠0 J {{f:jm_isFeature_1__hO/2}} JAL 5 ¤ JL 7
+      ) ≠0 J {{f:jm_isFeature_1__hO__xFeature/2}} JAL 5 ¤ JL 7
       ⨬(Jkeep|
         JS 9 1
       ) JZ
@@ -365,7 +365,7 @@
   Jret
 )
 # jend
-# jfn OpenGLConfiguration__m_setImageColor_1__pO 2
+# jfn OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -384,7 +384,7 @@
   Jret
 )
 # jend
-# jfn OpenGLConfiguration__m_setColor_1__pO 2
+# jfn OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -403,7 +403,7 @@
   Jret
 )
 # jend
-# jfn OpenGLConfiguration__m_setVersionSelector_1__pO 2
+# jfn OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -422,7 +422,7 @@
   Jret
 )
 # jend
-# jfn OpenGLConfiguration__m_setType_1__pO 2
+# jfn OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature 2
 (|2.2
   JLocals 5
   JS 4 JL 3

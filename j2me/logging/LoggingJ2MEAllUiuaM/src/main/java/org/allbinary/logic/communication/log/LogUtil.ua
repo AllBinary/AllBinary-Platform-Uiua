@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn LogUtil__m_putL_1__pO 2
+# jfn LogUtil__m_putL_1__pO__xLog 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -118,7 +118,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_put_4__hSOSO/5}} JAL 8 JAL 7 JAL 6 JAL 5 ¤ JL 2
+    ◌ J {{f:jm_put_4__hSOSO__xString_Any_String_Any/5}} JAL 8 JAL 7 JAL 6 JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -127,7 +127,7 @@
   Jret
 )
 # jend
-# jfn LogUtil__m_putF_3__pSOS 4
+# jfn LogUtil__m_putF_3__pSOS__xString_Any_String 4
 (|2.2
   JLocals 11
   JS 6 JL 3
@@ -139,7 +139,7 @@
     ⨬(
       Jkeep
     |
-      JS 9 J {{f:jr_newString1/1}} ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:Integer__s_toHexString_1__hI/1}} ¤ J {{f:jm_hashCode_1__hO/2}} JAL 7 ¤ J {{f:TsUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_COLON/1}} ¤ J {{f:CommonSeps__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jr_classNameOf/1}} ¤ JL 7) ¤ J {{f:StringMaker__new_0/0}} []
+      JS 9 J {{f:jr_newString1/1}} ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:Integer__s_toHexString_1__hI/1}} ¤ J {{f:jm_hashCode_1__hO__xAny/2}} JAL 7 ¤ J {{f:TsUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_COLON/1}} ¤ J {{f:CommonSeps__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jr_classNameOf/1}} ¤ JL 7) ¤ J {{f:StringMaker__new_0/0}} []
       JX
     ) ≠ 0 J {{f:jr_classNameOf/1}} ¤ JL 7
   ) JZ
@@ -183,7 +183,7 @@
   Jret
 )
 # jend
-# jfn LogUtil__m_put_4__pSOSO 5
+# jfn LogUtil__m_put_4__pSOSO__xString_Any_String_Any 5
 (|2.2
   JLocals 15
   JS 7 JL 3
@@ -196,7 +196,7 @@
     ⨬(
       Jkeep
     |
-      JS 12 J {{f:jm_hashCode_1__hO/2}} JAL 8 ¤ J {{f:TsUtil__s_getInstance_0/0}} []
+      JS 12 J {{f:jm_hashCode_1__hO__xAny/2}} JAL 8 ¤ J {{f:TsUtil__s_getInstance_0/0}} []
       JX
       ⨬(Jkeep|
         JS 13 J {{f:Integer__s_toHexString_1__hI/1}} ¤ JL 12
@@ -209,7 +209,7 @@
     ) ≠ 0 J {{f:jr_classNameOf/1}} ¤ JL 8
   ) JZ
   ⨬(Jkeep|
-    JS 14 J {{f:jm_get_4__hSSSO/5}} JAL 10 JAL 7 JAL 9 JAL 11 ¤ J {{f:LogUtil__uget_logFormatUtil/1}} ¤ JL 2
+    JS 14 J {{f:jm_get_4__hSSSO__xString_String_String_Any/5}} JAL 10 JAL 7 JAL 9 JAL 11 ¤ J {{f:LogUtil__uget_logFormatUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

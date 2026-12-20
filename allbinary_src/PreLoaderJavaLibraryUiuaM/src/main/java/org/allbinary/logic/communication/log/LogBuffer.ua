@@ -69,11 +69,11 @@
   Jret
 )
 # jend
-# jfn LogBuffer__m_add_1__pO 2
+# jfn LogBuffer__m_add_1__pO__xLog 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:LogBuffer__uget_logEntryVector/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xLog/2}} JAL 4 ¤ J {{f:LogBuffer__uget_logEntryVector/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -98,7 +98,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_putL_1__hO/2}} JAL 6 ¤ J {{f:LogBuffer__uget_logUtil/1}} ¤ JL 2
+        ◌ J {{f:jm_putL_1__hO__xLog/2}} JAL 6 ¤ J {{f:LogBuffer__uget_logUtil/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

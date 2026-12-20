@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn ColorFillPaintableFactory__m_getInstance_2__pOZ 3
+# jfn ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean 3
 (|2.2
   JLocals 8
   JS 5 JL 3

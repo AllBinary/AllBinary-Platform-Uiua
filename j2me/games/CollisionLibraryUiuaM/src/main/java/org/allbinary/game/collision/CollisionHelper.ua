@@ -63,7 +63,7 @@
   Jret
 )
 # jend
-# jfn CollisionHelper__m_isCollidable_1__pO 2
+# jfn CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -84,7 +84,7 @@
   Jret
 )
 # jend
-# jfn CollisionHelper__m_setOwnerLayerInterface_1__pO 2
+# jfn CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3

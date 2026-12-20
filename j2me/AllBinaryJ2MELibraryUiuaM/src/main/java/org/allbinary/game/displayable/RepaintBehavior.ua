@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn RepaintBehavior__m_repaint_1__pO 2
+# jfn RepaintBehavior__m_repaint_1__pO__xCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -106,7 +106,7 @@
   Jret
 )
 # jend
-# jfn RepaintBehavior__m_onChangeRepaint_1__pO 2
+# jfn RepaintBehavior__m_onChangeRepaint_1__pO__xCanvas 2
 (|2.2
   JLocals 8
   JS 4 JL 3

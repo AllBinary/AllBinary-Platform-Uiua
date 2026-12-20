@@ -69,11 +69,11 @@
     ◌ J {{f:SimpleGeographicMap__uset_name/2}} JAL 10 ¤ JL 2
     ◌ J {{f:SimpleGeographicMap__uset_cellTypeIdToGeographicMapCellType/2}} JAL 11 ¤ JL 2
     ◌ J {{f:SimpleGeographicMap__uset_tiledLayer/2}} JAL 12 ¤ JL 2
-    ◌ J {{f:jm_setBackgroundBasicColor_1__hO/2}} JAL 14 ¤ JL 2
+    ◌ J {{f:jm_setBackgroundBasicColor_1__hO__xBasicColor/2}} JAL 14 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setForegroundBasicColor_1__hO/2}} JAL 13 ¤ JL 2
+    ◌ J {{f:jm_setForegroundBasicColor_1__hO__xBasicColor/2}} JAL 13 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -132,7 +132,7 @@
   Jret
 )
 # jend
-# jfn SimpleGeographicMap__m_getCellTypeAt_1__pO 2
+# jfn SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -184,7 +184,7 @@
   Jret
 )
 # jend
-# jfn SimpleGeographicMap__m_setForegroundBasicColor_1__pO 2
+# jfn SimpleGeographicMap__m_setForegroundBasicColor_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -203,7 +203,7 @@
   Jret
 )
 # jend
-# jfn SimpleGeographicMap__m_setBackgroundBasicColor_1__pO 2
+# jfn SimpleGeographicMap__m_setBackgroundBasicColor_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn ImageScaleUtil__m_createImage2_7__pOODDDDZ 8
+# jfn ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean 8
 (|2.2
   JLocals 17
   JS 10 JL 3
@@ -100,14 +100,14 @@
   JS 14 JL 7
   JS 15 JL 8
   JS 16 JL 9
-  JR J {{f:jm_createImage3_8__hOODDDDZZ/9}} ˜⊂1 JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 JAL 11 JAL 10 ¤ JL 2
+  JR J {{f:jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean/9}} ˜⊂1 JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 JAL 11 JAL 10 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ImageScaleUtil__m_createImage3_8__pOODDDDZZ 9
+# jfn ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean 9
 (|2.2
   JLocals 21
   JS 11 JL 3
@@ -120,14 +120,14 @@
   JS 18 JL 10
   JS 19 JrTrunc JrFloat ˜÷ ⊙(JL 14) JL 13
   JS 20 JrTrunc JrFloat ˜÷ ⊙(JL 16) JL 15
-  JR J {{f:jm_createImage_5__hOODDZ/6}} JAL 17 JAL 20 JAL 19 JAL 12 JAL 11 ¤ JL 2
+  JR J {{f:jm_createImage_5__hOODDZ__xImageCache_Image_float_float_boolean/6}} JAL 17 JAL 20 JAL 19 JAL 12 JAL 11 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ImageScaleUtil__m_createImage_5__pOODDZ 6
+# jfn ImageScaleUtil__m_createImage_5__pOODDZ__xImageCache_Image_float_float_boolean 6
 (|2.2
   JLocals 13
   JS 8 JL 3
@@ -135,14 +135,14 @@
   JS 10 JL 5
   JS 11 JL 6
   JS 12 JL 7
-  JR J {{f:jm_createImageInternal_3__hODD/4}} JAL 11 JAL 10 JAL 9 ¤ JL 2
+  JR J {{f:jm_createImageInternal_3__hODD__xImage_float_float/4}} JAL 11 JAL 10 JAL 9 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ImageScaleUtil__m_createImageInternal_3__pODD 4
+# jfn ImageScaleUtil__m_createImageInternal_3__pODD__xImage_float_float 4
 (|2.2
   JLocals 15
   JS 6 JL 3
@@ -171,11 +171,11 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        JS 14 J {{f:jm_getCanvasSurface_1__hO/2}} JAL 13 ¤ JL 12
+        JS 14 J {{f:jm_getCanvasSurface_1__hO__xCanvasImage/2}} JAL 13 ¤ JL 12
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_drawImage_9__hOIIIIIIII/10}} ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 6) ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 6) ˜⊂0 ˜⊂0 ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 9) ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 9) ˜⊂0 ˜⊂0 JAL 10 ¤ JL 14
+        ◌ J {{f:jm_drawImage_9__hOIIIIIIII__xImage_int_int_int_int_int_int_int_int/10}} ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 6) ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 6) ˜⊂0 ˜⊂0 ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 9) ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 9) ˜⊂0 ˜⊂0 JAL 10 ¤ JL 14
         JX
       ) JZ
       ⨬(Jkeep|

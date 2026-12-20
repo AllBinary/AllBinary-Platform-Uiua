@@ -91,7 +91,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryTiledLayer__m_setCells_1__pA 2
+# jfn AllBinaryTiledLayer__m_setCells_1__pA__xintAA 2
 (|2.2
   JLocals 12
   JS 4 JL 3
@@ -175,7 +175,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryTiledLayer__m_updateCells_3__pAII 4
+# jfn AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int 4
 (|2.2
   JLocals 15
   JS 6 JL 3
@@ -239,7 +239,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryTiledLayer__m_paint_1__pO 2
+# jfn AllBinaryTiledLayer__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -247,7 +247,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryTiledLayer__m_paintThreed_1__pO 2
+# jfn AllBinaryTiledLayer__m_paintThreed_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -61,7 +61,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setNewPath_2__hOO/3}} JAL 12 JAL 10 ¤ JL 2
+    ◌ J {{f:jm_setNewPath_2__hOO__xGeographicMapCellHistory_BasicArrayList/3}} JAL 12 JAL 10 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -87,12 +87,12 @@
   Jret
 )
 # jend
-# jfn BasicAIProcessor__m_setNewPath_2__pOO 3
+# jfn BasicAIProcessor__m_setNewPath_2__pOO__xGeographicMapCellHistory_BasicArrayList 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_setGeographicMapCellHistory_1__hO/2}} JAL 5 ¤ JL 2
+  ◌ J {{f:jm_setGeographicMapCellHistory_1__hO__xGeographicMapCellHistory/2}} JAL 5 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:BasicAIProcessor__uset_geographicMapCellPositionBasicArrayList/2}} JAL 6 ¤ JL 2
@@ -111,11 +111,11 @@
   ◌ J {{f:BasicAIProcessor__uset_geographicMapCellPathHistoryInfo/2}} ⊂⊙(J {{f:GeographicMapCellPathHistoryInfo__new_0/0}} []) ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_setPreviousOnPathGeographicMapCellPosition_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} ⊂⊙(Ji - 1 J {{f:jm_size_0/1}} ¤ J {{f:BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList/1}} ¤ JL 2) ¤ J {{f:BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList/1}} ¤ JL 2) ¤ J {{f:BasicAIProcessor__uget_geographicMapCellPathHistoryInfo/1}} ¤ JL 2
+    ◌ J {{f:jm_setPreviousOnPathGeographicMapCellPosition_1__hO__xGeographicMapCellPosition/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} ⊂⊙(Ji - 1 J {{f:jm_size_0/1}} ¤ J {{f:BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList/1}} ¤ JL 2) ¤ J {{f:BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList/1}} ¤ JL 2) ¤ J {{f:BasicAIProcessor__uget_geographicMapCellPathHistoryInfo/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setNextOnPathGeographicMapCellPosition_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} ⊂⊙(Ji - 1 J {{f:jm_size_0/1}} ¤ J {{f:BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList/1}} ¤ JL 2) ¤ J {{f:BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList/1}} ¤ JL 2) ¤ J {{f:BasicAIProcessor__uget_geographicMapCellPathHistoryInfo/1}} ¤ JL 2
+    ◌ J {{f:jm_setNextOnPathGeographicMapCellPosition_1__hO__xGeographicMapCellPosition/2}} ⊂⊙(J {{f:jm_get_1__hI/2}} ⊂⊙(Ji - 1 J {{f:jm_size_0/1}} ¤ J {{f:BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList/1}} ¤ JL 2) ¤ J {{f:BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList/1}} ¤ JL 2) ¤ J {{f:BasicAIProcessor__uget_geographicMapCellPathHistoryInfo/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -128,7 +128,7 @@
   Jret
 )
 # jend
-# jfn BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO 2
+# jfn BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -136,19 +136,19 @@
   JS 6 J {{f:jm_getNextChosenOnPathGeographicMapCellPosition_0/1}} ¤ J {{f:BasicAIProcessor__uget_geographicMapCellPathHistoryInfo/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JS 7 J {{f:jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO/3}} JAL 6 JAL 4 ¤ J {{f:BasicAIProcessor__uget_geographicMapDirectionUtil/1}} ¤ JL 2
+    JS 7 J {{f:jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition/3}} JAL 6 JAL 4 ¤ J {{f:BasicAIProcessor__uget_geographicMapDirectionUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
     ⨬(
       Jkeep
     |
-      JS 7 J {{f:jm_getDirectionFromCellPositionToCellPosition_2__hOO/3}} JAL 6 JAL 4 ¤ J {{f:BasicAIProcessor__uget_geographicMapDirectionUtil/1}} ¤ JL 2
+      JS 7 J {{f:jm_getDirectionFromCellPositionToCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition/3}} JAL 6 JAL 4 ¤ J {{f:BasicAIProcessor__uget_geographicMapDirectionUtil/1}} ¤ JL 2
       JX
     ) ˜= ⊙(J {{f:jgetf_NOT_BORDERED_WITH/1}} ¤ J {{f:DirectionFactory__s_getInstance_0/0}} []) JL 7
   ) JZ
   ⨬(Jkeep|
-    JS 5 J {{f:jm_getAIKeyPressedFromDirection_1__hO/2}} JAL 7 ¤ J {{f:BasicAIProcessor__uget_basicAI/1}} ¤ JL 2
+    JS 5 J {{f:jm_getAIKeyPressedFromDirection_1__hO__xDirection/2}} JAL 7 ¤ J {{f:BasicAIProcessor__uget_basicAI/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -175,27 +175,27 @@
   Jret
 )
 # jend
-# jfn BasicAIProcessor__m_processAI_2__pOO 3
+# jfn BasicAIProcessor__m_processAI_2__pOO__xAllBinaryLayerManager_GeographicMapCellPosition 3
 (|2.2
   JLocals 8
   JS 5 JL 3
   JS 6 JL 4
   JS 7 ¯1
   ⨬(
-    JS 7 J {{f:jm_goTowardNextChosenOnPathPosition_1__hO/2}} JAL 6 ¤ JL 2
+    JS 7 J {{f:jm_goTowardNextChosenOnPathPosition_1__hO__xGeographicMapCellPosition/2}} JAL 6 ¤ JL 2
     JX
   |
     ◌ J {{f:jm_update_0/1}} ¤ JL 2
     JX
     ⨬(Jkeep|
-      JS 7 J {{f:jm_goTowardNextChosenOnPathPosition_1__hO/2}} JAL 6 ¤ JL 2
+      JS 7 J {{f:jm_goTowardNextChosenOnPathPosition_1__hO__xGeographicMapCellPosition/2}} JAL 6 ¤ JL 2
       JX
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_setPreviousOnPathGeographicMapCellPosition_1__hO/2}} JAL 6 ¤ J {{f:BasicAIProcessor__uget_geographicMapCellPathHistoryInfo/1}} ¤ JL 2
+      ◌ J {{f:jm_setPreviousOnPathGeographicMapCellPosition_1__hO__xGeographicMapCellPosition/2}} JAL 6 ¤ J {{f:BasicAIProcessor__uget_geographicMapCellPathHistoryInfo/1}} ¤ JL 2
       JX
     ) JZ
-  ) ≠0 J {{f:jm_contains_1__hO/2}} JAL 6 ¤ J {{f:BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList/1}} ¤ JL 2
+  ) ≠0 J {{f:jm_contains_1__hO__xGeographicMapCellPosition/2}} JAL 6 ¤ J {{f:BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList/1}} ¤ JL 2
   ⨬(Jkeep|
     JR JL 7
   ) JZ
@@ -234,7 +234,7 @@
   Jret
 )
 # jend
-# jfn BasicAIProcessor__m_setGeographicMapCellPathHistoryInfo_1__pO 2
+# jfn BasicAIProcessor__m_setGeographicMapCellPathHistoryInfo_1__pO__xGeographicMapCellPathHistoryInfo 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -253,7 +253,7 @@
   Jret
 )
 # jend
-# jfn BasicAIProcessor__m_setGeographicMapCellHistory_1__pO 2
+# jfn BasicAIProcessor__m_setGeographicMapCellHistory_1__pO__xGeographicMapCellHistory 2
 (|2.2
   JLocals 5
   JS 4 JL 3

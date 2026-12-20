@@ -53,7 +53,7 @@
   Jret
 )
 # jend
-# jfn ObjectPermutationVisitor__m_visit_1__pO 2
+# jfn ObjectPermutationVisitor__m_visit_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -72,14 +72,14 @@
   Jret
 )
 # jend
-# jfn ObjectPermutationVisitor__m_print_1__pA 2
+# jfn ObjectPermutationVisitor__m_print_1__pA__xAnyA 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 J {{f:StringMaker__new_0/0}} []
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_print_2__hAO/3}} JAL 5 JAL 4 ¤ JL 2
+    ◌ J {{f:jm_print_2__hAO__xAnyA_StringMaker/3}} JAL 5 JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -88,7 +88,7 @@
   Jret
 )
 # jend
-# jfn ObjectPermutationVisitor__m_print_2__pAO 3
+# jfn ObjectPermutationVisitor__m_print_2__pAO__xAnyA_StringMaker 3
 (|2.2
   JLocals 11
   JS 5 JL 3

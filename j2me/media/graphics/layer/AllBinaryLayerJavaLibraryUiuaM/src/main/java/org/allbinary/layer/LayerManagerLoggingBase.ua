@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn LayerManagerLoggingBase__m_append_1__pO 2
+# jfn LayerManagerLoggingBase__m_append_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -67,7 +67,7 @@
   Jret
 )
 # jend
-# jfn LayerManagerLoggingBase__m_appendAt_2__pOI 3
+# jfn LayerManagerLoggingBase__m_appendAt_2__pOI__xAllBinaryLayer_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -76,7 +76,7 @@
   Jret
 )
 # jend
-# jfn LayerManagerLoggingBase__m_remove_1__pO 2
+# jfn LayerManagerLoggingBase__m_remove_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -84,7 +84,7 @@
   Jret
 )
 # jend
-# jfn LayerManagerLoggingBase__m_removeResult_3__pOOZ 4
+# jfn LayerManagerLoggingBase__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean 4
 (|2.2
   JLocals 9
   JS 6 JL 3

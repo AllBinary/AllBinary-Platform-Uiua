@@ -154,7 +154,7 @@
   Jret
 )
 # jend
-# jfn BasicTouchInputFactory__m_init_1__pO 2
+# jfn BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -177,27 +177,27 @@
       JX
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO/1}} ¤ JL 2) ¤ J {{f:BasicTouchInputFactory__uget_list/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xTouchButtonInput/2}} ⊂⊙(J {{f:BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO/1}} ¤ JL 2) ¤ J {{f:BasicTouchInputFactory__uget_list/1}} ¤ JL 2
       JX
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR/1}} ¤ JL 2) ¤ J {{f:BasicTouchInputFactory__uget_list/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xTouchButtonInput/2}} ⊂⊙(J {{f:BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR/1}} ¤ JL 2) ¤ J {{f:BasicTouchInputFactory__uget_list/1}} ¤ JL 2
       JX
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE/1}} ¤ JL 2) ¤ J {{f:BasicTouchInputFactory__uget_list/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xTouchButtonInput/2}} ⊂⊙(J {{f:BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE/1}} ¤ JL 2) ¤ J {{f:BasicTouchInputFactory__uget_list/1}} ¤ JL 2
       JX
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE/1}} ¤ JL 2) ¤ J {{f:BasicTouchInputFactory__uget_list/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xTouchButtonInput/2}} ⊂⊙(J {{f:BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE/1}} ¤ JL 2) ¤ J {{f:BasicTouchInputFactory__uget_list/1}} ¤ JL 2
       JX
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE/1}} ¤ JL 2) ¤ J {{f:BasicTouchInputFactory__uget_list/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xTouchButtonInput/2}} ⊂⊙(J {{f:BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE/1}} ¤ JL 2) ¤ J {{f:BasicTouchInputFactory__uget_list/1}} ¤ JL 2
       JX
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX/1}} ¤ JL 2) ¤ J {{f:BasicTouchInputFactory__uget_list/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xTouchButtonInput/2}} ⊂⊙(J {{f:BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX/1}} ¤ JL 2) ¤ J {{f:BasicTouchInputFactory__uget_list/1}} ¤ JL 2
       JX
     ) JZ
     ⨬(Jkeep|
@@ -211,7 +211,7 @@
   Jret
 )
 # jend
-# jfn BasicTouchInputFactory__m_updateAll_1__pO 2
+# jfn BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -223,7 +223,7 @@
   Jret
 )
 # jend
-# jfn BasicTouchInputFactory__m_updateAllList_2__pOO 3
+# jfn BasicTouchInputFactory__m_updateAllList_2__pOO__xBasicArrayList_InputToGameKeyMapping 3
 (|2.2
   JLocals 10
   JS 5 JL 3
@@ -242,7 +242,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_update_1__hO/2}} JAL 6 ¤ JL 9
+        ◌ J {{f:jm_update_1__hO__xInputToGameKeyMapping/2}} JAL 6 ¤ JL 9
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

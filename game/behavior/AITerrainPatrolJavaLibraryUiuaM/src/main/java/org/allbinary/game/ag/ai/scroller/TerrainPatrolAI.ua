@@ -58,7 +58,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:TerrainPatrolAI__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_addListener_1__hO/2}} ⊂⊙(J {{f:TerrainPatrolAI__uget_terrainEventListener/1}} ¤ JL 2) ¤ J {{f:TerrainEventHandler__s_getInstance_1__hO/1}} ¤ JL 7
+    ◌ J {{f:jm_addListener_1__hO/2}} ⊂⊙(J {{f:TerrainPatrolAI__uget_terrainEventListener/1}} ¤ JL 2) ¤ J {{f:TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer/1}} ¤ JL 7
     JX
   ) JZ
   ⨬(Jkeep|

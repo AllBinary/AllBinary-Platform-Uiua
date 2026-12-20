@@ -68,7 +68,7 @@
   Jret
 )
 # jend
-# jfn NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO 8
+# jfn NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition 8
 (|2.2
   JLocals 22
   JS 10 JL 3
@@ -101,11 +101,11 @@
         ) ˜= ⊙(J {{f:jgetf_LEFT/1}} ¤ J {{f:DirectionFactory__s_getInstance_0/0}} []) JL 11
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_getCellTypeAt_3__hAAO/4}} JAL 18 JAL 15 JAL 14 ¤ J {{f:NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior/1}} ¤ JL 2
+        ◌ J {{f:jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition/4}} JAL 18 JAL 15 JAL 14 ¤ J {{f:NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior/1}} ¤ JL 2
         JX
       ) JZ
       ⨬(Jkeep|
-        JS 20 J {{f:jm_hasSolidBlock_2__hAA/3}} JAL 15 JAL 14 ¤ JL 2
+        JS 20 J {{f:jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA/3}} JAL 15 JAL 14 ¤ JL 2
         JX
       ) JZ
       ⨬(Jkeep|
@@ -115,7 +115,7 @@
           JS 21 J {{f:jm_getNext_1__hO/2}} ⊂⊙(J {{f:NonPlayerTopViewCharacterBehavior__uget_CLIFF/1}} ¤ JL 2) ¤ J {{f:TerrainEventCircularStaticPool__s_getInstance_0/0}} []
           JX
           ⨬(Jkeep|
-            ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 21 ¤ J {{f:TerrainEventHandler__s_getInstance_1__hO/1}} ¤ JL 10
+            ◌ J {{f:jm_fireEvent_1__hO__xTerrainEvent/2}} JAL 21 ¤ J {{f:TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer/1}} ¤ JL 10
             JX
           ) JZ
         ) ˜=0 JL 20
@@ -128,7 +128,7 @@
   Jret
 )
 # jend
-# jfn NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII 5
+# jfn NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3

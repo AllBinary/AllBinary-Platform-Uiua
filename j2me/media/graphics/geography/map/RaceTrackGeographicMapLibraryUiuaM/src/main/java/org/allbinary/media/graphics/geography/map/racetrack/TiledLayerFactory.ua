@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn TiledLayerFactory__m_getInstance_1__pO 2
+# jfn TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -74,7 +74,7 @@
   Jret
 )
 # jend
-# jfn TiledLayerFactory__m_getMiniInstance_1__pO 2
+# jfn TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData 2
 (|2.2
   JLocals 6
   JS 4 JL 3

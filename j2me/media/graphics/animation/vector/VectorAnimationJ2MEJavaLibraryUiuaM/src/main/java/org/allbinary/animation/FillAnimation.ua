@@ -54,13 +54,13 @@
   Jret
 )
 # jend
-# jfn FillAnimation__m_setBasicColorP_1__pO 2
+# jfn FillAnimation__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 0
   ⨬(Jkeep|JS 5 1) ⨬(≠ ⊙(J {{f:jm_intValue_0/1}} ¤ JL 4) J {{f:jm_intValue_0/1}} ¤ J {{f:jm_getBasicColorP_0/1}} ¤ JL 2|Jyes) ˜= 0 J {{f:jm_getBasicColorP_0/1}} ¤ JL 2
-  ◌ J {{f:IndexedAnimation__m_setBasicColorP_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(
@@ -76,13 +76,13 @@
   Jret
 )
 # jend
-# jfn FillAnimation__m_changeBasicColor_1__pO 2
+# jfn FillAnimation__m_changeBasicColor_1__pO__xBasicColor 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 0
   ⨬(Jkeep|JS 5 1) ⨬(≠ ⊙(J {{f:jm_intValue_0/1}} ¤ JL 4) J {{f:jm_intValue_0/1}} ¤ J {{f:jm_getChangeBasicColor_0/1}} ¤ JL 2|Jyes) ˜= 0 J {{f:jm_getChangeBasicColor_0/1}} ¤ JL 2
-  ◌ J {{f:IndexedAnimation__m_changeBasicColor_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(
@@ -145,11 +145,11 @@
   Jret
 )
 # jend
-# jfn FillAnimation__m_paint_1__pO 2
+# jfn FillAnimation__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_drawRGB_8__hAIIIIIIZ/9}} ˜⊂1 ⊂⊙(J {{f:FillAnimation__uget_height/1}} ¤ JL 2) ⊂⊙(J {{f:FillAnimation__uget_width/1}} ¤ JL 2) ˜⊂0 ˜⊂0 ⊂⊙(J {{f:FillAnimation__uget_width/1}} ¤ JL 2) ˜⊂0 ⊂⊙(J {{f:FillAnimation__uget_pixelBuffer/1}} ¤ JL 2) ¤ JL 4
+  ◌ J {{f:jm_drawRGB_8__hAIIIIIIZ__xintA_int_int_int_int_int_int_boolean/9}} ˜⊂1 ⊂⊙(J {{f:FillAnimation__uget_height/1}} ¤ JL 2) ⊂⊙(J {{f:FillAnimation__uget_width/1}} ¤ JL 2) ˜⊂0 ˜⊂0 ⊂⊙(J {{f:FillAnimation__uget_width/1}} ¤ JL 2) ˜⊂0 ⊂⊙(J {{f:FillAnimation__uget_pixelBuffer/1}} ¤ JL 2) ¤ JL 4
   JX
   ⨬(Jkeep|
     JR 0

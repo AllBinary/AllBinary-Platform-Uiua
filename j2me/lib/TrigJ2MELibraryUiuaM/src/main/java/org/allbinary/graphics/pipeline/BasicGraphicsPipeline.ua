@@ -67,7 +67,7 @@
   Jret
 )
 # jend
-# jfn BasicGraphicsPipeline__m_setInitMatrix_1__pO 2
+# jfn BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -112,7 +112,7 @@
       ) JZ
       ⨬(Jkeep|
         ⨬(
-          ◌ J {{f:jm_add_1__hO/2}} JAL 10 ¤ JL 7
+          ◌ J {{f:jm_add_1__hO__xGPoint/2}} JAL 10 ¤ JL 7
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         |
           ◌ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_createXY_2__hII/3}} ⊂⊙(Ji + JLa 6 J {{f:jm_getY_0/1}} ¤ JL 10) ⊂⊙(Ji + JLa 5 J {{f:jm_getX_0/1}} ¤ JL 10) ¤ JL 9) ¤ JL 7
@@ -131,7 +131,7 @@
   Jret
 )
 # jend
-# jfn BasicGraphicsPipeline__m_rotateToAngle_1__pO 2
+# jfn BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -177,7 +177,7 @@
       ) JZ
       ⨬(Jkeep|
         ⨬(
-          ◌ J {{f:jm_add_1__hO/2}} JAL 6 ¤ JL 5
+          ◌ J {{f:jm_add_1__hO__xGPoint/2}} JAL 6 ¤ JL 5
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         |
           JS 13 J {{f:jm_sin_1__hI/2}} JAL 4 ¤ J {{f:BasicGraphicsPipeline__uget_noDecimalTrigTable/1}} ¤ JL 2
@@ -203,7 +203,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_add_1__hO/2}} JAL 10 ¤ JL 5
+            ◌ J {{f:jm_add_1__hO__xGPoint/2}} JAL 10 ¤ JL 5
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         ) ≠ 1000 J {{f:jm_getX_0/1}} ¤ JL 6
@@ -251,7 +251,7 @@
       ) JZ
       ⨬(Jkeep|
         ⨬(
-          ◌ J {{f:jm_add_1__hO/2}} JAL 8 ¤ JL 7
+          ◌ J {{f:jm_add_1__hO__xGPoint/2}} JAL 8 ¤ JL 7
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         |
           JS 9 0
@@ -267,7 +267,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_add_1__hO/2}} JAL 10 ¤ JL 7
+            ◌ J {{f:jm_add_1__hO__xGPoint/2}} JAL 10 ¤ JL 7
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         ) ≠ 1000 J {{f:jm_getX_0/1}} ¤ JL 8

@@ -45,11 +45,11 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:ImageUnifierCell__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setWidth_1__hO/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_setWidth_1__hO__xInteger/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setHeight_1__hO/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:jm_setHeight_1__hO__xInteger/2}} JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -81,7 +81,7 @@
   Jret
 )
 # jend
-# jfn ImageUnifierCell__m_setWidth_1__pO 2
+# jfn ImageUnifierCell__m_setWidth_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -100,7 +100,7 @@
   Jret
 )
 # jend
-# jfn ImageUnifierCell__m_setHeight_1__pO 2
+# jfn ImageUnifierCell__m_setHeight_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3

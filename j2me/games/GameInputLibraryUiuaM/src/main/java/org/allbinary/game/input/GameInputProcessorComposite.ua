@@ -76,7 +76,7 @@
     JS 3 J {{f:jm_getGameKeyEventList_0/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jm_onInput_1__hO/2}} JAL 3 ¤ J {{f:GameInputProcessorComposite__uget_gameInputProcessorInterface/1}} ¤ JL 2
+      ◌ J {{f:jm_onInput_1__hO__xBasicArrayList/2}} JAL 3 ¤ J {{f:GameInputProcessorComposite__uget_gameInputProcessorInterface/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

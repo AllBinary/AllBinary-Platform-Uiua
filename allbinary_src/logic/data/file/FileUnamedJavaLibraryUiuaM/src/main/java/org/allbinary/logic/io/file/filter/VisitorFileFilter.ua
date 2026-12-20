@@ -63,14 +63,14 @@
   Jret
 )
 # jend
-# jfn VisitorFileFilter__m_accept_1__pO 2
+# jfn VisitorFileFilter__m_accept_1__pO__xFile 2
 (|2.2
   JLocals 7
   JS 4 JL 3
-  JS 5 J {{f:FileWrapperUtil__s_wrapFile_1__hO/1}} ¤ JL 4
+  JS 5 J {{f:FileWrapperUtil__s_wrapFile_1__hO__xFile/1}} ¤ JL 4
   JX
   ⨬(Jkeep|
-    JS 6 J {{f:jm_booleanValue_0/1}} ¤ J {{f:jm_visit_1__hO/2}} JAL 5 ¤ J {{f:VisitorFileFilter__uget_booleanVisitorInterface/1}} ¤ JL 2
+    JS 6 J {{f:jm_booleanValue_0/1}} ¤ J {{f:jm_visit_1__hO__xAbFile/2}} JAL 5 ¤ J {{f:VisitorFileFilter__uget_booleanVisitorInterface/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -82,11 +82,11 @@
   Jret
 )
 # jend
-# jfn VisitorFileFilter__m_accept_1__pO 2
+# jfn VisitorFileFilter__m_accept_1__pO__xAbFile 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  JS 5 J {{f:jm_booleanValue_0/1}} ¤ J {{f:jm_visit_1__hO/2}} JAL 4 ¤ J {{f:VisitorFileFilter__uget_booleanVisitorInterface/1}} ¤ JL 2
+  JS 5 J {{f:jm_booleanValue_0/1}} ¤ J {{f:jm_visit_1__hO__xAbFile/2}} JAL 4 ¤ J {{f:VisitorFileFilter__uget_booleanVisitorInterface/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR ⨬(≠0 J {{f:jm_isDirectory_0/1}} ¤ JL 4|Jyes) ≠0 JL 5

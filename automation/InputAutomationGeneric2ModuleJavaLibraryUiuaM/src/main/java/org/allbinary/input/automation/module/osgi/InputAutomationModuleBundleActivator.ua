@@ -84,7 +84,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO 2
+# jfn InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO__xBundleContext 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -98,7 +98,7 @@
         JR 0
       ) JZ
     |
-      JS 6 J {{f:jm_getService_1__hO/2}} JAL 5 ¤ JL 4
+      JS 6 J {{f:jm_getService_1__hO__xServiceReference/2}} JAL 5 ¤ JL 4
       JX
       ⨬(Jkeep|
         ⨬(
@@ -119,7 +119,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationModuleBundleActivator__m_addModules_1__pO 2
+# jfn InputAutomationModuleBundleActivator__m_addModules_1__pO__xBundleContext 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -127,7 +127,7 @@
     ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_50cd1bddc3a704b6}} JAL 2 ⊂⊙(J {{f:jgetf_START/1}} ¤ J {{f:InputAutomationModuleBundleActivator__uget_commonStrings/1}} ¤ JL 2) ¤ J {{f:InputAutomationModuleBundleActivator__uget_logUtil/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      JS 5 J {{f:jm_getInputAutomationConfigurationModuleChangeListener_1__hO/2}} JAL 4 ¤ JL 2
+      JS 5 J {{f:jm_getInputAutomationConfigurationModuleChangeListener_1__hO__xBundleContext/2}} JAL 4 ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -145,7 +145,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_onAdd_1__hO/2}} JAL 8 ¤ JL 5
+            ◌ J {{f:jm_onAdd_1__hO__xInputAutomationConfigurationModuleChangeEvent/2}} JAL 8 ¤ JL 5
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         | JZ
@@ -177,7 +177,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationModuleBundleActivator__m_registerAsService_1__pO 2
+# jfn InputAutomationModuleBundleActivator__m_registerAsService_1__pO__xBundleContext 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -189,7 +189,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationModuleBundleActivator__m_removeModules_1__pO 2
+# jfn InputAutomationModuleBundleActivator__m_removeModules_1__pO__xBundleContext 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -197,7 +197,7 @@
     ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_e05b0ca995c9f522}} JAL 2 ⊂⊙(J {{f:jgetf_START/1}} ¤ J {{f:InputAutomationModuleBundleActivator__uget_commonStrings/1}} ¤ JL 2) ¤ J {{f:InputAutomationModuleBundleActivator__uget_logUtil/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      JS 5 J {{f:jm_getInputAutomationConfigurationModuleChangeListener_1__hO/2}} JAL 4 ¤ JL 2
+      JS 5 J {{f:jm_getInputAutomationConfigurationModuleChangeListener_1__hO__xBundleContext/2}} JAL 4 ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -215,7 +215,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_onRemove_1__hO/2}} JAL 8 ¤ JL 5
+            ◌ J {{f:jm_onRemove_1__hO__xInputAutomationConfigurationModuleChangeEvent/2}} JAL 8 ¤ JL 5
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         | JZ
@@ -247,18 +247,18 @@
   Jret
 )
 # jend
-# jfn InputAutomationModuleBundleActivator__m_start_1__pO 2
+# jfn InputAutomationModuleBundleActivator__m_start_1__pO__xBundleContext 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_START/1}} ¤ J {{f:InputAutomationModuleBundleActivator__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jgetf_START/1}} ¤ J {{f:InputAutomationModuleBundleActivator__uget_commonStrings/1}} ¤ JL 2) ¤ J {{f:InputAutomationModuleBundleActivator__uget_logUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_addModules_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_addModules_1__hO__xBundleContext/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_registerAsService_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_registerAsService_1__hO__xBundleContext/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -267,14 +267,14 @@
   Jret
 )
 # jend
-# jfn InputAutomationModuleBundleActivator__m_stop_1__pO 2
+# jfn InputAutomationModuleBundleActivator__m_stop_1__pO__xBundleContext 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_b907083bd5ad1fd2}} JAL 2 ⊂⊙(J {{f:jgetf_START/1}} ¤ J {{f:InputAutomationModuleBundleActivator__uget_commonStrings/1}} ¤ JL 2) ¤ J {{f:InputAutomationModuleBundleActivator__uget_logUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_removeModules_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_removeModules_1__hO__xBundleContext/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -293,7 +293,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA 2
+# jfn InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA__xInputAutomationModuleFactoryInterfaceA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -312,7 +312,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO 2
+# jfn InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO__xServiceFactory 2
 (|2.2
   JLocals 5
   JS 4 JL 3

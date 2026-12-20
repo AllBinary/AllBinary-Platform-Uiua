@@ -75,7 +75,7 @@
   Jret
 )
 # jend
-# jfn VehicleProperties__m_setVehicleFrictionProperties_1__pO 2
+# jfn VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties 2
 (|2.2
   JLocals 5
   JS 4 JL 3

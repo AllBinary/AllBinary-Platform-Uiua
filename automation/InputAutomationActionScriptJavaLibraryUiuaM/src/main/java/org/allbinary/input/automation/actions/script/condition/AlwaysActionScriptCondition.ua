@@ -93,7 +93,7 @@
               ◌ J {{f:jthrow/1}} ¤ J {{f:Exception__new_1/1}} ¤ {{l:jls_c163e8f63994e4a0}}
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             |
-              JS 10 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 9
+              JS 10 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 9
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ⨬(Jkeep|
                 ◌ J {{f:jm_setIsOn_1__hZ/2}} ⊂⊙(J {{f:jm_booleanValue_0/1}} ¤ J {{f:Boolean__new_1/1}} ¤ JL 10) ¤ JL 2
@@ -223,11 +223,11 @@
   Jret
 )
 # jend
-# jfn AlwaysActionScriptCondition__m_toXmlNode_1__pO 2
+# jfn AlwaysActionScriptCondition__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  JS 5 J {{f:BasicProfileActionScriptCondition__m_toXmlNode_1__hO/2}} JAL 4 ¤ JL 2
+  JS 5 J {{f:BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNodeWithValueNodes_3__hOSO/3}} ⊂⊙(J {{f:jm_toHashMap_0/1}} ¤ JL 2) ⊂⊙(J {{f:AlwaysActionScriptConditionData__sget_NAME/0}} []) ¤ JL 4) ¤ JL 5
@@ -242,11 +242,11 @@
   Jret
 )
 # jend
-# jfn AlwaysActionScriptCondition__m_shouldProcess_1__pO 2
+# jfn AlwaysActionScriptCondition__m_shouldProcess_1__pO__xLong 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ⨬(Jkeep|JR J {{f:BasicProfileActionScriptCondition__m_shouldProcess_1__hO/2}} JAL 4 ¤ JL 2) ≠0 J {{f:jm_isIsOn_0/1}} ¤ JL 2
+  ⨬(Jkeep|JR J {{f:BasicProfileActionScriptCondition__m_shouldProcess_1__hO__xLong/2}} JAL 4 ¤ JL 2) ≠0 J {{f:jm_isIsOn_0/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ

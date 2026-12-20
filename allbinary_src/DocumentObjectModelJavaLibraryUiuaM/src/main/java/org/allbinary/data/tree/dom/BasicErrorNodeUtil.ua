@@ -70,7 +70,7 @@
     JS 6 J {{f:jm_createElement_1__hS/2}} ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:ErrorData__s_getInstance_0/0}} []) ¤ JL 4
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS/3}} JAL 5 ⊂⊙(J {{f:jgetf_TEXT/1}} ¤ J {{f:ErrorData__s_getInstance_0/0}} []) ¤ JL 4) ¤ JL 6
+      ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String/3}} JAL 5 ⊂⊙(J {{f:jgetf_TEXT/1}} ¤ J {{f:ErrorData__s_getInstance_0/0}} []) ¤ JL 4) ¤ JL 6
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

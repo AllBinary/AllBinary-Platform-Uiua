@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn EnumerationUtil__m_hasMoreElements_1__pO 2
+# jfn EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -100,7 +100,7 @@
   Jret
 )
 # jend
-# jfn EnumerationUtil__m_nextElement_1__pO 2
+# jfn EnumerationUtil__m_nextElement_1__pO__xEnumeration 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -111,7 +111,7 @@
   Jret
 )
 # jend
-# jfn EnumerationUtil__m_getAsArray_1__pO 2
+# jfn EnumerationUtil__m_getAsArray_1__pO__xEnumeration 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -119,9 +119,9 @@
   JX
   ⨬(Jkeep|
     ⍢(
-      ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:jm_nextElement_1__hO/2}} JAL 4 ¤ JL 2) ¤ JL 5
+      ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:jm_nextElement_1__hO__xEnumeration/2}} JAL 4 ¤ JL 2) ¤ JL 5
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
-    | ⨬(≠0 J {{f:jm_hasMoreElements_1__hO/2}} JAL 4 ¤ JL 2|Jno) JNZ
+    | ⨬(≠0 J {{f:jm_hasMoreElements_1__hO__xEnumeration/2}} JAL 4 ¤ JL 2|Jno) JNZ
     )
     JCB
     JX

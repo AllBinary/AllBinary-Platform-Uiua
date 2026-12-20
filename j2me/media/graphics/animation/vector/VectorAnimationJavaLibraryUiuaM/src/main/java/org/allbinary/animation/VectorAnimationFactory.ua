@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn VectorAnimationFactory__m_getInstance_2__pAO 3
+# jfn VectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor 3
 (|2.2
   JLocals 7
   JS 5 JL 3

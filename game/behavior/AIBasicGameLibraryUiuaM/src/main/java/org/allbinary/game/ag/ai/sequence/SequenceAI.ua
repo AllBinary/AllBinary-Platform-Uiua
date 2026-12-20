@@ -83,11 +83,11 @@
   Jret
 )
 # jend
-# jfn SequenceAI__m_processAI_1__pO 2
+# jfn SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_processAI_1__hO/2}} JAL 4 ¤ J {{f:jr_aget/2}} ⊂⊙(J {{f:SequenceAI__uget_index/1}} ¤ JL 2) ¤ J {{f:jm_getArtificialIntelligenceInterface_0/1}} ¤ JL 2
+  ◌ J {{f:jm_processAI_1__hO__xAllBinaryLayerManager/2}} JAL 4 ¤ J {{f:jr_aget/2}} ⊂⊙(J {{f:SequenceAI__uget_index/1}} ¤ JL 2) ¤ J {{f:jm_getArtificialIntelligenceInterface_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

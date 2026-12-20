@@ -136,7 +136,7 @@
   Jret
 )
 # jend
-# jfn DomHelper__m_createDocument_1__pO 2
+# jfn DomHelper__m_createDocument_1__pO__xFile 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -148,7 +148,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 7 J {{f:jm_parse_1__hO/2}} JAL 4 ¤ JL 6
+      JS 7 J {{f:jm_parse_1__hO__xFile/2}} JAL 4 ¤ JL 6
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -179,7 +179,7 @@
   Jret
 )
 # jend
-# jfn DomHelper__m_toString_1__pO 2
+# jfn DomHelper__m_toString_1__pO__xDocument 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -203,7 +203,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_transform_2__hOO/3}} JAL 7 JAL 5 ¤ JL 9
+      ◌ J {{f:jm_transform_2__hOO__xDOMSource_StreamResult/3}} JAL 7 JAL 5 ¤ JL 9
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -234,7 +234,7 @@
   Jret
 )
 # jend
-# jfn DomHelper__m_save_2__pOO 3
+# jfn DomHelper__m_save_2__pOO__xFile_Document 3
 (|2.2
   JLocals 12
   JS 5 JL 3
@@ -259,7 +259,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_transform_2__hOO/3}} JAL 10 JAL 9 ¤ JL 8
+      ◌ J {{f:jm_transform_2__hOO__xDOMSource_StreamResult/3}} JAL 10 JAL 9 ¤ JL 8
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -285,7 +285,7 @@
   Jret
 )
 # jend
-# jfn DomHelper__m_getChildNodeList_2__pSO 3
+# jfn DomHelper__m_getChildNodeList_2__pSO__xString_NodeList 3
 (|2.2
   JLocals 11
   JS 5 JL 3
@@ -323,7 +323,7 @@
   Jret
 )
 # jend
-# jfn DomHelper__m_getChildrenWithoutTextNodes_2__pSO 3
+# jfn DomHelper__m_getChildrenWithoutTextNodes_2__pSO__xString_NodeList 3
 (|2.2
   JLocals 13
   JS 5 JL 3
@@ -331,7 +331,7 @@
   JS 7 J {{f:BasicArrayListD__new_0/0}} []
   JX
   ⨬(Jkeep|
-    JS 8 J {{f:jm_getChildNodeList_2__hSO/3}} JAL 6 JAL 5 ¤ JL 2
+    JS 8 J {{f:jm_getChildNodeList_2__hSO__xString_NodeList/3}} JAL 6 JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -353,7 +353,7 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_add_1__hO/2}} JAL 12 ¤ JL 7
+          ◌ J {{f:jm_add_1__hO__xNode/2}} JAL 12 ¤ JL 7
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) ≠ ⊙(J {{f:Node__sget_TEXT_NODE/0}} []) J {{f:jm_getNodeType_0/1}} ¤ JL 12
       ) JZ
@@ -371,7 +371,7 @@
   Jret
 )
 # jend
-# jfn DomHelper__m_getWithoutTextNodes_1__pO 2
+# jfn DomHelper__m_getWithoutTextNodes_1__pO__xNodeList 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -396,7 +396,7 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_add_1__hO/2}} JAL 9 ¤ JL 5
+          ◌ J {{f:jm_add_1__hO__xNode/2}} JAL 9 ¤ JL 5
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) ≠ ⊙(J {{f:Node__sget_TEXT_NODE/0}} []) J {{f:jm_getNodeType_0/1}} ¤ JL 9
       ) JZ
@@ -414,7 +414,7 @@
   Jret
 )
 # jend
-# jfn DomHelper__m_searchNodeList_2__pSO 3
+# jfn DomHelper__m_searchNodeList_2__pSO__xString_NodeList 3
 (|2.2
   JLocals 11
   JS 5 JL 3
@@ -456,7 +456,7 @@
   Jret
 )
 # jend
-# jfn DomHelper__m_searchNodeList_2__pSO 3
+# jfn DomHelper__m_searchNodeList_2__pSO__xString_BasicArrayList 3
 (|2.2
   JLocals 11
   JS 5 JL 3

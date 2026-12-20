@@ -48,7 +48,7 @@
     ◌ J {{f:RectangleFilledAnimation__initFields/1}} ¤ JL 2
     ◌ J {{f:RectangleFilledAnimation__uset_widthP/2}} JAL 6 ¤ JL 2
     ◌ J {{f:RectangleFilledAnimation__uset_heightP/2}} JAL 7 ¤ JL 2
-    ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 8 ¤ JL 2
+    ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 8 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -77,7 +77,7 @@
   Jret
 )
 # jend
-# jfn RectangleFilledAnimation__m_paintXY_3__pOII 4
+# jfn RectangleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -123,11 +123,11 @@
   Jret
 )
 # jend
-# jfn RectangleFilledAnimation__m_setBasicColorP_1__pO 2
+# jfn RectangleFilledAnimation__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:Animation__m_setBasicColorP_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:Animation__m_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

@@ -50,7 +50,7 @@
     ◌ J {{f:RectangleFilledAdjustedAnimation__initFields/1}} ¤ JL 2
     ◌ J {{f:RectangleFilledAdjustedAnimation__uset_offsetX/2}} JAL 10 ¤ JL 2
     ◌ J {{f:RectangleFilledAdjustedAnimation__uset_offsetY/2}} JAL 11 ¤ JL 2
-    ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 12 ¤ JL 2
+    ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 12 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -79,7 +79,7 @@
   Jret
 )
 # jend
-# jfn RectangleFilledAdjustedAnimation__m_paintXY_3__pOII 4
+# jfn RectangleFilledAdjustedAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -88,7 +88,7 @@
   ◌ J {{f:jm_setBasicColorP3_3__hOOI/4}} ⊂⊙(J {{f:jm_getColor_0/1}} ¤ JL 2) ⊂⊙(J {{f:jm_getBasicColorP_0/1}} ¤ JL 2) JAL 6 ¤ J {{f:RectangleFilledAdjustedAnimation__uget_basicSetColorUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:RectangleFilledAnimation__m_paintXY_3__hOII/4}} ⊂⊙(Ji + ⊙(J {{f:RectangleFilledAdjustedAnimation__uget_offsetY/1}} ¤ JL 2) JL 8) ⊂⊙(Ji + ⊙(J {{f:RectangleFilledAdjustedAnimation__uget_offsetX/1}} ¤ JL 2) JL 7) JAL 6 ¤ JL 2
+    ◌ J {{f:RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int/4}} ⊂⊙(Ji + ⊙(J {{f:RectangleFilledAdjustedAnimation__uget_offsetY/1}} ¤ JL 2) JL 8) ⊂⊙(Ji + ⊙(J {{f:RectangleFilledAdjustedAnimation__uget_offsetX/1}} ¤ JL 2) JL 7) JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -125,11 +125,11 @@
   Jret
 )
 # jend
-# jfn RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO 2
+# jfn RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:RectangleFilledAnimation__m_setBasicColorP_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:RectangleFilledAnimation__m_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

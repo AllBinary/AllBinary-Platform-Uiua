@@ -203,7 +203,7 @@
   Jret
 )
 # jend
-# jfn ColorAtActionScriptConditionJPanel__m_setColorAtXJTextField_1__pO 2
+# jfn ColorAtActionScriptConditionJPanel__m_setColorAtXJTextField_1__pO__xJTextField 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -222,7 +222,7 @@
   Jret
 )
 # jend
-# jfn ColorAtActionScriptConditionJPanel__m_setColorAtYJTextField_1__pO 2
+# jfn ColorAtActionScriptConditionJPanel__m_setColorAtYJTextField_1__pO__xJTextField 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -241,7 +241,7 @@
   Jret
 )
 # jend
-# jfn ColorAtActionScriptConditionJPanel__m_setMaxBlueJTextField_1__pO 2
+# jfn ColorAtActionScriptConditionJPanel__m_setMaxBlueJTextField_1__pO__xJTextField 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -260,7 +260,7 @@
   Jret
 )
 # jend
-# jfn ColorAtActionScriptConditionJPanel__m_setMaxGreenJTextField_1__pO 2
+# jfn ColorAtActionScriptConditionJPanel__m_setMaxGreenJTextField_1__pO__xJTextField 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -279,7 +279,7 @@
   Jret
 )
 # jend
-# jfn ColorAtActionScriptConditionJPanel__m_setMaxRedJTextField_1__pO 2
+# jfn ColorAtActionScriptConditionJPanel__m_setMaxRedJTextField_1__pO__xJTextField 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -298,7 +298,7 @@
   Jret
 )
 # jend
-# jfn ColorAtActionScriptConditionJPanel__m_setMinBlueJTextField_1__pO 2
+# jfn ColorAtActionScriptConditionJPanel__m_setMinBlueJTextField_1__pO__xJTextField 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -317,7 +317,7 @@
   Jret
 )
 # jend
-# jfn ColorAtActionScriptConditionJPanel__m_setMinGreenJTextField_1__pO 2
+# jfn ColorAtActionScriptConditionJPanel__m_setMinGreenJTextField_1__pO__xJTextField 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -336,7 +336,7 @@
   Jret
 )
 # jend
-# jfn ColorAtActionScriptConditionJPanel__m_setMinRedJTextField_1__pO 2
+# jfn ColorAtActionScriptConditionJPanel__m_setMinRedJTextField_1__pO__xJTextField 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -355,7 +355,7 @@
   Jret
 )
 # jend
-# jfn ColorAtActionScriptConditionJPanel__m_setYJLabel_1__pO 2
+# jfn ColorAtActionScriptConditionJPanel__m_setYJLabel_1__pO__xJLabel 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -374,7 +374,7 @@
   Jret
 )
 # jend
-# jfn ColorAtActionScriptConditionJPanel__m_setColorAtActionJDialog_1__pO 2
+# jfn ColorAtActionScriptConditionJPanel__m_setColorAtActionJDialog_1__pO__xJDialog 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -473,7 +473,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMinimumSize_1__hO/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂250 ¤ 350) ¤ J {{f:ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog/1}} ¤ JL 2
+    ◌ J {{f:jm_setMinimumSize_1__hO__xDimension/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂250 ¤ 350) ¤ J {{f:ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -521,7 +521,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel_1__new_1/1}} ¤ JL 2) ¤ J {{f:ColorAtActionScriptConditionJPanel__uget_okJButton/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel_1__new_1/1}} ¤ JL 2) ¤ J {{f:ColorAtActionScriptConditionJPanel__uget_okJButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -529,19 +529,19 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} JAL 3 ¤ J {{f:jm_getContentPane_0/1}} ¤ J {{f:ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGroupLayout/2}} JAL 3 ¤ J {{f:jm_getContentPane_0/1}} ¤ J {{f:ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_2__hUU/3}} ⊂⊙(J {{f:jm_addGap_3__hIII/4}} ˜⊂33 ˜⊂33 ˜⊂33 ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_titleJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGap_3__hIII/4}} ˜⊂22 ˜⊂22 ˜⊂22 ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_5__hOUUII/6}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂44 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_colorAtYJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addGroup_2__hUU/3}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_5__hOUUIU/6}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ˜⊂43 ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_maxGreenJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_5__hOUUII/6}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂43 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_maxRedJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_2__hOU/3}} ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_maxBlueJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_2__hUZ/3}} ˜⊂0 ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂1 ˜⊂1 ˜⊂1 ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ J {{f:jm_addComponent_5__hOUUUI/6}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_maxJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂24 ˜⊂24 ˜⊂24 ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_yJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂6 ˜⊂6 ˜⊂6 ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGap_3__hIII/4}} ˜⊂16 ˜⊂16 ˜⊂16 ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUII/5}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂40 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_colorAtXJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_4__hOUII/5}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂40 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_minRedJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_5__hOUUUI/6}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_minJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_4__hOUII/5}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂40 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_minGreenJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_4__hOUII/5}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂40 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_minBlueJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_2__hUU/3}} ⊂⊙(J {{f:jm_addGap_3__hIII/4}} ˜⊂18 ˜⊂18 ˜⊂18 ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_xJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_3__hUUI/4}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_locationJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGap_3__hIII/4}} ˜⊂29 ˜⊂29 ˜⊂29 ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_colorRangeJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_redJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_greenJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_blueJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_2__hUZ/3}} ˜⊂0 ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_okJButton/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
+    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_2__hUU/3}} ⊂⊙(J {{f:jm_addGap_3__hIII/4}} ˜⊂33 ˜⊂33 ˜⊂33 ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_titleJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGap_3__hIII/4}} ˜⊂22 ˜⊂22 ˜⊂22 ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_5__hOUUII/6}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂44 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_colorAtYJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addGroup_2__hUU/3}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_5__hOUUIU/6}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ˜⊂43 ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_maxGreenJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_5__hOUUII/6}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂43 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_maxRedJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_2__hOU/3}} ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_maxBlueJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_2__hUZ/3}} ˜⊂0 ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂1 ˜⊂1 ˜⊂1 ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ J {{f:jm_addComponent_5__hOUUUI/6}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_maxJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂24 ˜⊂24 ˜⊂24 ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_yJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂6 ˜⊂6 ˜⊂6 ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGap_3__hIII/4}} ˜⊂16 ˜⊂16 ˜⊂16 ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUII/5}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂40 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_colorAtXJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_4__hOUII/5}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂40 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_minRedJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_5__hOUUUI/6}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_minJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_4__hOUII/5}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂40 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_minGreenJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_4__hOUII/5}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂40 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_minBlueJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_2__hUU/3}} ⊂⊙(J {{f:jm_addGap_3__hIII/4}} ˜⊂18 ˜⊂18 ˜⊂18 ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_xJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_3__hUUI/4}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_locationJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGap_3__hIII/4}} ˜⊂29 ˜⊂29 ˜⊂29 ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_colorRangeJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_redJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_greenJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_blueJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_2__hUZ/3}} ˜⊂0 ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_addComponent_1__hO__xJButton/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_okJButton/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_maxBlueJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_maxGreenJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_maxRedJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_maxJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_colorAtYJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂14 ˜⊂14 ˜⊂14 ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_okJButton/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_3__hUII/4}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂17 ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_minBlueJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_blueJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_minGreenJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_greenJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_redJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_minRedJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_colorRangeJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_minJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_yJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_colorAtXJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_locationJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_xJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂15 ˜⊂15 ˜⊂15 ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_titleJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
+    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_maxBlueJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_maxGreenJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_maxRedJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_maxJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_colorAtYJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂14 ˜⊂14 ˜⊂14 ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJButton/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_okJButton/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_3__hUII/4}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂17 ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_minBlueJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_blueJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_minGreenJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_greenJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_redJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_minRedJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_colorRangeJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_minJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_yJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_colorAtXJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_locationJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_xJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂15 ˜⊂15 ˜⊂15 ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_titleJLabel/1}} ¤ JL 2) ¤ J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:ColorAtActionScriptConditionJPanel__u_setPreferredSize_1__hO/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂0 ¤ 100) ¤ JL 2
+    ◌ J {{f:ColorAtActionScriptConditionJPanel__u_setPreferredSize_1__hO__xDimension/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂0 ¤ 100) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -549,7 +549,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel_2__new_1/1}} ¤ JL 2) ¤ J {{f:ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel_2__new_1/1}} ¤ JL 2) ¤ J {{f:ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -561,15 +561,15 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGroupLayout/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_3__hUII/4}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂15 ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 4) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ JL 4
+    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJButton/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_3__hUII/4}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂15 ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 4) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ JL 4
+    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJButton/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionJPanel__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
@@ -578,7 +578,7 @@
   Jret
 )
 # jend
-# jfn ColorAtActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO 2
+# jfn ColorAtActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -594,7 +594,7 @@
   Jret
 )
 # jend
-# jfn ColorAtActionScriptConditionJPanel__m_colorAtActionJButtonActionPerformed_1__pO 2
+# jfn ColorAtActionScriptConditionJPanel__m_colorAtActionJButtonActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -640,11 +640,11 @@
   Jret
 )
 # jend
-# jfn ColorAtActionScriptConditionJPanel_1__m_actionPerformed_1__pO 2
+# jfn ColorAtActionScriptConditionJPanel_1__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:ColorAtActionScriptConditionJPanel_1__u_okJButtonActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ColorAtActionScriptConditionJPanel_1__u_okJButtonActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -686,11 +686,11 @@
   Jret
 )
 # jend
-# jfn ColorAtActionScriptConditionJPanel_2__m_actionPerformed_1__pO 2
+# jfn ColorAtActionScriptConditionJPanel_2__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:ColorAtActionScriptConditionJPanel_2__u_colorAtActionJButtonActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ColorAtActionScriptConditionJPanel_2__u_colorAtActionJButtonActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

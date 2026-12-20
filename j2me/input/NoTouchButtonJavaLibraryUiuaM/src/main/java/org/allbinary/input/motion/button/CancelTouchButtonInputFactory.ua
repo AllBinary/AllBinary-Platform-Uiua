@@ -139,7 +139,7 @@
   Jret
 )
 # jend
-# jfn CancelTouchButtonInputFactory__m_getCancel_1__pO 2
+# jfn CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3

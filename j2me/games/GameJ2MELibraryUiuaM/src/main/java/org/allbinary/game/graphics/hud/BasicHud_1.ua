@@ -99,7 +99,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 10 ¤ JL 2
+    ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 10 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -125,7 +125,7 @@
   Jret
 )
 # jend
-# jfn BasicHud_1__m_updateMeasurement_1__pO 2
+# jfn BasicHud_1__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -255,7 +255,7 @@
   Jret
 )
 # jend
-# jfn BasicHud_1__m_onEvent_1__pO 2
+# jfn BasicHud_1__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -267,7 +267,7 @@
   Jret
 )
 # jend
-# jfn BasicHud_1__m_onDisplayChangeEvent_1__pO 2
+# jfn BasicHud_1__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -364,7 +364,7 @@
   Jret
 )
 # jend
-# jfn BasicHud_1__m_setBasicColorP_1__pO 2
+# jfn BasicHud_1__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -402,14 +402,14 @@
   Jret
 )
 # jend
-# jfn BasicHud_1__m_paintSSO_4__pOSSI 5
+# jfn BasicHud_1__m_paintSSO_4__pOSSI__xGraphics_String_String_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_process_1__hO/2}} JAL 7 ¤ J {{f:BasicHud_1__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 7 ¤ J {{f:BasicHud_1__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_setBasicColorP_2__hOO/3}} ⊂⊙(J {{f:jm_getBasicColorP_0/1}} ¤ JL 2) JAL 7 ¤ J {{f:BasicHud_1__uget_basicSetColorUtil/1}} ¤ JL 2
@@ -429,7 +429,7 @@
   Jret
 )
 # jend
-# jfn BasicHud_1__m_paintSSOO_5__pOSSII 6
+# jfn BasicHud_1__m_paintSSOO_5__pOSSII__xGraphics_String_String_int_int 6
 (|2.2
   JLocals 13
   JS 8 JL 3
@@ -437,7 +437,7 @@
   JS 10 JL 5
   JS 11 JL 6
   JS 12 JL 7
-  ◌ J {{f:jm_process_1__hO/2}} JAL 8 ¤ J {{f:BasicHud_1__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 8 ¤ J {{f:BasicHud_1__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_setColor_1__hI/2}} ⊂⊙(J {{f:jm_getColor_0/1}} ¤ JL 2) ¤ JL 8
@@ -457,7 +457,7 @@
   Jret
 )
 # jend
-# jfn BasicHud_1__m_paintDXY_9__pOAIIAIIII 10
+# jfn BasicHud_1__m_paintDXY_9__pOAIIAIIII__xGraphics_charA_int_int_charA_int_int_int_int 10
 (|2.2
   JLocals 22
   JS 12 JL 3
@@ -469,7 +469,7 @@
   JS 18 JL 9
   JS 19 JL 10
   JS 20 JL 11
-  ◌ J {{f:jm_process_1__hO/2}} JAL 12 ¤ J {{f:BasicHud_1__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 12 ¤ J {{f:BasicHud_1__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_setBasicColorP_2__hOO/3}} ⊂⊙(J {{f:jm_getBasicColorP_0/1}} ¤ JL 2) JAL 12 ¤ J {{f:BasicHud_1__uget_basicSetColorUtil/1}} ¤ JL 2
@@ -480,11 +480,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_drawChars_6__hAIIIII/7}} ⊂⊙(J {{f:jm_getAnchor_0/1}} ¤ J {{f:BasicHud_1__uget_hudGraphicsPosition/1}} ¤ JL 2) JAL 21 ⊂⊙(Ji + JLa 19 J {{f:BasicHud_1__uget_x/1}} ¤ JL 2) JAL 15 JAL 14 JAL 13 ¤ JL 12
+    ◌ J {{f:jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int/7}} ⊂⊙(J {{f:jm_getAnchor_0/1}} ¤ J {{f:BasicHud_1__uget_hudGraphicsPosition/1}} ¤ JL 2) JAL 21 ⊂⊙(Ji + JLa 19 J {{f:BasicHud_1__uget_x/1}} ¤ JL 2) JAL 15 JAL 14 JAL 13 ¤ JL 12
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_drawChars_6__hAIIIII/7}} ⊂⊙(J {{f:jm_getAnchor_0/1}} ¤ J {{f:BasicHud_1__uget_hudGraphicsPosition/1}} ¤ JL 2) JAL 21 ⊂⊙(Ji + JLa 20 J {{f:BasicHud_1__uget_x/1}} ¤ JL 2) JAL 18 JAL 17 JAL 16 ¤ JL 12
+    ◌ J {{f:jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int/7}} ⊂⊙(J {{f:jm_getAnchor_0/1}} ¤ J {{f:BasicHud_1__uget_hudGraphicsPosition/1}} ¤ JL 2) JAL 21 ⊂⊙(Ji + JLa 20 J {{f:BasicHud_1__uget_x/1}} ¤ JL 2) JAL 18 JAL 17 JAL 16 ¤ JL 12
     JX
   ) JZ
   ⨬(Jkeep|
@@ -493,7 +493,7 @@
   Jret
 )
 # jend
-# jfn BasicHud_1__m_paintDX_8__pOAIIAIII 9
+# jfn BasicHud_1__m_paintDX_8__pOAIIAIII__xGraphics_charA_int_int_charA_int_int_int 9
 (|2.2
   JLocals 20
   JS 11 JL 3
@@ -504,7 +504,7 @@
   JS 16 JL 8
   JS 17 JL 9
   JS 18 JL 10
-  ◌ J {{f:jm_process_1__hO/2}} JAL 11 ¤ J {{f:BasicHud_1__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 11 ¤ J {{f:BasicHud_1__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_setBasicColorP_2__hOO/3}} ⊂⊙(J {{f:jm_getBasicColorP_0/1}} ¤ JL 2) JAL 11 ¤ J {{f:BasicHud_1__uget_basicSetColorUtil/1}} ¤ JL 2
@@ -515,11 +515,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_drawChars_6__hAIIIII/7}} ⊂⊙(J {{f:jm_getAnchor_0/1}} ¤ J {{f:BasicHud_1__uget_hudGraphicsPosition/1}} ¤ JL 2) JAL 19 ⊂⊙(J {{f:BasicHud_1__uget_x/1}} ¤ JL 2) JAL 14 JAL 13 JAL 12 ¤ JL 11
+    ◌ J {{f:jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int/7}} ⊂⊙(J {{f:jm_getAnchor_0/1}} ¤ J {{f:BasicHud_1__uget_hudGraphicsPosition/1}} ¤ JL 2) JAL 19 ⊂⊙(J {{f:BasicHud_1__uget_x/1}} ¤ JL 2) JAL 14 JAL 13 JAL 12 ¤ JL 11
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_drawChars_6__hAIIIII/7}} ⊂⊙(J {{f:jm_getAnchor_0/1}} ¤ J {{f:BasicHud_1__uget_hudGraphicsPosition/1}} ¤ JL 2) JAL 19 ⊂⊙(Ji + JLa 18 J {{f:BasicHud_1__uget_x/1}} ¤ JL 2) JAL 17 JAL 16 JAL 15 ¤ JL 11
+    ◌ J {{f:jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int/7}} ⊂⊙(J {{f:jm_getAnchor_0/1}} ¤ J {{f:BasicHud_1__uget_hudGraphicsPosition/1}} ¤ JL 2) JAL 19 ⊂⊙(Ji + JLa 18 J {{f:BasicHud_1__uget_x/1}} ¤ JL 2) JAL 17 JAL 16 JAL 15 ¤ JL 11
     JX
   ) JZ
   ⨬(Jkeep|
@@ -528,14 +528,14 @@
   Jret
 )
 # jend
-# jfn BasicHud_1__m_paintOffsetAndLength_4__pOAII 5
+# jfn BasicHud_1__m_paintOffsetAndLength_4__pOAII__xGraphics_charA_int_int 5
 (|2.2
   JLocals 12
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_process_1__hO/2}} JAL 7 ¤ J {{f:BasicHud_1__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 7 ¤ J {{f:BasicHud_1__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_setBasicColorP_2__hOO/3}} ⊂⊙(J {{f:jm_getBasicColorP_0/1}} ¤ JL 2) JAL 7 ¤ J {{f:BasicHud_1__uget_basicSetColorUtil/1}} ¤ JL 2
@@ -546,7 +546,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_drawChars_6__hAIIIII/7}} ⊂⊙(J {{f:jm_getAnchor_0/1}} ¤ J {{f:BasicHud_1__uget_hudGraphicsPosition/1}} ¤ JL 2) JAL 11 ⊂⊙(J {{f:BasicHud_1__uget_x/1}} ¤ JL 2) JAL 10 JAL 9 JAL 8 ¤ JL 7
+    ◌ J {{f:jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int/7}} ⊂⊙(J {{f:jm_getAnchor_0/1}} ¤ J {{f:BasicHud_1__uget_hudGraphicsPosition/1}} ¤ JL 2) JAL 11 ⊂⊙(J {{f:BasicHud_1__uget_x/1}} ¤ JL 2) JAL 10 JAL 9 JAL 8 ¤ JL 7
     JX
   ) JZ
   ⨬(Jkeep|
@@ -555,12 +555,12 @@
   Jret
 )
 # jend
-# jfn BasicHud_1__m_paintString_2__pOS 3
+# jfn BasicHud_1__m_paintString_2__pOS__xGraphics_String 3
 (|2.2
   JLocals 8
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_process_1__hO/2}} JAL 5 ¤ J {{f:BasicHud_1__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 5 ¤ J {{f:BasicHud_1__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_setBasicColorP_2__hOO/3}} ⊂⊙(J {{f:jm_getBasicColorP_0/1}} ¤ JL 2) JAL 5 ¤ J {{f:BasicHud_1__uget_basicSetColorUtil/1}} ¤ JL 2

@@ -47,7 +47,7 @@
   ⨬(Jkeep|
     ◌ J {{f:CapturedImageWorkerResultsEvent__initFields/1}} ¤ JL 2
     ◌ J {{f:CapturedImageWorkerResultsEvent__uset_frame/2}} JAL 7 ¤ JL 2
-    ◌ J {{f:jm_setBufferedImage_1__hO/2}} JAL 8 ¤ JL 2
+    ◌ J {{f:jm_setBufferedImage_1__hO__xBufferedImage/2}} JAL 8 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -79,7 +79,7 @@
   Jret
 )
 # jend
-# jfn CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO 2
+# jfn CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO__xBufferedImage 2
 (|2.2
   JLocals 5
   JS 4 JL 3

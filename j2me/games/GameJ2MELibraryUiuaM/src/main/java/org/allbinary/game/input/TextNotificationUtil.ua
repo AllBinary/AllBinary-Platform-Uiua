@@ -157,7 +157,7 @@
   JS 5 J {{f:GameNotificationEvent__new_5/5}} ⊂⊙(J {{f:TextNotificationUtil__uget_FALSE/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_RED/1}} ¤ J {{f:BasicColorFactory__s_getInstance_0/0}} []) ⊂⊙(J {{f:TextNotificationUtil__uget_TWO/1}} ¤ JL 2) JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 5 ¤ J {{f:TextNotificationUtil__uget_gameNotificationEventHandler/1}} ¤ JL 2
+    ◌ J {{f:jm_fireEvent_1__hO__xGameNotificationEvent/2}} JAL 5 ¤ J {{f:TextNotificationUtil__uget_gameNotificationEventHandler/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

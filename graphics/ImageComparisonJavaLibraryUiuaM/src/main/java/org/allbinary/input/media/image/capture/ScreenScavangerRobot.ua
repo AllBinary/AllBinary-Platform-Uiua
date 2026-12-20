@@ -96,7 +96,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createScreenCapture_1__hO/2}} JAL 4 ¤ JL 8) JAL 7 ¤ JL 6
+    ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createScreenCapture_1__hO__xRectangle/2}} JAL 4 ¤ JL 8) JAL 7 ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|

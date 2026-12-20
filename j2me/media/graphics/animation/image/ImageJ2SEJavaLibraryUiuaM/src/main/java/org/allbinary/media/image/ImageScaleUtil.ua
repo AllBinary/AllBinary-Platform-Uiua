@@ -103,7 +103,7 @@
   Jret
 )
 # jend
-# jfn ImageScaleUtil__m_createImage2_7__pOODDDDZ 8
+# jfn ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean 8
 (|2.2
   JLocals 17
   JS 10 JL 3
@@ -113,14 +113,14 @@
   JS 14 JL 7
   JS 15 JL 8
   JS 16 JL 9
-  JR J {{f:jm_createImage3_8__hOODDDDZZ/9}} ˜⊂1 JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 JAL 11 JAL 10 ¤ JL 2
+  JR J {{f:jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean/9}} ˜⊂1 JAL 16 JAL 15 JAL 14 JAL 13 JAL 12 JAL 11 JAL 10 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ImageScaleUtil__m_createImage3_8__pOODDDDZZ 9
+# jfn ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean 9
 (|2.2
   JLocals 24
   JS 11 JL 3
@@ -150,7 +150,7 @@
     ) ≠0 JL 17
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_scale_5__hOODDZ/6}} ˜⊂1 JAL 22 JAL 21 JAL 23 JAL 12 ¤ JL 2
+    ◌ J {{f:jm_scale_5__hOODDZ__xImage_Image_float_float_boolean/6}} ˜⊂1 JAL 22 JAL 21 JAL 23 JAL 12 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -162,7 +162,7 @@
   Jret
 )
 # jend
-# jfn ImageScaleUtil__m_scale2_8__pOAAIDDDD 9
+# jfn ImageScaleUtil__m_scale2_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float 9
 (|2.2
   JLocals 19
   JS 11 JL 3
@@ -189,7 +189,7 @@
   Jret
 )
 # jend
-# jfn ImageScaleUtil__m_scale_5__pOODDZ 6
+# jfn ImageScaleUtil__m_scale_5__pOODDZ__xImage_Image_float_float_boolean 6
 (|2.2
   JLocals 17
   JS 8 JL 3
@@ -197,10 +197,10 @@
   JS 10 JL 5
   JS 11 JL 6
   JS 12 JL 7
-  JS 13 J {{f:jm_getBufferedImage_1__hO/2}} JAL 8 ¤ J {{f:ImageScaleUtil__uget_imageUtil/1}} ¤ JL 2
+  JS 13 J {{f:jm_getBufferedImage_1__hO__xImage/2}} JAL 8 ¤ J {{f:ImageScaleUtil__uget_imageUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JS 14 J {{f:jm_getBufferedImage_1__hO/2}} JAL 9 ¤ J {{f:ImageScaleUtil__uget_imageUtil/1}} ¤ JL 2
+    JS 14 J {{f:jm_getBufferedImage_1__hO__xImage/2}} JAL 9 ¤ J {{f:ImageScaleUtil__uget_imageUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -224,7 +224,7 @@
     ) ≠0 JL 12
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_drawRenderedImage_2__hOO/3}} JAL 15 JAL 13 ¤ JL 16
+    ◌ J {{f:jm_drawRenderedImage_2__hOO__xBufferedImage_AffineTransform/3}} JAL 15 JAL 13 ¤ JL 16
     JX
   ) JZ
   ⨬(Jkeep|

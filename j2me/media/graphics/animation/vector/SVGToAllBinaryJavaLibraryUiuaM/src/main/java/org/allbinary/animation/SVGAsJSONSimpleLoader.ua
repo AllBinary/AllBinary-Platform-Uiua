@@ -180,7 +180,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 7 ⨬(J {{f:jm_asObject_2__hOS/3}} ⊂⊙(J {{f:SVGAsJSONSimpleLoader__uget_KEY_SVG/1}} ¤ JL 2) JAL 6 ¤ JL 2|JL 5) ˜= 0 JL 6
+        JS 7 ⨬(J {{f:jm_asObject_2__hOS__xAny_String/3}} ⊂⊙(J {{f:SVGAsJSONSimpleLoader__uget_KEY_SVG/1}} ¤ JL 2) JAL 6 ¤ JL 2|JL 5) ˜= 0 JL 6
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -231,7 +231,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JR J {{f:jm_toPoints_1__hO/2}} JAL 8 ¤ JL 2
+        JR J {{f:jm_toPoints_1__hO__xBasicArrayList/2}} JAL 8 ¤ JL 2
       ) JZ
       ⨬(Jkeep|
         JBK
@@ -259,14 +259,14 @@
   Jret
 )
 # jend
-# jfn SVGAsJSONSimpleLoader__m_addShapes_3__pOOO 4
+# jfn SVGAsJSONSimpleLoader__m_addShapes_3__pOOO__xBasicArrayList_Any_ShapeType 4
 (|2.2
   JLocals 13
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
   ⨬(
-    ◌ J {{f:jm_addShape_3__hOOO/4}} JAL 8 JAL 7 JAL 6 ¤ JL 2
+    ◌ J {{f:jm_addShape_3__hOOO__xBasicArrayList_Any_ShapeType/4}} JAL 8 JAL 7 JAL 6 ¤ JL 2
     JX
   |
     JS 9 JL 7
@@ -295,25 +295,25 @@
   Jret
 )
 # jend
-# jfn SVGAsJSONSimpleLoader__m_addShape_3__pOOO 4
+# jfn SVGAsJSONSimpleLoader__m_addShape_3__pOOO__xBasicArrayList_Any_ShapeType 4
 (|2.2
   JLocals 10
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  JS 9 J {{f:jm_asObject_2__hOS/3}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 8) JAL 7 ¤ JL 2
+  JS 9 J {{f:jm_asObject_2__hOS__xAny_String/3}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 8) JAL 7 ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(
       ⨬(
-        ◌ J {{f:jm_addRectangle_2__hOO/3}} JAL 9 JAL 6 ¤ JL 2
+        ◌ J {{f:jm_addRectangle_2__hOO__xBasicArrayList_JSONObject/3}} JAL 9 JAL 6 ¤ JL 2
         JX
       |
-        ◌ J {{f:jm_addCircle_2__hOO/3}} JAL 9 JAL 6 ¤ JL 2
+        ◌ J {{f:jm_addCircle_2__hOO__xBasicArrayList_JSONObject/3}} JAL 9 JAL 6 ¤ JL 2
         JX
       ) ˜= ⊙(J {{f:jgetf_CIRCLE/1}} ¤ J {{f:SVGAsJSONSimpleLoader__uget_shapeTypeFactory/1}} ¤ JL 2) JL 8
     |
-      ◌ J {{f:jm_addLine_2__hOO/3}} JAL 9 JAL 6 ¤ JL 2
+      ◌ J {{f:jm_addLine_2__hOO__xBasicArrayList_JSONObject/3}} JAL 9 JAL 6 ¤ JL 2
       JX
     ) ˜= ⊙(J {{f:jgetf_LINE/1}} ¤ J {{f:SVGAsJSONSimpleLoader__uget_shapeTypeFactory/1}} ¤ JL 2) JL 8
   ) JZ
@@ -323,19 +323,19 @@
   Jret
 )
 # jend
-# jfn SVGAsJSONSimpleLoader__m_addLine_2__pOO 3
+# jfn SVGAsJSONSimpleLoader__m_addLine_2__pOO__xBasicArrayList_JSONObject 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_addPoint_3__hOII/4}} ⊂⊙(J {{f:jm_readInt_2__hOS/3}} ⊂⊙(J {{f:SVGAsJSONSimpleLoader__uget_KEY_Y1/1}} ¤ JL 2) JAL 6 ¤ JL 2) ⊂⊙(J {{f:jm_readInt_2__hOS/3}} ⊂⊙(J {{f:SVGAsJSONSimpleLoader__uget_KEY_X1/1}} ¤ JL 2) JAL 6 ¤ JL 2) JAL 5 ¤ JL 2
+  ◌ J {{f:jm_addPoint_3__hOII__xBasicArrayList_int_int/4}} ⊂⊙(J {{f:jm_readInt_2__hOS__xJSONObject_String/3}} ⊂⊙(J {{f:SVGAsJSONSimpleLoader__uget_KEY_Y1/1}} ¤ JL 2) JAL 6 ¤ JL 2) ⊂⊙(J {{f:jm_readInt_2__hOS__xJSONObject_String/3}} ⊂⊙(J {{f:SVGAsJSONSimpleLoader__uget_KEY_X1/1}} ¤ JL 2) JAL 6 ¤ JL 2) JAL 5 ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_addPoint_3__hOII/4}} ⊂⊙(J {{f:jm_readInt_2__hOS/3}} ⊂⊙(J {{f:SVGAsJSONSimpleLoader__uget_KEY_Y2/1}} ¤ JL 2) JAL 6 ¤ JL 2) ⊂⊙(J {{f:jm_readInt_2__hOS/3}} ⊂⊙(J {{f:SVGAsJSONSimpleLoader__uget_KEY_X2/1}} ¤ JL 2) JAL 6 ¤ JL 2) JAL 5 ¤ JL 2
+    ◌ J {{f:jm_addPoint_3__hOII__xBasicArrayList_int_int/4}} ⊂⊙(J {{f:jm_readInt_2__hOS__xJSONObject_String/3}} ⊂⊙(J {{f:SVGAsJSONSimpleLoader__uget_KEY_Y2/1}} ¤ JL 2) JAL 6 ¤ JL 2) ⊂⊙(J {{f:jm_readInt_2__hOS__xJSONObject_String/3}} ⊂⊙(J {{f:SVGAsJSONSimpleLoader__uget_KEY_X2/1}} ¤ JL 2) JAL 6 ¤ JL 2) JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addSeparator_1__hO/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_addSeparator_1__hO__xBasicArrayList/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -344,19 +344,19 @@
   Jret
 )
 # jend
-# jfn SVGAsJSONSimpleLoader__m_addCircle_2__pOO 3
+# jfn SVGAsJSONSimpleLoader__m_addCircle_2__pOO__xBasicArrayList_JSONObject 3
 (|2.2
   JLocals 15
   JS 5 JL 3
   JS 6 JL 4
-  JS 7 J {{f:jm_readInt_2__hOS/3}} ⊂⊙(J {{f:SVGAsJSONSimpleLoader__uget_KEY_CX/1}} ¤ JL 2) JAL 6 ¤ JL 2
+  JS 7 J {{f:jm_readInt_2__hOS__xJSONObject_String/3}} ⊂⊙(J {{f:SVGAsJSONSimpleLoader__uget_KEY_CX/1}} ¤ JL 2) JAL 6 ¤ JL 2
   JX
   ⨬(Jkeep|
-    JS 8 J {{f:jm_readInt_2__hOS/3}} ⊂⊙(J {{f:SVGAsJSONSimpleLoader__uget_KEY_CY/1}} ¤ JL 2) JAL 6 ¤ JL 2
+    JS 8 J {{f:jm_readInt_2__hOS__xJSONObject_String/3}} ⊂⊙(J {{f:SVGAsJSONSimpleLoader__uget_KEY_CY/1}} ¤ JL 2) JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 9 J {{f:jm_readInt_2__hOS/3}} ⊂⊙(J {{f:SVGAsJSONSimpleLoader__uget_KEY_R/1}} ¤ JL 2) JAL 6 ¤ JL 2
+    JS 9 J {{f:jm_readInt_2__hOS__xJSONObject_String/3}} ⊂⊙(J {{f:SVGAsJSONSimpleLoader__uget_KEY_R/1}} ¤ JL 2) JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -376,7 +376,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_addPoint_3__hOII/4}} JAL 14 JAL 13 JAL 5 ¤ JL 2
+        ◌ J {{f:jm_addPoint_3__hOII__xBasicArrayList_int_int/4}} JAL 14 JAL 13 JAL 5 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -385,7 +385,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addSeparator_1__hO/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_addSeparator_1__hO__xBasicArrayList/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -394,47 +394,47 @@
   Jret
 )
 # jend
-# jfn SVGAsJSONSimpleLoader__m_addRectangle_2__pOO 3
+# jfn SVGAsJSONSimpleLoader__m_addRectangle_2__pOO__xBasicArrayList_JSONObject 3
 (|2.2
   JLocals 11
   JS 5 JL 3
   JS 6 JL 4
-  JS 7 J {{f:jm_readInt_3__hOSI/4}} ˜⊂0 ⊂⊙(J {{f:SVGAsJSONSimpleLoader__uget_KEY_X/1}} ¤ JL 2) JAL 6 ¤ JL 2
+  JS 7 J {{f:jm_readInt_3__hOSI__xJSONObject_String_int/4}} ˜⊂0 ⊂⊙(J {{f:SVGAsJSONSimpleLoader__uget_KEY_X/1}} ¤ JL 2) JAL 6 ¤ JL 2
   JX
   ⨬(Jkeep|
-    JS 8 J {{f:jm_readInt_3__hOSI/4}} ˜⊂0 ⊂⊙(J {{f:SVGAsJSONSimpleLoader__uget_KEY_Y/1}} ¤ JL 2) JAL 6 ¤ JL 2
+    JS 8 J {{f:jm_readInt_3__hOSI__xJSONObject_String_int/4}} ˜⊂0 ⊂⊙(J {{f:SVGAsJSONSimpleLoader__uget_KEY_Y/1}} ¤ JL 2) JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 9 J {{f:jm_readInt_2__hOS/3}} ⊂⊙(J {{f:jgetf_WIDTH/1}} ¤ J {{f:SVGAsJSONSimpleLoader__uget_graphicsStrings/1}} ¤ JL 2) JAL 6 ¤ JL 2
+    JS 9 J {{f:jm_readInt_2__hOS__xJSONObject_String/3}} ⊂⊙(J {{f:jgetf_WIDTH/1}} ¤ J {{f:SVGAsJSONSimpleLoader__uget_graphicsStrings/1}} ¤ JL 2) JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 10 J {{f:jm_readInt_2__hOS/3}} ⊂⊙(J {{f:jgetf_HEIGHT/1}} ¤ J {{f:SVGAsJSONSimpleLoader__uget_graphicsStrings/1}} ¤ JL 2) JAL 6 ¤ JL 2
+    JS 10 J {{f:jm_readInt_2__hOS__xJSONObject_String/3}} ⊂⊙(J {{f:jgetf_HEIGHT/1}} ¤ J {{f:SVGAsJSONSimpleLoader__uget_graphicsStrings/1}} ¤ JL 2) JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addPoint_3__hOII/4}} JAL 8 JAL 7 JAL 5 ¤ JL 2
+    ◌ J {{f:jm_addPoint_3__hOII__xBasicArrayList_int_int/4}} JAL 8 JAL 7 JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addPoint_3__hOII/4}} JAL 8 ⊂⊙(Ji + JLa 9 JL 7) JAL 5 ¤ JL 2
+    ◌ J {{f:jm_addPoint_3__hOII__xBasicArrayList_int_int/4}} JAL 8 ⊂⊙(Ji + JLa 9 JL 7) JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addPoint_3__hOII/4}} ⊂⊙(Ji + JLa 10 JL 8) ⊂⊙(Ji + JLa 9 JL 7) JAL 5 ¤ JL 2
+    ◌ J {{f:jm_addPoint_3__hOII__xBasicArrayList_int_int/4}} ⊂⊙(Ji + JLa 10 JL 8) ⊂⊙(Ji + JLa 9 JL 7) JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addPoint_3__hOII/4}} ⊂⊙(Ji + JLa 10 JL 8) JAL 7 JAL 5 ¤ JL 2
+    ◌ J {{f:jm_addPoint_3__hOII__xBasicArrayList_int_int/4}} ⊂⊙(Ji + JLa 10 JL 8) JAL 7 JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addPoint_3__hOII/4}} JAL 8 JAL 7 JAL 5 ¤ JL 2
+    ◌ J {{f:jm_addPoint_3__hOII__xBasicArrayList_int_int/4}} JAL 8 JAL 7 JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addSeparator_1__hO/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_addSeparator_1__hO__xBasicArrayList/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -443,13 +443,13 @@
   Jret
 )
 # jend
-# jfn SVGAsJSONSimpleLoader__m_addPoint_3__pOII 4
+# jfn SVGAsJSONSimpleLoader__m_addPoint_3__pOII__xBasicArrayList_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_add_1__hA/2}} ⊂⊙(JrArrayOfL JAL 8 ¤ JL 7) ¤ JL 6
+  ◌ J {{f:jm_add_1__hA__xintA/2}} ⊂⊙(JrArrayOfL JAL 8 ¤ JL 7) ¤ JL 6
   JX
   ⨬(Jkeep|
     JR 0
@@ -457,11 +457,11 @@
   Jret
 )
 # jend
-# jfn SVGAsJSONSimpleLoader__m_addSeparator_1__pO 2
+# jfn SVGAsJSONSimpleLoader__m_addSeparator_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hA/2}} ⊂⊙(JrArrayOfL ⊂⊙(J {{f:jr_aget/2}} ˜⊂1 ¤ J {{f:SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR/1}} ¤ JL 2) ¤ J {{f:jr_aget/2}} ˜⊂0 ¤ J {{f:SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR/1}} ¤ JL 2) ¤ JL 4
+  ◌ J {{f:jm_add_1__hA__xintA/2}} ⊂⊙(JrArrayOfL ⊂⊙(J {{f:jr_aget/2}} ˜⊂1 ¤ J {{f:SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR/1}} ¤ JL 2) ¤ J {{f:jr_aget/2}} ˜⊂0 ¤ J {{f:SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR/1}} ¤ JL 2) ¤ JL 4
   JX
   ⨬(Jkeep|
     JR 0
@@ -469,7 +469,7 @@
   Jret
 )
 # jend
-# jfn SVGAsJSONSimpleLoader__m_readInt_2__pOS 3
+# jfn SVGAsJSONSimpleLoader__m_readInt_2__pOS__xJSONObject_String 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -485,7 +485,7 @@
     ) ˜= 0 JL 7
   ) JZ
   ⨬(Jkeep|
-    JR J {{f:jm_toInt_2__hOS/3}} JAL 6 JAL 7 ¤ JL 2
+    JR J {{f:jm_toInt_2__hOS__xAny_String/3}} JAL 6 JAL 7 ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -493,7 +493,7 @@
   Jret
 )
 # jend
-# jfn SVGAsJSONSimpleLoader__m_readInt_3__pOSI 4
+# jfn SVGAsJSONSimpleLoader__m_readInt_3__pOSI__xJSONObject_String_int 4
 (|2.2
   JLocals 11
   JS 6 JL 3
@@ -506,7 +506,7 @@
       JS 9 J {{f:jm_get_1__hS/2}} JAL 7 ¤ JL 6
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
-        JR J {{f:jm_toInt_2__hOS/3}} JAL 7 JAL 9 ¤ JL 2
+        JR J {{f:jm_toInt_2__hOS__xAny_String/3}} JAL 7 JAL 9 ¤ JL 2
       ) JZ
     ) ≠0 J {{f:jm_has_1__hS/2}} JAL 7 ¤ JL 6
     ⨬(Jkeep|
@@ -537,14 +537,14 @@
   Jret
 )
 # jend
-# jfn SVGAsJSONSimpleLoader__m_toInt_2__pOS 3
+# jfn SVGAsJSONSimpleLoader__m_toInt_2__pOS__xAny_String 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
   ⨬(Jkeep|JR Ji J {{f:Math__s_round_1/1}} ¤ J {{f:jm_doubleValue_0/1}} ¤ JL 5) ≠0 J {{f:jisa/2}} ˜⊂{{c:Number}} ¤ JclassL JL 5
   ⨬(Jkeep|
-    ⨬(Jkeep|JR Ji J {{f:Math__s_round_1/1}} ¤ J {{f:Double__s_parseDouble_1__hO/1}} ¤ JL 5) ≠0 J {{f:jisa/2}} ˜⊂{{c:String}} ¤ JclassL JL 5
+    ⨬(Jkeep|JR Ji J {{f:Math__s_round_1/1}} ¤ J {{f:Double__s_parseDouble_1__hO__xString/1}} ¤ JL 5) ≠0 J {{f:jisa/2}} ˜⊂{{c:String}} ¤ JclassL JL 5
   ) JZ
   ⨬(Jkeep|
     ◌ J {{f:jthrow/1}} ¤ J {{f:IllegalArgumentException__new_1/1}} ¤ J {{f:jr_concat/2}} JAL 6 ¤ J {{f:SVGAsJSONSimpleLoader__uget_ERROR_INVALID_NUMBER_PREFIX/1}} ¤ JL 2
@@ -556,7 +556,7 @@
   Jret
 )
 # jend
-# jfn SVGAsJSONSimpleLoader__m_asObject_2__pOS 3
+# jfn SVGAsJSONSimpleLoader__m_asObject_2__pOS__xAny_String 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -572,7 +572,7 @@
   Jret
 )
 # jend
-# jfn SVGAsJSONSimpleLoader__m_toPoints_1__pO 2
+# jfn SVGAsJSONSimpleLoader__m_toPoints_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 9
   JS 4 JL 3

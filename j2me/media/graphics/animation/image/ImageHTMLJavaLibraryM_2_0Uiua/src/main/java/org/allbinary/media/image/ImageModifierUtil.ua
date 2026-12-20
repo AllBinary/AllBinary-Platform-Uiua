@@ -87,7 +87,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_setColor_4__pOOIO 5
+# jfn ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_changeColor_4__pOOIO 5
+# jfn ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -109,7 +109,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_setAlpha_4__pOOII 5
+# jfn ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int 5
 (|2.2
   JLocals 13
   JS 7 JL 3
@@ -118,7 +118,7 @@
   JS 10 JL 6
   JS 11 JrTrunc JrFloat JL 10
   JS 12 JrTrunc JrFloat ÷ 255.0 JL 11
-  ◌ J {{f:jm_setAlphaF_4__hOOID/5}} JAL 12 JAL 9 JAL 8 JAL 7 ¤ JL 2
+  ◌ J {{f:jm_setAlphaF_4__hOOID__xImage_Image_int_float/5}} JAL 12 JAL 9 JAL 8 JAL 7 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -126,7 +126,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_setAlphaF_4__pOOID 5
+# jfn ImageModifierUtil__m_setAlphaF_4__pOOID__xImage_Image_int_float 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -139,7 +139,7 @@
     ◌ J {{f:jr_aset/3}} ˜⊂0 JAL 9 ¤ J {{f:ImageModifierUtil__uget_alphaArray/1}} ¤ JL 2
     JX
     ⨬(Jkeep|
-      ◌ J {{f:jm_setAlpha2_4__hOOID/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ JL 2
+      ◌ J {{f:jm_setAlpha2_4__hOOID__xImage_Image_int_float/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ JL 2
       JX
     ) JZ
   ) ≠0 J {{f:jr_aget/2}} JAL 9 ¤ J {{f:ImageModifierUtil__uget_alphaArray/1}} ¤ JL 2
@@ -149,7 +149,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_setAlpha2_4__pOOID 5
+# jfn ImageModifierUtil__m_setAlpha2_4__pOOID__xImage_Image_int_float 5
 (|2.2
   JLocals 15
   JS 7 JL 3
@@ -164,7 +164,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 14 J {{f:jm_getCanvas_1__hO/2}} JAL 12 ¤ J {{f:ImageModifierUtil__uget_playnUtil/1}} ¤ JL 2
+    JS 14 J {{f:jm_getCanvas_1__hO__xImageImpl/2}} JAL 12 ¤ J {{f:ImageModifierUtil__uget_playnUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -176,7 +176,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_draw_3__hOII/4}} ˜⊂0 ˜⊂0 JAL 13 ¤ JL 14
+    ◌ J {{f:jm_draw_3__hOII__xCoreImage_int_int/4}} ˜⊂0 ˜⊂0 JAL 13 ¤ JL 14
     JX
   ) JZ
   ⨬(Jkeep|
@@ -185,7 +185,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_setAlpha3_2__pOD 3
+# jfn ImageModifierUtil__m_setAlpha3_2__pOD__xImage_float 3
 (|2.2
   JLocals 12
   JS 5 JL 3
@@ -196,7 +196,7 @@
   JS 10 J {{f:jm_getImage_0/1}} ¤ JL 9
   JX
   ⨬(Jkeep|
-    JS 11 J {{f:jm_getCanvas_1__hO/2}} JAL 10 ¤ J {{f:ImageModifierUtil__uget_playnUtil/1}} ¤ JL 2
+    JS 11 J {{f:jm_getCanvas_1__hO__xImageImpl/2}} JAL 10 ¤ J {{f:ImageModifierUtil__uget_playnUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -209,7 +209,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_getImageArray_1__pA 2
+# jfn ImageModifierUtil__m_getImageArray_1__pA__xImageA 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -249,7 +249,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_handleImage_3__pAIO 4
+# jfn ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image 4
 (|2.2
   JLocals 11
   JS 6 JL 3
@@ -266,11 +266,11 @@
         JS 10 J {{f:ImageCopyCallback__new_6/6}} JAL 9 JAL 8 JAL 7 JAL 6 JAL 2 ¤ JL 2
         JX
         ⨬(Jkeep|
-          ◌ J {{f:jm_addCallback_1__hO/2}} JAL 10 ¤ JL 9
+          ◌ J {{f:jm_addCallback_1__hO__xCallback/2}} JAL 10 ¤ JL 9
           JX
         ) JZ
       |
-        ◌ J {{f:jm_copy_4__hAIOO/5}} JAL 9 JAL 8 JAL 7 JAL 6 ¤ JL 2
+        ◌ J {{f:jm_copy_4__hAIOO__xImageA_int_Image_CoreImage/5}} JAL 9 JAL 8 JAL 7 JAL 6 ¤ JL 2
         JX
       ) ⨬(˜= ⊙(J {{f:jgetf_FROM_DATA/1}} ¤ J {{f:ImageModifierUtil__uget_resourceCallbackStrings/1}} ¤ JL 2) J {{f:jm_getName_0/1}} ¤ JL 8|Jyes) ⨬(≤ 0 Jladd °⊟₂ ⊂⊙(J {{f:jm_height_0/1}} ¤ JL 9) ¤ J {{f:jm_width_0/1}} ¤ JL 9|Jyes) ≠0 J {{f:jm_isReady_0/1}} ¤ JL 9
     ) ≠ 0 JL 9
@@ -281,7 +281,7 @@
   Jret
 )
 # jend
-# jfn ImageModifierUtil__m_copy_4__pAIOO 5
+# jfn ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_CoreImage 5
 (|2.2
   JLocals 14
   JS 7 JL 3
@@ -296,7 +296,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_drawImage_4__hOIII/5}} ⊂⊙(J {{f:Anchor__sget_TOP_LEFT/0}} []) ˜⊂0 ˜⊂0 JAL 9 ¤ JL 12
+      ◌ J {{f:jm_drawImage_4__hOIII__xImage_int_int_int/5}} ⊂⊙(J {{f:Anchor__sget_TOP_LEFT/0}} []) ˜⊂0 ˜⊂0 JAL 9 ¤ JL 12
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -409,7 +409,7 @@
   Jret
 )
 # jend
-# jfn ImageCopyCallback__m_onSuccess_1__pO 2
+# jfn ImageCopyCallback__m_onSuccess_1__pO__xAny 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -430,7 +430,7 @@
   Jret
 )
 # jend
-# jfn ImageCopyCallback__m_onFailure_1__pO 2
+# jfn ImageCopyCallback__m_onFailure_1__pO__xThrowable 2
 (|2.2
   JLocals 7
   JS 4 JL 3

@@ -103,7 +103,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_onChangeRepaint_1__hO/2}} JAL 5 ¤ J {{f:jgetf_repaintBehavior/1}} ¤ JL 5
+        ◌ J {{f:jm_onChangeRepaint_1__hO__xHighScoresCanvas/2}} JAL 5 ¤ J {{f:jgetf_repaintBehavior/1}} ¤ JL 5
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|

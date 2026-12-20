@@ -89,12 +89,12 @@
   Jret
 )
 # jend
-# jfn FontDebugFactory__m_setFont_2__pOO 3
+# jfn FontDebugFactory__m_setFont_2__pOO__xFont_Graphics 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_setFont_1__hO/2}} JAL 5 ¤ JL 6
+  ◌ J {{f:jm_setFont_1__hO__xFont/2}} JAL 5 ¤ JL 6
   JX
   ⨬(Jkeep|
     JR 0

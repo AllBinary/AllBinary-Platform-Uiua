@@ -79,7 +79,7 @@
         JS 5 J {{f:UserRoleB__s_getRole_1__hS/1}} ¤ JL 4
         JX
         ⨬(Jkeep|
-          JR J {{f:jm_getInstance_1__hO/2}} JAL 3 ¤ J {{f:jm_getUserFactory_0/1}} ¤ JL 5
+          JR J {{f:jm_getInstance_1__hO__xHashMap/2}} JAL 3 ¤ J {{f:jm_getUserFactory_0/1}} ¤ JL 5
         ) JZ
       ) ˜=0 J {{f:jm_isEmpty_1__hS/2}} JAL 4 ¤ J {{f:StringValidationUtil__s_getInstance_0/0}} []
     ) JZ

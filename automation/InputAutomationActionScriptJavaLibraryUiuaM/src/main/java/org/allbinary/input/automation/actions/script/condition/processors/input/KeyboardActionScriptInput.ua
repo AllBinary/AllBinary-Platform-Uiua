@@ -108,7 +108,7 @@
                     ◌ J {{f:jthrow/1}} ¤ J {{f:Exception__new_1/1}} ¤ {{l:jls_67bd83a7ba98ec31}}
                     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                   |
-                    JS 13 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 10
+                    JS 13 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 10
                     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                     ⨬(Jkeep|
                       ◌ J {{f:jm_setRelease_1__hU/2}} ⊂⊙(J {{f:Boolean__s_valueOf_1__hS/1}} ¤ JL 13) ¤ JL 2
@@ -116,7 +116,7 @@
                     ) JZ
                   ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:KeyboardActionScriptInputData__sget_RELEASE/0}} []) ¤ J {{f:jm_getNodeName_0/1}} ¤ JL 10
                 |
-                  JS 13 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 10
+                  JS 13 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 10
                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                   ⨬(Jkeep|
                     ◌ J {{f:jm_setPress_1__hU/2}} ⊂⊙(J {{f:Boolean__s_valueOf_1__hS/1}} ¤ JL 13) ¤ JL 2
@@ -124,7 +124,7 @@
                   ) JZ
                 ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:KeyboardActionScriptInputData__sget_PRESS/0}} []) ¤ J {{f:jm_getNodeName_0/1}} ¤ JL 10
               |
-                JS 12 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 10
+                JS 12 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 10
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                 ⨬(Jkeep|
                   ◌ J {{f:jm_setDelayBetweenKeys_1__hI/2}} ⊂⊙(J {{f:jm_intValue_0/1}} ¤ J {{f:Integer__s_valueOfString_1/1}} ¤ JL 12) ¤ JL 2
@@ -132,7 +132,7 @@
                 ) JZ
               ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:KeyboardActionScriptInputData__sget_DELAY_BETWEEN_KEYS/0}} []) ¤ J {{f:jm_getNodeName_0/1}} ¤ JL 10
             |
-              JS 11 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 10
+              JS 11 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 10
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ⨬(Jkeep|
                 ◌ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:Integer__s_valueOfString_1/1}} ¤ JL 11) ¤ JL 7
@@ -146,7 +146,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_setKeyArray_1__hA/2}} ⊂⊙(J {{f:jm_toArrayType_1__hA/2}} ⊂⊙(J {{f:jr_newArray/1}} ¤ J {{f:jm_size_0/1}} ¤ JL 7) ¤ JL 7) ¤ JL 2
+        ◌ J {{f:jm_setKeyArray_1__hA/2}} ⊂⊙(J {{f:jm_toArrayType_1__hA__xIntegerA/2}} ⊂⊙(J {{f:jr_newArray/1}} ¤ J {{f:jm_size_0/1}} ¤ JL 7) ¤ JL 7) ¤ JL 2
         JX
       ) JZ
     ) ≠ 0 JL 5
@@ -323,7 +323,7 @@
   Jret
 )
 # jend
-# jfn KeyboardActionScriptInput__m_setKeyArray_1__pA 2
+# jfn KeyboardActionScriptInput__m_setKeyArray_1__pA__xIntegerA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -372,7 +372,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setKeyArray_1__hA/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_setKeyArray_1__hA__xIntegerA/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -398,9 +398,9 @@
           ◌ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jr_concat/2}} ˜⊂{{l:jls_ae915e2c4a21c7f4}} ¤ J {{f:jr_concat/2}} ⊂⊙(J {{f:jr_strOf/1}} ¤ JL 6) ¤ {{l:jls_c4ba5a9031309c61}}) ¤ JL 5
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         |
-          ◌ J {{f:jm_append_1__hU/2}} ⊂⊙(J {{f:AwtKeyEvent__s_getKeyText_1__hO/1}} ¤ JL 6) ¤ JL 5
+          ◌ J {{f:jm_append_1__hU/2}} ⊂⊙(J {{f:AwtKeyEvent__s_getKeyText_1__hO__xInteger/1}} ¤ JL 6) ¤ JL 5
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
-        ) ≠0 J {{f:KeyUtil__s_isNormallyDisplayed_1__hO/1}} ¤ JL 6
+        ) ≠0 J {{f:KeyUtil__s_isNormallyDisplayed_1__hO__xInteger/1}} ¤ JL 6
       ) JZ
       ⨬(Jkeep|
         JS 4 Ji + 1 JL 4
@@ -483,7 +483,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 10 J {{f:jm_toArrayType_1__hA/2}} ⊂⊙(J {{f:jr_newArray/1}} ¤ J {{f:jm_size_0/1}} ¤ JL 5) ¤ JL 5
+    JS 10 J {{f:jm_toArrayType_1__hA__xIntegerA/2}} ⊂⊙(J {{f:jr_newArray/1}} ¤ J {{f:jm_size_0/1}} ¤ JL 5) ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
@@ -541,11 +541,11 @@
   Jret
 )
 # jend
-# jfn KeyboardActionScriptInput__m_toXmlNode_1__pO 2
+# jfn KeyboardActionScriptInput__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  JS 5 J {{f:BasicProfileActionScriptInput__m_toXmlNode_1__hO/2}} JAL 4 ¤ JL 2
+  JS 5 J {{f:BasicProfileActionScriptInput__m_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNodeWithValueNodes_3__hOSO/3}} ⊂⊙(J {{f:jm_toHashMap_0/1}} ¤ JL 2) ⊂⊙(J {{f:KeyboardActionScriptInputData__sget_NAME/0}} []) ¤ JL 4) ¤ JL 5
@@ -560,7 +560,7 @@
   Jret
 )
 # jend
-# jfn KeyboardActionScriptInput__m_process_1__pO 2
+# jfn KeyboardActionScriptInput__m_process_1__pO__xLong 2
 (|2.2
   JLocals 5
   JS 4 JL 3

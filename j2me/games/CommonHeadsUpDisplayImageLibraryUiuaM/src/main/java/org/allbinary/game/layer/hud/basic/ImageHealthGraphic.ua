@@ -117,7 +117,7 @@
   Jret
 )
 # jend
-# jfn ImageHealthGraphic__m_paint_1__pO 2
+# jfn ImageHealthGraphic__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn NoHardwareComponent__m_compareTo_1__pO 2
+# jfn NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

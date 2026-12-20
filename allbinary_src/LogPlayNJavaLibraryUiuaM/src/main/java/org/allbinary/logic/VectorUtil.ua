@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn VectorUtil__m_getSize_1__pO 2
+# jfn VectorUtil__m_getSize_1__pO__xAny 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -101,7 +101,7 @@
   Jret
 )
 # jend
-# jfn VectorUtil__m_elementAt_2__pOI 3
+# jfn VectorUtil__m_elementAt_2__pOI__xAny_int 3
 (|2.2
   JLocals 8
   JS 5 JL 3

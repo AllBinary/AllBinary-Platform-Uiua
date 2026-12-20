@@ -46,11 +46,11 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:HtmlTextInput__initFields/1}} ¤ JL 2
-    ◌ J {{f:HtmlTextInput__u_setSize_1__hO/2}} ⊂⊙(J {{f:Integer__new_1/1}} ¤ 19) ¤ JL 2
+    ◌ J {{f:HtmlTextInput__u_setSize_1__hO__xInteger/2}} ⊂⊙(J {{f:Integer__new_1/1}} ¤ 19) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:HtmlTextInput__u_setMaxLength_1__hO/2}} ⊂⊙(J {{f:Integer__new_1/1}} ¤ 60) ¤ JL 2
+    ◌ J {{f:HtmlTextInput__u_setMaxLength_1__hO__xInteger/2}} ⊂⊙(J {{f:Integer__new_1/1}} ¤ 60) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

@@ -106,7 +106,7 @@
   Jret
 )
 # jend
-# jfn MiniMapLayer__m_onEvent_1__pO 2
+# jfn MiniMapLayer__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -118,14 +118,14 @@
   Jret
 )
 # jend
-# jfn MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO 2
+# jfn MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
   JS 5 J {{f:jm_getSource_0/1}} ¤ JL 4
   JX
   ⨬(Jkeep|
-    JS 6 J {{f:jm_indexOf_1__hO/2}} JAL 5 ¤ J {{f:MiniMapLayer__uget_list/1}} ¤ JL 2
+    JS 6 J {{f:jm_indexOf_1__hO__xColorCompositeInterface/2}} JAL 5 ¤ J {{f:MiniMapLayer__uget_list/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -150,7 +150,7 @@
   Jret
 )
 # jend
-# jfn MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO 2
+# jfn MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent 2
 (|2.2
   JLocals 14
   JS 4 JL 3
@@ -196,21 +196,21 @@
   ) JZ
   ⨬(Jkeep|
     ⨬(
-      ◌ J {{f:jm_set_2__hIO/3}} JAL 12 JAL 6 ¤ J {{f:MiniMapLayer__uget_positionList/1}} ¤ JL 2
+      ◌ J {{f:jm_set_2__hIO__xint_GPoint/3}} JAL 12 JAL 6 ¤ J {{f:MiniMapLayer__uget_positionList/1}} ¤ JL 2
       JX
     |
-      ◌ J {{f:jm_add_1__hO/2}} JAL 5 ¤ J {{f:MiniMapLayer__uget_list/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xColorCompositeInterface/2}} JAL 5 ¤ J {{f:MiniMapLayer__uget_list/1}} ¤ JL 2
       JX
       ⨬(Jkeep|
         JS 13 J {{f:jm_getBasicColorP_0/1}} ¤ JL 5
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} JAL 13 ¤ J {{f:MiniMapLayer__uget_basicColorList/1}} ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xBasicColor/2}} JAL 13 ¤ J {{f:MiniMapLayer__uget_basicColorList/1}} ¤ JL 2
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} JAL 12 ¤ J {{f:MiniMapLayer__uget_positionList/1}} ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xGPoint/2}} JAL 12 ¤ J {{f:MiniMapLayer__uget_positionList/1}} ¤ JL 2
         JX
       ) JZ
       ⨬(Jkeep|
@@ -225,7 +225,7 @@
   Jret
 )
 # jend
-# jfn MiniMapLayer__m_paintDots_1__pO 2
+# jfn MiniMapLayer__m_paintDots_1__pO__xGraphics 2
 (|2.2
   JLocals 12
   JS 4 JL 3
@@ -254,7 +254,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 9 ¤ J {{f:MiniMapLayer__uget_animationInterface/1}} ¤ JL 2
+        ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 9 ¤ J {{f:MiniMapLayer__uget_animationInterface/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -272,14 +272,14 @@
   Jret
 )
 # jend
-# jfn MiniMapLayer__m_paint_1__pO 2
+# jfn MiniMapLayer__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:MiniMapLayer__uget_allBinaryTiledLayer/1}} ¤ JL 2
+  ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:MiniMapLayer__uget_allBinaryTiledLayer/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_paintDots_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_paintDots_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

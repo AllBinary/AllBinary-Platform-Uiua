@@ -89,7 +89,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JR J {{f:jm_getOrCreate_1__hA/2}} JAL 6 ¤ JL 2
+    JR J {{f:jm_getOrCreate_1__hA__xIndexedAnimationA/2}} JAL 6 ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -97,7 +97,7 @@
   Jret
 )
 # jend
-# jfn SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA 2
+# jfn SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -118,7 +118,7 @@
   Jret
 )
 # jend
-# jfn SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO 2
+# jfn SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties 2
 (|2.2
   JLocals 5
   JS 4 JL 3

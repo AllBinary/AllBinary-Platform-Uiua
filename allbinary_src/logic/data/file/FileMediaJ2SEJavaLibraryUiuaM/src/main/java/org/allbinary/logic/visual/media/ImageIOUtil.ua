@@ -50,7 +50,7 @@
   JLocals 4
   ◌ J {{f:ImageIOUtil__clinit/0}} []
   JS 3 JL 2
-  JR J {{f:ImageIO__s_read_1__hU/1}} ¤ J {{f:AbFileNativeUtil__s_get_1__hO/1}} ¤ JL 3
+  JR J {{f:ImageIO__s_read_1__hU/1}} ¤ J {{f:AbFileNativeUtil__s_get_1__hO__xAbFile/1}} ¤ JL 3
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -64,7 +64,7 @@
   JS 5 JL 2
   JS 6 JL 3
   JS 7 JL 4
-  JR J {{f:ImageIO__s_write_3__hOSU/3}} ⊂⊙(J {{f:AbFileNativeUtil__s_get_1__hO/1}} ¤ JL 7) JAL 6 ¤ JL 5
+  JR J {{f:ImageIO__s_write_3__hOSU/3}} ⊂⊙(J {{f:AbFileNativeUtil__s_get_1__hO__xAbFile/1}} ¤ JL 7) JAL 6 ¤ JL 5
   ⨬(Jkeep|
     JR 0
   ) JZ

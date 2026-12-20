@@ -82,7 +82,7 @@
   ) JZ
   ⨬(Jkeep|
     JS 4 JrArrayOfL ˜⊂{{l:jls_e70c855a557ce186}} ¤ {{l:jls_abe8ae2389e1b860}}
-    ◌ J {{f:AboutPaintableFactory__uset_paintableArray/2}} ⊂⊙(J {{f:jm_getPaintableArrayInstance_0/1}} ¤ J {{f:AboutPaintable__s_getInstance_2__hAA/2}} JAL 4 ¤ JL 3) ¤ JL 2
+    ◌ J {{f:AboutPaintableFactory__uset_paintableArray/2}} ⊂⊙(J {{f:jm_getPaintableArrayInstance_0/1}} ¤ J {{f:AboutPaintable__s_getInstance_2__hAA__xStringA_StringA/2}} JAL 4 ¤ JL 3) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

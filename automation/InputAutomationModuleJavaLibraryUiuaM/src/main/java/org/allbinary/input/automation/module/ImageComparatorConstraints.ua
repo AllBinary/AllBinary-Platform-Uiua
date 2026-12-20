@@ -49,7 +49,7 @@
   ⨬(Jkeep|
     ◌ J {{f:ImageComparatorConstraints__initFields/1}} ¤ JL 2
     ◌ J {{f:ImageComparatorConstraints__uset_doImageComparisonEveryNthFrame/2}} JAL 4 ¤ JL 2
-    ◌ J {{f:jm_setAvoidVector_1__hO/2}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setAvoidVector_1__hO__xBasicArrayListD/2}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -81,7 +81,7 @@
   Jret
 )
 # jend
-# jfn ImageComparatorConstraints__m_isColorAllowed_3__pIOO 4
+# jfn ImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -95,7 +95,7 @@
   Jret
 )
 # jend
-# jfn ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO 2
+# jfn ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xRectangle 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -118,7 +118,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ⨬(Jkeep|JS 5 1) ≠0 J {{f:RectangleCollisionUtil__s_isCollision_2__hOO/2}} JAL 4 ¤ JL 10
+        ⨬(Jkeep|JS 5 1) ≠0 J {{f:RectangleCollisionUtil__s_isCollision_2__hOO__xRectangle_Rectangle/2}} JAL 4 ¤ JL 10
       ) JZ
     | JZ
     )
@@ -134,7 +134,7 @@
   Jret
 )
 # jend
-# jfn ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO 2
+# jfn ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xGPoint 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -162,7 +162,7 @@
         |
           JS 5 1
           JBK
-        ) ≠0 J {{f:RectangleCollisionUtil__s_isCollision_2__hOO/2}} JAL 4 ¤ JL 10
+        ) ≠0 J {{f:RectangleCollisionUtil__s_isCollision_2__hOO__xRectangle_GPoint/2}} JAL 4 ¤ JL 10
       ) JZ
     | JZ
     )
@@ -178,7 +178,7 @@
   Jret
 )
 # jend
-# jfn ImageComparatorConstraints__m_setAvoidVector_1__pO 2
+# jfn ImageComparatorConstraints__m_setAvoidVector_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -222,7 +222,7 @@
   Jret
 )
 # jend
-# jfn ImageComparatorConstraints__m_isImageValid_1__pO 2
+# jfn ImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage 2
 (|2.2
   JLocals 5
   JS 4 JL 3

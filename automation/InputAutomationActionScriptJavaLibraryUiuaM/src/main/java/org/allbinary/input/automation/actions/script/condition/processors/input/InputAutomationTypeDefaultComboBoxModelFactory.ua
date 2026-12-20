@@ -83,7 +83,7 @@
       JS 7 0
       ⨬(Jkeep|JBK) ¬ < JLa 5 JL 6
       ⨬(Jkeep|
-        ◌ J {{f:jm_addElement_1__hO/2}} ⊂⊙(J {{f:jr_aget/2}} JAL 6 ¤ JL 4) ¤ JL 2
+        ◌ J {{f:jm_addElement_1__hO__xString/2}} ⊂⊙(J {{f:jr_aget/2}} JAL 6 ¤ JL 4) ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

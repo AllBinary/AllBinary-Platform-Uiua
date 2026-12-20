@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn ByteUtil__m_xor_2__pAI 3
+# jfn ByteUtil__m_xor_2__pAI__xbyteA_byte 3
 (|2.2
   JLocals 11
   JS 5 JL 3
@@ -125,7 +125,7 @@
   Jret
 )
 # jend
-# jfn ByteUtil__m_not_1__pA 2
+# jfn ByteUtil__m_not_1__pA__xbyteA 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -154,7 +154,7 @@
   Jret
 )
 # jend
-# jfn ByteUtil__m_xorByte_2__pAI 3
+# jfn ByteUtil__m_xorByte_2__pAI__xbyteA_int 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -168,14 +168,14 @@
   ⨬(Jkeep|JS 7 32) ˜= 5 JL 6
   ⨬(Jkeep|JS 7 64) ˜= 6 JL 6
   ⨬(Jkeep|JS 7 JrByte ¯127) ˜= 7 JL 6
-  JR J {{f:jm_xor_2__hAI/3}} JAL 7 JAL 5 ¤ JL 2
+  JR J {{f:jm_xor_2__hAI__xbyteA_byte/3}} JAL 7 JAL 5 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ByteUtil__m_compare_2__pAA 3
+# jfn ByteUtil__m_compare_2__pAA__xbyteA_byteA 3
 (|2.2
   JLocals 10
   JS 5 JL 3
@@ -208,7 +208,7 @@
   Jret
 )
 # jend
-# jfn ByteUtil__m_compareWithStats_4__pAIAA 5
+# jfn ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA 5
 (|2.2
   JLocals 14
   JS 7 JL 3

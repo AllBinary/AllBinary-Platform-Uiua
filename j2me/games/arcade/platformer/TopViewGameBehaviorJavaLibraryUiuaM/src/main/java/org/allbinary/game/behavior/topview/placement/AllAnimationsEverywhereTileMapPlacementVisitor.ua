@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA 3
+# jfn AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA 3
 (|2.2
   JLocals 13
   JS 5 JL 3

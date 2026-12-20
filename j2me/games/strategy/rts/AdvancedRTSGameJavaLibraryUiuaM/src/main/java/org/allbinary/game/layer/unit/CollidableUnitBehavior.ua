@@ -70,19 +70,19 @@
   Jret
 )
 # jend
-# jfn CollidableUnitBehavior__m_collideNone_2__pOO 3
+# jfn CollidableUnitBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
 (|2.2
   JLocals 8
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_chase_2__hOO/3}} JAL 6 JAL 5 ¤ JL 2
+  ◌ J {{f:jm_chase_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer/3}} JAL 6 JAL 5 ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 7 JL 6
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_collideUnit_2__hOO/3}} JAL 7 JAL 5 ¤ JL 2
+      ◌ J {{f:jm_collideUnit_2__hOO__xCollidableCompositeLayer_UnitLayer/3}} JAL 7 JAL 5 ¤ JL 2
       JX
     ) ˜= ⊙(J {{f:UnitLayer__s_getStaticType_0/0}} []) J {{f:jm_getType_0/1}} ¤ JL 7
   ) JZ
@@ -92,7 +92,7 @@
   Jret
 )
 # jend
-# jfn CollidableUnitBehavior__m_steer_2__pOO 3
+# jfn CollidableUnitBehavior__m_steer_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
 (|2.2
   JLocals 12
   JS 5 JL 3
@@ -134,7 +134,7 @@
   Jret
 )
 # jend
-# jfn CollidableUnitBehavior__m_chase_2__pOO 3
+# jfn CollidableUnitBehavior__m_chase_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
 (|2.2
   JLocals 10
   JS 5 JL 3
@@ -146,9 +146,9 @@
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_add_1__hO/2}} JAL 6 ¤ J {{f:jm_getList_0/1}} ¤ J {{f:CollidableUnitBehavior__uget_simpleSteeringVisitor/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xCollidableCompositeLayer/2}} JAL 6 ¤ J {{f:jm_getList_0/1}} ¤ J {{f:CollidableUnitBehavior__uget_simpleSteeringVisitor/1}} ¤ JL 2
       JX
-    ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 6 ¤ J {{f:jm_getList_0/1}} ¤ J {{f:CollidableUnitBehavior__uget_simpleSteeringVisitor/1}} ¤ JL 2
+    ) ˜=0 J {{f:jm_contains_1__hO__xCollidableCompositeLayer/2}} JAL 6 ¤ J {{f:jm_getList_0/1}} ¤ J {{f:CollidableUnitBehavior__uget_simpleSteeringVisitor/1}} ¤ JL 2
     ⨬(Jkeep|
       JS 8 JL 5
       JS 9 J {{f:jm_getSteeringVisitorList_0/1}} ¤ J {{f:jm_getUnitWaypointBehavior_0/1}} ¤ JL 8
@@ -169,7 +169,7 @@
   Jret
 )
 # jend
-# jfn CollidableUnitBehavior__m_collideUnit_2__pOO 3
+# jfn CollidableUnitBehavior__m_collideUnit_2__pOO__xCollidableCompositeLayer_UnitLayer 3
 (|2.2
   JLocals 18
   JS 5 JL 3
@@ -202,7 +202,7 @@
       JS 15 Ji + 1 J {{f:jm_getWidth_0/1}} ¤ JL 5
       JX
       ⨬(Jkeep|
-        ◌ J {{f:jm_getAllDXY_5__hOOIIO/6}} JAL 8 ˜⊂0 ⊂⊙(Ji - JLa 15 0) JAL 5 JAL 11 ¤ J {{f:CollidableUnitBehavior__uget_layerPartialCellPositionsUtil/1}} ¤ JL 2
+        ◌ J {{f:jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_CollidableCompositeLayer_int_int_BasicArrayList/6}} JAL 8 ˜⊂0 ⊂⊙(Ji - JLa 15 0) JAL 5 JAL 11 ¤ J {{f:CollidableUnitBehavior__uget_layerPartialCellPositionsUtil/1}} ¤ JL 2
         JX
       ) JZ
       ⨬(Jkeep|
@@ -216,21 +216,21 @@
             JX
           ) JZ
           ⨬(Jkeep|
-            JS 16 J {{f:jm_keepOnMapX_3__hOII/4}} ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 5) JAL 16 JAL 14 ¤ JL 13
+            JS 16 J {{f:jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int/4}} ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 5) JAL 16 JAL 14 ¤ JL 13
             JX
           ) JZ
           ⨬(Jkeep|
-            JS 17 J {{f:jm_keepOnMapY_3__hOII/4}} ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 5) JAL 17 JAL 14 ¤ JL 13
+            JS 17 J {{f:jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int/4}} ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 5) JAL 17 JAL 14 ¤ JL 13
             JX
           ) JZ
           ⨬(Jkeep|
             ◌ J {{f:jm_setPosition_3__hIII/4}} ⊂⊙(J {{f:jm_getZP_0/1}} ¤ JL 5) JAL 17 JAL 16 ¤ JL 5
             JX
           ) JZ
-        ) ˜=0 J {{f:jm_anyCellPositionWithDrop_1__hO/2}} JAL 8 ¤ JL 12
+        ) ˜=0 J {{f:jm_anyCellPositionWithDrop_1__hO__xBasicArrayList/2}} JAL 8 ¤ JL 12
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_getAllDXY_5__hOOIIO/6}} JAL 8 ˜⊂0 JAL 15 JAL 6 JAL 11 ¤ J {{f:CollidableUnitBehavior__uget_layerPartialCellPositionsUtil/1}} ¤ JL 2
+        ◌ J {{f:jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_UnitLayer_int_int_BasicArrayList/6}} JAL 8 ˜⊂0 JAL 15 JAL 6 JAL 11 ¤ J {{f:CollidableUnitBehavior__uget_layerPartialCellPositionsUtil/1}} ¤ JL 2
         JX
       ) JZ
       ⨬(Jkeep|
@@ -244,18 +244,18 @@
             JX
           ) JZ
           ⨬(Jkeep|
-            JS 16 J {{f:jm_keepOnMapX_3__hOII/4}} ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 6) JAL 16 JAL 14 ¤ JL 13
+            JS 16 J {{f:jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int/4}} ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 6) JAL 16 JAL 14 ¤ JL 13
             JX
           ) JZ
           ⨬(Jkeep|
-            JS 17 J {{f:jm_keepOnMapY_3__hOII/4}} ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 6) JAL 17 JAL 14 ¤ JL 13
+            JS 17 J {{f:jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int/4}} ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 6) JAL 17 JAL 14 ¤ JL 13
             JX
           ) JZ
           ⨬(Jkeep|
             ◌ J {{f:jm_setPosition_3__hIII/4}} ⊂⊙(J {{f:jm_getZP_0/1}} ¤ JL 6) JAL 17 JAL 16 ¤ JL 6
             JX
           ) JZ
-        ) ˜=0 J {{f:jm_anyCellPositionWithDrop_1__hO/2}} JAL 8 ¤ JL 12
+        ) ˜=0 J {{f:jm_anyCellPositionWithDrop_1__hO__xBasicArrayList/2}} JAL 8 ¤ JL 12
       ) JZ
     ) ⨬(Jno|< ⊙(J {{f:jm_getXP_0/1}} ¤ JL 6) J {{f:jm_getX2_0/1}} ¤ JL 5) > ⊙(J {{f:jm_getXP_0/1}} ¤ JL 6) J {{f:jm_getXP_0/1}} ¤ JL 5
   ) JZ
@@ -266,7 +266,7 @@
       JS 15 Ji + 1 J {{f:jm_getHeight_0/1}} ¤ JL 5
       JX
       ⨬(Jkeep|
-        ◌ J {{f:jm_getAllDXY_5__hOOIIO/6}} JAL 8 ⊂⊙(Ji - JLa 15 0) ˜⊂0 JAL 5 JAL 11 ¤ J {{f:CollidableUnitBehavior__uget_layerPartialCellPositionsUtil/1}} ¤ JL 2
+        ◌ J {{f:jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_CollidableCompositeLayer_int_int_BasicArrayList/6}} JAL 8 ⊂⊙(Ji - JLa 15 0) ˜⊂0 JAL 5 JAL 11 ¤ J {{f:CollidableUnitBehavior__uget_layerPartialCellPositionsUtil/1}} ¤ JL 2
         JX
       ) JZ
       ⨬(Jkeep|
@@ -280,21 +280,21 @@
             JX
           ) JZ
           ⨬(Jkeep|
-            JS 16 J {{f:jm_keepOnMapX_3__hOII/4}} ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 5) JAL 16 JAL 14 ¤ JL 13
+            JS 16 J {{f:jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int/4}} ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 5) JAL 16 JAL 14 ¤ JL 13
             JX
           ) JZ
           ⨬(Jkeep|
-            JS 17 J {{f:jm_keepOnMapY_3__hOII/4}} ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 5) JAL 17 JAL 14 ¤ JL 13
+            JS 17 J {{f:jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int/4}} ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 5) JAL 17 JAL 14 ¤ JL 13
             JX
           ) JZ
           ⨬(Jkeep|
             ◌ J {{f:jm_setPosition_3__hIII/4}} ⊂⊙(J {{f:jm_getZP_0/1}} ¤ JL 5) JAL 17 JAL 16 ¤ JL 5
             JX
           ) JZ
-        ) ˜=0 J {{f:jm_anyCellPositionWithDrop_1__hO/2}} JAL 8 ¤ JL 12
+        ) ˜=0 J {{f:jm_anyCellPositionWithDrop_1__hO__xBasicArrayList/2}} JAL 8 ¤ JL 12
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_getAllDXY_5__hOOIIO/6}} JAL 8 JAL 15 ˜⊂0 JAL 6 JAL 11 ¤ J {{f:CollidableUnitBehavior__uget_layerPartialCellPositionsUtil/1}} ¤ JL 2
+        ◌ J {{f:jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_UnitLayer_int_int_BasicArrayList/6}} JAL 8 JAL 15 ˜⊂0 JAL 6 JAL 11 ¤ J {{f:CollidableUnitBehavior__uget_layerPartialCellPositionsUtil/1}} ¤ JL 2
         JX
       ) JZ
       ⨬(Jkeep|
@@ -308,18 +308,18 @@
             JX
           ) JZ
           ⨬(Jkeep|
-            JS 16 J {{f:jm_keepOnMapX_3__hOII/4}} ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 6) JAL 16 JAL 14 ¤ JL 13
+            JS 16 J {{f:jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int/4}} ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 6) JAL 16 JAL 14 ¤ JL 13
             JX
           ) JZ
           ⨬(Jkeep|
-            JS 17 J {{f:jm_keepOnMapY_3__hOII/4}} ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 6) JAL 17 JAL 14 ¤ JL 13
+            JS 17 J {{f:jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int/4}} ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 6) JAL 17 JAL 14 ¤ JL 13
             JX
           ) JZ
           ⨬(Jkeep|
             ◌ J {{f:jm_setPosition_3__hIII/4}} ⊂⊙(J {{f:jm_getZP_0/1}} ¤ JL 6) JAL 17 JAL 16 ¤ JL 6
             JX
           ) JZ
-        ) ˜=0 J {{f:jm_anyCellPositionWithDrop_1__hO/2}} JAL 8 ¤ JL 12
+        ) ˜=0 J {{f:jm_anyCellPositionWithDrop_1__hO__xBasicArrayList/2}} JAL 8 ¤ JL 12
       ) JZ
     ) ⨬(Jno|< ⊙(J {{f:jm_getYP_0/1}} ¤ JL 6) J {{f:jm_getY2_0/1}} ¤ JL 5) > ⊙(J {{f:jm_getYP_0/1}} ¤ JL 6) J {{f:jm_getYP_0/1}} ¤ JL 5
   ) JZ
@@ -377,7 +377,7 @@
   Jret
 )
 # jend
-# jfn SimpleSteeringVisitor__m_visit_1__pO 2
+# jfn SimpleSteeringVisitor__m_visit_1__pO__xAny 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -392,7 +392,7 @@
         JS 7 J {{f:jm_get_1__hI/2}} ˜⊂0 ¤ J {{f:jm_getList_0/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
-          JS 8 J {{f:jm_steer_2__hOO/3}} JAL 7 JAL 6 ¤ J {{f:SimpleSteeringVisitor__uget_jouter/1}} ¤ JL 2
+          JS 8 J {{f:jm_steer_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer/3}} JAL 7 JAL 6 ¤ J {{f:SimpleSteeringVisitor__uget_jouter/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|

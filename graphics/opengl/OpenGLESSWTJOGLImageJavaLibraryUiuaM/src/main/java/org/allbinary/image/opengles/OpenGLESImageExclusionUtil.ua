@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO 2
+# jfn OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage 2
 (|2.2
   JLocals 11
   JS 4 JL 3

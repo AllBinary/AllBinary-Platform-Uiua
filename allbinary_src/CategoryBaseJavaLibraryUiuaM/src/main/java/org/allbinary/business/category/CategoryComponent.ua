@@ -96,7 +96,7 @@
   Jret
 )
 # jend
-# jfn CategoryComponent__m_setTransformDocumentInterface_1__pO 2
+# jfn CategoryComponent__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -110,7 +110,7 @@
   JS 3 J {{f:DomDocumentHelper__s_create_0/0}} []
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 3 ¤ J {{f:CategoryView__new_1/1}} ¤ J {{f:jm_getCategoryInterface_0/1}} ¤ JL 2) ¤ JL 3
+    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 3 ¤ J {{f:CategoryView__new_1/1}} ¤ J {{f:jm_getCategoryInterface_0/1}} ¤ JL 2) ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|

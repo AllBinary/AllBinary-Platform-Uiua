@@ -205,11 +205,11 @@
   JS 5 J {{f:jm_getCanvasImage_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JS 6 J {{f:jm_createImage_5__hOIIII/6}} ⊂⊙(J {{f:jgetf_scaleHeight/1}} ¤ J {{f:AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_scaleWidth/1}} ¤ J {{f:AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_height/1}} ¤ J {{f:AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_width/1}} ¤ J {{f:AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor/1}} ¤ JL 2) JAL 5 ¤ J {{f:AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil/1}} ¤ JL 2
+    JS 6 J {{f:jm_createImage_5__hOIIII__xImage_int_int_int_int/6}} ⊂⊙(J {{f:jgetf_scaleHeight/1}} ¤ J {{f:AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_scaleWidth/1}} ¤ J {{f:AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_height/1}} ¤ J {{f:AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_width/1}} ¤ J {{f:AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor/1}} ¤ JL 2) JAL 5 ¤ J {{f:AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 7 J {{f:jm_createImage_1__hO/2}} JAL 6 ¤ J {{f:ImageCopyUtil__s_getInstance_0/0}} []
+    JS 7 J {{f:jm_createImage_1__hO__xImage/2}} JAL 6 ¤ J {{f:ImageCopyUtil__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|

@@ -121,7 +121,7 @@
   Jret
 )
 # jend
-# jfn UserConfiguration__m_setUserEmailConfigurationInterface_1__pO 2
+# jfn UserConfiguration__m_setUserEmailConfigurationInterface_1__pO__xUserEmailConfigurationInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -150,7 +150,7 @@
   Jret
 )
 # jend
-# jfn UserConfiguration__m_setTimeCreated_1__pO 2
+# jfn UserConfiguration__m_setTimeCreated_1__pO__xTimeCreated 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -159,7 +159,7 @@
   Jret
 )
 # jend
-# jfn UserConfiguration__m_setTimeLastModified_1__pO 2
+# jfn UserConfiguration__m_setTimeLastModified_1__pO__xTimeLastModified 2
 (|2.2
   JLocals 5
   JS 4 JL 3

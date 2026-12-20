@@ -102,11 +102,11 @@
   Jret
 )
 # jend
-# jfn BasicArrayListUtil__m_getRandom_1__pO 2
+# jfn BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  JS 5 J {{f:jm_getRandomIndex_1__hO/2}} JAL 4 ¤ JL 2
+  JS 5 J {{f:jm_getRandomIndex_1__hO__xBasicArrayList/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR J {{f:jr_aget/2}} JAL 5 ¤ J {{f:jgetf_objectArray/1}} ¤ JL 4
@@ -117,7 +117,7 @@
   Jret
 )
 # jend
-# jfn BasicArrayListUtil__m_getRandomIndex_1__pO 2
+# jfn BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -128,7 +128,7 @@
   Jret
 )
 # jend
-# jfn BasicArrayListUtil__m_reverse_1__pO 2
+# jfn BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -154,7 +154,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_addAt_2__hIO/3}} JAL 6 ⊂⊙(Ji + 1 JL 8) ¤ JL 4
+        ◌ J {{f:jm_addAt_2__hIO__xint_Any/3}} JAL 6 ⊂⊙(Ji + 1 JL 8) ¤ JL 4
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -168,7 +168,7 @@
   Jret
 )
 # jend
-# jfn BasicArrayListUtil__m_log_1__pO 2
+# jfn BasicArrayListUtil__m_log_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -278,7 +278,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_reverse_1__hO/2}} JAL 5 ¤ J {{f:BasicArrayListUtil__s_getInstance_0/0}} []
+    ◌ J {{f:jm_reverse_1__hO__xBasicArrayList/2}} JAL 5 ¤ J {{f:BasicArrayListUtil__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|

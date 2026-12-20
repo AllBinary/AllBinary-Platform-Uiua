@@ -188,15 +188,15 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setSize_1__hO/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂400 ¤ 550) ¤ JL 2
+    ◌ J {{f:jm_setSize_1__hO__xDimension/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂400 ¤ 550) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setSize_1__hO/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂400 ¤ 550) ¤ J {{f:MyFrame__uget_mainJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_setSize_1__hO__xDimension/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂400 ¤ 550) ¤ J {{f:MyFrame__uget_mainJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setSize_1__hO/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂400 ¤ 550) ¤ J {{f:MyFrame__uget_jTabbedPane/1}} ¤ JL 2
+    ◌ J {{f:jm_setSize_1__hO__xDimension/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂400 ¤ 550) ¤ J {{f:MyFrame__uget_jTabbedPane/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -420,7 +420,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:MyFrame__u_addWindowListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_1__new_1/1}} ¤ JL 2) ¤ JL 2
+    ◌ J {{f:MyFrame__u_addWindowListener_1__hO__xWindowAdapter/2}} ⊂⊙(J {{f:MyFrame_1__new_1/1}} ¤ JL 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -428,7 +428,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_2__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_jButton2/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:MyFrame_2__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_jButton2/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -440,7 +440,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_3__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_saveJButton/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:MyFrame_3__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_saveJButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -452,7 +452,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_4__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_jButton1/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:MyFrame_4__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_jButton1/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -464,7 +464,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_5__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_openJButton/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:MyFrame_5__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_openJButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -516,7 +516,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addMouseListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_6__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_playJButton/1}} ¤ JL 2
+    ◌ J {{f:jm_addMouseListener_1__hO__xMouseAdapter/2}} ⊂⊙(J {{f:MyFrame_6__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_playJButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -528,7 +528,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addMouseListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_7__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_stopJjButton/1}} ¤ JL 2
+    ◌ J {{f:jm_addMouseListener_1__hO__xMouseAdapter/2}} ⊂⊙(J {{f:MyFrame_7__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_stopJjButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -540,19 +540,19 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂0 ¤ 1) ¤ J {{f:MyFrame__uget_jPanel1/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂0 ¤ 1) ¤ J {{f:MyFrame__uget_jPanel1/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂0 ¤ 1) ¤ J {{f:MyFrame__uget_mainJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂0 ¤ 1) ¤ J {{f:MyFrame__uget_mainJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMinimumSize_1__hO/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂400 ¤ 550) ¤ J {{f:MyFrame__uget_jTabbedPane/1}} ¤ JL 2
+    ◌ J {{f:jm_setMinimumSize_1__hO__xDimension/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂400 ¤ 550) ¤ J {{f:MyFrame__uget_jTabbedPane/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addChangeListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_8__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_jTabbedPane/1}} ¤ JL 2
+    ◌ J {{f:jm_addChangeListener_1__hO__xChangeListener/2}} ⊂⊙(J {{f:MyFrame_8__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_jTabbedPane/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -568,7 +568,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂0 ¤ 1) ¤ J {{f:MyFrame__uget_statusJPanel/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂0 ¤ 1) ¤ J {{f:MyFrame__uget_statusJPanel/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -588,7 +588,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_9__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_fileJMenu/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:MyFrame_9__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_fileJMenu/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -596,7 +596,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_10__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_newJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:MyFrame_10__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_newJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -608,7 +608,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_11__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_openJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:MyFrame_11__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_openJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -620,7 +620,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addMouseListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_12__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_saveJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addMouseListener_1__hO__xMouseAdapter/2}} ⊂⊙(J {{f:MyFrame_12__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_saveJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -640,7 +640,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_13__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_exportJMenuItem1/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:MyFrame_13__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_exportJMenuItem1/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -652,7 +652,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_14__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_exitJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:MyFrame_14__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_exitJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -672,7 +672,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addMouseListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_15__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_zoomInJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addMouseListener_1__hO__xMouseAdapter/2}} ⊂⊙(J {{f:MyFrame_15__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_zoomInJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -684,7 +684,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addMouseListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_16__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_zoomOutJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addMouseListener_1__hO__xMouseAdapter/2}} ⊂⊙(J {{f:MyFrame_16__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_zoomOutJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -704,7 +704,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addMouseListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_17__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_explodeAllJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addMouseListener_1__hO__xMouseAdapter/2}} ⊂⊙(J {{f:MyFrame_17__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_explodeAllJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -720,7 +720,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_18__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_frameJMenu/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:MyFrame_18__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_frameJMenu/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -784,7 +784,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_19__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_centerJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:MyFrame_19__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_centerJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -804,7 +804,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addMouseListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_20__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_autoExplodeJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addMouseListener_1__hO__xMouseAdapter/2}} ⊂⊙(J {{f:MyFrame_20__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_autoExplodeJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -824,7 +824,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_21__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_jMenuItem1/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:MyFrame_21__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_jMenuItem1/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -836,7 +836,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addMouseListener_1__hO/2}} ⊂⊙(J {{f:MyFrame_22__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_autoRotateGenerationJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addMouseListener_1__hO__xMouseAdapter/2}} ⊂⊙(J {{f:MyFrame_22__new_1/1}} ¤ JL 2) ¤ J {{f:MyFrame__uget_autoRotateGenerationJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -885,12 +885,12 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_explodeAllJMenuItemMousePressed_1__pO 2
+# jfn MyFrame__m_explodeAllJMenuItemMousePressed_1__pO__xMouseEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   ⍢(
-    ◌ J {{f:MyCanvasEventService__s_fire_1__hO/1}} ¤ J {{f:MyCanvasEvent__new_1/1}} ¤ J {{f:MyCanvasEventSource__new_2/2}} ˜⊂0 ¤ J {{f:MyCanvasEventService__sget_EXPLODE/0}} []
+    ◌ J {{f:MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent/1}} ¤ J {{f:MyCanvasEvent__new_1/1}} ¤ J {{f:MyCanvasEventSource__new_2/2}} ˜⊂0 ¤ J {{f:MyCanvasEventService__sget_EXPLODE/0}} []
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       JBK
@@ -915,12 +915,12 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO 2
+# jfn MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO__xMouseEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   ⍢(
-    ◌ J {{f:MyCanvasEventService__s_fire_1__hO/1}} ¤ J {{f:MyCanvasEvent__new_1/1}} ¤ J {{f:MyCanvasEventSource__new_2/2}} ˜⊂0 ¤ J {{f:MyCanvasEventService__sget_AUTOEXPLODE/0}} []
+    ◌ J {{f:MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent/1}} ¤ J {{f:MyCanvasEvent__new_1/1}} ¤ J {{f:MyCanvasEventSource__new_2/2}} ˜⊂0 ¤ J {{f:MyCanvasEventService__sget_AUTOEXPLODE/0}} []
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       JBK
@@ -945,7 +945,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_stopJjButtonMousePressed_1__pO 2
+# jfn MyFrame__m_stopJjButtonMousePressed_1__pO__xMouseEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -957,7 +957,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_playJButtonMousePressed_1__pO 2
+# jfn MyFrame__m_playJButtonMousePressed_1__pO__xMouseEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -969,7 +969,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_autoRotateGenerationJMenuItemMousePressed_1__pO 2
+# jfn MyFrame__m_autoRotateGenerationJMenuItemMousePressed_1__pO__xMouseEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -981,7 +981,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_zoomOutJMenuItemMousePressed_1__pO 2
+# jfn MyFrame__m_zoomOutJMenuItemMousePressed_1__pO__xMouseEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -993,7 +993,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_zoomInJMenuItemMousePressed_1__pO 2
+# jfn MyFrame__m_zoomInJMenuItemMousePressed_1__pO__xMouseEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1005,7 +1005,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_openJMenuItemActionPerformed_1__pO 2
+# jfn MyFrame__m_openJMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1017,7 +1017,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_exportJMenuItem1ActionPerformed_1__pO 2
+# jfn MyFrame__m_exportJMenuItem1ActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1029,7 +1029,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_saveJMenuItemMousePressed_1__pO 2
+# jfn MyFrame__m_saveJMenuItemMousePressed_1__pO__xMouseEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1041,7 +1041,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_jTabbedPaneStateChanged_1__pO 2
+# jfn MyFrame__m_jTabbedPaneStateChanged_1__pO__xChangeEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1053,7 +1053,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_frameJMenuActionPerformed_1__pO 2
+# jfn MyFrame__m_frameJMenuActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1061,7 +1061,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_exitJMenuItemActionPerformed_1__pO 2
+# jfn MyFrame__m_exitJMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1073,7 +1073,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_newJMenuItemActionPerformed_1__pO 2
+# jfn MyFrame__m_newJMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1085,7 +1085,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_fileJMenuActionPerformed_1__pO 2
+# jfn MyFrame__m_fileJMenuActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1093,7 +1093,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_exitForm_1__pO 2
+# jfn MyFrame__m_exitForm_1__pO__xAwtWindowEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1105,7 +1105,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_openJButtonActionPerformed_1__pO 2
+# jfn MyFrame__m_openJButtonActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1117,7 +1117,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_jButton2ActionPerformed_1__pO 2
+# jfn MyFrame__m_jButton2ActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1129,12 +1129,12 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_centerJMenuItemActionPerformed_1__pO 2
+# jfn MyFrame__m_centerJMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   ⍢(
-    ◌ J {{f:MyCanvasEventService__s_fire_1__hO/1}} ¤ J {{f:MyCanvasEvent__new_1/1}} ¤ J {{f:MyCanvasEventSource__new_2/2}} ˜⊂0 ¤ J {{f:MyCanvasEventService__sget_CENTER/0}} []
+    ◌ J {{f:MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent/1}} ¤ J {{f:MyCanvasEvent__new_1/1}} ¤ J {{f:MyCanvasEventSource__new_2/2}} ˜⊂0 ¤ J {{f:MyCanvasEventService__sget_CENTER/0}} []
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       JBK
@@ -1159,7 +1159,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_saveJButtonActionPerformed_1__pO 2
+# jfn MyFrame__m_saveJButtonActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1171,7 +1171,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_jButton1ActionPerformed_1__pO 2
+# jfn MyFrame__m_jButton1ActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1183,7 +1183,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_jMenuItem1ActionPerformed_1__pO 2
+# jfn MyFrame__m_jMenuItem1ActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -1213,7 +1213,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_onFiles_1__pA 2
+# jfn MyFrame__m_onFiles_1__pA__xFileA 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -1236,11 +1236,11 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂1 ¤ 1) ¤ JL 8
+          ◌ J {{f:jm_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂1 ¤ 1) ¤ JL 8
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_add_1__hO/2}} JAL 8 ¤ JL 2
+          ◌ J {{f:jm_add_1__hO__xWorkAreaJPanelInterface/2}} JAL 8 ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
       | JZ
@@ -1365,11 +1365,11 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_298f1e0ccd0e62a2}} JAL 2 ⊂⊙(J {{f:jr_concat/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 5 ¤ J {{f:DomHelper__s_getInstance_0/0}} []) ¤ {{l:jls_3d3913f7e19622e8}}) ¤ J {{f:MyFrame__uget_logUtil/1}} ¤ JL 2
+      ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_298f1e0ccd0e62a2}} JAL 2 ⊂⊙(J {{f:jr_concat/2}} ⊂⊙(J {{f:jm_toString_1__hO__xDocument/2}} JAL 5 ¤ J {{f:DomHelper__s_getInstance_0/0}} []) ¤ {{l:jls_3d3913f7e19622e8}}) ¤ J {{f:MyFrame__uget_logUtil/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_export_3__hOSO/4}} JAL 5 ⊂⊙(J {{f:jr_concat/2}} ⊂⊙(J {{f:MyFrame__uget_JAVA_TEMPLATE/1}} ¤ JL 2) ¤ J {{f:jr_concat/2}} ˜⊂{{l:jls_885bf69dc0168f36}} ¤ J {{f:MyFrame__sget_TEMPLATE_EXPORT_PATH/0}} []) JAL 4 ¤ J {{f:MyFrame__uget_xslHelper/1}} ¤ JL 2
+      ◌ J {{f:jm_export_3__hOSO__xFile_String_Document/4}} JAL 5 ⊂⊙(J {{f:jr_concat/2}} ⊂⊙(J {{f:MyFrame__uget_JAVA_TEMPLATE/1}} ¤ JL 2) ¤ J {{f:jr_concat/2}} ˜⊂{{l:jls_885bf69dc0168f36}} ¤ J {{f:MyFrame__sget_TEMPLATE_EXPORT_PATH/0}} []) JAL 4 ¤ J {{f:MyFrame__uget_xslHelper/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -1436,7 +1436,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_onHashMap_1__pO 2
+# jfn MyFrame__m_onHashMap_1__pO__xHashMap 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -1509,7 +1509,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_add_1__pO 2
+# jfn MyFrame__m_add_1__pO__xWorkAreaJPanelInterface 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -1522,11 +1522,11 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) ˜= ⊙(J {{f:MyFrame__sget_MAXWORKAREAS/0}} []) J {{f:MyFrame__uget_numberOfWorkAreas/1}} ¤ JL 2
     ⨬(Jkeep|
-      ◌ J {{f:jm_addTab_2__hSO/3}} JAL 4 ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 4) ¤ J {{f:MyFrame__uget_jTabbedPane/1}} ¤ JL 2
+      ◌ J {{f:jm_addTab_2__hSO__xString_JPanel/3}} JAL 4 ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 4) ¤ J {{f:MyFrame__uget_jTabbedPane/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_setSelectedComponent_1__hO/2}} JAL 4 ¤ J {{f:MyFrame__uget_jTabbedPane/1}} ¤ JL 2
+      ◌ J {{f:jm_setSelectedComponent_1__hO__xJPanel/2}} JAL 4 ¤ J {{f:MyFrame__uget_jTabbedPane/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -1568,11 +1568,11 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_keyPressed_1__pO 2
+# jfn MyFrame__m_keyPressed_1__pO__xAwtKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_keyPressed_1__hO/2}} JAL 4 ¤ J {{f:jm_getSelectedWorkArea_0/1}} ¤ JL 2
+  ◌ J {{f:jm_keyPressed_1__hO__xAwtKeyEvent/2}} JAL 4 ¤ J {{f:jm_getSelectedWorkArea_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1580,7 +1580,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_keyReleased_1__pO 2
+# jfn MyFrame__m_keyReleased_1__pO__xAwtKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1588,7 +1588,7 @@
   Jret
 )
 # jend
-# jfn MyFrame__m_keyTyped_1__pO 2
+# jfn MyFrame__m_keyTyped_1__pO__xAwtKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1673,11 +1673,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_1__m_windowClosing_1__pO 2
+# jfn MyFrame_1__m_windowClosing_1__pO__xAwtWindowEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_1__u_exitForm_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_1__u_exitForm_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1719,11 +1719,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_2__m_actionPerformed_1__pO 2
+# jfn MyFrame_2__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_2__u_jButton2ActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_2__u_jButton2ActionPerformed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1765,11 +1765,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_3__m_actionPerformed_1__pO 2
+# jfn MyFrame_3__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_3__u_saveJButtonActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_3__u_saveJButtonActionPerformed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1811,11 +1811,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_4__m_actionPerformed_1__pO 2
+# jfn MyFrame_4__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_4__u_jButton1ActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_4__u_jButton1ActionPerformed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1857,11 +1857,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_5__m_actionPerformed_1__pO 2
+# jfn MyFrame_5__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_5__u_openJButtonActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_5__u_openJButtonActionPerformed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1903,11 +1903,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_6__m_mousePressed_1__pO 2
+# jfn MyFrame_6__m_mousePressed_1__pO__xMouseEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_6__u_playJButtonMousePressed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_6__u_playJButtonMousePressed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1949,11 +1949,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_7__m_mousePressed_1__pO 2
+# jfn MyFrame_7__m_mousePressed_1__pO__xMouseEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_7__u_stopJjButtonMousePressed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_7__u_stopJjButtonMousePressed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1995,11 +1995,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_8__m_stateChanged_1__pO 2
+# jfn MyFrame_8__m_stateChanged_1__pO__xChangeEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_8__u_jTabbedPaneStateChanged_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_8__u_jTabbedPaneStateChanged_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -2041,11 +2041,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_9__m_actionPerformed_1__pO 2
+# jfn MyFrame_9__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_9__u_fileJMenuActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_9__u_fileJMenuActionPerformed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -2087,11 +2087,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_10__m_actionPerformed_1__pO 2
+# jfn MyFrame_10__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_10__u_newJMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_10__u_newJMenuItemActionPerformed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -2133,11 +2133,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_11__m_actionPerformed_1__pO 2
+# jfn MyFrame_11__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_11__u_openJMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_11__u_openJMenuItemActionPerformed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -2179,11 +2179,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_12__m_mousePressed_1__pO 2
+# jfn MyFrame_12__m_mousePressed_1__pO__xMouseEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_12__u_saveJMenuItemMousePressed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_12__u_saveJMenuItemMousePressed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -2225,11 +2225,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_13__m_actionPerformed_1__pO 2
+# jfn MyFrame_13__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_13__u_exportJMenuItem1ActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_13__u_exportJMenuItem1ActionPerformed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -2271,11 +2271,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_14__m_actionPerformed_1__pO 2
+# jfn MyFrame_14__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_14__u_exitJMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_14__u_exitJMenuItemActionPerformed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -2317,11 +2317,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_15__m_mousePressed_1__pO 2
+# jfn MyFrame_15__m_mousePressed_1__pO__xMouseEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_15__u_zoomInJMenuItemMousePressed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_15__u_zoomInJMenuItemMousePressed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -2363,11 +2363,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_16__m_mousePressed_1__pO 2
+# jfn MyFrame_16__m_mousePressed_1__pO__xMouseEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_16__u_zoomOutJMenuItemMousePressed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_16__u_zoomOutJMenuItemMousePressed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -2409,11 +2409,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_17__m_mousePressed_1__pO 2
+# jfn MyFrame_17__m_mousePressed_1__pO__xMouseEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_17__u_explodeAllJMenuItemMousePressed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_17__u_explodeAllJMenuItemMousePressed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -2455,11 +2455,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_18__m_actionPerformed_1__pO 2
+# jfn MyFrame_18__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_18__u_frameJMenuActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_18__u_frameJMenuActionPerformed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -2501,11 +2501,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_19__m_actionPerformed_1__pO 2
+# jfn MyFrame_19__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_19__u_centerJMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_19__u_centerJMenuItemActionPerformed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -2547,11 +2547,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_20__m_mousePressed_1__pO 2
+# jfn MyFrame_20__m_mousePressed_1__pO__xMouseEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_20__u_autoExplodeJMenuItemMousePressed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_20__u_autoExplodeJMenuItemMousePressed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -2593,11 +2593,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_21__m_actionPerformed_1__pO 2
+# jfn MyFrame_21__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_21__u_jMenuItem1ActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_21__u_jMenuItem1ActionPerformed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -2639,11 +2639,11 @@
   Jret
 )
 # jend
-# jfn MyFrame_22__m_mousePressed_1__pO 2
+# jfn MyFrame_22__m_mousePressed_1__pO__xMouseEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MyFrame_22__u_autoRotateGenerationJMenuItemMousePressed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MyFrame_22__u_autoRotateGenerationJMenuItemMousePressed_1__hU__xAwtWindowEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

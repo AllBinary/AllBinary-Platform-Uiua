@@ -92,7 +92,7 @@
       JS 6 J {{f:DomSearchHelper__s_getNodeNoThrow_2__hSU/2}} ⊂⊙(J {{f:jm_getChildNodes_0/1}} ¤ JL 3) ¤ J {{f:jgetf_LABEL/1}} ¤ J {{f:CategoryData__s_getInstance_0/0}} []
       JX
       ⨬(Jkeep|
-        ⨬(Jkeep|JR J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 6) ≠ 0 JL 6
+        ⨬(Jkeep|JR J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 6) ≠ 0 JL 6
       ) JZ
     |
       JR J {{f:jm_getValue_0/1}} ¤ JL 5

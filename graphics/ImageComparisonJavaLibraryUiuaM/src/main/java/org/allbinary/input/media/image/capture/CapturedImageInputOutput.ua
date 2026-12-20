@@ -64,14 +64,14 @@
   Jret
 )
 # jend
-# jfn CapturedImageInputOutput__m_save_1__pO 2
+# jfn CapturedImageInputOutput__m_save_1__pO__xLong 2
 (|2.2
   JLocals 7
   JS 4 JL 3
   JS 5 J {{f:CommonStrings__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    JS 6 J {{f:jm_get_1__hO/2}} JAL 4 ¤ J {{f:CapturedBufferedImagesCacheSingleton__s_getInstance_0/0}} []
+    JS 6 J {{f:jm_get_1__hO__xLong/2}} JAL 4 ¤ J {{f:CapturedBufferedImagesCacheSingleton__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -88,7 +88,7 @@
   Jret
 )
 # jend
-# jfn CapturedImageInputOutput__m_save_2__pOO 3
+# jfn CapturedImageInputOutput__m_save_2__pOO__xBufferedImage_Long 3
 (|2.2
   JLocals 12
   JS 5 JL 3
@@ -120,7 +120,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_SAVE/1}} ¤ JL 7) JAL 2 ⊂⊙(J {{f:jr_concat/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 5 ¤ JL 8) ¤ J {{f:jr_concat/2}} JAL 10 ¤ {{l:jls_32a81872b34447d5}}) ¤ J {{f:CapturedImageInputOutput__uget_logUtil/1}} ¤ JL 2
+    ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_SAVE/1}} ¤ JL 7) JAL 2 ⊂⊙(J {{f:jr_concat/2}} ⊂⊙(J {{f:jm_toString_1__hO__xBufferedImage/2}} JAL 5 ¤ JL 8) ¤ J {{f:jr_concat/2}} JAL 10 ¤ {{l:jls_32a81872b34447d5}}) ¤ J {{f:CapturedImageInputOutput__uget_logUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -128,7 +128,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_saveWithImageIO_2__hSO/3}} JAL 5 JAL 10 ¤ JL 11
+    ◌ J {{f:jm_saveWithImageIO_2__hSO__xString_BufferedImage/3}} JAL 5 JAL 10 ¤ JL 11
     JX
   ) JZ
   ⨬(Jkeep|

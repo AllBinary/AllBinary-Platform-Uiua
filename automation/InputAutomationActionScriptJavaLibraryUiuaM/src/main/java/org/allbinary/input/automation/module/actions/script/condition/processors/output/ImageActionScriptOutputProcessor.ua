@@ -105,11 +105,11 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 14 J {{f:InputImageIOInterfaceFactory__s_getInstance_1__hO/1}} ¤ JL 13
+        JS 14 J {{f:InputImageIOInterfaceFactory__s_getInstance_1__hO__xInputImageType/1}} ¤ JL 13
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_save_1__hO/2}} JAL 5 ¤ JL 14
+        ◌ J {{f:jm_save_1__hO__xLong/2}} JAL 5 ¤ JL 14
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

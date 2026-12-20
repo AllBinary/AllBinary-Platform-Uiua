@@ -119,19 +119,19 @@
   Jret
 )
 # jend
-# jfn Features__m_addDefault_1__pO 2
+# jfn Features__m_addDefault_1__pO__xFeature 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xFeature/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:Features__uget_defaultList/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xFeature/2}} JAL 4 ¤ J {{f:Features__uget_defaultList/1}} ¤ JL 2
       JX
-    ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:Features__uget_defaultList/1}} ¤ JL 2
+    ) ˜=0 J {{f:jm_contains_1__hO__xFeature/2}} JAL 4 ¤ J {{f:Features__uget_defaultList/1}} ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -139,7 +139,7 @@
   Jret
 )
 # jend
-# jfn Features__m_add_1__pO 2
+# jfn Features__m_add_1__pO__xFeature 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -149,32 +149,32 @@
     ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_ADD/1}} ¤ J {{f:Features__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 4) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_START_LABEL/1}} ¤ J {{f:CommonLabels__s_getInstance_0/0}} []) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:Features__uget_logUtil/1}} ¤ JL 2
     JX
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:Features__uget_list/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xFeature/2}} JAL 4 ¤ J {{f:Features__uget_list/1}} ¤ JL 2
       JX
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_fireEvent_1__hO/2}} ⊂⊙(J {{f:GameFeatureEvent__new_2/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 4) ¤ JL 4) ¤ J {{f:GameFeatureEventHandler__s_getInstance_0/0}} []
+      ◌ J {{f:jm_fireEvent_1__hO__xGameFeatureEvent/2}} ⊂⊙(J {{f:GameFeatureEvent__new_2/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 4) ¤ JL 4) ¤ J {{f:GameFeatureEventHandler__s_getInstance_0/0}} []
       JX
     ) JZ
-  ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:Features__uget_list/1}} ¤ JL 2
+  ) ˜=0 J {{f:jm_contains_1__hO__xFeature/2}} JAL 4 ¤ J {{f:Features__uget_list/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn Features__m_removeDefault_1__pO 2
+# jfn Features__m_removeDefault_1__pO__xFeature 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_de10b8502e63f822}} JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 4) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_START_LABEL/1}} ¤ J {{f:CommonLabels__s_getInstance_0/0}} []) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:Features__uget_logUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_remove_1__hO__xFeature/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:Features__uget_defaultList/1}} ¤ JL 2
+    ◌ J {{f:jm_remove_1__hO__xFeature/2}} JAL 4 ¤ J {{f:Features__uget_defaultList/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -183,7 +183,7 @@
   Jret
 )
 # jend
-# jfn Features__m_remove_1__pO 2
+# jfn Features__m_remove_1__pO__xFeature 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -193,14 +193,14 @@
     ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_REMOVE/1}} ¤ J {{f:Features__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jgetf_START/1}} ¤ J {{f:Features__uget_commonStrings/1}} ¤ JL 2) ¤ J {{f:Features__uget_logUtil/1}} ¤ JL 2
     JX
     ⨬(Jkeep|
-      ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:Features__uget_list/1}} ¤ JL 2
+      ◌ J {{f:jm_remove_1__hO__xFeature/2}} JAL 4 ¤ J {{f:Features__uget_list/1}} ¤ JL 2
       JX
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_fireEvent_1__hO/2}} ⊂⊙(J {{f:GameFeatureEvent__new_2/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 4) ¤ JL 4) ¤ J {{f:GameFeatureEventHandler__s_getInstance_0/0}} []
+      ◌ J {{f:jm_fireEvent_1__hO__xGameFeatureEvent/2}} ⊂⊙(J {{f:GameFeatureEvent__new_2/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 4) ¤ JL 4) ¤ J {{f:GameFeatureEventHandler__s_getInstance_0/0}} []
       JX
     ) JZ
-  ) ≠0 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:Features__uget_list/1}} ¤ JL 2
+  ) ≠0 J {{f:jm_contains_1__hO__xFeature/2}} JAL 4 ¤ J {{f:Features__uget_list/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -313,39 +313,39 @@
   Jret
 )
 # jend
-# jfn Features__m_isDefault_1__pO 2
+# jfn Features__m_isDefault_1__pO__xFeature 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:Features__uget_defaultList/1}} ¤ JL 2
+  JR J {{f:jm_contains_1__hO__xFeature/2}} JAL 4 ¤ J {{f:Features__uget_defaultList/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn Features__m_isFeature_1__pO 2
+# jfn Features__m_isFeature_1__pO__xFeature 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:Features__uget_list/1}} ¤ JL 2
+  JR J {{f:jm_contains_1__hO__xFeature/2}} JAL 4 ¤ J {{f:Features__uget_list/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn Features__m_toggle_1__pO 2
+# jfn Features__m_toggle_1__pO__xFeature 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ⨬(
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xFeature/2}} JAL 4 ¤ JL 2
     JX
   |
-    ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_remove_1__hO__xFeature/2}} JAL 4 ¤ JL 2
     JX
-  ) ≠0 J {{f:jm_isFeature_1__hO/2}} JAL 4 ¤ JL 2
+  ) ≠0 J {{f:jm_isFeature_1__hO__xFeature/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ

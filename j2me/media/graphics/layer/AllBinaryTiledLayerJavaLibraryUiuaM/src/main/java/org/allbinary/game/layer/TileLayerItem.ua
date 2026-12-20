@@ -68,7 +68,7 @@
   Jret
 )
 # jend
-# jfn TileLayerItem__m_setOwner_1__pO 2
+# jfn TileLayerItem__m_setOwner_1__pO__xScreen 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -138,7 +138,7 @@
   Jret
 )
 # jend
-# jfn TileLayerItem__m_paintXY_3__pOII 4
+# jfn TileLayerItem__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -147,7 +147,7 @@
   ◌ J {{f:jm_setPosition_3__hIII/4}} ⊂⊙(J {{f:jm_getZP_0/1}} ¤ J {{f:TileLayerItem__uget_tiledLayer/1}} ¤ JL 2) JAL 8 JAL 7 ¤ J {{f:TileLayerItem__uget_tiledLayer/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 6 ¤ J {{f:TileLayerItem__uget_tiledLayer/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 6 ¤ J {{f:TileLayerItem__uget_tiledLayer/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -156,7 +156,7 @@
   Jret
 )
 # jend
-# jfn TileLayerItem__m_paintUnselected_3__pOII 4
+# jfn TileLayerItem__m_paintUnselected_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3

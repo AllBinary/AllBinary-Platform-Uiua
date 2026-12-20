@@ -64,7 +64,7 @@
   Jret
 )
 # jend
-# jfn ABRunnable__m_setThread_1__pO 2
+# jfn ABRunnable__m_setThread_1__pO__xThread 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn NullAllBinaryGameCanvas__m_addCommand_1__pO 2
+# jfn NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -123,7 +123,7 @@
   Jret
 )
 # jend
-# jfn NullAllBinaryGameCanvas__m_removeCommand_1__pO 2
+# jfn NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -135,7 +135,7 @@
   Jret
 )
 # jend
-# jfn NullAllBinaryGameCanvas__m_setCommandListener_1__pO 2
+# jfn NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -111,7 +111,7 @@
   Jret
 )
 # jend
-# jfn TsUtil__m_hashCode_1__pO 2
+# jfn TsUtil__m_hashCode_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -122,7 +122,7 @@
   Jret
 )
 # jend
-# jfn TsUtil__m_waitFor_2__pOL 3
+# jfn TsUtil__m_waitFor_2__pOL__xAny_long 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -135,7 +135,7 @@
   Jret
 )
 # jend
-# jfn TsUtil__m_getRecord_2__pOI 3
+# jfn TsUtil__m_getRecord_2__pOI__xAny_int 3
 (|2.2
   JLocals 9
   JS 5 JL 3
@@ -145,7 +145,7 @@
   JS 8 J {{f:jr_newArray/1}} ¤ J {{f:jm_getRecordSize_1__hI/2}} JAL 6 ¤ JL 7
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_getRecord_3__hIAI/4}} ˜⊂0 JAL 8 JAL 6 ¤ JL 7
+    ◌ J {{f:jm_getRecord_3__hIAI__xint_byteA_int/4}} ˜⊂0 JAL 8 JAL 6 ¤ JL 7
     JX
   ) JZ
   ⨬(Jkeep|
@@ -181,12 +181,12 @@
   Jret
 )
 # jend
-# jfn TsUtil__m_equalsNotstring_2__pOO 3
+# jfn TsUtil__m_equalsNotstring_2__pOO__xAny_Any 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  JR J {{f:jm_equals_1__hO/2}} JAL 6 ¤ JL 5
+  JR J {{f:jm_equals_1__hO__xAny/2}} JAL 6 ¤ JL 5
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -226,7 +226,7 @@
   Jret
 )
 # jend
-# jfn TsUtil__m_isItemListener_1__pO 2
+# jfn TsUtil__m_isItemListener_1__pO__xDisplayable 2
 (|2.2
   JLocals 5
   JS 4 JL 3

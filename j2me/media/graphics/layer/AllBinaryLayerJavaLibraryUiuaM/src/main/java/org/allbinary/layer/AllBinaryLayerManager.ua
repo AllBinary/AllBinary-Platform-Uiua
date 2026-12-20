@@ -87,7 +87,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryLayerManager__m_setLayerProcessorArray_1__pA 2
+# jfn AllBinaryLayerManager__m_setLayerProcessorArray_1__pA__xLayerProcessorA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -120,27 +120,27 @@
   Jret
 )
 # jend
-# jfn AllBinaryLayerManager__m_append_1__pO 2
+# jfn AllBinaryLayerManager__m_append_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ⨬(
     Jkeep
   |
-    ◌ J {{f:jm_appendProcessors_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_appendProcessors_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ JL 2
     JX
     ⨬(Jkeep|
-      ◌ J {{f:LayerManager__m_append_1__hO/2}} JAL 4 ¤ JL 2
+      ◌ J {{f:LayerManager__m_append_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ JL 2
       JX
     ) JZ
-  ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ JL 2
+  ) ˜=0 J {{f:jm_contains_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn AllBinaryLayerManager__m_appendAt_2__pOI 3
+# jfn AllBinaryLayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -148,24 +148,24 @@
   ⨬(
     Jkeep
   |
-    ◌ J {{f:jm_appendProcessors_1__hO/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_appendProcessors_1__hO__xAllBinaryLayer/2}} JAL 5 ¤ JL 2
     JX
     ⨬(Jkeep|
-      ◌ J {{f:LayerManager__m_appendAt_2__hOI/3}} JAL 6 JAL 5 ¤ JL 2
+      ◌ J {{f:LayerManager__m_appendAt_2__hOI__xAllBinaryLayer_int/3}} JAL 6 JAL 5 ¤ JL 2
       JX
     ) JZ
-  ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 5 ¤ JL 2
+  ) ˜=0 J {{f:jm_contains_1__hO__xAllBinaryLayer/2}} JAL 5 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn AllBinaryLayerManager__m_appendProcessors_1__pO 2
+# jfn AllBinaryLayerManager__m_appendProcessors_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 8
   JS 4 JL 3
-  ◌ J {{f:jm_setLayerInterface_1__hO/2}} JAL 4 ¤ J {{f:AllBinaryLayerManager__uget_createLayerManagerEvent/1}} ¤ JL 2
+  ◌ J {{f:jm_setLayerInterface_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ J {{f:AllBinaryLayerManager__uget_createLayerManagerEvent/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_fireEvent_1__hO/2}} ⊂⊙(J {{f:AllBinaryLayerManager__uget_createLayerManagerEvent/1}} ¤ JL 2) ¤ J {{f:AllBinaryLayerManager__uget_layerManagerEventHandler/1}} ¤ JL 2
@@ -186,9 +186,9 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_append_1__hO/2}} JAL 4 ¤ J {{f:jm_getLayerManager_0/1}} ¤ JL 5
+          ◌ J {{f:jm_append_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ J {{f:jm_getLayerManager_0/1}} ¤ JL 5
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
-        ) ≠0 J {{f:jm_isProcessorLayer_1__hO/2}} JAL 4 ¤ JL 5
+        ) ≠0 J {{f:jm_isProcessorLayer_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ JL 5
       ) JZ
     | JZ
     )
@@ -201,11 +201,11 @@
   Jret
 )
 # jend
-# jfn AllBinaryLayerManager__m_remove_1__pO 2
+# jfn AllBinaryLayerManager__m_remove_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 8
   JS 4 JL 3
-  ◌ J {{f:jm_setLayerInterface_1__hO/2}} JAL 4 ¤ J {{f:AllBinaryLayerManager__uget_deleteLayerManagerEvent/1}} ¤ JL 2
+  ◌ J {{f:jm_setLayerInterface_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ J {{f:AllBinaryLayerManager__uget_deleteLayerManagerEvent/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_fireDeleteEvent_1__hO/2}} ⊂⊙(J {{f:AllBinaryLayerManager__uget_deleteLayerManagerEvent/1}} ¤ JL 2) ¤ J {{f:AllBinaryLayerManager__uget_layerManagerEventHandler/1}} ¤ JL 2
@@ -223,7 +223,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:jm_getLayerManager_0/1}} ¤ JL 5
+        ◌ J {{f:jm_remove_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ J {{f:jm_getLayerManager_0/1}} ¤ JL 5
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -232,7 +232,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:LayerManager__m_remove_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:LayerManager__m_remove_1__hO__xAllBinaryLayer/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

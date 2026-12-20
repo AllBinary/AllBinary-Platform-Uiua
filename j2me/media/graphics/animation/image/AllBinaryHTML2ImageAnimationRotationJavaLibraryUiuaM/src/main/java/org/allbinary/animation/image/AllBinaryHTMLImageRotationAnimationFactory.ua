@@ -113,7 +113,7 @@
   JS 5 J {{f:jm_createImage_5__hUIIII/6}} ⊂⊙(J {{f:jgetf_scaleHeight/1}} ¤ J {{f:AllBinaryHTMLImageRotationAnimationFactory__uget_scaleProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_scaleWidth/1}} ¤ J {{f:AllBinaryHTMLImageRotationAnimationFactory__uget_scaleProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_height/1}} ¤ J {{f:AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_width/1}} ¤ J {{f:AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor/1}} ¤ JL 2) ⊂⊙(J {{f:jm_getImage_0/1}} ¤ JL 2) ¤ J {{f:AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JS 6 J {{f:jm_createImage_1__hO/2}} JAL 5 ¤ J {{f:ImageCopyUtil__s_getInstance_0/0}} []
+    JS 6 J {{f:jm_createImage_1__hO__xImage/2}} JAL 5 ¤ J {{f:ImageCopyUtil__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|

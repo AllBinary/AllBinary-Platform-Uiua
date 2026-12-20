@@ -69,7 +69,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_put_2__hAA/3}} ⊂⊙(JrArrayOfL ¤ JL 6) ⊂⊙(JrArrayOfL ¤ JL 5) ¤ J {{f:Replace__uget_hashMap/1}} ¤ JL 2
+    ◌ J {{f:jm_put_2__hAA__xStringA_StringA/3}} ⊂⊙(JrArrayOfL ¤ JL 6) ⊂⊙(JrArrayOfL ¤ JL 5) ¤ J {{f:Replace__uget_hashMap/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -104,7 +104,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_put_2__hAA/3}} JAL 6 JAL 5 ¤ J {{f:Replace__uget_hashMap/1}} ¤ JL 2
+    ◌ J {{f:jm_put_2__hAA__xStringA_StringA/3}} JAL 6 JAL 5 ¤ J {{f:Replace__uget_hashMap/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -191,7 +191,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 10 J {{f:jm_get_1__hA/2}} JAL 9 ¤ J {{f:Replace__uget_hashMap/1}} ¤ JL 2
+        JS 10 J {{f:jm_get_1__hA__xStringA/2}} JAL 9 ¤ J {{f:Replace__uget_hashMap/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -445,7 +445,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:URLGLOBALS__s_init_1__hO/1}} ¤ JL 5
+      ◌ J {{f:URLGLOBALS__s_init_1__hO__xAppUrlGlobals/1}} ¤ JL 5
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

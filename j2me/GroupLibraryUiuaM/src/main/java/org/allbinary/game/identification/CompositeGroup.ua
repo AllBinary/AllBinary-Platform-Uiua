@@ -82,7 +82,7 @@
   Jret
 )
 # jend
-# jfn CompositeGroup__m_add_1__pO 2
+# jfn CompositeGroup__m_add_1__pO__xGroup 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -117,7 +117,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:CompositeGroup__uget_list/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xGroup/2}} JAL 4 ¤ J {{f:CompositeGroup__uget_list/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -126,11 +126,11 @@
   Jret
 )
 # jend
-# jfn CompositeGroup__m_isInGroup_1__pO 2
+# jfn CompositeGroup__m_isInGroup_1__pO__xGroup 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ⨬(JR 0|JR 1) ≠0 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:CompositeGroup__uget_list/1}} ¤ JL 2
+  ⨬(JR 0|JR 1) ≠0 J {{f:jm_contains_1__hO__xGroup/2}} JAL 4 ¤ J {{f:CompositeGroup__uget_list/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ

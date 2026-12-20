@@ -115,7 +115,7 @@
       JS 10 J {{f:BufferedImageInfo__new_3/3}} JAL 7 JAL 6 ¤ JL 5
       JX
       ⨬(Jkeep|
-        ◌ J {{f:jm_put_2__hSO/3}} JAL 10 JAL 9 ¤ J {{f:BufferedImageInfoFactory__sget_hashMap/0}} []
+        ◌ J {{f:jm_put_2__hSO__xString_BufferedImageInfo/3}} JAL 10 JAL 9 ¤ J {{f:BufferedImageInfoFactory__sget_hashMap/0}} []
         JX
       ) JZ
     ) ˜= 0 JL 10

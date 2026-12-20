@@ -94,7 +94,7 @@
   Jret
 )
 # jend
-# jfn AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII 6
+# jfn AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int 6
 (|2.2
   JLocals 18
   JS 8 JL 3
@@ -111,7 +111,7 @@
     ⨬(
       JS 16 JrDtoi JrFloat × ⊙(JrFloat JL 9) JL 14
       JS 17 JrDtoi JrFloat × ⊙(JrFloat JL 10) JL 15
-      JS 13 J {{f:jm_scale_3__hOII/4}} JAL 17 JAL 16 JAL 8 ¤ J {{f:AnimationFactoryImageScaleUtil__uget_imageScaleUtil/1}} ¤ JL 2
+      JS 13 J {{f:jm_scale_3__hOII__xImage_int_int/4}} JAL 17 JAL 16 JAL 8 ¤ J {{f:AnimationFactoryImageScaleUtil__uget_imageScaleUtil/1}} ¤ JL 2
       JX
     |
       JS 13 JL 8
@@ -126,7 +126,7 @@
   Jret
 )
 # jend
-# jfn AnimationFactoryImageScaleUtil__m_processAdjust_1__pO 2
+# jfn AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory 2
 (|2.2
   JLocals 9
   JS 4 JL 3

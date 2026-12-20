@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESImageTranslate__m_translate_4__pOODD 5
+# jfn OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -100,7 +100,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESImageTranslate__m_translate2_2__pOO 3
+# jfn OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage 3
 (|2.2
   JLocals 7
   JS 5 JL 3

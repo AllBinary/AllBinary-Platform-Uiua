@@ -102,7 +102,7 @@
             ◌ J {{f:jm_selectHighScores_0/1}} ¤ JL 3
             JX
             ⨬(Jkeep|
-              ◌ J {{f:jm_setHighScores_1__hO/2}} JAL 4 ¤ J {{f:jm_getRealHighScoresPaintable_0/1}} ¤ J {{f:EndGameProcessor__uget_gameCanvas/1}} ¤ JL 2
+              ◌ J {{f:jm_setHighScores_1__hO__xHighScores/2}} JAL 4 ¤ J {{f:jm_getRealHighScoresPaintable_0/1}} ¤ J {{f:EndGameProcessor__uget_gameCanvas/1}} ¤ JL 2
               JX
             ) JZ
             ⨬(Jkeep|

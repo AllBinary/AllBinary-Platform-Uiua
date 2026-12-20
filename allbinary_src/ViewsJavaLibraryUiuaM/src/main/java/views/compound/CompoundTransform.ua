@@ -52,7 +52,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:CompoundTransform__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setURIResolver_1__hO/2}} ⊂⊙(J {{f:StoreUriResolver__new_2/2}} ⊂⊙(J {{f:jm_getURIResolver_0/1}} ¤ JL 2) ¤ J {{f:jm_getTransformInfoInterface_0/1}} ¤ JL 2) ¤ JL 2
+    ◌ J {{f:jm_setURIResolver_1__hO__xURIResolver/2}} ⊂⊙(J {{f:StoreUriResolver__new_2/2}} ⊂⊙(J {{f:jm_getURIResolver_0/1}} ¤ JL 2) ¤ J {{f:jm_getTransformInfoInterface_0/1}} ¤ JL 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -72,7 +72,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setInputStream_1__hO/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:jm_setInputStream_1__hO__xInputStream/2}} JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

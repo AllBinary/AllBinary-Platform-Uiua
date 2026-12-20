@@ -88,11 +88,11 @@
   Jret
 )
 # jend
-# jfn BasicProfileActionScriptProcessor__m_actionPerformed_1__pO 2
+# jfn BasicProfileActionScriptProcessor__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  ◌ J {{f:ProfileActionScriptItem__m_actionPerformed_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ProfileActionScriptItem__m_actionPerformed_1__hO__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(
@@ -104,7 +104,7 @@
         JS 5 J {{f:jm_getParent_0/1}} ¤ JL 2
         JX
         ⨬(Jkeep|
-          ◌ J {{f:jm_removeProcessor_1__hO/2}} JAL 2 ¤ JL 5
+          ◌ J {{f:jm_removeProcessor_1__hO__xProfileActionScriptProcessorInterface/2}} JAL 2 ¤ JL 5
           JX
         ) JZ
         ⨬(Jkeep|
@@ -120,7 +120,7 @@
   Jret
 )
 # jend
-# jfn BasicProfileActionScriptProcessor__m_toXmlNode_1__pO 2
+# jfn BasicProfileActionScriptProcessor__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 6
   JS 4 JL 3

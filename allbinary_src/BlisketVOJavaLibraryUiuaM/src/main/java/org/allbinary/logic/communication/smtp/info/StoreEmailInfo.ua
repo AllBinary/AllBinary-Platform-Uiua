@@ -95,7 +95,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setEmailServerConfigurationInterface_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

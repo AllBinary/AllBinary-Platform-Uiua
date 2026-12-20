@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn PostGameCommandFactory__m_addCommands_1__pO 2
+# jfn PostGameCommandFactory__m_addCommands_1__pO__xMyCanvas 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -108,7 +108,7 @@
     ) ˜=0 J {{f:jm_isOverScan_0/1}} ¤ JL 5
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addCommands_1__hO/2}} JAL 4 ¤ J {{f:MultiPlayerGameFeatureFactory__s_getInstance_0/0}} []
+    ◌ J {{f:jm_addCommands_1__hO__xMyCanvas/2}} JAL 4 ¤ J {{f:MultiPlayerGameFeatureFactory__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|

@@ -77,7 +77,7 @@
   Jret
 )
 # jend
-# jfn Rectangle__m_setPoint_1__pO 2
+# jfn Rectangle__m_setPoint_1__pO__xGPoint 2
 (|2.2
   JLocals 5
   JS 4 JL 3

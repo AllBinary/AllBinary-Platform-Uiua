@@ -89,12 +89,12 @@
   Jret
 )
 # jend
-# jfn InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO 3
+# jfn InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_updateMenuFromEvent_1__hO/2}} JAL 6 ¤ JL 5
+  ◌ J {{f:jm_updateMenuFromEvent_1__hO__xDisplayChangeEvent/2}} JAL 6 ¤ JL 5
   JX
   ⨬(Jkeep|
     JR 0
@@ -102,11 +102,11 @@
   Jret
 )
 # jend
-# jfn InGameMenuBehavior__m_initSpecialPaint_1__pO 2
+# jfn InGameMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_setNonBotPaintableP_1__hO/2}} ⊂⊙(J {{f:GameCanvasNonBotPaintable__new_1/1}} ¤ JL 4) ¤ JL 4
+  ◌ J {{f:jm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable/2}} ⊂⊙(J {{f:GameCanvasNonBotPaintable__new_1/1}} ¤ JL 4) ¤ JL 4
   JX
   ⨬(Jkeep|
     JR 0
@@ -114,19 +114,7 @@
   Jret
 )
 # jend
-# jfn InGameMenuBehavior__m_initMenu_1__pO 2
-(|2.2
-  JLocals 5
-  JS 4 JL 3
-  ◌ J {{f:jm_initMenu2_0/1}} ¤ JL 4
-  JX
-  ⨬(Jkeep|
-    JR 0
-  ) JZ
-  Jret
-)
-# jend
-# jfn InGameMenuBehavior__m_updateMenu_1__pO 2
+# jfn InGameMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -138,7 +126,19 @@
   Jret
 )
 # jend
-# jfn InGameMenuBehavior__m_popupMenu_1__pO 2
+# jfn InGameMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas 2
+(|2.2
+  JLocals 5
+  JS 4 JL 3
+  ◌ J {{f:jm_initMenu2_0/1}} ¤ JL 4
+  JX
+  ⨬(Jkeep|
+    JR 0
+  ) JZ
+  Jret
+)
+# jend
+# jfn InGameMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -150,7 +150,7 @@
   Jret
 )
 # jend
-# jfn InGameMenuBehavior__m_closeMenu_1__pO 2
+# jfn InGameMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 5
   JS 4 JL 3

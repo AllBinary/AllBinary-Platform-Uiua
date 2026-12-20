@@ -69,14 +69,14 @@
   Jret
 )
 # jend
-# jfn PlayerGameInput__m_onPressGameKeyEvent_1__pO 2
+# jfn PlayerGameInput__m_onPressGameKeyEvent_1__pO__xGameKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xGameKeyEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_addForRemoval_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_addForRemoval_1__hO__xGameKeyEvent/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -85,11 +85,11 @@
   Jret
 )
 # jend
-# jfn PlayerGameInput__m_onDownGameKeyEvent_1__pO 2
+# jfn PlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xGameKeyEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -97,14 +97,14 @@
   Jret
 )
 # jend
-# jfn PlayerGameInput__m_onDownKeyEvent_1__pO 2
+# jfn PlayerGameInput__m_onDownKeyEvent_1__pO__xGameKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xGameKeyEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_addForRemoval_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_addForRemoval_1__hO__xGameKeyEvent/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -113,7 +113,7 @@
   Jret
 )
 # jend
-# jfn PlayerGameInput__m_onDownKey_1__pO 2
+# jfn PlayerGameInput__m_onDownKey_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -125,11 +125,11 @@
   Jret
 )
 # jend
-# jfn PlayerGameInput__m_onUpGameKeyEvent_1__pO 2
+# jfn PlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_addForRemoval_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_addForRemoval_1__hO__xGameKeyEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -137,7 +137,7 @@
   Jret
 )
 # jend
-# jfn PlayerGameInput__m_onUpKeyEvent_1__pO 2
+# jfn PlayerGameInput__m_onUpKeyEvent_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -145,7 +145,7 @@
   Jret
 )
 # jend
-# jfn PlayerGameInput__m_onEvent_1__pO 2
+# jfn PlayerGameInput__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3

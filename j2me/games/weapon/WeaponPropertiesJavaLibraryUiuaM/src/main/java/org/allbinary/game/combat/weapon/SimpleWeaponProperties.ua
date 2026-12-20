@@ -60,7 +60,7 @@
   Jret
 )
 # jend
-# jfn SimpleWeaponProperties__m_set_1__pO 2
+# jfn SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties 2
 (|2.2
   JLocals 5
   JS 4 JL 3

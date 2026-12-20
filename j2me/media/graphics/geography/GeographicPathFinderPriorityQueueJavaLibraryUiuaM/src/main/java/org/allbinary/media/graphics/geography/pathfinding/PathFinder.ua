@@ -88,7 +88,7 @@
   Jret
 )
 # jend
-# jfn PathFinder__m_init_1__pO 2
+# jfn PathFinder__m_init_1__pO__xBasicGeographicMap 2
 (|2.2
   JLocals 16
   JS 4 JL 3
@@ -152,14 +152,14 @@
   Jret
 )
 # jend
-# jfn PathFinder__m_searchTotalPath_3__pOOI 4
+# jfn PathFinder__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int 4
 (|2.2
   JLocals 11
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
   ⍢(
-    JR J {{f:jm_search_2__hOO/3}} ⊂⊙(J {{f:jm_get_1__hI/2}} ˜⊂0 ¤ JL 7) ⊂⊙(J {{f:jm_get_1__hI/2}} ˜⊂0 ¤ JL 6) ¤ JL 2
+    JR J {{f:jm_search_2__hOO__xPathFindingNode_PathFindingNode/3}} ⊂⊙(J {{f:jm_get_1__hI/2}} ˜⊂0 ¤ JL 7) ⊂⊙(J {{f:jm_get_1__hI/2}} ˜⊂0 ¤ JL 6) ¤ JL 2
     ⨬(Jkeep|
       JBK
     ) JZ
@@ -192,7 +192,7 @@
   Jret
 )
 # jend
-# jfn PathFinder__m_searchTotalPathN_4__pOOIO 5
+# jfn PathFinder__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -201,9 +201,9 @@
   JS 10 JL 6
   ⨬(
     ⨬(
-      ⨬(Jkeep|JR J {{f:jm_searchN_3__hOOO/4}} JAL 10 ⊂⊙(J {{f:jm_get_1__hI/2}} ˜⊂0 ¤ JL 8) ⊂⊙(J {{f:jm_get_1__hI/2}} ˜⊂0 ¤ JL 7) ¤ JL 2) ˜= 2 J {{f:jgetf_step/1}} ¤ JL 10
+      ⨬(Jkeep|JR J {{f:jm_searchN_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState/4}} JAL 10 ⊂⊙(J {{f:jm_get_1__hI/2}} ˜⊂0 ¤ JL 8) ⊂⊙(J {{f:jm_get_1__hI/2}} ˜⊂0 ¤ JL 7) ¤ JL 2) ˜= 2 J {{f:jgetf_step/1}} ¤ JL 10
     |
-      ◌ J {{f:jm_searchStart_3__hOOO/4}} JAL 10 ⊂⊙(J {{f:jm_get_1__hI/2}} ˜⊂0 ¤ JL 8) ⊂⊙(J {{f:jm_get_1__hI/2}} ˜⊂0 ¤ JL 7) ¤ JL 2
+      ◌ J {{f:jm_searchStart_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState/4}} JAL 10 ⊂⊙(J {{f:jm_get_1__hI/2}} ˜⊂0 ¤ JL 8) ⊂⊙(J {{f:jm_get_1__hI/2}} ˜⊂0 ¤ JL 7) ¤ JL 2
       JX
     ) ˜= 1 J {{f:jgetf_step/1}} ¤ JL 10
   |
@@ -218,7 +218,7 @@
   Jret
 )
 # jend
-# jfn PathFinder__m_search_2__pOO 3
+# jfn PathFinder__m_search_2__pOO__xPathFindingNode_PathFindingNode 3
 (|2.2
   JLocals 9
   JS 5 JL 3
@@ -230,7 +230,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 7 ¤ JL 8
+    ◌ J {{f:jm_add_1__hO__xBasicArrayList/2}} JAL 7 ¤ JL 8
     JX
   ) JZ
   ⨬(Jkeep|
@@ -242,7 +242,7 @@
   Jret
 )
 # jend
-# jfn PathFinder__m_searchStart_3__pOOO 4
+# jfn PathFinder__m_searchStart_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -256,7 +256,7 @@
   Jret
 )
 # jend
-# jfn PathFinder__m_searchN_3__pOOO 4
+# jfn PathFinder__m_searchN_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState 4
 (|2.2
   JLocals 11
   JS 6 JL 3
@@ -272,7 +272,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 9 ¤ JL 10
+    ◌ J {{f:jm_add_1__hO__xBasicArrayList/2}} JAL 9 ¤ JL 10
     JX
   ) JZ
   ⨬(Jkeep|
@@ -286,7 +286,7 @@
   Jret
 )
 # jend
-# jfn PathFinder__m_findPath_2__pOO 3
+# jfn PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition 3
 (|2.2
   JLocals 29
   JS 5 JL 3
@@ -353,7 +353,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 17 ¤ J {{f:PathFinder__uget_openPriorityQueue/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xPathFindingNodeCost/2}} JAL 17 ¤ J {{f:PathFinder__uget_openPriorityQueue/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -380,11 +380,11 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} JAL 22 ¤ J {{f:PathFinder__uget_closedSet/1}} ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xPathFindingNodeCost/2}} JAL 22 ¤ J {{f:PathFinder__uget_closedSet/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ⨬(Jkeep|JR J {{f:jm_extractPath_2__hOO/3}} JAL 22 JAL 5 ¤ JL 2) ≠0 J {{f:jm_equals_1__hO/2}} JAL 21 ¤ JL 22
+        ⨬(Jkeep|JR J {{f:jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost/3}} JAL 22 JAL 5 ¤ JL 2) ≠0 J {{f:jm_equals_1__hO__xPathFindingNodeCost/2}} JAL 21 ¤ JL 22
       ) JZ
       ⨬(Jkeep|
         JS 24 0
@@ -410,7 +410,7 @@
                   JS 24 J {{f:jr_aget/2}} JAL 15 ¤ J {{f:jr_aget/2}} JAL 13 ¤ J {{f:PathFinder__uget_costArray/1}} ¤ JL 2
                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                   ⨬(Jkeep|
-                    ⨬(Jkeep|JCT) ≠0 J {{f:jm_contains_1__hO/2}} JAL 24 ¤ J {{f:PathFinder__uget_closedSet/1}} ¤ JL 2
+                    ⨬(Jkeep|JCT) ≠0 J {{f:jm_contains_1__hO__xPathFindingNodeCost/2}} JAL 24 ¤ J {{f:PathFinder__uget_closedSet/1}} ¤ JL 2
                   ) JZ
                   ⨬(Jkeep|
                     JS 25 J {{f:jgetf_pathFindingNodeCostInfoP/1}} ¤ JL 24
@@ -426,11 +426,11 @@
                         ⨬(
                           Jkeep
                         |
-                          ◌ J {{f:jm_add_1__hO/2}} JAL 24 ¤ J {{f:PathFinder__uget_openPriorityQueue/1}} ¤ JL 2
+                          ◌ J {{f:jm_add_1__hO__xPathFindingNodeCost/2}} JAL 24 ¤ J {{f:PathFinder__uget_openPriorityQueue/1}} ¤ JL 2
                           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                         ) ≠0 J {{f:jm_isOfFourDirections_2__hUU/3}} ⊂⊙(J {{f:jgetf_geographicMapCellPosition/1}} ¤ JL 24) ⊂⊙(J {{f:jgetf_geographicMapCellPosition/1}} ¤ JL 22) ¤ JL 18
-                      ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 24 ¤ J {{f:PathFinder__uget_openPriorityQueue/1}} ¤ JL 2
-                    ) ⨬(˜=0 J {{f:jm_contains_1__hO/2}} JAL 24 ¤ J {{f:PathFinder__uget_openPriorityQueue/1}} ¤ JL 2|Jyes) > ⊙(J {{f:jgetf_totalCostP/1}} ¤ JL 25) JL 26
+                      ) ˜=0 J {{f:jm_contains_1__hO__xPathFindingNodeCost/2}} JAL 24 ¤ J {{f:PathFinder__uget_openPriorityQueue/1}} ¤ JL 2
+                    ) ⨬(˜=0 J {{f:jm_contains_1__hO__xPathFindingNodeCost/2}} JAL 24 ¤ J {{f:PathFinder__uget_openPriorityQueue/1}} ¤ JL 2|Jyes) > ⊙(J {{f:jgetf_totalCostP/1}} ¤ JL 25) JL 26
                   ) JZ
                 ) ⨬(Jno|≠0 J {{f:jm_isOnMap_1__hU/2}} ⊂⊙(J {{f:jm_getAt_2__hII/3}} JAL 15 JAL 13 ¤ JL 19) ¤ JL 18) ⨬(Jno|> ⊙(J {{f:jm_getRows_0/1}} ¤ JL 20) JL 15) ⨬(Jno|> ⊙(J {{f:jm_getColumns_0/1}} ¤ JL 20) JL 13) × ⊙(> 0 JL 15) > 0 JL 13
               ) JZ
@@ -462,7 +462,7 @@
   Jret
 )
 # jend
-# jfn PathFinder__m_findPathStart_3__pOOO 4
+# jfn PathFinder__m_findPathStart_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState 4
 (|2.2
   JLocals 20
   JS 6 JL 3
@@ -530,7 +530,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 19 ¤ J {{f:PathFinder__uget_openPriorityQueue/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xPathFindingNodeCost/2}} JAL 19 ¤ J {{f:PathFinder__uget_openPriorityQueue/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -540,7 +540,7 @@
   Jret
 )
 # jend
-# jfn PathFinder__m_findPathEnd_3__pOOO 4
+# jfn PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState 4
 (|2.2
   JLocals 23
   JS 6 JL 3
@@ -569,11 +569,11 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} JAL 13 ¤ J {{f:PathFinder__uget_closedSet/1}} ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xPathFindingNodeCost/2}} JAL 13 ¤ J {{f:PathFinder__uget_closedSet/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ⨬(Jkeep|JR J {{f:jm_extractPath_2__hOO/3}} JAL 13 JAL 6 ¤ JL 2) ≠0 J {{f:jm_equals_1__hO/2}} JAL 12 ¤ JL 13
+        ⨬(Jkeep|JR J {{f:jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost/3}} JAL 13 JAL 6 ¤ JL 2) ≠0 J {{f:jm_equals_1__hO__xPathFindingNodeCost/2}} JAL 12 ¤ JL 13
       ) JZ
       ⨬(Jkeep|
         JS 16 0
@@ -599,7 +599,7 @@
                   JS 16 J {{f:jr_aget/2}} JAL 21 ¤ J {{f:jr_aget/2}} JAL 19 ¤ J {{f:PathFinder__uget_costArray/1}} ¤ JL 2
                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                   ⨬(Jkeep|
-                    ⨬(Jkeep|JCT) ≠0 J {{f:jm_contains_1__hO/2}} JAL 16 ¤ J {{f:PathFinder__uget_closedSet/1}} ¤ JL 2
+                    ⨬(Jkeep|JCT) ≠0 J {{f:jm_contains_1__hO__xPathFindingNodeCost/2}} JAL 16 ¤ J {{f:PathFinder__uget_closedSet/1}} ¤ JL 2
                   ) JZ
                   ⨬(Jkeep|
                     JS 17 J {{f:jgetf_pathFindingNodeCostInfoP/1}} ¤ JL 16
@@ -615,11 +615,11 @@
                         ⨬(
                           Jkeep
                         |
-                          ◌ J {{f:jm_add_1__hO/2}} JAL 16 ¤ J {{f:PathFinder__uget_openPriorityQueue/1}} ¤ JL 2
+                          ◌ J {{f:jm_add_1__hO__xPathFindingNodeCost/2}} JAL 16 ¤ J {{f:PathFinder__uget_openPriorityQueue/1}} ¤ JL 2
                           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                         ) ≠0 J {{f:jm_isOfFourDirections_2__hUU/3}} ⊂⊙(J {{f:jgetf_geographicMapCellPosition/1}} ¤ JL 16) ⊂⊙(J {{f:jgetf_geographicMapCellPosition/1}} ¤ JL 13) ¤ JL 9
-                      ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 16 ¤ J {{f:PathFinder__uget_openPriorityQueue/1}} ¤ JL 2
-                    ) ⨬(˜=0 J {{f:jm_contains_1__hO/2}} JAL 16 ¤ J {{f:PathFinder__uget_openPriorityQueue/1}} ¤ JL 2|Jyes) > ⊙(J {{f:jgetf_totalCostP/1}} ¤ JL 17) JL 18
+                      ) ˜=0 J {{f:jm_contains_1__hO__xPathFindingNodeCost/2}} JAL 16 ¤ J {{f:PathFinder__uget_openPriorityQueue/1}} ¤ JL 2
+                    ) ⨬(˜=0 J {{f:jm_contains_1__hO__xPathFindingNodeCost/2}} JAL 16 ¤ J {{f:PathFinder__uget_openPriorityQueue/1}} ¤ JL 2|Jyes) > ⊙(J {{f:jgetf_totalCostP/1}} ¤ JL 17) JL 18
                   ) JZ
                 ) ⨬(Jno|≠0 J {{f:jm_isOnMap_1__hU/2}} ⊂⊙(J {{f:jm_getAt_2__hII/3}} JAL 21 JAL 19 ¤ JL 10) ¤ JL 9) ⨬(Jno|> ⊙(J {{f:jm_getRows_0/1}} ¤ JL 11) JL 21) ⨬(Jno|> ⊙(J {{f:jm_getColumns_0/1}} ¤ JL 11) JL 19) × ⊙(> 0 JL 21) > 0 JL 19
               ) JZ
@@ -655,7 +655,7 @@
   Jret
 )
 # jend
-# jfn PathFinder__m_extractPath_2__pOO 3
+# jfn PathFinder__m_extractPath_2__pOO__xGeographicMapCellPosition_PathFindingNodeCost 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -675,11 +675,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 5 ¤ JL 7
+    ◌ J {{f:jm_add_1__hO__xGeographicMapCellPosition/2}} JAL 5 ¤ JL 7
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_reverse_1__hO/2}} JAL 7 ¤ J {{f:PathFinder__uget_basicArrayListUtil/1}} ¤ JL 2
+    ◌ J {{f:jm_reverse_1__hO__xBasicArrayList/2}} JAL 7 ¤ J {{f:PathFinder__uget_basicArrayListUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

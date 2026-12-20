@@ -100,9 +100,9 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_process_1__hO/2}} JAL 5 ¤ JL 11
+          ◌ J {{f:jm_process_1__hO__xLong/2}} JAL 5 ¤ JL 11
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
-        ) ≠0 J {{f:jm_shouldProcess_1__hO/2}} JAL 5 ¤ JL 11
+        ) ≠0 J {{f:jm_shouldProcess_1__hO__xLong/2}} JAL 5 ¤ JL 11
       ) JZ
     | JZ
     )

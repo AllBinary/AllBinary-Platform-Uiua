@@ -133,7 +133,7 @@
   Jret
 )
 # jend
-# jfn MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII 4
+# jfn MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int 4
 (|2.2
   JLocals 10
   JS 6 JL 3
@@ -148,11 +148,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setCurrentPoint_1__hO/2}} JAL 6 ¤ JL 9
+    ◌ J {{f:jm_setCurrentPoint_1__hO__xGPoint/2}} JAL 6 ¤ JL 9
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 9 ¤ J {{f:MotionGestureRecognizer__uget_motionGesturesHandler/1}} ¤ JL 2
+    ◌ J {{f:jm_fireEvent_1__hO__xMotionGestureEvent/2}} JAL 9 ¤ J {{f:MotionGestureRecognizer__uget_motionGesturesHandler/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -164,7 +164,7 @@
   Jret
 )
 # jend
-# jfn MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII 4
+# jfn MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int 4
 (|2.2
   JLocals 10
   JS 6 JL 3
@@ -177,11 +177,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setCurrentPoint_1__hO/2}} JAL 6 ¤ JL 9
+    ◌ J {{f:jm_setCurrentPoint_1__hO__xGPoint/2}} JAL 6 ¤ JL 9
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 9 ¤ J {{f:MotionGestureRecognizer__uget_motionGesturesHandler/1}} ¤ JL 2
+    ◌ J {{f:jm_fireEvent_1__hO__xMotionGestureEvent/2}} JAL 9 ¤ J {{f:MotionGestureRecognizer__uget_motionGesturesHandler/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -193,7 +193,7 @@
   Jret
 )
 # jend
-# jfn MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII 4
+# jfn MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int 4
 (|2.2
   JLocals 18
   JS 6 JL 3
@@ -211,7 +211,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setP2_1__hO/2}} JAL 6 ¤ J {{f:MotionGestureRecognizer__uget_line/1}} ¤ JL 2
+    ◌ J {{f:jm_setP2_1__hO__xGPoint/2}} JAL 6 ¤ J {{f:MotionGestureRecognizer__uget_line/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -261,7 +261,7 @@
     ⨬(⨬(⨬(⨬(JS 14 J {{f:jgetf_DIAGONAL_UP_RIGHT/1}} ¤ JL 13|JS 14 J {{f:jgetf_DIAGONAL_DOWN_LEFT/1}} ¤ JL 13) > 0.0 J {{f:jm_getDeltaX_0/1}} ¤ J {{f:MotionGestureRecognizer__uget_line/1}} ¤ JL 2|⨬(JS 14 J {{f:jgetf_DIAGONAL_DOWN_RIGHT/1}} ¤ JL 13|JS 14 J {{f:jgetf_DIAGONAL_UP_LEFT/1}} ¤ JL 13) > 0.0 J {{f:jm_getDeltaX_0/1}} ¤ J {{f:MotionGestureRecognizer__uget_line/1}} ¤ JL 2) > 0.0 JL 10|⨬(JS 14 J {{f:jgetf_RIGHT/1}} ¤ JL 13|JS 14 J {{f:jgetf_LEFT/1}} ¤ JL 13) > 0.0 J {{f:jm_getDeltaX_0/1}} ¤ J {{f:MotionGestureRecognizer__uget_line/1}} ¤ JL 2) > ⊙(J {{f:Math__s_tan_1/1}} ¤ J {{f:Math__s_toRadians_1/1}} ¤ JL 16) JL 11|⨬(JS 14 J {{f:jgetf_DOWN/1}} ¤ JL 13|JS 14 J {{f:jgetf_UP/1}} ¤ JL 13) > 0.0 J {{f:jm_getDeltaY_0/1}} ¤ J {{f:MotionGestureRecognizer__uget_line/1}} ¤ JL 2) < ⊙(J {{f:Math__s_tan_1/1}} ¤ J {{f:Math__s_toRadians_1/1}} ¤ JL 15) JL 11
     ◌ J {{f:MotionGestureRecognizer__uset_previous/2}} JAL 6 ¤ JL 2
     ◌ J {{f:MotionGestureRecognizer__uset_intermediate/2}} JAL 6 ¤ JL 2
-    JS 17 J {{f:jm_getInstance_1__hO/2}} JAL 14 ¤ J {{f:MotionGestureRecognizer__uget_motionEventCircularPool/1}} ¤ JL 2
+    JS 17 J {{f:jm_getInstance_1__hO__xMotionGestureInput/2}} JAL 14 ¤ J {{f:MotionGestureRecognizer__uget_motionEventCircularPool/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -269,11 +269,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setCurrentPoint_1__hO/2}} JAL 6 ¤ JL 17
+    ◌ J {{f:jm_setCurrentPoint_1__hO__xGPoint/2}} JAL 6 ¤ JL 17
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 17 ¤ J {{f:MotionGestureRecognizer__uget_motionGesturesHandler/1}} ¤ JL 2
+    ◌ J {{f:jm_fireEvent_1__hO__xMotionGestureEvent/2}} JAL 17 ¤ J {{f:MotionGestureRecognizer__uget_motionGesturesHandler/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -285,7 +285,7 @@
   Jret
 )
 # jend
-# jfn MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII 4
+# jfn MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int 4
 (|2.2
   JLocals 10
   JS 6 JL 3
@@ -298,11 +298,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setCurrentPoint_1__hO/2}} JAL 6 ¤ JL 9
+    ◌ J {{f:jm_setCurrentPoint_1__hO__xGPoint/2}} JAL 6 ¤ JL 9
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 9 ¤ J {{f:MotionGestureRecognizer__uget_movedMotionGesturesHandler/1}} ¤ JL 2
+    ◌ J {{f:jm_fireEvent_1__hO__xMotionGestureEvent/2}} JAL 9 ¤ J {{f:MotionGestureRecognizer__uget_movedMotionGesturesHandler/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -314,7 +314,7 @@
   Jret
 )
 # jend
-# jfn MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII 4
+# jfn MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int 4
 (|2.2
   JLocals 12
   JS 6 JL 3
@@ -325,7 +325,7 @@
   ⨬(Jkeep|
     JS 10 J {{f:jgetf_NO_MOTION/1}} ¤ JL 9
     ⨬(⨬(Jkeep|JS 10 J {{f:jgetf_SCROLL_DOWN/1}} ¤ JL 9) < 0 JL 8|JS 10 J {{f:jgetf_SCROLL_UP/1}} ¤ JL 9) > 0 JL 8
-    JS 11 J {{f:jm_getInstance_1__hO/2}} JAL 10 ¤ J {{f:MotionGestureRecognizer__uget_motionEventCircularPool/1}} ¤ JL 2
+    JS 11 J {{f:jm_getInstance_1__hO__xMotionGestureInput/2}} JAL 10 ¤ J {{f:MotionGestureRecognizer__uget_motionEventCircularPool/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -333,11 +333,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setCurrentPoint_1__hO/2}} JAL 6 ¤ JL 11
+    ◌ J {{f:jm_setCurrentPoint_1__hO__xGPoint/2}} JAL 6 ¤ JL 11
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 11 ¤ J {{f:MotionGestureRecognizer__uget_scrolledMotionGesturesHandler/1}} ¤ JL 2
+    ◌ J {{f:jm_fireEvent_1__hO__xMotionGestureEvent/2}} JAL 11 ¤ J {{f:MotionGestureRecognizer__uget_scrolledMotionGesturesHandler/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

@@ -88,11 +88,11 @@
   Jret
 )
 # jend
-# jfn GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO 2
+# jfn GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  ◌ J {{f:WaypointInfoHudPaintable__m_updateMeasurement_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 5 J {{f:jm_getFont_0/1}} ¤ JL 4
@@ -148,11 +148,11 @@
   Jret
 )
 # jend
-# jfn GeologicalResourceInfoHudPaintable__m_paint_1__pO 2
+# jfn GeologicalResourceInfoHudPaintable__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:WaypointInfoHudPaintable__m_paint_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:WaypointInfoHudPaintable__m_paint_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_paint_2__hOU/3}} ⊂⊙(Ji + ⊙(J {{f:GeologicalResourceInfoHudPaintable__uget_fontHeight/1}} ¤ JL 2) J {{f:GeologicalResourceInfoHudPaintable__uget_y/1}} ¤ JL 2) JAL 4 ¤ J {{f:GeologicalResourceInfoHudPaintable__uget_keyvalueDrawString/1}} ¤ JL 2

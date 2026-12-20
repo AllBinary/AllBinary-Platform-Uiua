@@ -174,10 +174,10 @@
                 ⨬(
                   Jkeep
                 |
-                  ◌ J {{f:jm_remove_1__hO/2}} JAL 10 ¤ JL 5
+                  ◌ J {{f:jm_remove_1__hO__xConnection/2}} JAL 10 ¤ JL 5
                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                   ⨬(Jkeep|
-                    ◌ J {{f:jm_put_2__hSO/3}} JAL 5 JAL 4 ¤ J {{f:SqlConnectionPool__uget_connectionHashMap/1}} ¤ JL 2
+                    ◌ J {{f:jm_put_2__hSO__xString_BasicArrayList/3}} JAL 5 JAL 4 ¤ J {{f:SqlConnectionPool__uget_connectionHashMap/1}} ¤ JL 2
                     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                   ) JZ
                   ⨬(Jkeep|
@@ -319,7 +319,7 @@
   Jret
 )
 # jend
-# jfn SqlConnectionPool__m_add_2__pSO 3
+# jfn SqlConnectionPool__m_add_2__pSO__xString_Connection 3
 (|2.2
   JLocals 9
   JS 5 JL 3
@@ -340,11 +340,11 @@
         ) ˜= 0 JL 7
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} JAL 6 ¤ JL 7
+        ◌ J {{f:jm_add_1__hO__xConnection/2}} JAL 6 ¤ JL 7
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_put_2__hSO/3}} JAL 7 JAL 5 ¤ J {{f:SqlConnectionPool__uget_connectionHashMap/1}} ¤ JL 2
+        ◌ J {{f:jm_put_2__hSO__xString_BasicArrayList/3}} JAL 7 JAL 5 ¤ J {{f:SqlConnectionPool__uget_connectionHashMap/1}} ¤ JL 2
         JX
       ) JZ
     |
@@ -355,7 +355,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} JAL 6 ¤ JL 7
+        ◌ J {{f:jm_add_1__hO__xConnection/2}} JAL 6 ¤ JL 7
         JX
       ) JZ
     ) ˜= 0 J {{f:SqlConnectionPool__uget_connectionHashMap/1}} ¤ JL 2

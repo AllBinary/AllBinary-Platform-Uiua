@@ -104,7 +104,7 @@
   ◌ J {{f:DomSearchHelper__clinit/0}} []
   JS 4 JL 2
   JS 5 JL 3
-  JS 6 J {{f:DomSearchHelper__s_getNodeNoThrow_2__hSO/2}} JAL 5 ¤ JL 4
+  JS 6 J {{f:DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList/2}} JAL 5 ¤ JL 4
   JX
   ⨬(Jkeep|
     ⨬(
@@ -126,7 +126,7 @@
   ◌ J {{f:DomSearchHelper__clinit/0}} []
   JS 4 JL 2
   JS 5 JL 3
-  JS 6 J {{f:DomSearchHelper__s_getNode_2__hSO/2}} JAL 5 ¤ JL 4
+  JS 6 J {{f:DomSearchHelper__s_getNode_2__hSO__xString_NodeList/2}} JAL 5 ¤ JL 4
   JX
   ⨬(Jkeep|
     JR J {{f:jm_getChildNodes_0/1}} ¤ JL 6
@@ -143,7 +143,7 @@
   ◌ J {{f:DomSearchHelper__clinit/0}} []
   JS 4 JL 2
   JS 5 JL 3
-  JS 6 J {{f:DomSearchHelper__s_getAllNodesNoThrow_2__hSO/2}} JAL 5 ¤ JL 4
+  JS 6 J {{f:DomSearchHelper__s_getAllNodesNoThrow_2__hSO__xString_NodeList/2}} JAL 5 ¤ JL 4
   JX
   ⨬(Jkeep|
     ⨬(
@@ -186,7 +186,7 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_add_1__hO/2}} JAL 10 ¤ JL 6
+          ◌ J {{f:jm_add_1__hO__xNode/2}} JAL 10 ¤ JL 6
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} JAL 4 ¤ J {{f:jm_getNodeName_0/1}} ¤ JL 10
       ) JZ

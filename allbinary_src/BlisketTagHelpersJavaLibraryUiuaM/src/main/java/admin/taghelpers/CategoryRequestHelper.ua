@@ -176,12 +176,12 @@
           ⨬(
             Jkeep
           |
-            ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_30267f62f600045c}} JAL 2 ⊂⊙(J {{f:XmlDocumentHelper__s_toString_1__hO/1}} ¤ JL 10) ¤ J {{f:CategoryRequestHelper__uget_logUtil/1}} ¤ JL 2
+            ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_30267f62f600045c}} JAL 2 ⊂⊙(J {{f:XmlDocumentHelper__s_toString_1__hO__xDocument/1}} ¤ JL 10) ¤ J {{f:CategoryRequestHelper__uget_logUtil/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_TAGHELPER/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_setCategoryLoader_1__hO/2}} JAL 11 ¤ JL 2
+          ◌ J {{f:jm_setCategoryLoader_1__hO__xNode/2}} JAL 11 ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -193,7 +193,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:CategoryRequestHelper__uset_categoryInterface/2}} ⊂⊙(J {{f:jm_getRootInstanceFromNode_1__hO/2}} JAL 13 ¤ J {{f:StoreCategoryFactory__new_1/1}} ¤ J {{f:CategoryRequestHelper__uget_transformInfoInterface/1}} ¤ JL 2) ¤ JL 2
+          ◌ J {{f:CategoryRequestHelper__uset_categoryInterface/2}} ⊂⊙(J {{f:jm_getRootInstanceFromNode_1__hO__xNode/2}} JAL 13 ¤ J {{f:StoreCategoryFactory__new_1/1}} ¤ J {{f:CategoryRequestHelper__uget_transformInfoInterface/1}} ¤ JL 2) ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -227,7 +227,7 @@
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_TAGHELPER/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
             ⨬(Jkeep|
-              ◌ J {{f:CategoryRequestHelper__uset_childCategoryInterface/2}} ⊂⊙(J {{f:jm_getInstance_1__hO/2}} JAL 14 ¤ J {{f:StoreCategoryFactory__new_1/1}} ¤ J {{f:CategoryRequestHelper__uget_transformInfoInterface/1}} ¤ JL 2) ¤ JL 2
+              ◌ J {{f:CategoryRequestHelper__uset_childCategoryInterface/2}} ⊂⊙(J {{f:jm_getInstance_1__hO__xNode/2}} JAL 14 ¤ J {{f:StoreCategoryFactory__new_1/1}} ¤ J {{f:CategoryRequestHelper__uget_transformInfoInterface/1}} ¤ JL 2) ¤ JL 2
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
             ⨬(Jkeep|
@@ -273,7 +273,7 @@
   Jret
 )
 # jend
-# jfn CategoryRequestHelper__m_setCategoryLoader_1__pO 2
+# jfn CategoryRequestHelper__m_setCategoryLoader_1__pO__xNode 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -283,7 +283,7 @@
     ⨬(
       Jkeep
     |
-      JS 6 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 5
+      JS 6 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 5
       JX
       ⨬(Jkeep|
         ⨬(
@@ -309,7 +309,7 @@
             JX
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:CategoryRequestHelper__uset_categoryLoaderInterface/2}} ⊂⊙(J {{f:CategoryLoaderFactory__s_getInstance_1__hO/1}} ¤ JL 8) ¤ JL 2
+            ◌ J {{f:CategoryRequestHelper__uset_categoryLoaderInterface/2}} ⊂⊙(J {{f:CategoryLoaderFactory__s_getInstance_1__hO__xStoreCategoryFactory/1}} ¤ JL 8) ¤ JL 2
             JX
           ) JZ
         ) ≠ 0 JL 6
@@ -481,7 +481,7 @@
     JS 3 J {{f:jm_toXmlDoc_0/1}} ¤ J {{f:CategoryComponent__new_1/1}} ¤ J {{f:CategoryRequestHelper__uget_childCategoryInterface/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      JS 4 J {{f:XmlDocumentHelper__s_toString_1__hO/1}} ¤ JL 3
+      JS 4 J {{f:XmlDocumentHelper__s_toString_1__hO__xDocument/1}} ¤ JL 3
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

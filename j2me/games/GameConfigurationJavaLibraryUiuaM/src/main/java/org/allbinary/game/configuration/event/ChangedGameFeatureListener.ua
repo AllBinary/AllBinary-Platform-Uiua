@@ -89,11 +89,11 @@
   Jret
 )
 # jend
-# jfn ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO 2
+# jfn ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:ChangedGameFeatureListener__uget_list/1}} ¤ JL 2
+  JR J {{f:jm_contains_1__hO__xGameConfiguration/2}} JAL 4 ¤ J {{f:ChangedGameFeatureListener__uget_list/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ

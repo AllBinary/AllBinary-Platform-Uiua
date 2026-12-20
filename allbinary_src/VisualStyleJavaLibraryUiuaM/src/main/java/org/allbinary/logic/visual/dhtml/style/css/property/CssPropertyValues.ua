@@ -116,7 +116,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 12 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 11
+        JS 12 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 11
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -132,7 +132,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 14 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 13
+        JS 14 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 13
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -264,7 +264,7 @@
   Jret
 )
 # jend
-# jfn CssPropertyValues__m_toXmlNode_1__pO 2
+# jfn CssPropertyValues__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 6
   JS 4 JL 3

@@ -76,7 +76,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_init_1__hO/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_init_1__hO__xGenericProfileActionsJPanel/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -116,7 +116,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_init_1__hO/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:jm_init_1__hO__xGenericProfileActionsJPanel/2}} JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -156,11 +156,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_init_1__hO/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:jm_init_1__hO__xGenericProfileActionsJPanel/2}} JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_fileInit_1__hO/2}} JAL 7 ¤ JL 2
+    ◌ J {{f:jm_fileInit_1__hO__xFileInputStream/2}} JAL 7 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -182,18 +182,18 @@
   Jret
 )
 # jend
-# jfn GenericProfileActions__m_init_1__pO 2
+# jfn GenericProfileActions__m_init_1__pO__xGenericProfileActionsJPanel 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_setGenericProfileActionsJPanel_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_setGenericProfileActionsJPanel_1__hO__xGenericProfileActionsJPanel/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:GenericProfileActions__uset_actionsDefaultListModelHelper/2}} ⊂⊙(J {{f:DefaultListModelHelper__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setHashMap_1__hO/2}} ⊂⊙(J {{f:HashMap__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setHashMap_1__hO__xHashMap/2}} ⊂⊙(J {{f:HashMap__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -246,7 +246,7 @@
       JS 4 J {{f:FileInputStream__new_1/1}} ¤ JL 3
       JX
       ⨬(Jkeep|
-        ◌ J {{f:jm_fileInit_1__hO/2}} JAL 4 ¤ JL 2
+        ◌ J {{f:jm_fileInit_1__hO__xFileInputStream/2}} JAL 4 ¤ JL 2
         JX
       ) JZ
     ) ≠0 J {{f:jm_isFile_0/1}} ¤ JL 3
@@ -257,14 +257,14 @@
   Jret
 )
 # jend
-# jfn GenericProfileActions__m_fileInit_1__pO 2
+# jfn GenericProfileActions__m_fileInit_1__pO__xFileInputStream 2
 (|2.2
   JLocals 15
   JS 4 JL 3
   JS 5 J {{f:jr_newArray/1}} ¤ 100000
   JX
   ⨬(Jkeep|
-    JS 6 J {{f:jm_read_1__hA/2}} JAL 5 ¤ JL 4
+    JS 6 J {{f:jm_read_1__hA__xbyteA/2}} JAL 5 ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
@@ -307,7 +307,7 @@
           ◌ J {{f:jthrow/1}} ¤ J {{f:Exception__new_1/1}} ¤ J {{f:jr_concat/2}} ˜⊂{{l:jls_ecf23e197836945b}} ¤ J {{f:GenericProfileActionData__sget_NAME/0}} []
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         |
-          ◌ J {{f:jm_initActions_1__hO/2}} JAL 14 ¤ JL 2
+          ◌ J {{f:jm_initActions_1__hO__xNodeList/2}} JAL 14 ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) ≠ 0 JL 14
       ) JZ
@@ -330,7 +330,7 @@
   Jret
 )
 # jend
-# jfn GenericProfileActions__m_initActions_1__pO 2
+# jfn GenericProfileActions__m_initActions_1__pO__xNodeList 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -352,7 +352,7 @@
         JS 8 J {{f:GenericProfileAction__new_2/2}} JAL 7 ¤ J {{f:jm_getGenericProfileActionJPanel_0/1}} ¤ J {{f:jm_getGenericProfileActionsJPanel_0/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
-          ◌ J {{f:jm_put_2__hSO/3}} JAL 8 ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 8) ¤ J {{f:jm_getHashMap_0/1}} ¤ JL 2
+          ◌ J {{f:jm_put_2__hSO__xString_GenericProfileAction/3}} JAL 8 ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 8) ¤ J {{f:jm_getHashMap_0/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -399,7 +399,7 @@
   JS 5 J {{f:GenericProfileAction__new_1/1}} ¤ JL 4
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_put_2__hSO/3}} JAL 5 ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 5) ¤ J {{f:jm_getHashMap_0/1}} ¤ JL 2
+    ◌ J {{f:jm_put_2__hSO__xString_GenericProfileAction/3}} JAL 5 ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 5) ¤ J {{f:jm_getHashMap_0/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -462,7 +462,7 @@
   Jret
 )
 # jend
-# jfn GenericProfileActions__m_toXmlNode_1__pO 2
+# jfn GenericProfileActions__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 13
   JS 4 JL 3
@@ -493,7 +493,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ JL 12) ¤ JL 5
+        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ JL 12) ¤ JL 5
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -516,11 +516,11 @@
   JS 3 J {{f:DomDocumentHelper__s_create_0/0}} []
   JX
   ⨬(Jkeep|
-    JS 4 J {{f:jm_toXmlNode_1__hO/2}} JAL 3 ¤ JL 2
+    JS 4 J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 3 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 4 ¤ JL 3
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 4 ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|
@@ -542,7 +542,7 @@
   Jret
 )
 # jend
-# jfn GenericProfileActions__m_setGenericProfileActionsJPanel_1__pO 2
+# jfn GenericProfileActions__m_setGenericProfileActionsJPanel_1__pO__xGenericProfileActionsJPanel 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -561,7 +561,7 @@
   Jret
 )
 # jend
-# jfn GenericProfileActions__m_setHashMap_1__pO 2
+# jfn GenericProfileActions__m_setHashMap_1__pO__xHashMap 2
 (|2.2
   JLocals 5
   JS 4 JL 3

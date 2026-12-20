@@ -101,7 +101,7 @@
   Jret
 )
 # jend
-# jfn MIDPUtil__m_createImageFromByteArray_3__pAII 4
+# jfn MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -114,7 +114,7 @@
   Jret
 )
 # jend
-# jfn MIDPUtil__m_createImageFromInputStream_1__pO 2
+# jfn MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -125,7 +125,7 @@
   Jret
 )
 # jend
-# jfn MIDPUtil__m_createPlayerFromInputStream_2__pOS 3
+# jfn MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -137,7 +137,7 @@
   Jret
 )
 # jend
-# jfn MIDPUtil__m_appendItem_2__pOO 3
+# jfn MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem 3
 (|2.2
   JLocals 7
   JS 5 JL 3

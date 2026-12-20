@@ -48,7 +48,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:GenericProfile__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setName_1__hS/2}} ⊂⊙(J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 4) ¤ JL 2
+    ◌ J {{f:jm_setName_1__hS/2}} ⊂⊙(J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -78,14 +78,14 @@
         ⨬(
           Jkeep
         |
-          JS 9 J {{f:GenericProfileDataWorkerType__s_getInstance_1__hO/1}} ¤ JL 8
+          JS 9 J {{f:GenericProfileDataWorkerType__s_getInstance_1__hO__xNode/1}} ¤ JL 8
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
             ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_2df6bd72b229b6d4}} JAL 2 ⊂⊙(J {{f:jr_concat/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 9) ¤ {{l:jls_f757c29dedc478d8}}) ¤ J {{f:GenericProfile__uget_logUtil/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_add_1__hO/2}} JAL 9 ¤ J {{f:GenericProfile__uget_vector/1}} ¤ JL 2
+            ◌ J {{f:jm_add_1__hO__xGenericProfileDataWorkerType/2}} JAL 9 ¤ J {{f:GenericProfile__uget_vector/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:GenericProfileDataWorkerData__sget_NAME/0}} []) ¤ J {{f:jm_getNodeName_0/1}} ¤ JL 8
@@ -158,27 +158,27 @@
   Jret
 )
 # jend
-# jfn GenericProfile__m_add_1__pO 2
+# jfn GenericProfile__m_add_1__pO__xGenericProfileDataWorkerType 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ⨬(
     Jkeep
   |
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:GenericProfile__uget_vector/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xGenericProfileDataWorkerType/2}} JAL 4 ¤ J {{f:GenericProfile__uget_vector/1}} ¤ JL 2
     JX
-  ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:GenericProfile__uget_vector/1}} ¤ JL 2
+  ) ˜=0 J {{f:jm_contains_1__hO__xGenericProfileDataWorkerType/2}} JAL 4 ¤ J {{f:GenericProfile__uget_vector/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn GenericProfile__m_remove_1__pO 2
+# jfn GenericProfile__m_remove_1__pO__xGenericProfileDataWorkerType 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:GenericProfile__uget_vector/1}} ¤ JL 2
+  ◌ J {{f:jm_remove_1__hO__xGenericProfileDataWorkerType/2}} JAL 4 ¤ J {{f:GenericProfile__uget_vector/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -186,11 +186,11 @@
   Jret
 )
 # jend
-# jfn GenericProfile__m_toXmlNode_1__pO 2
+# jfn GenericProfile__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 10
   JS 4 JL 3
-  JS 5 J {{f:ModDomHelper__s_createTextNode_3__hOSS/3}} ⊂⊙(J {{f:GenericProfile__uget_name/1}} ¤ JL 2) ⊂⊙(J {{f:GenericProfileData__sget_NAME/0}} []) ¤ JL 4
+  JS 5 J {{f:ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String/3}} ⊂⊙(J {{f:GenericProfile__uget_name/1}} ¤ JL 2) ⊂⊙(J {{f:GenericProfileData__sget_NAME/0}} []) ¤ JL 4
   JX
   ⨬(Jkeep|
     JS 6 J {{f:jm_size_0/1}} ¤ J {{f:GenericProfile__uget_vector/1}} ¤ JL 2
@@ -208,7 +208,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ JL 9) ¤ JL 5
+        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ JL 9) ¤ JL 5
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -254,7 +254,7 @@
   Jret
 )
 # jend
-# jfn GenericProfile__m_setGenericProfileActions_1__pO 2
+# jfn GenericProfile__m_setGenericProfileActions_1__pO__xGenericProfileActions 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -84,7 +84,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_PROCESS_INPUT/1}} ¤ J {{f:GameInputStrings__s_getInstance_0/0}} []) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 5 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_a4f2ceaccb466e7b}} ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:DemoCanvasBasicStartInputProcessor__uget_logUtil/1}} ¤ JL 2
+        ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_PROCESS_INPUT/1}} ¤ J {{f:GameInputStrings__s_getInstance_0/0}} []) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xGameKeyEvent/2}} JAL 5 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_a4f2ceaccb466e7b}} ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:DemoCanvasBasicStartInputProcessor__uget_logUtil/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

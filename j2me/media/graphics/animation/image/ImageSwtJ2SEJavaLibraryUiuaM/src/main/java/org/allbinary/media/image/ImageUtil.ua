@@ -141,7 +141,7 @@
   JS 7 J {{f:jm_getDisplay_0/1}} ¤ J {{f:BareMain__sget_shell/0}} []
   JX
   ⨬(Jkeep|
-    JR J {{f:Image__new_3/3}} JAL 6 JAL 5 ¤ JL 7
+    JR J {{f:SwtGraphicsImage__new_3/3}} JAL 6 JAL 5 ¤ JL 7
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -149,7 +149,7 @@
   Jret
 )
 # jend
-# jfn ImageUtil__m_createBufferedImage_3__pAIZ 4
+# jfn ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean 4
 (|2.2
   JLocals 17
   JS 6 JL 3
@@ -178,7 +178,7 @@
       ⨬(Jkeep|
         JS 15 J {{f:jidiv/2}} ˜⊂100 ¤ Ji ˜JrImul JLa 7 J {{f:jgetf_width/1}} ¤ JL 12
         JS 16 J {{f:jidiv/2}} ˜⊂100 ¤ Ji ˜JrImul JLa 7 J {{f:jgetf_height/1}} ¤ JL 12
-        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createBufferedImage5_4__hOIIZ/5}} JAL 8 JAL 16 JAL 15 JAL 11 ¤ JL 2) JAL 13 ¤ JL 10
+        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean/5}} JAL 8 JAL 16 JAL 15 JAL 11 ¤ JL 2) JAL 13 ¤ JL 10
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -195,7 +195,7 @@
   Jret
 )
 # jend
-# jfn ImageUtil__m_createBufferedImage2_3__pADZ 4
+# jfn ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean 4
 (|2.2
   JLocals 17
   JS 6 JL 3
@@ -224,7 +224,7 @@
       ⨬(Jkeep|
         JS 15 JrDtoi JrFloat × ⊙(JL 7) JrFloat J {{f:jgetf_width/1}} ¤ JL 12
         JS 16 JrDtoi JrFloat × ⊙(JL 7) JrFloat J {{f:jgetf_height/1}} ¤ JL 12
-        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createBufferedImage5_4__hOIIZ/5}} JAL 8 JAL 16 JAL 15 JAL 11 ¤ JL 2) JAL 13 ¤ JL 10
+        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean/5}} JAL 8 JAL 16 JAL 15 JAL 11 ¤ JL 2) JAL 13 ¤ JL 10
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -241,7 +241,7 @@
   Jret
 )
 # jend
-# jfn ImageUtil__m_createBufferedImage3_4__pAIIZ 5
+# jfn ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean 5
 (|2.2
   JLocals 15
   JS 7 JL 3
@@ -276,34 +276,34 @@
   Jret
 )
 # jend
-# jfn ImageUtil__m_createBufferedImage4_3__pOII 4
+# jfn ImageUtil__m_createBufferedImage4_3__pOII__xSwtGraphicsImage_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  JR J {{f:jm_createBufferedImage5_4__hOIIZ/5}} ˜⊂1 JAL 8 JAL 7 JAL 6 ¤ JL 2
+  JR J {{f:jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean/5}} ˜⊂1 JAL 8 JAL 7 JAL 6 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ImageUtil__m_createBufferedImage5_4__pOIIZ 5
+# jfn ImageUtil__m_createBufferedImage5_4__pOIIZ__xSwtGraphicsImage_int_int_boolean 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  JR J {{f:jm_createBufferedImage6_5__hOIIZZ/6}} ˜⊂0 JAL 10 JAL 9 JAL 8 JAL 7 ¤ JL 2
+  JR J {{f:jm_createBufferedImage6_5__hOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean/6}} ˜⊂0 JAL 10 JAL 9 JAL 8 JAL 7 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ImageUtil__m_createBufferedImage6_5__pOIIZZ 6
+# jfn ImageUtil__m_createBufferedImage6_5__pOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean 6
 (|2.2
   JLocals 27
   JS 8 JL 3
@@ -344,7 +344,7 @@
     ) × ⊙(≠0 JL 12) ˜=0 JL 11
   ) JZ
   ⨬(Jkeep|
-    JS 24 J {{f:Image__new_3/3}} JAL 10 JAL 9 ¤ J {{f:jm_getDisplay_0/1}} ¤ J {{f:BareMain__sget_shell/0}} []
+    JS 24 J {{f:SwtGraphicsImage__new_3/3}} JAL 10 JAL 9 ¤ J {{f:jm_getDisplay_0/1}} ¤ J {{f:BareMain__sget_shell/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -364,7 +364,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setTransform_1__hO/2}} JAL 26 ¤ JL 25
+    ◌ J {{f:jm_setTransform_1__hO__xTransform/2}} JAL 26 ¤ JL 25
     JX
   ) JZ
   ⨬(Jkeep|
@@ -376,7 +376,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_drawImage_9__hOIIUIIIII/10}} JAL 10 JAL 9 ˜⊂0 ˜⊂0 ⊂⊙(J {{f:jgetf_height/1}} ¤ J {{f:jm_getBounds_0/1}} ¤ JL 8) ⊂⊙(J {{f:jgetf_width/1}} ¤ J {{f:jm_getBounds_0/1}} ¤ JL 8) ˜⊂0 ˜⊂0 JAL 8 ¤ JL 25
+    ◌ J {{f:jm_drawImage_9__hOIIUUIIII/10}} JAL 10 JAL 9 ˜⊂0 ˜⊂0 ⊂⊙(J {{f:jgetf_height/1}} ¤ J {{f:jm_getBounds_0/1}} ¤ JL 8) ⊂⊙(J {{f:jgetf_width/1}} ¤ J {{f:jm_getBounds_0/1}} ¤ JL 8) ˜⊂0 ˜⊂0 JAL 8 ¤ JL 25
     JX
   ) JZ
   ⨬(Jkeep|
@@ -392,7 +392,7 @@
   Jret
 )
 # jend
-# jfn ImageUtil__m_drawTransformedImage_6__pOOIIII 7
+# jfn ImageUtil__m_drawTransformedImage_6__pOOIIII__xSwtGraphicsImage_Composite_int_int_int_int 7
 (|2.2
   JLocals 16
   JS 9 JL 3
@@ -401,10 +401,10 @@
   JS 12 JL 6
   JS 13 JL 7
   JS 14 JL 8
-  JS 15 J {{f:Canvas__new_2/2}} ⊂⊙(J {{f:SWT__sget_NONE/0}} []) ¤ JL 10
+  JS 15 J {{f:SwtWidgetsCanvas__new_2/2}} ⊂⊙(J {{f:SWT__sget_NONE/0}} []) ¤ JL 10
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_addPaintListener_1__hO/2}} ⊂⊙(J {{f:ImageUtil_1__new_6/6}} JAL 14 JAL 13 JAL 9 JAL 12 JAL 11 ¤ JL 2) ¤ JL 15
+    ◌ J {{f:jm_addPaintListener_1__hO__xPaintListener/2}} ⊂⊙(J {{f:ImageUtil_1__new_6/6}} JAL 14 JAL 13 JAL 9 JAL 12 JAL 11 ¤ JL 2) ¤ JL 15
     JX
   ) JZ
   ⨬(Jkeep|
@@ -416,7 +416,7 @@
   Jret
 )
 # jend
-# jfn ImageUtil__m_toString_1__pO 2
+# jfn ImageUtil__m_toString_1__pO__xSwtGraphicsImage 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -506,7 +506,7 @@
   Jret
 )
 # jend
-# jfn ImageUtil_1__m_paintControl_1__pO 2
+# jfn ImageUtil_1__m_paintControl_1__pO__xPaintEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -526,7 +526,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_drawImage_9__hOIIUIIIII/10}} ⊂⊙(J {{f:ImageUtil_1__uget_c_height/1}} ¤ JL 2) ⊂⊙(J {{f:ImageUtil_1__uget_c_width/1}} ¤ JL 2) ˜⊂0 ˜⊂0 ⊂⊙(J {{f:jgetf_height/1}} ¤ J {{f:jm_getBounds_0/1}} ¤ J {{f:ImageUtil_1__uget_c_image/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_width/1}} ¤ J {{f:jm_getBounds_0/1}} ¤ J {{f:ImageUtil_1__uget_c_image/1}} ¤ JL 2) ˜⊂0 ˜⊂0 ⊂⊙(J {{f:ImageUtil_1__uget_c_image/1}} ¤ JL 2) ¤ JL 5
+    ◌ J {{f:jm_drawImage_9__hOIIUUIIII/10}} ⊂⊙(J {{f:ImageUtil_1__uget_c_height/1}} ¤ JL 2) ⊂⊙(J {{f:ImageUtil_1__uget_c_width/1}} ¤ JL 2) ˜⊂0 ˜⊂0 ⊂⊙(J {{f:jgetf_height/1}} ¤ J {{f:jm_getBounds_0/1}} ¤ J {{f:ImageUtil_1__uget_c_image/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_width/1}} ¤ J {{f:jm_getBounds_0/1}} ¤ J {{f:ImageUtil_1__uget_c_image/1}} ¤ JL 2) ˜⊂0 ˜⊂0 ⊂⊙(J {{f:ImageUtil_1__uget_c_image/1}} ¤ JL 2) ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|

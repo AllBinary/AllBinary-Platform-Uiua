@@ -145,11 +145,11 @@
   Jret
 )
 # jend
-# jfn MyRandomFactory__m_shuffle_1__pA 2
+# jfn MyRandomFactory__m_shuffle_1__pA__xintA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_shuffleTotal_2__hAI/3}} ⊂⊙(Ji ˜JrImul 7 J {{f:jr_alen/1}} ¤ JL 4) JAL 4 ¤ JL 2
+  ◌ J {{f:jm_shuffleTotal_2__hAI__xintA_int/3}} ⊂⊙(Ji ˜JrImul 7 J {{f:jr_alen/1}} ¤ JL 4) JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -157,7 +157,7 @@
   Jret
 )
 # jend
-# jfn MyRandomFactory__m_shuffleTotal_2__pAI 3
+# jfn MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int 3
 (|2.2
   JLocals 13
   JS 5 JL 3
@@ -202,12 +202,12 @@
   Jret
 )
 # jend
-# jfn MyRandomFactory__m_shuffle2_2__pAA 3
+# jfn MyRandomFactory__m_shuffle2_2__pAA__xintA_intA 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_shuffle2Total_3__hAAI/4}} ⊂⊙(Ji ˜JrImul 7 J {{f:jr_alen/1}} ¤ JL 5) JAL 6 JAL 5 ¤ JL 2
+  ◌ J {{f:jm_shuffle2Total_3__hAAI__xintA_intA_int/4}} ⊂⊙(Ji ˜JrImul 7 J {{f:jr_alen/1}} ¤ JL 5) JAL 6 JAL 5 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -215,7 +215,7 @@
   Jret
 )
 # jend
-# jfn MyRandomFactory__m_shuffle2Total_3__pAAI 4
+# jfn MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int 4
 (|2.2
   JLocals 16
   JS 6 JL 3
@@ -344,7 +344,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_shuffle2_2__hAA/3}} JAL 11 JAL 10 ¤ JL 4
+    ◌ J {{f:jm_shuffle2_2__hAA__xintA_intA/3}} JAL 11 JAL 10 ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|

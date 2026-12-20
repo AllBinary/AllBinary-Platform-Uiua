@@ -148,7 +148,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_appendboolean_1__hO/2}} JAL 3 ¤ JL 4
+          ◌ J {{f:jm_appendboolean_1__hO__xBoolean/2}} JAL 3 ¤ JL 4
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -247,7 +247,7 @@
   Jret
 )
 # jend
-# jfn TitleNotRequiredValidation__m_toValidationInfoNode_1__pO 2
+# jfn TitleNotRequiredValidation__m_toValidationInfoNode_1__pO__xDocument 2
 (|2.2
   JLocals 5
   JS 4 JL 3

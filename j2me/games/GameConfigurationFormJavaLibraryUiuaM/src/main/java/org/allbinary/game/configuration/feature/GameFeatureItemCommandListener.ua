@@ -67,7 +67,7 @@
   Jret
 )
 # jend
-# jfn GameFeatureItemCommandListener__m_commandAction_2__pOO 3
+# jfn GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem 3
 (|2.2
   JLocals 10
   JS 5 JL 3

@@ -115,7 +115,7 @@
   Jret
 )
 # jend
-# jfn ImageSwtRotationUtil__m_getRotatedImage_2__pOI 3
+# jfn ImageSwtRotationUtil__m_getRotatedImage_2__pOI__xSwtGraphicsImage_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -138,7 +138,7 @@
   Jret
 )
 # jend
-# jfn ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD 5
+# jfn ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD__xSwtGraphicsImage_SwtGraphicsImage_GC_float 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -163,35 +163,35 @@
   Jret
 )
 # jend
-# jfn ImageSwtRotationUtil__m_rotateImage_4__pOOOI 5
+# jfn ImageSwtRotationUtil__m_rotateImage_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  JR J {{f:jm_getRotatedImage2_4__hOOOI/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ JL 2
+  JR J {{f:jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI 5
+# jfn ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  JR J {{f:jm_getRotatedImage2_4__hOOOI/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ JL 2
+  JR J {{f:jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ImageSwtRotationUtil__m_getRotatedImages_3__pOII 4
+# jfn ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int 4
 (|2.2
   JLocals 14
   JS 6 JL 3
@@ -210,7 +210,7 @@
       ⨬(Jkeep|JBK) ¬ < JLa 11 JL 12
       ⨬(Jkeep|
         JS 10 Ji ˜JrImul JLa 12 J {{f:jidiv/2}} JAL 11 ¤ JL 8
-        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_getRotatedImage_2__hOI/3}} JAL 10 JAL 6 ¤ JL 2) JAL 12 ¤ JL 9
+        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int/3}} JAL 10 JAL 6 ¤ JL 2) JAL 12 ¤ JL 9
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -227,7 +227,7 @@
   Jret
 )
 # jend
-# jfn ImageSwtRotationUtil__m_createSpriteImage_1__pA 2
+# jfn ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA 2
 (|2.2
   JLocals 17
   JS 4 JL 3

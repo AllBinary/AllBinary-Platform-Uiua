@@ -82,7 +82,7 @@
   Jret
 )
 # jend
-# jfn BaseServiceReference__m_compareTo_1__pO 2
+# jfn BaseServiceReference__m_compareTo_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn ScreenRepaintProcessorFactory__m_create_1__pO 2
+# jfn ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable 2
 (|2.2
   JLocals 5
   JS 4 JL 3

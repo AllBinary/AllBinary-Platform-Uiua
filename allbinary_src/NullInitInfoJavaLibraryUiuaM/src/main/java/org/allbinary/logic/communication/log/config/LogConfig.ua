@@ -82,7 +82,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 6 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 5
+    JS 6 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
@@ -98,7 +98,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:LogConfig__uset_name/2}} ⊂⊙(J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 8) ¤ JL 2
+    ◌ J {{f:LogConfig__uset_name/2}} ⊂⊙(J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 8) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -106,7 +106,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:LogConfig__uset_description/2}} ⊂⊙(J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 9) ¤ JL 2
+    ◌ J {{f:LogConfig__uset_description/2}} ⊂⊙(J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 9) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -114,7 +114,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:LogConfig__uset_fileName/2}} ⊂⊙(J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 10) ¤ JL 2
+    ◌ J {{f:LogConfig__uset_fileName/2}} ⊂⊙(J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 10) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

@@ -44,7 +44,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:HealLayerCircularStaticPool__initFields/1}} ¤ JL 2
-    ◌ J {{f:AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI/3}} JAL 6 JAL 5 ¤ JL 2
+    ◌ J {{f:AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int/3}} JAL 6 JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -66,7 +66,7 @@
   Jret
 )
 # jend
-# jfn HealLayerCircularStaticPool__m_visit_1__pO 2
+# jfn HealLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -78,7 +78,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_visit_1__hO/2}} JAL 7 ¤ JL 5
+    ◌ J {{f:jm_visit_1__hO__xHealthInterface/2}} JAL 7 ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|

@@ -126,7 +126,7 @@
   Jret
 )
 # jend
-# jfn CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO 3
+# jfn CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -203,11 +203,11 @@
   Jret
 )
 # jend
-# jfn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO 2
+# jfn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_appendTouchButtonInput_2__hSO/3}} JAL 4 ⊂⊙(J {{f:CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED/1}} ¤ JL 2) ¤ JL 2
+  ◌ J {{f:jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput/3}} JAL 4 ⊂⊙(J {{f:CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED/1}} ¤ JL 2) ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -215,11 +215,11 @@
   Jret
 )
 # jend
-# jfn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO 2
+# jfn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_appendTouchButtonInput_2__hSO/3}} JAL 4 ⊂⊙(J {{f:CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2/1}} ¤ JL 2) ¤ JL 2
+  ◌ J {{f:jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput/3}} JAL 4 ⊂⊙(J {{f:CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2/1}} ¤ JL 2) ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -227,11 +227,11 @@
   Jret
 )
 # jend
-# jfn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO 2
+# jfn CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_appendTouchButtonInput_2__hSO/3}} JAL 4 ⊂⊙(J {{f:CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED/1}} ¤ JL 2) ¤ JL 2
+  ◌ J {{f:jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput/3}} JAL 4 ⊂⊙(J {{f:CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED/1}} ¤ JL 2) ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -239,11 +239,11 @@
   Jret
 )
 # jend
-# jfn CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO 2
+# jfn CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_appendTouchButtonInput_2__hSO/3}} JAL 4 ⊂⊙(J {{f:CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED/1}} ¤ JL 2) ¤ JL 2
+  ◌ J {{f:jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput/3}} JAL 4 ⊂⊙(J {{f:CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED/1}} ¤ JL 2) ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -251,11 +251,11 @@
   Jret
 )
 # jend
-# jfn CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO 2
+# jfn CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_appendTouchButtonInput_2__hSO/3}} JAL 4 ⊂⊙(J {{f:CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED/1}} ¤ JL 2) ¤ JL 2
+  ◌ J {{f:jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput/3}} JAL 4 ⊂⊙(J {{f:CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED/1}} ¤ JL 2) ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -286,11 +286,11 @@
   Jret
 )
 # jend
-# jfn CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO 2
+# jfn CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  JS 5 J {{f:CurrentlyPressedTouchButtonSingleton__m_remove_1__hO/2}} JAL 4 ¤ JL 2
+  JS 5 J {{f:CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:CurrentlyPressedTouchButtonSingletonDebug__uset_listString/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:CurrentlyPressedTouchButtonSingletonDebug__uget_list/1}} ¤ JL 2) ¤ JL 2
@@ -309,11 +309,11 @@
   Jret
 )
 # jend
-# jfn CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO 2
+# jfn CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:CurrentlyPressedTouchButtonSingleton__m_add_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:CurrentlyPressedTouchButtonSingletonDebug__uset_listString/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:CurrentlyPressedTouchButtonSingletonDebug__uget_list/1}} ¤ JL 2) ¤ JL 2

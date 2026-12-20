@@ -71,11 +71,11 @@
   JS 3 J {{f:AbFileLocalInputStream__new_1/1}} ¤ J {{f:AbFile__s_createAbFileFromAbPath_1__hO/1}} ¤ J {{f:SimpleTransform__uget_xsltFilePath/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JS 4 J {{f:DomDocumentHelper__s_create_1__hO/1}} ¤ J {{f:AbFileLocalInputStream__new_1/1}} ¤ J {{f:AbFile__s_createAbFileFromAbPath_1__hO/1}} ¤ J {{f:SimpleTransform__uget_dataFilePath/1}} ¤ JL 2
+    JS 4 J {{f:DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream/1}} ¤ J {{f:AbFileLocalInputStream__new_1/1}} ¤ J {{f:AbFile__s_createAbFileFromAbPath_1__hO/1}} ¤ J {{f:SimpleTransform__uget_dataFilePath/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 5 J {{f:jm_translate_2__hOO/3}} ⊂⊙(J {{f:StreamSource__new_1/1}} ¤ J {{f:StringBufferInputStream__new_1/1}} ¤ J {{f:XmlDocumentHelper__s_toString_1__hO/1}} ¤ JL 4) ⊂⊙(J {{f:StreamSource__new_1/1}} ¤ JL 3) ¤ J {{f:XslHelper__s_getInstance_0/0}} []
+    JS 5 J {{f:jm_translate_2__hOO__xStreamSource_StreamSource/3}} ⊂⊙(J {{f:StreamSource__new_1/1}} ¤ J {{f:StringBufferInputStream__new_1/1}} ¤ J {{f:XmlDocumentHelper__s_toString_1__hO__xDocument/1}} ¤ JL 4) ⊂⊙(J {{f:StreamSource__new_1/1}} ¤ JL 3) ¤ J {{f:XslHelper__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|

@@ -41,7 +41,7 @@
   JLocals 4
   ◌ J {{f:AbFileOutputStream__clinit/0}} []
   JS 3 JL 2
-  JR J {{f:AbFileOutputStream__new_1/1}} ¤ J {{f:FileOutputStream__new_1/1}} ¤ J {{f:AbFileNativeUtil__s_get_1__hO/1}} ¤ JL 3
+  JR J {{f:AbFileOutputStream__new_1/1}} ¤ J {{f:FileOutputStream__new_1/1}} ¤ J {{f:AbFileNativeUtil__s_get_1__hO__xAbFile/1}} ¤ JL 3
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -134,11 +134,11 @@
   Jret
 )
 # jend
-# jfn AbFileOutputStream__m_write_1__pA 2
+# jfn AbFileOutputStream__m_write_1__pA__xbyteA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_write_1__hA/2}} JAL 4 ¤ J {{f:AbFileOutputStream__uget_fileOutputStream/1}} ¤ JL 2
+  ◌ J {{f:jm_write_1__hA__xbyteA/2}} JAL 4 ¤ J {{f:AbFileOutputStream__uget_fileOutputStream/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -146,13 +146,13 @@
   Jret
 )
 # jend
-# jfn AbFileOutputStream__m_write_3__pAII 4
+# jfn AbFileOutputStream__m_write_3__pAII__xbyteA_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_write_3__hAII/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:AbFileOutputStream__uget_fileOutputStream/1}} ¤ JL 2
+  ◌ J {{f:jm_write_3__hAII__xbyteA_int_int/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:AbFileOutputStream__uget_fileOutputStream/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

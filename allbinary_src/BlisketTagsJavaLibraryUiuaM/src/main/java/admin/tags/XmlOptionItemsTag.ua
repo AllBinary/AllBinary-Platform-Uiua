@@ -42,11 +42,11 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:XmlOptionItemsTag__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setTagHelperFactory_1__hO/2}} ⊂⊙(J {{f:XmlOptionItemsHelperFactory__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setTagHelperFactory_1__hO__xXmlOptionItemsHelperFactory/2}} ⊂⊙(J {{f:XmlOptionItemsHelperFactory__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setTagRequestHelperFactory_1__hO/2}} ⊂⊙(J {{f:XmlOptionItemsRequestHelperFactory__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setTagRequestHelperFactory_1__hO__xXmlOptionItemsRequestHelperFactory/2}} ⊂⊙(J {{f:XmlOptionItemsRequestHelperFactory__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

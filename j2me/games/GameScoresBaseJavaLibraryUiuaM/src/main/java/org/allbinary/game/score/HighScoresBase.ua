@@ -65,7 +65,7 @@
   Jret
 )
 # jend
-# jfn HighScoresBase__m_fetchHighScores_2__pOO 3
+# jfn HighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -78,7 +78,7 @@
   Jret
 )
 # jend
-# jfn HighScoresBase__m_fetchHighScoresPreload_3__pOOZ 4
+# jfn HighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean 4
 (|2.2
   JLocals 9
   JS 6 JL 3

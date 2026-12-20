@@ -97,7 +97,7 @@
   Jret
 )
 # jend
-# jfn WaypointBehaviorBase__m_processTick_1__pO 2
+# jfn WaypointBehaviorBase__m_processTick_1__pO__xAllBinaryLayerManager 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -125,7 +125,7 @@
   Jret
 )
 # jend
-# jfn WaypointBehaviorBase__m_setWaypoint_1__pO 2
+# jfn WaypointBehaviorBase__m_setWaypoint_1__pO__xWaypointBase 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -166,7 +166,7 @@
   Jret
 )
 # jend
-# jfn WaypointBehaviorBase__m_isInSensorRange_2__pOI 3
+# jfn WaypointBehaviorBase__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -266,7 +266,7 @@
   Jret
 )
 # jend
-# jfn WaypointBehaviorBase__m_setWaypointPathsList_1__pO 2
+# jfn WaypointBehaviorBase__m_setWaypointPathsList_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -289,7 +289,7 @@
   Jret
 )
 # jend
-# jfn WaypointBehaviorBase__m_setTarget_1__pO 2
+# jfn WaypointBehaviorBase__m_setTarget_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -301,7 +301,7 @@
   Jret
 )
 # jend
-# jfn WaypointBehaviorBase__m_setTargetWithDistance_2__pOI 3
+# jfn WaypointBehaviorBase__m_setTargetWithDistance_2__pOI__xPathFindingLayerInterface_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3

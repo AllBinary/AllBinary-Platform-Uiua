@@ -78,7 +78,7 @@
   Jret
 )
 # jend
-# jfn LapWidget__m_update_1__pO 2
+# jfn LapWidget__m_update_1__pO__xLapInfo 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -114,11 +114,11 @@
   Jret
 )
 # jend
-# jfn LapWidget__m_paint_1__pO 2
+# jfn LapWidget__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:BasicHud__m_paintString_2__hOS/3}} ⊂⊙(J {{f:LapWidget__uget_string/1}} ¤ JL 2) JAL 4 ¤ JL 2
+  ◌ J {{f:BasicHud__m_paintString_2__hOS__xGraphics_String/3}} ⊂⊙(J {{f:LapWidget__uget_string/1}} ¤ JL 2) JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

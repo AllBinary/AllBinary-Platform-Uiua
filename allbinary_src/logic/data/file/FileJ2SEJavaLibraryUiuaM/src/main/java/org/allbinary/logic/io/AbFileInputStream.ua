@@ -66,7 +66,7 @@
   JLocals 4
   ◌ J {{f:AbFileInputStream__clinit/0}} []
   JS 3 JL 2
-  JR J {{f:AbFileInputStream__new_1/1}} ¤ J {{f:jm_getPath_0/1}} ¤ J {{f:AbFileNativeUtil__s_get_1__hO/1}} ¤ JL 3
+  JR J {{f:AbFileInputStream__new_1/1}} ¤ J {{f:jm_getPath_0/1}} ¤ J {{f:AbFileNativeUtil__s_get_1__hO__xAbFile/1}} ¤ JL 3
   ⨬(Jkeep|
     JR 0
   ) JZ

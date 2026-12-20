@@ -88,7 +88,7 @@
   Jret
 )
 # jend
-# jfn OpenGLLogUtil__m_logError_1__pO 2
+# jfn OpenGLLogUtil__m_logError_1__pO__xGL10 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -119,7 +119,7 @@
             JX
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_glGetIntegerv_3__hIAI/4}} ˜⊂0 JAL 7 ⊂⊙(J {{f:GL10__sget_GL_MAX_TEXTURE_SIZE/0}} []) ¤ JL 4
+            ◌ J {{f:jm_glGetIntegerv_3__hIAI__xint_intA_int/4}} ˜⊂0 JAL 7 ⊂⊙(J {{f:GL10__sget_GL_MAX_TEXTURE_SIZE/0}} []) ¤ JL 4
             JX
           ) JZ
           ⨬(Jkeep|
@@ -145,7 +145,7 @@
   Jret
 )
 # jend
-# jfn OpenGLLogUtil__m_logError_2__pOO 3
+# jfn OpenGLLogUtil__m_logError_2__pOO__xGL10_Image 3
 (|2.2
   JLocals 10
   JS 5 JL 3
@@ -177,7 +177,7 @@
             JX
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_glGetIntegerv_3__hIAI/4}} ˜⊂0 JAL 9 ⊂⊙(J {{f:GL10__sget_GL_MAX_TEXTURE_SIZE/0}} []) ¤ JL 5
+            ◌ J {{f:jm_glGetIntegerv_3__hIAI__xint_intA_int/4}} ˜⊂0 JAL 9 ⊂⊙(J {{f:GL10__sget_GL_MAX_TEXTURE_SIZE/0}} []) ¤ JL 5
             JX
           ) JZ
           ⨬(Jkeep|

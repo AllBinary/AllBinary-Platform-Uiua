@@ -348,7 +348,7 @@
   Jret
 )
 # jend
-# jfn Order__m_emailOrder_3__pSSO 4
+# jfn Order__m_emailOrder_3__pSSO__xString_String_StoreFrontInterface 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -411,7 +411,7 @@
   Jret
 )
 # jend
-# jfn Order__m_toXmlNode_1__pO 2
+# jfn Order__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 14
   JS 4 JL 3
@@ -450,7 +450,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS/3}} JAL 13 JAL 12 ¤ JL 4) ¤ JL 9
+        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String/3}} JAL 13 JAL 12 ¤ JL 4) ¤ JL 9
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

@@ -79,7 +79,7 @@
     JS 16 0
     JS 17 0
     ⍢(
-      JS 16 J {{f:jm_nextElement_1__hO/2}} JAL 14 ¤ J {{f:BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil/1}} ¤ JL 2
+      JS 16 J {{f:jm_nextElement_1__hO__xEnumeration/2}} JAL 14 ¤ J {{f:BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
         ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_INIT/1}} ¤ JL 7) JAL 2 JAL 16 ¤ J {{f:BasicPlatormGeographicMapCellTypeFactory__uget_logUtil/1}} ¤ JL 2
@@ -98,7 +98,7 @@
         ⨬(Jkeep|JS 9 JL 17) ≠0 J {{f:jm_equals_1__hS/2}} JAL 12 ¤ JL 16
         ⨬(Jkeep|JS 10 JL 17) ≠0 J {{f:jm_equals_1__hS/2}} JAL 13 ¤ JL 16
       ) JZ
-    | ⨬(≠0 J {{f:jm_hasMoreElements_1__hO/2}} JAL 14 ¤ J {{f:BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil/1}} ¤ JL 2|Jno) JNZ
+    | ⨬(≠0 J {{f:jm_hasMoreElements_1__hO__xEnumeration/2}} JAL 14 ¤ J {{f:BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil/1}} ¤ JL 2|Jno) JNZ
     )
     JCB
     JX
@@ -163,7 +163,7 @@
   Jret
 )
 # jend
-# jfn BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO 2
+# jfn BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType 2
 (|2.2
   JLocals 5
   JS 4 JL 3

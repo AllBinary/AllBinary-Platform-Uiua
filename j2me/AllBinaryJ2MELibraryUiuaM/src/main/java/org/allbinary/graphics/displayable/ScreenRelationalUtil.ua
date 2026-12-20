@@ -75,7 +75,7 @@
   Jret
 )
 # jend
-# jfn ScreenRelationalUtil__m_getScaleImage_1__pO 2
+# jfn ScreenRelationalUtil__m_getScaleImage_1__pO__xImage 2
 (|2.2
   JLocals 5
   JS 4 JL 3

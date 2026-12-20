@@ -46,11 +46,11 @@
   ⨬(Jkeep|
     ◌ J {{f:CategoryHierarchy__initFields/1}} ¤ JL 2
     ◌ J {{f:CategoryHierarchy__uset_level/2}} ˜⊂0 ¤ JL 2
-    ◌ J {{f:jm_setRoot_1__hO/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_setRoot_1__hO__xCategoryInterface/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setParent_1__hO/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:jm_setParent_1__hO__xCategoryInterface/2}} JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -83,11 +83,11 @@
   ⨬(Jkeep|
     ◌ J {{f:CategoryHierarchy__initFields/1}} ¤ JL 2
     ◌ J {{f:CategoryHierarchy__uset_level/2}} JAL 8 ¤ JL 2
-    ◌ J {{f:jm_setRoot_1__hO/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:jm_setRoot_1__hO__xCategoryInterface/2}} JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setParent_1__hO/2}} JAL 7 ¤ JL 2
+    ◌ J {{f:jm_setParent_1__hO__xCategoryInterface/2}} JAL 7 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -119,7 +119,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:CategoryHierarchy__initFields/1}} ¤ JL 2
-    JS 9 J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_LEVEL/1}} ¤ J {{f:CategoryData__s_getInstance_0/0}} []) ¤ JL 8) ¤ J {{f:StringUtil__s_getInstance_0/0}} []
+    JS 9 J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_LEVEL/1}} ¤ J {{f:CategoryData__s_getInstance_0/0}} []) ¤ JL 8) ¤ J {{f:StringUtil__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -127,11 +127,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setRoot_1__hO/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:jm_setRoot_1__hO__xCategoryInterface/2}} JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setParent_1__hO/2}} JAL 7 ¤ JL 2
+    ◌ J {{f:jm_setParent_1__hO__xCategoryInterface/2}} JAL 7 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -182,7 +182,7 @@
   Jret
 )
 # jend
-# jfn CategoryHierarchy__m_setParent_1__pO 2
+# jfn CategoryHierarchy__m_setParent_1__pO__xCategoryInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -191,7 +191,7 @@
   Jret
 )
 # jend
-# jfn CategoryHierarchy__m_setRoot_1__pO 2
+# jfn CategoryHierarchy__m_setRoot_1__pO__xCategoryInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

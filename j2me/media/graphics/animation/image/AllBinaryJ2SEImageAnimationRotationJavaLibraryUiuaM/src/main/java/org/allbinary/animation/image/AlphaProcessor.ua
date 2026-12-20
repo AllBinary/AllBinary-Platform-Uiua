@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn AlphaProcessor__m_updateAlpha_5__pOOOII 6
+# jfn AlphaProcessor__m_updateAlpha_5__pOOOII__xImageModifierUtil_Image_Image_int_int 6
 (|2.2
   JLocals 13
   JS 8 JL 3
@@ -97,7 +97,7 @@
   JS 10 JL 5
   JS 11 JL 6
   JS 12 JL 7
-  ◌ J {{f:jm_setAlpha_4__hOOII/5}} JAL 12 JAL 11 JAL 10 JAL 9 ¤ JL 8
+  ◌ J {{f:jm_setAlpha_4__hOOII__xImage_Image_int_int/5}} JAL 12 JAL 11 JAL 10 JAL 9 ¤ JL 8
   JX
   ⨬(Jkeep|
     JR 0

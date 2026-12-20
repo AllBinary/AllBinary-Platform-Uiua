@@ -117,7 +117,7 @@
   Jret
 )
 # jend
-# jfn VectorInfo__m_setPoints_1__pA 2
+# jfn VectorInfo__m_setPoints_1__pA__xintAA 2
 (|2.2
   JLocals 5
   JS 4 JL 3

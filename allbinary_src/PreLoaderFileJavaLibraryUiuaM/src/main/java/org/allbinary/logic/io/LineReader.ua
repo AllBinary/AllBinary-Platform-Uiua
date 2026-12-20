@@ -65,7 +65,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_read_1__hA/2}} JAL 5 ¤ J {{f:LineReader__uget_idFile/1}} ¤ JL 2
+        ◌ J {{f:jm_read_1__hA__xbyteA/2}} JAL 5 ¤ J {{f:LineReader__uget_idFile/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|

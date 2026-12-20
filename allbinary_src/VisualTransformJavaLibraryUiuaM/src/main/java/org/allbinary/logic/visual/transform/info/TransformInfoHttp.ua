@@ -62,7 +62,7 @@
     ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_VIEW/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_override_1__hO/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:jm_override_1__hO__xHashMap/2}} JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -110,7 +110,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_override_1__hO/2}} JAL 7 ¤ JL 2
+    ◌ J {{f:jm_override_1__hO__xHashMap/2}} JAL 7 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -154,7 +154,7 @@
     ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_VIEW/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_set_1__hO/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:jm_set_1__hO__xHashMap/2}} JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -197,7 +197,7 @@
     ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_VIEW/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_set_1__hO/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_set_1__hO__xHashMap/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -249,7 +249,7 @@
   Jret
 )
 # jend
-# jfn TransformInfoHttp__m_set_1__pO 2
+# jfn TransformInfoHttp__m_set_1__pO__xHashMap 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -264,19 +264,19 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setName_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_NAME/1}} ¤ JL 5) ¤ JL 4) ¤ JL 2
+    ◌ J {{f:jm_setName_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_NAME/1}} ¤ JL 5) ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setStoreName_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:StoreFrontData__s_getInstance_0/0}} []) ¤ JL 4) ¤ JL 2
+    ◌ J {{f:jm_setStoreName_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:StoreFrontData__s_getInstance_0/0}} []) ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setObjectFile_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_OBJECTFILENAME/1}} ¤ JL 5) ¤ JL 4) ¤ JL 2
+    ◌ J {{f:jm_setObjectFile_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_OBJECTFILENAME/1}} ¤ JL 5) ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setObject_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_OBJECT/1}} ¤ JL 5) ¤ JL 4) ¤ JL 2
+    ◌ J {{f:jm_setObject_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_OBJECT/1}} ¤ JL 5) ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -300,24 +300,24 @@
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_setObjectConfigFile_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_OBJECTCONFIGFILENAME/1}} ¤ JL 5) ¤ JL 4) ¤ JL 2
+      ◌ J {{f:jm_setObjectConfigFile_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_OBJECTCONFIGFILENAME/1}} ¤ JL 5) ¤ JL 4) ¤ JL 2
       JX
-    ) ˜=0 J {{f:jm_isEmpty_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_OBJECTCONFIGFILENAME/1}} ¤ JL 5) ¤ JL 4) ¤ JL 6
+    ) ˜=0 J {{f:jm_isEmpty_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_OBJECTCONFIGFILENAME/1}} ¤ JL 5) ¤ JL 4) ¤ JL 6
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setTemplateFile_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_TEMPLATEFILENAME/1}} ¤ JL 5) ¤ JL 4) ¤ JL 2
+    ◌ J {{f:jm_setTemplateFile_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_TEMPLATEFILENAME/1}} ¤ JL 5) ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setTemplate_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_TEMPLATE/1}} ¤ JL 5) ¤ JL 4) ¤ JL 2
+    ◌ J {{f:jm_setTemplate_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_TEMPLATE/1}} ¤ JL 5) ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setDataFile_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_DATAFILENAME/1}} ¤ JL 5) ¤ JL 4) ¤ JL 2
+    ◌ J {{f:jm_setDataFile_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_DATAFILENAME/1}} ¤ JL 5) ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setData_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_DATA/1}} ¤ JL 5) ¤ JL 4) ¤ JL 2
+    ◌ J {{f:jm_setData_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_DATA/1}} ¤ JL 5) ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

@@ -67,7 +67,7 @@
   Jret
 )
 # jend
-# jfn HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO 2
+# jfn HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -95,7 +95,7 @@
   Jret
 )
 # jend
-# jfn HighScoreCommandsBaseFactory__m_getIndex_1__pO 2
+# jfn HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand 2
 (|2.2
   JLocals 7
   JS 4 JL 3

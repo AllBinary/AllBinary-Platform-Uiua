@@ -95,14 +95,14 @@
   Jret
 )
 # jend
-# jfn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO 4
+# jfn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath 4
 (|2.2
   JLocals 11
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
   ⍢(
-    JS 9 J {{f:jm_get_1__hO/2}} JAL 8 ¤ J {{f:CryptFileReader__new_2/2}} ⊂⊙(J {{f:jgetf_ENCRYPTED_EXTENSION/1}} ¤ J {{f:TransformInfoObjectConfigData__s_getInstance_0/0}} []) ¤ J {{f:jgetf_UNCRYPTED_EXTENSION/1}} ¤ J {{f:TransformInfoObjectConfigData__s_getInstance_0/0}} []
+    JS 9 J {{f:jm_get_1__hO__xAbPath/2}} JAL 8 ¤ J {{f:CryptFileReader__new_2/2}} ⊂⊙(J {{f:jgetf_ENCRYPTED_EXTENSION/1}} ¤ J {{f:TransformInfoObjectConfigData__s_getInstance_0/0}} []) ¤ J {{f:jgetf_UNCRYPTED_EXTENSION/1}} ¤ J {{f:TransformInfoObjectConfigData__s_getInstance_0/0}} []
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       JR J {{f:jm_getInstance_3__hOOU/4}} ⊂⊙(J {{f:DomDocumentHelper__s_create_1__hS/1}} ¤ JL 9) JAL 7 JAL 6 ¤ JL 2
@@ -140,7 +140,7 @@
   Jret
 )
 # jend
-# jfn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO 3
+# jfn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface 3
 (|2.2
   JLocals 10
   JS 5 JL 3
@@ -193,7 +193,7 @@
   Jret
 )
 # jend
-# jfn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO 4
+# jfn TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document 4
 (|2.2
   JLocals 12
   JS 6 JL 3

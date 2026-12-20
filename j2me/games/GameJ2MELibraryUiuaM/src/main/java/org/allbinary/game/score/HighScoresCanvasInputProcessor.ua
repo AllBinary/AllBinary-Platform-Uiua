@@ -77,11 +77,11 @@
   Jret
 )
 # jend
-# jfn HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO 2
+# jfn HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:PlayerGameInput__m_onPressGameKeyEvent_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_update_0/1}} ¤ JL 2
@@ -93,11 +93,11 @@
   Jret
 )
 # jend
-# jfn HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO 2
+# jfn HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:PlayerGameInput__m_onDownGameKeyEvent_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_update_0/1}} ¤ JL 2
@@ -109,11 +109,11 @@
   Jret
 )
 # jend
-# jfn HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO 2
+# jfn HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:PlayerGameInput__m_onUpGameKeyEvent_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_update_0/1}} ¤ JL 2
@@ -125,7 +125,7 @@
   Jret
 )
 # jend
-# jfn HighScoresCanvasInputProcessor__m_paint_1__pO 2
+# jfn HighScoresCanvasInputProcessor__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3

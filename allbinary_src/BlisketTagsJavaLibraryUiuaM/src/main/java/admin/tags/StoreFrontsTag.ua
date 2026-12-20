@@ -47,11 +47,11 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:StoreFrontsTag__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setTagHelperFactory_1__hO/2}} ⊂⊙(J {{f:StoreFrontsHelperFactory__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setTagHelperFactory_1__hO__xStoreFrontsHelperFactory/2}} ⊂⊙(J {{f:StoreFrontsHelperFactory__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setTagRequestHelperFactory_1__hO/2}} ⊂⊙(J {{f:StoreFrontsRequestHelperFactory__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setTagRequestHelperFactory_1__hO__xStoreFrontsRequestHelperFactory/2}} ⊂⊙(J {{f:StoreFrontsRequestHelperFactory__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

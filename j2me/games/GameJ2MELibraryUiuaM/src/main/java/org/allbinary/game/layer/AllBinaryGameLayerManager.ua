@@ -167,7 +167,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO 2
+# jfn AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -190,7 +190,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO 2
+# jfn AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -213,7 +213,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameLayerManager__m_setGameInfo_1__pO 2
+# jfn AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -222,7 +222,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO 2
+# jfn AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -246,7 +246,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayerProcessorArray_1__hA/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_setLayerProcessorArray_1__hA__xLayerProcessorA/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -255,7 +255,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO 2
+# jfn AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

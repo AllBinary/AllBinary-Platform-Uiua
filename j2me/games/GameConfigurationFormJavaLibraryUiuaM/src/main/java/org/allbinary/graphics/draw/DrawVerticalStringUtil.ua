@@ -102,7 +102,7 @@
   Jret
 )
 # jend
-# jfn DrawVerticalStringUtil__m_updateMeasurement_2__pOS 3
+# jfn DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String 3
 (|2.2
   JLocals 14
   JS 5 JL 3
@@ -172,7 +172,7 @@
   Jret
 )
 # jend
-# jfn DrawVerticalStringUtil__m_paintVerticle_5__pOSIII 6
+# jfn DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int 6
 (|2.2
   JLocals 17
   JS 8 JL 3
@@ -209,7 +209,7 @@
   Jret
 )
 # jend
-# jfn DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII 7
+# jfn DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int 7
 (|2.2
   JLocals 17
   JS 9 JL 3
@@ -248,7 +248,7 @@
   Jret
 )
 # jend
-# jfn DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII 6
+# jfn DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int 6
 (|2.2
   JLocals 23
   JS 8 JL 3
@@ -301,7 +301,7 @@
               ) JZ
             ) ≠ JLa 22 Ji + JLa 21 JL 20
             ⨬(Jkeep|
-              ◌ J {{f:jm_drawCenterString_6__hOSIIII/7}} ⊂⊙(Ji + ⊙(Ji JrImul °⊟₂ ⊂⊙(J {{f:DrawVerticalStringUtil__uget_charHeight/1}} ¤ JL 2) ¤ Ji + ⊙(JPostIncI 13) JL 14) JL 12) JAL 11 JAL 21 JAL 20 JAL 16 JAL 8 ¤ JL 2
+              ◌ J {{f:jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int/7}} ⊂⊙(Ji + ⊙(Ji JrImul °⊟₂ ⊂⊙(J {{f:DrawVerticalStringUtil__uget_charHeight/1}} ¤ JL 2) ¤ Ji + ⊙(JPostIncI 13) JL 14) JL 12) JAL 11 JAL 21 JAL 20 JAL 16 JAL 8 ¤ JL 2
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
             ⨬(Jkeep|

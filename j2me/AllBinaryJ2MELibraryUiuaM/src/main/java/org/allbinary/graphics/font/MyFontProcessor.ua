@@ -96,7 +96,7 @@
   ◌ J {{f:MyFontProcessor__clinit/0}} []
   JS 4 JL 2
   JS 5 JL 3
-  JR Ji ˜JrImul JLa 5 J {{f:MyFontProcessor__s_defaultCharWidth_1__hO/1}} ¤ JL 4
+  JR Ji ˜JrImul JLa 5 J {{f:MyFontProcessor__s_defaultCharWidth_1__hO__xFont/1}} ¤ JL 4
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -114,7 +114,7 @@
   Jret
 )
 # jend
-# jfn MyFontProcessor__m_process_1__pO 2
+# jfn MyFontProcessor__m_process_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3

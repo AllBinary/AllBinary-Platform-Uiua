@@ -66,7 +66,7 @@
   Jret
 )
 # jend
-# jfn InventoryView__m_toXmlNode_1__pO 2
+# jfn InventoryView__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 14
   JS 4 JL 3
@@ -90,7 +90,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS/3}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:Integer__new_1/1}} ¤ J {{f:jm_size_0/1}} ¤ JL 7) ⊂⊙(J {{f:SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE/0}} []) ¤ JL 4) ¤ JL 6
+      ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String/3}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:Integer__new_1/1}} ¤ J {{f:jm_size_0/1}} ¤ JL 7) ⊂⊙(J {{f:SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE/0}} []) ¤ JL 4) ¤ JL 6
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -113,10 +113,10 @@
             ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_54c2c814e0bd60a8}} JAL 2 ˜⊂{{l:jls_28c975b7f962cb0c}} ¤ J {{f:InventoryView__uget_logUtil/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           |
-            JS 12 J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ J {{f:BasicItemView__new_2/2}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) ¤ JL 11
+            JS 12 J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ J {{f:BasicItemView__new_2/2}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) ¤ JL 11
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ⨬(Jkeep|
-              ◌ J {{f:jm_appendChild_1__hO/2}} JAL 12 ¤ JL 6
+              ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 12 ¤ JL 6
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
           ) ≠ 0 JL 11
@@ -165,7 +165,7 @@
 # jfn InventoryView__m_addDomNodeInterfaces_0 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:jm_addDomNodeInterface_1__hO/2}} JAL 2 ¤ JL 2
+  ◌ J {{f:jm_addDomNodeInterface_1__hO__xDomNodeInterface/2}} JAL 2 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

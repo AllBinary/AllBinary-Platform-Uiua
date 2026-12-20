@@ -218,7 +218,7 @@
   Jret
 )
 # jend
-# jfn Layer__m_paint_1__pO 2
+# jfn Layer__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -272,7 +272,7 @@
   Jret
 )
 # jend
-# jfn Layer__m_toStringAppend_1__pO 2
+# jfn Layer__m_toStringAppend_1__pO__xStringMaker 2
 (|2.2
   JLocals 5
   JS 4 JL 3

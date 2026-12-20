@@ -125,7 +125,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        JS 7 J {{f:jm_read_1__hA/2}} JAL 5 ¤ JL 6
+        JS 7 J {{f:jm_read_1__hA__xbyteA/2}} JAL 5 ¤ JL 6
         JX
       ) JZ
       ⨬(Jkeep|
@@ -186,7 +186,7 @@
   Jret
 )
 # jend
-# jfn GenericProfiles__m_initProfiles_1__pO 2
+# jfn GenericProfiles__m_initProfiles_1__pO__xNode 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -210,7 +210,7 @@
           JS 9 J {{f:GenericProfile__new_1/1}} ¤ JL 8
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
-            ◌ J {{f:jm_put_2__hSO/3}} JAL 9 ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 9) ¤ J {{f:GenericProfiles__uget_hashMap/1}} ¤ JL 2
+            ◌ J {{f:jm_put_2__hSO__xString_GenericProfile/3}} JAL 9 ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 9) ¤ J {{f:GenericProfiles__uget_hashMap/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
@@ -271,7 +271,7 @@
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_put_2__hSO/3}} ⊂⊙(J {{f:GenericProfile__new_1/1}} ¤ JL 4) JAL 4 ¤ J {{f:GenericProfiles__uget_hashMap/1}} ¤ JL 2
+  ◌ J {{f:jm_put_2__hSO__xString_GenericProfile/3}} ⊂⊙(J {{f:GenericProfile__new_1/1}} ¤ JL 4) JAL 4 ¤ J {{f:GenericProfiles__uget_hashMap/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_add_1__hS/2}} JAL 4 ¤ J {{f:jm_getDefaultListModelHelper_0/1}} ¤ JL 2
@@ -315,7 +315,7 @@
   Jret
 )
 # jend
-# jfn GenericProfiles__m_toXmlNode_1__pO 2
+# jfn GenericProfiles__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 12
   JS 4 JL 3
@@ -338,11 +338,11 @@
       JS 10 0
       ⨬(Jkeep|JBK) ¬ < JLa 8 JL 9
       ⨬(Jkeep|
-        JS 11 J {{f:jm_get_1__hO/2}} ⊂⊙(J {{f:jr_aget/2}} JAL 9 ¤ JL 7) ¤ J {{f:GenericProfiles__uget_hashMap/1}} ¤ JL 2
+        JS 11 J {{f:jm_get_1__hO__xString/2}} ⊂⊙(J {{f:jr_aget/2}} JAL 9 ¤ JL 7) ¤ J {{f:GenericProfiles__uget_hashMap/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ JL 11) ¤ JL 5
+        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ JL 11) ¤ JL 5
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -365,11 +365,11 @@
   JS 3 J {{f:DomDocumentHelper__s_create_0/0}} []
   JX
   ⨬(Jkeep|
-    JS 4 J {{f:jm_toXmlNode_1__hO/2}} JAL 3 ¤ JL 2
+    JS 4 J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 3 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 4 ¤ JL 3
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 4 ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|

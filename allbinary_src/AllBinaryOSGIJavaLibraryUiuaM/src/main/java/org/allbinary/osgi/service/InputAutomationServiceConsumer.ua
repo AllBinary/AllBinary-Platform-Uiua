@@ -62,11 +62,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setBundleContext_1__hO/2}} JAL 7 ¤ JL 2
+    ◌ J {{f:jm_setBundleContext_1__hO__xBundleContext/2}} JAL 7 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setOsgiServiceVisitorInterface_1__hO/2}} JAL 8 ¤ JL 2
+    ◌ J {{f:jm_setOsgiServiceVisitorInterface_1__hO__xOSGIServiceVisitorInterface/2}} JAL 8 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -123,7 +123,7 @@
         |
           ◌ J {{f:jthrow/1}} ¤ J {{f:Exception__new_1/1}} ¤ J {{f:jr_concat/2}} ⊂⊙(J {{f:jr_strOf/1}} ¤ JL 5) ¤ {{l:jls_b5ddcdf170d00a98}}
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
-        ) ˜=0 J {{f:jm_visit_1__hO/2}} JAL 5 ¤ J {{f:InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0/1}} ¤ JL 2
+        ) ˜=0 J {{f:jm_visit_1__hO__xOSGIServiceInterface/2}} JAL 5 ¤ J {{f:InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0/1}} ¤ JL 2
       ) JZ
     | JZ
     )
@@ -156,7 +156,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationServiceConsumer__m_setBundleContext_1__pO 2
+# jfn InputAutomationServiceConsumer__m_setBundleContext_1__pO__xBundleContext 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -194,7 +194,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO 2
+# jfn InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO__xOSGIServiceVisitorInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

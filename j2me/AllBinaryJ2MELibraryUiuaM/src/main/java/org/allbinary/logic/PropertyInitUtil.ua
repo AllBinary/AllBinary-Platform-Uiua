@@ -90,7 +90,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_CONSTRUCTOR/1}} ¤ JL 4) JAL 5 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_appendint_1__hI/2}} JAL 3 ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_f62e09e4168f1061}} ¤ J {{f:StringMaker__new_0/0}} []) ¤ JL 5
+    ◌ J {{f:jm_putF_3__hSOS__xString_LogUtil_String/4}} ⊂⊙(J {{f:jgetf_CONSTRUCTOR/1}} ¤ JL 4) JAL 5 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_appendint_1__hI/2}} JAL 3 ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_f62e09e4168f1061}} ¤ J {{f:StringMaker__new_0/0}} []) ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|

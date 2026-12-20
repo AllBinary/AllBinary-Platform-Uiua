@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn Animation__m_paintXY_3__pOII 4
+# jfn Animation__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -103,7 +103,7 @@
   Jret
 )
 # jend
-# jfn Animation__m_paintThreedXYZ_4__pOIII 5
+# jfn Animation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -134,7 +134,7 @@
   Jret
 )
 # jend
-# jfn Animation__m_setBasicColorP_1__pO 2
+# jfn Animation__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -147,7 +147,7 @@
   Jret
 )
 # jend
-# jfn Animation__m_setBackgroundBasicColorP_1__pO 2
+# jfn Animation__m_setBackgroundBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -165,7 +165,7 @@
   Jret
 )
 # jend
-# jfn Animation__m_changeBasicColor_1__pO 2
+# jfn Animation__m_changeBasicColor_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -216,7 +216,7 @@
   Jret
 )
 # jend
-# jfn Animation__m_set_1__pO 2
+# jfn Animation__m_set_1__pO__xGL 2
 (|2.2
   JLocals 5
   JS 4 JL 3

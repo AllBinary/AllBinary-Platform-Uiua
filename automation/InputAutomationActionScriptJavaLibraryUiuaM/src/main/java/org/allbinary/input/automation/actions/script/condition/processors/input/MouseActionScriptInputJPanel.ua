@@ -77,7 +77,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setModel_1__hO/2}} JAL 5 ¤ J {{f:MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox/1}} ¤ JL 2
+    ◌ J {{f:jm_setModel_1__hO__xDefaultComboBoxModel/2}} JAL 5 ¤ J {{f:MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -282,7 +282,7 @@
   Jret
 )
 # jend
-# jfn MouseActionScriptInputJPanel__m_setMouseActionJDialog_1__pO 2
+# jfn MouseActionScriptInputJPanel__m_setMouseActionJDialog_1__pO__xJDialog 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -361,7 +361,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMinimumSize_1__hO/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂185 ¤ 275) ¤ J {{f:MouseActionScriptInputJPanel__uget_mouseActionJDialog/1}} ¤ JL 2
+    ◌ J {{f:jm_setMinimumSize_1__hO__xDimension/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂185 ¤ 275) ¤ J {{f:MouseActionScriptInputJPanel__uget_mouseActionJDialog/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -373,7 +373,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel_1__new_1/1}} ¤ JL 2) ¤ J {{f:MouseActionScriptInputJPanel__uget_okJButton/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel_1__new_1/1}} ¤ JL 2) ¤ J {{f:MouseActionScriptInputJPanel__uget_okJButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -393,7 +393,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMargin_1__hO/2}} ⊂⊙(J {{f:Insets__new_4/4}} ˜⊂0 ˜⊂0 ˜⊂0 ¤ 0) ¤ J {{f:MouseActionScriptInputJPanel__uget_button1JCheckBox/1}} ¤ JL 2
+    ◌ J {{f:jm_setMargin_1__hO__xInsets/2}} ⊂⊙(J {{f:Insets__new_4/4}} ˜⊂0 ˜⊂0 ˜⊂0 ¤ 0) ¤ J {{f:MouseActionScriptInputJPanel__uget_button1JCheckBox/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -405,11 +405,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMargin_1__hO/2}} ⊂⊙(J {{f:Insets__new_4/4}} ˜⊂0 ˜⊂0 ˜⊂0 ¤ 0) ¤ J {{f:MouseActionScriptInputJPanel__uget_button2JCheckBox/1}} ¤ JL 2
+    ◌ J {{f:jm_setMargin_1__hO__xInsets/2}} ⊂⊙(J {{f:Insets__new_4/4}} ˜⊂0 ˜⊂0 ˜⊂0 ¤ 0) ¤ J {{f:MouseActionScriptInputJPanel__uget_button2JCheckBox/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel_2__new_1/1}} ¤ JL 2) ¤ J {{f:MouseActionScriptInputJPanel__uget_button2JCheckBox/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel_2__new_1/1}} ¤ JL 2) ¤ J {{f:MouseActionScriptInputJPanel__uget_button2JCheckBox/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -445,19 +445,19 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} JAL 3 ¤ J {{f:jm_getContentPane_0/1}} ¤ J {{f:MouseActionScriptInputJPanel__uget_mouseActionJDialog/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGroupLayout/2}} JAL 3 ¤ J {{f:jm_getContentPane_0/1}} ¤ J {{f:MouseActionScriptInputJPanel__uget_mouseActionJDialog/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_2__hUU/3}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUII/5}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂62 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_mouseYJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel5/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUIU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ˜⊂59 ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_mouseXJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_3__hUII/4}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂5 ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel4/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_okJButton/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_button2JCheckBox/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_button1JCheckBox/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_addGroup_2__hUU/3}} ⊂⊙(J {{f:jm_addComponent_4__hOIII/5}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂154 ˜⊂0 ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGap_3__hIII/4}} ˜⊂45 ˜⊂45 ˜⊂45 ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_titleJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_addComponent_5__hOUUII/6}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂154 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_mouseDelayJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel6/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel3/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_addGroup_2__hUU/3}} ⊂⊙(J {{f:jm_addGap_3__hIII/4}} ˜⊂25 ˜⊂25 ˜⊂25 ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel2/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_inputTypeJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
+    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_2__hUU/3}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUII/5}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂62 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_mouseYJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel5/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUIU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ˜⊂59 ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_mouseXJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_3__hUII/4}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂5 ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel4/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJButton/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_okJButton/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJCheckBox/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_button2JCheckBox/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO__xJCheckBox/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_button1JCheckBox/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_addGroup_2__hUU/3}} ⊂⊙(J {{f:jm_addComponent_4__hOIII__xJComboBox_int_int_short/5}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂154 ˜⊂0 ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGap_3__hIII/4}} ˜⊂45 ˜⊂45 ˜⊂45 ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_titleJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_addComponent_5__hOUUII/6}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂154 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_mouseDelayJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel6/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel3/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_addGroup_2__hUU/3}} ⊂⊙(J {{f:jm_addGap_3__hIII/4}} ˜⊂25 ˜⊂25 ˜⊂25 ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel2/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_inputTypeJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_okJButton/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_3__hUUI/4}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_mouseXJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_mouseYJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel5/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel4/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel3/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_mouseDelayJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel6/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_button2JCheckBox/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_button1JCheckBox/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addComponent_4__hOUIU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ˜⊂15 ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel2/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_inputTypeJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_titleJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
+    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_addComponent_1__hO__xJButton/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_okJButton/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_3__hUUI/4}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_mouseXJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_mouseYJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel5/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel4/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel3/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_mouseDelayJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel6/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJCheckBox/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_button2JCheckBox/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJCheckBox/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_button1JCheckBox/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addComponent_4__hOUIU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ˜⊂15 ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel2/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_inputAutomationTypeJComboBox/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_inputTypeJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_titleJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:MouseActionScriptInputJPanel__u_setMinimumSize_1__hO/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂0 ¤ 100) ¤ JL 2
+    ◌ J {{f:MouseActionScriptInputJPanel__u_setMinimumSize_1__hO__xDimension/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂0 ¤ 100) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -465,7 +465,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel_3__new_1/1}} ¤ JL 2) ¤ J {{f:MouseActionScriptInputJPanel__uget_mouseActionJButton/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel_3__new_1/1}} ¤ JL 2) ¤ J {{f:MouseActionScriptInputJPanel__uget_mouseActionJButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -477,15 +477,15 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGroupLayout/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_mouseActionJButton/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_3__hUII/4}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂36 ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 4) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ JL 4
+    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJButton/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_mouseActionJButton/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_3__hUII/4}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂36 ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 4) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_mouseActionJButton/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ JL 4
+    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJButton/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_mouseActionJButton/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:MouseActionScriptInputJPanel__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
@@ -494,7 +494,7 @@
   Jret
 )
 # jend
-# jfn MouseActionScriptInputJPanel__m_button2JCheckBoxActionPerformed_1__pO 2
+# jfn MouseActionScriptInputJPanel__m_button2JCheckBoxActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -502,7 +502,7 @@
   Jret
 )
 # jend
-# jfn MouseActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO 2
+# jfn MouseActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -536,7 +536,7 @@
   Jret
 )
 # jend
-# jfn MouseActionScriptInputJPanel__m_mouseActionJButtonActionPerformed_1__pO 2
+# jfn MouseActionScriptInputJPanel__m_mouseActionJButtonActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -582,11 +582,11 @@
   Jret
 )
 # jend
-# jfn MouseActionScriptInputJPanel_1__m_actionPerformed_1__pO 2
+# jfn MouseActionScriptInputJPanel_1__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MouseActionScriptInputJPanel_1__u_okJButtonActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MouseActionScriptInputJPanel_1__u_okJButtonActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -628,11 +628,11 @@
   Jret
 )
 # jend
-# jfn MouseActionScriptInputJPanel_2__m_actionPerformed_1__pO 2
+# jfn MouseActionScriptInputJPanel_2__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MouseActionScriptInputJPanel_2__u_button2JCheckBoxActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MouseActionScriptInputJPanel_2__u_button2JCheckBoxActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -674,11 +674,11 @@
   Jret
 )
 # jend
-# jfn MouseActionScriptInputJPanel_3__m_actionPerformed_1__pO 2
+# jfn MouseActionScriptInputJPanel_3__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:MouseActionScriptInputJPanel_3__u_mouseActionJButtonActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:MouseActionScriptInputJPanel_3__u_mouseActionJButtonActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

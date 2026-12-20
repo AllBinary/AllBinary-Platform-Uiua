@@ -97,7 +97,7 @@
   Jret
 )
 # jend
-# jfn SavedCaptureImagesWorker__m_setThread_1__pO 2
+# jfn SavedCaptureImagesWorker__m_setThread_1__pO__xThread 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -179,11 +179,11 @@
             ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_RUN/1}} ¤ J {{f:SavedCaptureImagesWorker__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jr_concat/2}} JAL 6 ¤ {{l:jls_856adb16d4b6ed9d}}) ¤ J {{f:SavedCaptureImagesWorker__uget_logUtil/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           |
-            JS 8 J {{f:ImageIO__s_read_1__hO/1}} ¤ JL 7
+            JS 8 J {{f:ImageIO__s_read_1__hO__xFile/1}} ¤ JL 7
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ⨬(Jkeep|
               ◌ J {{f:SavedCaptureImagesWorker__sset_index/1}} ¤ ˜Jladd 1 J {{f:SavedCaptureImagesWorker__sget_index/0}} []
-              ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:BufferedImageFrameCacheable__new_2/2}} JAL 4 ¤ JL 8) ¤ J {{f:CapturedBufferedImagesCacheSingleton__s_getInstance_0/0}} []
+              ◌ J {{f:jm_add_1__hO__xBufferedImageFrameCacheable/2}} ⊂⊙(J {{f:BufferedImageFrameCacheable__new_2/2}} JAL 4 ¤ JL 8) ¤ J {{f:CapturedBufferedImagesCacheSingleton__s_getInstance_0/0}} []
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
             ⨬(Jkeep|
@@ -191,7 +191,7 @@
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
             ⨬(Jkeep|
-              ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 9 ¤ JL 2
+              ◌ J {{f:jm_fireEvent_1__hO__xCapturedImageWorkerResultsEvent/2}} JAL 9 ¤ JL 2
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
           ) ≠0 J {{f:jm_isFile_0/1}} ¤ JL 7

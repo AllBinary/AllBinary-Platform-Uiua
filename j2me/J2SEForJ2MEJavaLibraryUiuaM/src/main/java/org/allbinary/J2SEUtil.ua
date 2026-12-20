@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn J2SEUtil__m_getHashMapAsArray_1__pO 2
+# jfn J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -104,7 +104,7 @@
   Jret
 )
 # jend
-# jfn J2SEUtil__m_getMapAsArray_1__pO 2
+# jfn J2SEUtil__m_getMapAsArray_1__pO__xMap 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -119,7 +119,7 @@
   Jret
 )
 # jend
-# jfn J2SEUtil__m_getSetAsArray_1__pO 2
+# jfn J2SEUtil__m_getSetAsArray_1__pO__xSet 2
 (|2.2
   JLocals 6
   JS 4 JL 3

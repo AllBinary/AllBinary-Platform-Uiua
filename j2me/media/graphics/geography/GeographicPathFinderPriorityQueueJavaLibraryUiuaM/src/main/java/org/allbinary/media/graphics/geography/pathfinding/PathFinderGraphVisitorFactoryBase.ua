@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO 2
+# jfn PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO__xBasicGeographicMap 2
 (|2.2
   JLocals 5
   JS 4 JL 3

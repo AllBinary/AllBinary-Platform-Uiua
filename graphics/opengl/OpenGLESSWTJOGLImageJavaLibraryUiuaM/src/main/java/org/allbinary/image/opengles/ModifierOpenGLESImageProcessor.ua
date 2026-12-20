@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD 6
+# jfn ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float 6
 (|2.2
   JLocals 13
   JS 8 JL 3

@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII 5
+# jfn TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int 5
 (|2.2
   JLocals 13
   JS 7 JL 3
@@ -110,7 +110,7 @@
   Jret
 )
 # jend
-# jfn TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII 5
+# jfn TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int 5
 (|2.2
   JLocals 13
   JS 7 JL 3
@@ -131,7 +131,7 @@
   Jret
 )
 # jend
-# jfn TiledLayerUtil__m_keepOnMapX_3__pOII 4
+# jfn TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int 4
 (|2.2
   JLocals 11
   JS 6 JL 3
@@ -151,7 +151,7 @@
   Jret
 )
 # jend
-# jfn TiledLayerUtil__m_keepOnMapY_3__pOII 4
+# jfn TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int 4
 (|2.2
   JLocals 11
   JS 6 JL 3

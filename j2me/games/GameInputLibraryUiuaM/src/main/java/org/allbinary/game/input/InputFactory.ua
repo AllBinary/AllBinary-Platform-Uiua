@@ -144,7 +144,7 @@
   Jret
 )
 # jend
-# jfn InputFactory__m_add_2__pIO 3
+# jfn InputFactory__m_add_2__pIO__xint_Input 3
 (|2.2
   JLocals 7
   JS 5 JL 3

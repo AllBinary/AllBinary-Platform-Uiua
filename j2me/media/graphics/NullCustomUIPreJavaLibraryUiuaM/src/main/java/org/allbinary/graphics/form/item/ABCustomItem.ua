@@ -87,7 +87,7 @@
   Jret
 )
 # jend
-# jfn ABCustomItem__m_setOwner_1__pO 2
+# jfn ABCustomItem__m_setOwner_1__pO__xScreen 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -95,7 +95,7 @@
   Jret
 )
 # jend
-# jfn ABCustomItem__m_paintXY_3__pOII 4
+# jfn ABCustomItem__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -105,7 +105,7 @@
   Jret
 )
 # jend
-# jfn ABCustomItem__m_paintUnselected_3__pOII 4
+# jfn ABCustomItem__m_paintUnselected_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -199,7 +199,7 @@
   Jret
 )
 # jend
-# jfn ABCustomItem__m_preMeasurement_1__pO 2
+# jfn ABCustomItem__m_preMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3

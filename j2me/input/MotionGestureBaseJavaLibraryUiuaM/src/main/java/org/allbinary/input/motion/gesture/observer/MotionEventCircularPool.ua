@@ -64,7 +64,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:MotionEventCircularPool__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_initAllBinaryEventCircularPool_1__hO/2}} ⊂⊙(J {{f:MotionEventFactory__new_2/2}} JAL 4 ¤ J {{f:MotionEventCircularPool__uget_eventPool/1}} ¤ JL 2) ¤ J {{f:MotionEventCircularPool__uget_eventPool/1}} ¤ JL 2
+    ◌ J {{f:jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory/2}} ⊂⊙(J {{f:MotionEventFactory__new_2/2}} JAL 4 ¤ J {{f:MotionEventCircularPool__uget_eventPool/1}} ¤ JL 2) ¤ J {{f:MotionEventCircularPool__uget_eventPool/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -86,7 +86,7 @@
   Jret
 )
 # jend
-# jfn MotionEventCircularPool__m_getInstance_1__pO 2
+# jfn MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3

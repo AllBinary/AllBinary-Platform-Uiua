@@ -174,7 +174,7 @@
       |
         ◌ J {{f:jm_submit_0/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
-      ) ≠0 J {{f:jm_isSubmission_1__hO/2}} JAL 8 ¤ JL 7
+      ) ≠0 J {{f:jm_isSubmission_1__hO__xInput/2}} JAL 8 ¤ JL 7
     ) JZ
     ⨬(Jkeep|
       JBK
@@ -208,7 +208,7 @@
   Jret
 )
 # jend
-# jfn CustomTextBox__m_paint_1__pO 2
+# jfn CustomTextBox__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -231,11 +231,11 @@
     ) ˜=0 J {{f:J2MEUtil__s_isJ2ME_0/0}} []
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paintXY_3__hOII/4}} ⊂⊙(Ji + 2 J {{f:jm_getHeight_0/1}} ¤ J {{f:jm_getFont_0/1}} ¤ JL 4) ˜⊂8 JAL 4 ¤ JL 2
+    ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} ⊂⊙(Ji + 2 J {{f:jm_getHeight_0/1}} ¤ J {{f:jm_getFont_0/1}} ¤ JL 4) ˜⊂8 JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:GameCommandCanvas__m_paint_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:GameCommandCanvas__m_paint_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -244,13 +244,13 @@
   Jret
 )
 # jend
-# jfn CustomTextBox__m_paintXY_3__pOII 4
+# jfn CustomTextBox__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_paintXY_3__hOII/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:CustomTextBox__uget_textFieldItem/1}} ¤ JL 2
+  ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:CustomTextBox__uget_textFieldItem/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

@@ -44,11 +44,11 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:TransformInfoCustomUriTransformer__initFields/1}} ¤ JL 2
-    JS 7 J {{f:jm_getInstance_2__hOO/3}} JAL 6 JAL 5 ¤ J {{f:TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0/0}} []
+    JS 7 J {{f:jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface/3}} JAL 6 JAL 5 ¤ J {{f:TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setURIResolver_1__hO/2}} ⊂⊙(J {{f:CustomUriResolver__new_2/2}} ⊂⊙(J {{f:jm_getURIResolver_0/1}} ¤ JL 2) ¤ J {{f:jm_getImportUriPath_0/1}} ¤ JL 7) ¤ JL 2
+    ◌ J {{f:jm_setURIResolver_1__hO__xURIResolver/2}} ⊂⊙(J {{f:CustomUriResolver__new_2/2}} ⊂⊙(J {{f:jm_getURIResolver_0/1}} ¤ JL 2) ¤ J {{f:jm_getImportUriPath_0/1}} ¤ JL 7) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

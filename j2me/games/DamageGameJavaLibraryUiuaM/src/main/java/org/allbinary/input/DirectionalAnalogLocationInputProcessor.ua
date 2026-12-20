@@ -141,7 +141,7 @@
   Jret
 )
 # jend
-# jfn DirectionalAnalogLocationInputProcessor__m_process_2__pOO 3
+# jfn DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput 3
 (|2.2
   JLocals 14
   JS 5 JL 3

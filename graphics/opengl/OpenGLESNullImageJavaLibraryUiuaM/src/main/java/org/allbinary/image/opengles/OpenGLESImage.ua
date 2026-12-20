@@ -119,7 +119,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:OpenGLESImage__initFields/1}} ¤ JL 2
-    ◌ J {{f:OpenGLESImage__uset_openGLBitmap/2}} ⊂⊙(J {{f:jm_createBitmap_1__hO/2}} JAL 6 ¤ JL 7) ¤ JL 2
+    ◌ J {{f:OpenGLESImage__uset_openGLBitmap/2}} ⊂⊙(J {{f:jm_createBitmap_1__hO__xImage/2}} JAL 6 ¤ JL 7) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -142,7 +142,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESImage__m_set_1__pO 2
+# jfn OpenGLESImage__m_set_1__pO__xGL 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -154,7 +154,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESImage__m_initTexture_1__pO 2
+# jfn OpenGLESImage__m_initTexture_1__pO__xGL10 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -165,7 +165,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESImage__m_drawRegion_9__pOIDDDDIII 10
+# jfn OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int 10
 (|2.2
   JLocals 21
   JS 12 JL 3
@@ -181,7 +181,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESImage__m_draw_4__pOIII 5
+# jfn OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3

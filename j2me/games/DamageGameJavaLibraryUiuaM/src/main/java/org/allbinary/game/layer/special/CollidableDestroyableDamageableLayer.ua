@@ -179,11 +179,11 @@
   Jret
 )
 # jend
-# jfn CollidableDestroyableDamageableLayer__m_paint_1__pO 2
+# jfn CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:CollidableCompositeLayer__m_paint_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:CollidableCompositeLayer__m_paint_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -237,7 +237,7 @@
   Jret
 )
 # jend
-# jfn CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA 2
+# jfn CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -246,7 +246,7 @@
   Jret
 )
 # jend
-# jfn CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO 2
+# jfn CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -364,7 +364,7 @@
   Jret
 )
 # jend
-# jfn CollidableDestroyableDamageableLayer__m_fire_2__pOO 3
+# jfn CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -373,7 +373,7 @@
   Jret
 )
 # jend
-# jfn CollidableDestroyableDamageableLayer__m_special1_2__pOO 3
+# jfn CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -382,7 +382,7 @@
   Jret
 )
 # jend
-# jfn CollidableDestroyableDamageableLayer__m_special2_2__pOO 3
+# jfn CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -391,7 +391,7 @@
   Jret
 )
 # jend
-# jfn CollidableDestroyableDamageableLayer__m_special3_2__pOO 3
+# jfn CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -400,7 +400,7 @@
   Jret
 )
 # jend
-# jfn CollidableDestroyableDamageableLayer__m_special4_2__pOO 3
+# jfn CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -409,7 +409,7 @@
   Jret
 )
 # jend
-# jfn CollidableDestroyableDamageableLayer__m_special5_2__pOO 3
+# jfn CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -450,7 +450,7 @@
   Jret
 )
 # jend
-# jfn CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI 4
+# jfn CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -460,7 +460,7 @@
   Jret
 )
 # jend
-# jfn CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI 4
+# jfn CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -470,7 +470,7 @@
   Jret
 )
 # jend
-# jfn CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO 2
+# jfn CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -488,7 +488,7 @@
   Jret
 )
 # jend
-# jfn CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO 2
+# jfn CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -497,7 +497,7 @@
   Jret
 )
 # jend
-# jfn CollidableDestroyableDamageableLayer__m_addPart_1__pO 2
+# jfn CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -505,7 +505,7 @@
   Jret
 )
 # jend
-# jfn CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA 2
+# jfn CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -524,7 +524,7 @@
   Jret
 )
 # jend
-# jfn CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO 2
+# jfn CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker 2
 (|2.2
   JLocals 12
   JS 4 JL 3
@@ -535,7 +535,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:CollidableCompositeLayer__m_toStringAppend_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -643,7 +643,7 @@
   JS 3 J {{f:StringMaker__new_0/0}} []
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_toStringAppend_1__hO/2}} JAL 3 ¤ JL 2
+    ◌ J {{f:jm_toStringAppend_1__hO__xStringMaker/2}} JAL 3 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

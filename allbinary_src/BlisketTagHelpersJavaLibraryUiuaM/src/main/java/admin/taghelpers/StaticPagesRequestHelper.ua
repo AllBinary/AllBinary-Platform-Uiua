@@ -184,7 +184,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 5 J {{f:jm_generateAll_1__hS/2}} ⊂⊙(J {{f:StaticPagesRequestHelper__uget_storeName/1}} ¤ JL 2) ¤ J {{f:ProductListingFactory__s_getInstance_1__hO/1}} ¤ JL 4
+      JS 5 J {{f:jm_generateAll_1__hS/2}} ⊂⊙(J {{f:StaticPagesRequestHelper__uget_storeName/1}} ¤ JL 2) ¤ J {{f:ProductListingFactory__s_getInstance_1__hO__xSearchRequest/1}} ¤ JL 4
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -250,7 +250,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_copy_2__hOO/3}} JAL 5 JAL 4 ¤ J {{f:FileUtil__s_getInstance_0/0}} []
+      ◌ J {{f:jm_copy_2__hOO__xAbPath_AbPath/3}} JAL 5 JAL 4 ¤ J {{f:FileUtil__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

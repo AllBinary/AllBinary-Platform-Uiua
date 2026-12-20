@@ -67,7 +67,7 @@
   Jret
 )
 # jend
-# jfn GameAdStateBase__m_initViewArray_1__pA 2
+# jfn GameAdStateBase__m_initViewArray_1__pA__xAnyA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -75,7 +75,7 @@
   Jret
 )
 # jend
-# jfn GameAdStateBase__m_onStart_1__pO 2
+# jfn GameAdStateBase__m_onStart_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -129,7 +129,7 @@
   Jret
 )
 # jend
-# jfn GameAdStateBase__m_onEvent_1__pO 2
+# jfn GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -141,7 +141,7 @@
   Jret
 )
 # jend
-# jfn GameAdStateBase__m_processAdState_2__pOO 3
+# jfn GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType 3
 (|2.2
   JLocals 7
   JS 5 JL 3

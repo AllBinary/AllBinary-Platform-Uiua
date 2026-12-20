@@ -76,7 +76,7 @@
   Jret
 )
 # jend
-# jfn BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO 2
+# jfn BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO__xAbFile 2
 (|2.2
   JLocals 12
   JS 4 JL 3
@@ -86,11 +86,11 @@
     JS 5 J {{f:ByteArrayOutputStream__new_0/0}} []
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      JS 6 J {{f:AbFileInputStream__s_createFromAbFile_1__hO/1}} ¤ JL 4
+      JS 6 J {{f:AbFileInputStream__s_createFromAbFile_1__hO__xAbFile/1}} ¤ JL 4
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 5 J {{f:jm_get_3__hOOA/4}} ⊂⊙(J {{f:jr_newArray/1}} ¤ 16384) JAL 5 JAL 6 ¤ J {{f:BasicTransformer__uget_streamUtil/1}} ¤ JL 2
+      JS 5 J {{f:jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA/4}} ⊂⊙(J {{f:jr_newArray/1}} ¤ 16384) JAL 5 JAL 6 ¤ J {{f:BasicTransformer__uget_streamUtil/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -110,11 +110,11 @@
       ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_TAGHELPERFACTORY/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_setInputStream_1__hO/2}} ⊂⊙(J {{f:ByteArrayInputStream__new_1/1}} ¤ JL 8) ¤ JL 2
+      ◌ J {{f:jm_setInputStream_1__hO__xInputStream/2}} ⊂⊙(J {{f:ByteArrayInputStream__new_1/1}} ¤ JL 8) ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_setURIResolver_1__hO/2}} ⊂⊙(J {{f:BasicUriResolver__new_1/1}} ¤ J {{f:jgetf_ENCRYPTED_EXTENSION/1}} ¤ J {{f:TransformInfoTemplateData__s_getInstance_0/0}} []) ¤ JL 2
+      ◌ J {{f:jm_setURIResolver_1__hO__xURIResolver/2}} ⊂⊙(J {{f:BasicUriResolver__new_1/1}} ¤ J {{f:jgetf_ENCRYPTED_EXTENSION/1}} ¤ J {{f:TransformInfoTemplateData__s_getInstance_0/0}} []) ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -162,11 +162,11 @@
   ⨬(Jkeep|
     JS 11 JG {{g:jexc}}
     JGS {{g:jexc}} 0
-    ◌ J {{f:jm_close_1__hO/2}} JAL 5 ¤ J {{f:BasicTransformer__uget_streamUtil/1}} ¤ JL 2
+    ◌ J {{f:jm_close_1__hO__xByteArrayOutputStream/2}} JAL 5 ¤ J {{f:BasicTransformer__uget_streamUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_close_1__hO/2}} JAL 6 ¤ J {{f:BasicTransformer__uget_streamUtil/1}} ¤ JL 2
+    ◌ J {{f:jm_close_1__hO__xAbFileInputStream/2}} JAL 6 ¤ J {{f:BasicTransformer__uget_streamUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -192,7 +192,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 3 J {{f:jm_get_3__hOOA/4}} ⊂⊙(J {{f:jr_newArray/1}} ¤ 16384) JAL 3 JAL 4 ¤ J {{f:BasicTransformer__uget_streamUtil/1}} ¤ JL 2
+      JS 3 J {{f:jm_get_3__hOOA__xByteArrayInputStream_ByteArrayOutputStream_byteA/4}} ⊂⊙(J {{f:jr_newArray/1}} ¤ 16384) JAL 3 JAL 4 ¤ J {{f:BasicTransformer__uget_streamUtil/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -212,11 +212,11 @@
       ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_TAGHELPERFACTORY/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_setInputStream_1__hO/2}} ⊂⊙(J {{f:ByteArrayInputStream__new_1/1}} ¤ JL 6) ¤ JL 2
+      ◌ J {{f:jm_setInputStream_1__hO__xInputStream/2}} ⊂⊙(J {{f:ByteArrayInputStream__new_1/1}} ¤ JL 6) ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_setURIResolver_1__hO/2}} ⊂⊙(J {{f:BasicUriResolver__new_1/1}} ¤ J {{f:jgetf_ENCRYPTED_EXTENSION/1}} ¤ J {{f:TransformInfoTemplateData__s_getInstance_0/0}} []) ¤ JL 2
+      ◌ J {{f:jm_setURIResolver_1__hO__xURIResolver/2}} ⊂⊙(J {{f:BasicUriResolver__new_1/1}} ¤ J {{f:jgetf_ENCRYPTED_EXTENSION/1}} ¤ J {{f:TransformInfoTemplateData__s_getInstance_0/0}} []) ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -244,11 +244,11 @@
   ⨬(Jkeep|
     JS 8 JG {{g:jexc}}
     JGS {{g:jexc}} 0
-    ◌ J {{f:jm_close_1__hO/2}} JAL 3 ¤ J {{f:BasicTransformer__uget_streamUtil/1}} ¤ JL 2
+    ◌ J {{f:jm_close_1__hO__xByteArrayOutputStream/2}} JAL 3 ¤ J {{f:BasicTransformer__uget_streamUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_close_1__hO/2}} JAL 4 ¤ J {{f:BasicTransformer__uget_streamUtil/1}} ¤ JL 2
+    ◌ J {{f:jm_close_1__hO__xByteArrayInputStream/2}} JAL 4 ¤ J {{f:BasicTransformer__uget_streamUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -328,7 +328,7 @@
                 ⨬(
                   Jkeep
                 |
-                  ◌ J {{f:jm_setEncryptedTemplateFileAsInputStream_1__hO/2}} JAL 11 ¤ JL 2
+                  ◌ J {{f:jm_setEncryptedTemplateFileAsInputStream_1__hO__xAbFile/2}} JAL 11 ¤ JL 2
                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                 ) ≠0 J {{f:jm_isFile_0/1}} ¤ JL 11
               ) JZ
@@ -412,14 +412,14 @@
                   ⨬(
                     Jkeep
                   |
-                    JS 3 J {{f:AbFileInputStream__s_createFromAbFile_1__hO/1}} ¤ JL 11
+                    JS 3 J {{f:AbFileInputStream__s_createFromAbFile_1__hO__xAbFile/1}} ¤ JL 11
                     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                     ⨬(Jkeep|
                       JS 4 J {{f:ByteArrayOutputStream__new_0/0}} []
                       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                     ) JZ
                     ⨬(Jkeep|
-                      JS 4 J {{f:jm_get_3__hOOA/4}} ⊂⊙(J {{f:jr_newArray/1}} ¤ 16384) JAL 4 JAL 3 ¤ J {{f:BasicTransformer__uget_streamUtil/1}} ¤ JL 2
+                      JS 4 J {{f:jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA/4}} ⊂⊙(J {{f:jr_newArray/1}} ¤ 16384) JAL 4 JAL 3 ¤ J {{f:BasicTransformer__uget_streamUtil/1}} ¤ JL 2
                       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                     ) JZ
                     ⨬(Jkeep|
@@ -431,11 +431,11 @@
                       ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_TAGHELPERFACTORY/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
                     ) JZ
                     ⨬(Jkeep|
-                      ◌ J {{f:jm_setInputStream_1__hO/2}} ⊂⊙(J {{f:ByteArrayInputStream__new_1/1}} ¤ J {{f:jm_toByteArray_0/1}} ¤ JL 4) ¤ JL 2
+                      ◌ J {{f:jm_setInputStream_1__hO__xInputStream/2}} ⊂⊙(J {{f:ByteArrayInputStream__new_1/1}} ¤ J {{f:jm_toByteArray_0/1}} ¤ JL 4) ¤ JL 2
                       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                     ) JZ
                     ⨬(Jkeep|
-                      ◌ J {{f:jm_setURIResolver_1__hO/2}} ⊂⊙(J {{f:BasicUriResolver__new_1/1}} ¤ J {{f:jgetf_UNCRYPTED_EXTENSION/1}} ¤ JL 5) ¤ JL 2
+                      ◌ J {{f:jm_setURIResolver_1__hO__xURIResolver/2}} ⊂⊙(J {{f:BasicUriResolver__new_1/1}} ¤ J {{f:jgetf_UNCRYPTED_EXTENSION/1}} ¤ JL 5) ¤ JL 2
                       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                     ) JZ
                     ⨬(Jkeep|
@@ -444,7 +444,7 @@
                   ) ≠0 J {{f:jm_isFile_0/1}} ¤ JL 11
                 ) JZ
               |
-                ◌ J {{f:jm_setEncryptedTemplateFileAsInputStream_1__hO/2}} JAL 10 ¤ JL 2
+                ◌ J {{f:jm_setEncryptedTemplateFileAsInputStream_1__hO__xAbFile/2}} JAL 10 ¤ JL 2
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                 ⨬(Jkeep|
                   JR 0
@@ -482,11 +482,11 @@
   ⨬(Jkeep|
     JS 13 JG {{g:jexc}}
     JGS {{g:jexc}} 0
-    ◌ J {{f:jm_close_1__hO/2}} JAL 4 ¤ J {{f:BasicTransformer__uget_streamUtil/1}} ¤ JL 2
+    ◌ J {{f:jm_close_1__hO__xByteArrayOutputStream/2}} JAL 4 ¤ J {{f:BasicTransformer__uget_streamUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_close_1__hO/2}} JAL 3 ¤ J {{f:BasicTransformer__uget_streamUtil/1}} ¤ JL 2
+    ◌ J {{f:jm_close_1__hO__xAbFileInputStream/2}} JAL 3 ¤ J {{f:BasicTransformer__uget_streamUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

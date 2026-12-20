@@ -100,7 +100,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 8 J {{f:jm_getInstance_4__hOSAA/5}} JAL 6 JAL 7 ⊂⊙(J {{f:InitDbHelperFactory__uget_CLASSNAME/1}} ¤ 0) JAL 4 ¤ J {{f:AbeFactory__s_getInstance_0/0}} []
+    JS 8 J {{f:jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA/5}} JAL 6 JAL 7 ⊂⊙(J {{f:InitDbHelperFactory__uget_CLASSNAME/1}} ¤ 0) JAL 4 ¤ J {{f:AbeFactory__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|

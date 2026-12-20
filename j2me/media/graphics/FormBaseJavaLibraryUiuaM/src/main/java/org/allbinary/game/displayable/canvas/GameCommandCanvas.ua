@@ -136,7 +136,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_initCommands_1__hO/2}} JAL 7 ¤ JL 2
+    ◌ J {{f:jm_initCommands_1__hO__xCommandListener/2}} JAL 7 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -188,7 +188,7 @@
   Jret
 )
 # jend
-# jfn GameCommandCanvas__m_updateMeasurement_1__pO 2
+# jfn GameCommandCanvas__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -196,7 +196,7 @@
     JS 5 J {{f:jm_getFont_0/1}} ¤ JL 4
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_UPDATE_MEASUREMENT/1}} ¤ J {{f:GameCommandCanvas__uget_canvasStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_appendint_1__hI/2}} ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 5) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_FD_HEIGHT/1}} ¤ J {{f:GameCommandCanvas__uget_canvasStrings/1}} ¤ JL 2) ¤ J {{f:jm_appendint_1__hI/2}} ⊂⊙(J {{f:MyFontProcessor__s_defaultCharWidth_1__hO/1}} ¤ JL 5) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_FD_WIDTH/1}} ¤ J {{f:GameCommandCanvas__uget_canvasStrings/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_START/1}} ¤ J {{f:GameCommandCanvas__uget_commonStrings/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:GameCommandCanvas__uget_logUtil/1}} ¤ JL 2
+      ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_UPDATE_MEASUREMENT/1}} ¤ J {{f:GameCommandCanvas__uget_canvasStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_appendint_1__hI/2}} ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 5) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_FD_HEIGHT/1}} ¤ J {{f:GameCommandCanvas__uget_canvasStrings/1}} ¤ JL 2) ¤ J {{f:jm_appendint_1__hI/2}} ⊂⊙(J {{f:MyFontProcessor__s_defaultCharWidth_1__hO__xFont/1}} ¤ JL 5) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_FD_WIDTH/1}} ¤ J {{f:GameCommandCanvas__uget_canvasStrings/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_START/1}} ¤ J {{f:GameCommandCanvas__uget_commonStrings/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:GameCommandCanvas__uget_logUtil/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -242,7 +242,7 @@
   Jret
 )
 # jend
-# jfn GameCommandCanvas__m_onEvent_1__pO 2
+# jfn GameCommandCanvas__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -254,7 +254,7 @@
   Jret
 )
 # jend
-# jfn GameCommandCanvas__m_onDisplayChangeEvent_1__pO 2
+# jfn GameCommandCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -267,7 +267,7 @@
   Jret
 )
 # jend
-# jfn GameCommandCanvas__m_initCommands_1__pO 2
+# jfn GameCommandCanvas__m_initCommands_1__pO__xCommandListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -278,7 +278,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setCommandListener_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setCommandListener_1__hO__xCommandListener/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -297,7 +297,7 @@
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_setMenuInputProcessor_1__hO/2}} ⊂⊙(J {{f:ImmediateCommandFormInputProcessor__new_4/4}} JAL 3 JAL 2 ˜⊂¯1 ¤ J {{f:BasicArrayListD__new_0/0}} []) ¤ JL 2
+      ◌ J {{f:jm_setMenuInputProcessor_1__hO__xImmediateCommandFormInputProcessor/2}} ⊂⊙(J {{f:ImmediateCommandFormInputProcessor__new_4/4}} JAL 3 JAL 2 ˜⊂¯1 ¤ J {{f:BasicArrayListD__new_0/0}} []) ¤ JL 2
       JX
       ⨬(Jkeep|
         ◌ J {{f:GameCommandCanvas__uset_menuPaintable/2}} ⊂⊙(J {{f:FormPaintable__new_1/1}} ¤ JL 3) ¤ JL 2
@@ -524,11 +524,11 @@
         JS 10 J {{f:jm_getInstanceForInput_2__hOO/3}} JAL 9 JAL 2 ¤ J {{f:GameCommandCanvas__uget_gameKeyEventFactory/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
-          ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 10 ¤ J {{f:GameCommandCanvas__uget_downGameKeyEventHandler/1}} ¤ JL 2
+          ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 10 ¤ J {{f:GameCommandCanvas__uget_downGameKeyEventHandler/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 10 ¤ J {{f:jm_getInstanceForDevice_1__hI/2}} JAL 7 ¤ J {{f:GameCommandCanvas__uget_downGameKeyEventHandler/1}} ¤ JL 2
+          ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 10 ¤ J {{f:jm_getInstanceForDevice_1__hI/2}} JAL 7 ¤ J {{f:GameCommandCanvas__uget_downGameKeyEventHandler/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
       ) ≠ ⊙(J {{f:jgetf_NONE/1}} ¤ J {{f:GameCommandCanvas__uget_gameKeyFactory/1}} ¤ JL 2) JL 9
@@ -573,11 +573,11 @@
         JS 10 J {{f:jm_getInstanceForInput_2__hOO/3}} JAL 9 JAL 2 ¤ J {{f:GameCommandCanvas__uget_gameKeyEventFactory/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
-          ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 10 ¤ J {{f:GameCommandCanvas__uget_upGameKeyEventHandler/1}} ¤ JL 2
+          ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 10 ¤ J {{f:GameCommandCanvas__uget_upGameKeyEventHandler/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 10 ¤ J {{f:jm_getInstanceForDevice_1__hI/2}} JAL 7 ¤ J {{f:GameCommandCanvas__uget_upGameKeyEventHandler/1}} ¤ JL 2
+          ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 10 ¤ J {{f:jm_getInstanceForDevice_1__hI/2}} JAL 7 ¤ J {{f:GameCommandCanvas__uget_upGameKeyEventHandler/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
       ) ≠ ⊙(J {{f:jgetf_NONE/1}} ¤ J {{f:GameCommandCanvas__uget_gameKeyFactory/1}} ¤ JL 2) JL 9
@@ -605,14 +605,14 @@
   Jret
 )
 # jend
-# jfn GameCommandCanvas__m_paint_1__pO 2
+# jfn GameCommandCanvas__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_process_1__hO/2}} JAL 4 ¤ J {{f:GameCommandCanvas__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:GameCommandCanvas__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:GameCommandCanvas__uget_menuPaintable/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:GameCommandCanvas__uget_menuPaintable/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -625,7 +625,7 @@
   Jret
 )
 # jend
-# jfn GameCommandCanvas__m_setMenuInputProcessor_1__pO 2
+# jfn GameCommandCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor 2
 (|2.2
   JLocals 5
   JS 4 JL 3

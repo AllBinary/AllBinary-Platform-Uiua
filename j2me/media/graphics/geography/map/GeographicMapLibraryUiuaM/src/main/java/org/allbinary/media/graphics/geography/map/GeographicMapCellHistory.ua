@@ -124,7 +124,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellHistory__m_updateMeasurement_1__pO 2
+# jfn GeographicMapCellHistory__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -174,7 +174,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellHistory__m_trackAll_1__pO 2
+# jfn GeographicMapCellHistory__m_trackAll_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -201,7 +201,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_track_1__hO/2}} JAL 6 ¤ JL 2
+        ◌ J {{f:jm_track_1__hO__xGeographicMapCellPosition/2}} JAL 6 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -215,20 +215,20 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellHistory__m_track_1__pO 2
+# jfn GeographicMapCellHistory__m_track_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ⨬(
     Jkeep
   |
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:GeographicMapCellHistory__uget_list/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xGeographicMapCellPosition/2}} JAL 4 ¤ J {{f:GeographicMapCellHistory__uget_list/1}} ¤ JL 2
     JX
     ⨬(Jkeep|
       ◌ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jgetf_FALSE/1}} ¤ J {{f:GeographicMapCellHistory__uget_booleanFactory/1}} ¤ JL 2) ¤ J {{f:GeographicMapCellHistory__uget_visitedList/1}} ¤ JL 2
       JX
     ) JZ
-  ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:GeographicMapCellHistory__uget_list/1}} ¤ JL 2
+  ) ˜=0 J {{f:jm_contains_1__hO__xGeographicMapCellPosition/2}} JAL 4 ¤ J {{f:GeographicMapCellHistory__uget_list/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -255,12 +255,12 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellHistory__m_getAfterIfNotLast_1__pO 2
+# jfn GeographicMapCellHistory__m_getAfterIfNotLast_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 7
   JS 4 JL 3
   JS 5 J {{f:GeographicMapCellHistory__uget_list/1}} ¤ JL 2
-  JS 6 J {{f:jm_indexOf_1__hO/2}} JAL 4 ¤ JL 5
+  JS 6 J {{f:jm_indexOf_1__hO__xGeographicMapCellPosition/2}} JAL 4 ¤ JL 5
   JX
   ⨬(Jkeep|
     ⨬(Jkeep|JR J {{f:jm_get_1__hI/2}} ⊂⊙(Ji + 1 JL 6) ¤ JL 5) < ⊙(Ji + 1 JL 6) J {{f:jm_size_0/1}} ¤ JL 5
@@ -349,7 +349,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellHistory__m_getInPathButNotTracked_1__pO 2
+# jfn GeographicMapCellHistory__m_getInPathButNotTracked_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -376,9 +376,9 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_add_1__hO/2}} JAL 8 ¤ JL 5
+          ◌ J {{f:jm_add_1__hO__xGeographicMapCellPosition/2}} JAL 8 ¤ JL 5
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
-        ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 8 ¤ JL 6
+        ) ˜=0 J {{f:jm_contains_1__hO__xGeographicMapCellPosition/2}} JAL 8 ¤ JL 6
       ) JZ
     | JZ
     )
@@ -394,11 +394,11 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellHistory__m_isVisited_1__pO 2
+# jfn GeographicMapCellHistory__m_isVisited_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 7
   JS 4 JL 3
-  JS 5 J {{f:jm_indexOf_1__hO/2}} JAL 4 ¤ J {{f:GeographicMapCellHistory__uget_list/1}} ¤ JL 2
+  JS 5 J {{f:jm_indexOf_1__hO__xGeographicMapCellPosition/2}} JAL 4 ¤ J {{f:GeographicMapCellHistory__uget_list/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(
@@ -420,11 +420,11 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellHistory__m_visit_1__pO 2
+# jfn GeographicMapCellHistory__m_visit_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 8
   JS 4 JL 3
-  JS 5 J {{f:jm_indexOf_1__hO/2}} JAL 4 ¤ J {{f:GeographicMapCellHistory__uget_list/1}} ¤ JL 2
+  JS 5 J {{f:jm_indexOf_1__hO__xGeographicMapCellPosition/2}} JAL 4 ¤ J {{f:GeographicMapCellHistory__uget_list/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 6 0
@@ -438,7 +438,7 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_set_2__hIO/3}} JAL 7 JAL 5 ¤ J {{f:GeographicMapCellHistory__uget_visitedList/1}} ¤ JL 2
+          ◌ J {{f:jm_set_2__hIO__xint_Boolean/3}} JAL 7 JAL 5 ¤ J {{f:GeographicMapCellHistory__uget_visitedList/1}} ¤ JL 2
           JX
           ⨬(Jkeep|
             ◌ J {{f:GeographicMapCellHistory__uset_totalVisited/2}} ⊂⊙(Ji + 1 J {{f:GeographicMapCellHistory__uget_totalVisited/1}} ¤ JL 2) ¤ JL 2
@@ -477,7 +477,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellHistory__m_isPortionVisited_1__pO 2
+# jfn GeographicMapCellHistory__m_isPortionVisited_1__pO__xBasicDecimal 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -515,7 +515,7 @@
       JS 7 0
       ⨬(Jkeep|JBK) ¬ ≥ 0 JL 6
       ⨬(Jkeep|
-        ◌ J {{f:jm_set_2__hIO/3}} JAL 4 JAL 6 ¤ JL 3
+        ◌ J {{f:jm_set_2__hIO__xint_Boolean/3}} JAL 4 JAL 6 ¤ JL 3
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -530,7 +530,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO 4
+# jfn GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO__xGraphics_AllBinaryTiledLayer_GPoint 4
 (|2.2
   JLocals 12
   JS 6 JL 3
@@ -552,7 +552,7 @@
   ) JZ
   ⨬(Jkeep|
     JS 11 Ji JrImul °⊟₂ ⊂⊙(J {{f:GeographicMapCellHistory__uget_fontHeight/1}} ¤ JL 2) ¤ 2
-    ◌ J {{f:jm_paintXY_3__hOII/4}} ⊂⊙(Ji + JLa 11 JL 10) ⊂⊙(Ji + ⊙(J {{f:GeographicMapCellHistory__uget_halfWidth/1}} ¤ JL 2) JL 9) JAL 6 ¤ J {{f:GeographicMapCellHistory__uget_animation/1}} ¤ JL 2
+    ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} ⊂⊙(Ji + JLa 11 JL 10) ⊂⊙(Ji + ⊙(J {{f:GeographicMapCellHistory__uget_halfWidth/1}} ¤ JL 2) JL 9) JAL 6 ¤ J {{f:GeographicMapCellHistory__uget_animation/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -561,13 +561,13 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellHistory__m_paintNotVisited_2__pOO 3
+# jfn GeographicMapCellHistory__m_paintNotVisited_2__pOO__xGraphics_BasicGeographicMap 3
 (|2.2
   JLocals 15
   JS 5 JL 3
   JS 6 JL 4
   ⍢(
-    ◌ J {{f:jm_process_1__hO/2}} JAL 5 ¤ J {{f:GeographicMapCellHistory__uget_myFontProcessor/1}} ¤ JL 2
+    ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 5 ¤ J {{f:GeographicMapCellHistory__uget_myFontProcessor/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       ◌ J {{f:jm_setColor_1__hI/2}} ⊂⊙(J {{f:GeographicMapCellHistory__uget_RED/1}} ¤ JL 2) ¤ JL 5

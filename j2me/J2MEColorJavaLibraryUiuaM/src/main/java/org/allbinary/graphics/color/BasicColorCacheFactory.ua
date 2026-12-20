@@ -95,11 +95,11 @@
   Jret
 )
 # jend
-# jfn BasicColorCacheFactory__m_add_1__pO 2
+# jfn BasicColorCacheFactory__m_add_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_put_2__hOO/3}} JAL 4 ⊂⊙(J {{f:Integer__new_1/1}} ¤ J {{f:jm_intValue_0/1}} ¤ JL 4) ¤ J {{f:BasicColorCacheFactory__uget_hashtable/1}} ¤ JL 2
+  ◌ J {{f:jm_put_2__hOO__xInteger_BasicColor/3}} JAL 4 ⊂⊙(J {{f:Integer__new_1/1}} ¤ J {{f:jm_intValue_0/1}} ¤ JL 4) ¤ J {{f:BasicColorCacheFactory__uget_hashtable/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -107,11 +107,11 @@
   Jret
 )
 # jend
-# jfn BasicColorCacheFactory__m_getAndOrCreate_1__pO 2
+# jfn BasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  JS 5 J {{f:jm_get_1__hO/2}} JAL 4 ¤ J {{f:BasicColorCacheFactory__uget_hashtable/1}} ¤ JL 2
+  JS 5 J {{f:jm_get_1__hO__xInteger/2}} JAL 4 ¤ J {{f:BasicColorCacheFactory__uget_hashtable/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(
@@ -120,7 +120,7 @@
       JS 5 J {{f:jm_createInstance_1__hI/2}} ⊂⊙(J {{f:jm_intValue_0/1}} ¤ JL 4) ¤ J {{f:BasicColorFactory__s_getInstance_0/0}} []
       JX
       ⨬(Jkeep|
-        ◌ J {{f:jm_put_2__hOO/3}} JAL 5 JAL 4 ¤ J {{f:BasicColorCacheFactory__uget_hashtable/1}} ¤ JL 2
+        ◌ J {{f:jm_put_2__hOO__xInteger_BasicColor/3}} JAL 5 JAL 4 ¤ J {{f:BasicColorCacheFactory__uget_hashtable/1}} ¤ JL 2
         JX
       ) JZ
     ) ˜= 0 JL 5

@@ -111,7 +111,7 @@
   Jret
 )
 # jend
-# jfn TsUtil__m_hashCode_1__pO 2
+# jfn TsUtil__m_hashCode_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -122,7 +122,7 @@
   Jret
 )
 # jend
-# jfn TsUtil__m_waitFor_2__pOL 3
+# jfn TsUtil__m_waitFor_2__pOL__xAny_long 3
 (|2.2
   JLocals 8
   JS 5 JL 3

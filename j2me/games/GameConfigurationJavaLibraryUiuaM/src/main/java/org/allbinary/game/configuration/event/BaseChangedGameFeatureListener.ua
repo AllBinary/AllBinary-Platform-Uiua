@@ -76,7 +76,7 @@
   Jret
 )
 # jend
-# jfn BaseChangedGameFeatureListener__m_onEvent_1__pO 2
+# jfn BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -88,7 +88,7 @@
   Jret
 )
 # jend
-# jfn BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO 2
+# jfn BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -108,11 +108,11 @@
   Jret
 )
 # jend
-# jfn BaseChangedGameFeatureListener__m_add_1__pO 2
+# jfn BaseChangedGameFeatureListener__m_add_1__pO__xFeature 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:BaseChangedGameFeatureListener__uget_list/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xFeature/2}} JAL 4 ¤ J {{f:BaseChangedGameFeatureListener__uget_list/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -120,11 +120,11 @@
   Jret
 )
 # jend
-# jfn BaseChangedGameFeatureListener__m_remove_1__pO 2
+# jfn BaseChangedGameFeatureListener__m_remove_1__pO__xFeature 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:BaseChangedGameFeatureListener__uget_list/1}} ¤ JL 2
+  ◌ J {{f:jm_remove_1__hO__xFeature/2}} JAL 4 ¤ J {{f:BaseChangedGameFeatureListener__uget_list/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -149,11 +149,11 @@
   Jret
 )
 # jend
-# jfn BaseChangedGameFeatureListener__m_isChangedFeature_1__pO 2
+# jfn BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature 2
 (|2.2
   JLocals 7
   JS 4 JL 3
-  JS 5 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:BaseChangedGameFeatureListener__uget_list/1}} ¤ JL 2
+  JS 5 J {{f:jm_contains_1__hO__xFeature/2}} JAL 4 ¤ J {{f:BaseChangedGameFeatureListener__uget_list/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 6 J {{f:StringMaker__new_0/0}} []
@@ -164,7 +164,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 4 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ JL 6
+    ◌ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xFeature/2}} JAL 4 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
@@ -172,7 +172,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendboolean_1__hZ/2}} ⊂⊙(J {{f:jm_isFeature_1__hO/2}} JAL 4 ¤ J {{f:Features__s_getInstance_0/0}} []) ¤ JL 6
+    ◌ J {{f:jm_appendboolean_1__hZ/2}} ⊂⊙(J {{f:jm_isFeature_1__hO__xFeature/2}} JAL 4 ¤ J {{f:Features__s_getInstance_0/0}} []) ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|

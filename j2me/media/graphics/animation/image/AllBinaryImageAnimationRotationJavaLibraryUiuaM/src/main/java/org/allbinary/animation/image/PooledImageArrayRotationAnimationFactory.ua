@@ -103,7 +103,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 18 J {{f:jm_generate_3__hOII/4}} JAL 17 JAL 15 JAL 10 ¤ J {{f:ImageToRotationImageArrayUtil__s_getInstance_0/0}} []
+    JS 18 J {{f:jm_generate_3__hOII__xImage_int_int/4}} JAL 17 JAL 15 JAL 10 ¤ J {{f:ImageToRotationImageArrayUtil__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -140,7 +140,7 @@
   Jret
 )
 # jend
-# jfn PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO 2
+# jfn PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2
 (|2.2
   JLocals 5
   JS 4 JL 3

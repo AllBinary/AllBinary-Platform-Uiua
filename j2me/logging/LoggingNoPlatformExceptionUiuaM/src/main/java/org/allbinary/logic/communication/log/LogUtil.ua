@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn LogUtil__m_putL_1__pO 2
+# jfn LogUtil__m_putL_1__pO__xLog 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -102,7 +102,7 @@
   Jret
 )
 # jend
-# jfn LogUtil__m_putF_3__pSOS 4
+# jfn LogUtil__m_putF_3__pSOS__xString_Any_String 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -122,7 +122,7 @@
   Jret
 )
 # jend
-# jfn LogUtil__m_put_4__pSOSO 5
+# jfn LogUtil__m_put_4__pSOSO__xString_Any_String_Any 5
 (|2.2
   JLocals 11
   JS 7 JL 3

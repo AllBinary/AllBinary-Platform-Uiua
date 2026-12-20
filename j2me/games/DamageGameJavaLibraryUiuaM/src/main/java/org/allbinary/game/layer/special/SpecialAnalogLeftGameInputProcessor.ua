@@ -61,7 +61,7 @@
   Jret
 )
 # jend
-# jfn SpecialAnalogLeftGameInputProcessor__m_processAnalog_3__pOOI 4
+# jfn SpecialAnalogLeftGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3

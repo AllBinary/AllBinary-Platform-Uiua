@@ -98,11 +98,11 @@
   Jret
 )
 # jend
-# jfn ImageComparisonWorker__m_onCaptureEvent_1__pO 2
+# jfn ImageComparisonWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:ImageComparisonWorker__uget_bufferedImageVector/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xCapturedImageWorkerResultsEvent/2}} JAL 4 ¤ J {{f:ImageComparisonWorker__uget_bufferedImageVector/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(
@@ -118,11 +118,11 @@
   Jret
 )
 # jend
-# jfn ImageComparisonWorker__m_onEvent_1__pO 2
+# jfn ImageComparisonWorker__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_onCaptureEvent_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_onCaptureEvent_1__hO__xCapturedImageWorkerResultsEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -178,15 +178,15 @@
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
             ⨬(Jkeep|
-              ◌ J {{f:jm_add_1__hO/2}} JAL 7 ¤ J {{f:ImageComparisonResultCacheSingleton__s_getInstance_0/0}} []
+              ◌ J {{f:jm_add_1__hO__xImageComparisonResultFrameCacheable/2}} JAL 7 ¤ J {{f:ImageComparisonResultCacheSingleton__s_getInstance_0/0}} []
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
             ⨬(Jkeep|
-              ◌ J {{f:jm_fireEvent_1__hO/2}} ⊂⊙(J {{f:ImageComparisonResultsEvent__new_2/2}} JAL 5 ¤ JL 2) ¤ JL 2
+              ◌ J {{f:jm_fireEvent_1__hO__xImageComparisonResultsEvent/2}} ⊂⊙(J {{f:ImageComparisonResultsEvent__new_2/2}} JAL 5 ¤ JL 2) ¤ JL 2
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
             ⨬(Jkeep|
-              ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_RUN/1}} ¤ J {{f:ImageComparisonWorker__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_appendlong_1__hO/2}} JAL 6 ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_4596e50e0599599a}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 5) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_9fdb51f4df17b9de}} ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:ImageComparisonWorker__uget_logUtil/1}} ¤ JL 2
+              ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_RUN/1}} ¤ J {{f:ImageComparisonWorker__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_appendlong_1__hO__xLong/2}} JAL 6 ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_4596e50e0599599a}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 5) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_9fdb51f4df17b9de}} ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:ImageComparisonWorker__uget_logUtil/1}} ¤ JL 2
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
           ) ⨬(Jno|≠0 J {{f:jm_isImageValid_1__hU/2}} ⊂⊙(J {{f:jm_getBufferedImage_0/1}} ¤ J {{f:jr_aget/2}} ˜⊂1 ¤ JL 4) ¤ J {{f:ImageComparisonWorker__uget_imageComparatorConstraintsInterface/1}} ¤ JL 2) ≠0 J {{f:jm_isImageValid_1__hU/2}} ⊂⊙(J {{f:jm_getBufferedImage_0/1}} ¤ J {{f:jr_aget/2}} ˜⊂0 ¤ JL 4) ¤ J {{f:ImageComparisonWorker__uget_imageComparatorConstraintsInterface/1}} ¤ JL 2

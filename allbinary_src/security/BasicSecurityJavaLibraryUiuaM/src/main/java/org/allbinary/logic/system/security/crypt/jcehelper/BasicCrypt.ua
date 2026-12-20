@@ -97,12 +97,12 @@
   Jret
 )
 # jend
-# jfn BasicCrypt__m_encrypt_1__pA 2
+# jfn BasicCrypt__m_encrypt_1__pA__xbyteA 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   ⍢(
-    JR J {{f:jm_mutilate_1__hA/2}} JAL 4 ¤ JL 2
+    JR J {{f:jm_mutilate_1__hA__xbyteA/2}} JAL 4 ¤ JL 2
     ⨬(Jkeep|
       JBK
     ) JZ
@@ -131,12 +131,12 @@
   Jret
 )
 # jend
-# jfn BasicCrypt__m_decrypt_1__pA 2
+# jfn BasicCrypt__m_decrypt_1__pA__xbyteA 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   ⍢(
-    JR J {{f:jm_mutilate_1__hA/2}} JAL 4 ¤ JL 2
+    JR J {{f:jm_mutilate_1__hA__xbyteA/2}} JAL 4 ¤ JL 2
     ⨬(Jkeep|
       JBK
     ) JZ
@@ -165,7 +165,7 @@
   Jret
 )
 # jend
-# jfn BasicCrypt__m_mutilate_1__pA 2
+# jfn BasicCrypt__m_mutilate_1__pA__xbyteA 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -181,7 +181,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 4 J {{f:jm_xor_2__hAI/3}} JAL 5 JAL 4 ¤ J {{f:BasicCrypt__uget_byteUtil/1}} ¤ JL 2
+      JS 4 J {{f:jm_xor_2__hAI__xbyteA_byte/3}} JAL 5 JAL 4 ¤ J {{f:BasicCrypt__uget_byteUtil/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
   | JZ

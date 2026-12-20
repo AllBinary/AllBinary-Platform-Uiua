@@ -148,7 +148,7 @@
   ⨬(Jkeep|
     ◌ J {{f:RootStoreCategoryProperties__initFields/1}} ¤ JL 2
     ◌ J {{f:RootStoreCategoryProperties__uset_transformInfoInterface/2}} JAL 5 ¤ JL 2
-    JS 7 J {{f:CategoryUtil__s_getNameFromNode_1__hO/1}} ¤ JL 6
+    JS 7 J {{f:CategoryUtil__s_getNameFromNode_1__hO__xNode/1}} ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
@@ -271,7 +271,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setRootFilePath_1__hO/2}} ⊂⊙(J {{f:AbPath__new_2/2}} ⊂⊙(J {{f:jgetf_EMPTY_STRING/1}} ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jr_concat/2}} JAL 5 ¤ J {{f:URLGLOBALS__s_getMainPath_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setRootFilePath_1__hO__xAbPath/2}} ⊂⊙(J {{f:AbPath__new_2/2}} ⊂⊙(J {{f:jgetf_EMPTY_STRING/1}} ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jr_concat/2}} JAL 5 ¤ J {{f:URLGLOBALS__s_getMainPath_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -310,7 +310,7 @@
   Jret
 )
 # jend
-# jfn RootStoreCategoryProperties__m_setPath_1__pO 2
+# jfn RootStoreCategoryProperties__m_setPath_1__pO__xAbPath 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -319,7 +319,7 @@
   Jret
 )
 # jend
-# jfn RootStoreCategoryProperties__m_setRootFilePath_1__pO 2
+# jfn RootStoreCategoryProperties__m_setRootFilePath_1__pO__xAbPath 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -358,7 +358,7 @@
   Jret
 )
 # jend
-# jfn RootStoreCategoryProperties__m_getPath_1__pO 2
+# jfn RootStoreCategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -444,7 +444,7 @@
   Jret
 )
 # jend
-# jfn RootStoreCategoryProperties__m_toValidationInfoNode_1__pO 2
+# jfn RootStoreCategoryProperties__m_toValidationInfoNode_1__pO__xDocument 2
 (|2.2
   JLocals 5
   JS 4 JL 3

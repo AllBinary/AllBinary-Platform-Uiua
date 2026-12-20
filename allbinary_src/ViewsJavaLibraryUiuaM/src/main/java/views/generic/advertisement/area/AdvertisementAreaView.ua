@@ -70,7 +70,7 @@
   Jret
 )
 # jend
-# jfn AdvertisementAreaView__m_toXmlNode_1__pO 2
+# jfn AdvertisementAreaView__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -120,7 +120,7 @@
 # jfn AdvertisementAreaView__m_addDomNodeInterfaces_0 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:jm_addDomNodeInterface_1__hO/2}} JAL 2 ¤ JL 2
+  ◌ J {{f:jm_addDomNodeInterface_1__hO__xDomNodeInterface/2}} JAL 2 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

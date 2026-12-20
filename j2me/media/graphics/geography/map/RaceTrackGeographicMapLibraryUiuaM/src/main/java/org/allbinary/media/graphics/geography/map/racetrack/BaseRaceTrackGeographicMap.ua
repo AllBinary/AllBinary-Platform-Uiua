@@ -126,7 +126,7 @@
   Jret
 )
 # jend
-# jfn BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO 2
+# jfn BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -135,7 +135,7 @@
   Jret
 )
 # jend
-# jfn BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO 2
+# jfn BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO__xBasicGeographicMap 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -164,7 +164,7 @@
   Jret
 )
 # jend
-# jfn BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO 2
+# jfn BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -225,11 +225,11 @@
   Jret
 )
 # jend
-# jfn BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO 2
+# jfn BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:BasicGeographicMap__m_getCellTypeAt_1__hO/2}} JAL 4 ¤ JL 2
+  JR J {{f:BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ

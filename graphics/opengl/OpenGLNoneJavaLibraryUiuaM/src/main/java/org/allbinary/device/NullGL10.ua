@@ -211,7 +211,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glColorPointer_4__pIIIO 5
+# jfn NullGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -225,7 +225,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO 9
+# jfn NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer 9
 (|2.2
   JLocals 19
   JS 11 JL 3
@@ -243,7 +243,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO 10
+# jfn NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer 10
 (|2.2
   JLocals 21
   JS 12 JL 3
@@ -309,7 +309,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glDeleteTextures_3__pIAI 4
+# jfn NullGL10__m_glDeleteTextures_3__pIAI__xint_intA_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -322,7 +322,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glDeleteTextures_2__pIO 3
+# jfn NullGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -403,7 +403,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glDrawElements_4__pIIIO 5
+# jfn NullGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -471,7 +471,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glFogfv_3__pIAI 4
+# jfn NullGL10__m_glFogfv_3__pIAI__xint_floatA_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -484,7 +484,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glFogfv_2__pIO 3
+# jfn NullGL10__m_glFogfv_2__pIO__xint_FloatBuffer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -523,7 +523,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glGenTextures_3__pIAI 4
+# jfn NullGL10__m_glGenTextures_3__pIAI__xint_intA_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -536,7 +536,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glGenTextures_2__pIO 3
+# jfn NullGL10__m_glGenTextures_2__pIO__xint_IntBuffer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -558,7 +558,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glGetIntegerv_3__pIAI 4
+# jfn NullGL10__m_glGetIntegerv_3__pIAI__xint_intA_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -571,7 +571,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glGetIntegerv_2__pIO 3
+# jfn NullGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -618,7 +618,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glLightModelfv_3__pIAI 4
+# jfn NullGL10__m_glLightModelfv_3__pIAI__xint_floatA_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -631,7 +631,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glLightModelfv_2__pIO 3
+# jfn NullGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -656,7 +656,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glLightfv_4__pIIAI 5
+# jfn NullGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -670,7 +670,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glLightfv_3__pIIO 4
+# jfn NullGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -704,7 +704,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glLoadMatrixf_2__pAI 3
+# jfn NullGL10__m_glLoadMatrixf_2__pAI__xfloatA_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -716,7 +716,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glLoadMatrixf_1__pO 2
+# jfn NullGL10__m_glLoadMatrixf_1__pO__xFloatBuffer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -751,7 +751,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glMaterialfv_4__pIIAI 5
+# jfn NullGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -765,7 +765,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glMaterialfv_3__pIIO 4
+# jfn NullGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -789,7 +789,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glMultMatrixf_2__pAI 3
+# jfn NullGL10__m_glMultMatrixf_2__pAI__xfloatA_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -801,7 +801,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glMultMatrixf_1__pO 2
+# jfn NullGL10__m_glMultMatrixf_1__pO__xFloatBuffer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -840,7 +840,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glNormalPointer_3__pIIO 4
+# jfn NullGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -924,7 +924,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glReadPixels_7__pIIIIIIO 8
+# jfn NullGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer 8
 (|2.2
   JLocals 17
   JS 10 JL 3
@@ -1069,7 +1069,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glTexCoordPointer_4__pIIIO 5
+# jfn NullGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -1096,7 +1096,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glTexEnvfv_4__pIIAI 5
+# jfn NullGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -1110,7 +1110,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glTexEnvfv_3__pIIO 4
+# jfn NullGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -1123,7 +1123,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glTexImage2D_9__pIIIIIIIIO 10
+# jfn NullGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer 10
 (|2.2
   JLocals 21
   JS 12 JL 3
@@ -1168,7 +1168,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO 10
+# jfn NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer 10
 (|2.2
   JLocals 21
   JS 12 JL 3
@@ -1200,7 +1200,7 @@
   Jret
 )
 # jend
-# jfn NullGL10__m_glVertexPointer_4__pIIIO 5
+# jfn NullGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer 5
 (|2.2
   JLocals 11
   JS 7 JL 3

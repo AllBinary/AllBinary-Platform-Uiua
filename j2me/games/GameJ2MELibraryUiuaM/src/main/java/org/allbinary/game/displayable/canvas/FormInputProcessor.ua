@@ -108,7 +108,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_fireEventForGameKeyEvent_1__hO/2}} JAL 8 ¤ J {{f:FormInputProcessor__uget_downKeyEventHandler/1}} ¤ JL 2
+      ◌ J {{f:jm_fireEventForGameKeyEvent_1__hO__xGameKeyEvent/2}} JAL 8 ¤ J {{f:FormInputProcessor__uget_downKeyEventHandler/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -134,7 +134,7 @@
   Jret
 )
 # jend
-# jfn FormInputProcessor__m_keyReleasedByDevice_3__pOII 4
+# jfn FormInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int 4
 (|2.2
   JLocals 14
   JS 6 JL 3
@@ -155,18 +155,18 @@
         ) JZ
         ⨬(Jkeep|
           JS 11 JL 6
-          JS 12 J {{f:jm_getInstanceForInput_2__hOO/3}} JAL 10 JAL 11 ¤ J {{f:FormInputProcessor__uget_gameKeyEventFactory/1}} ¤ JL 2
+          JS 12 J {{f:jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey/3}} JAL 10 JAL 11 ¤ J {{f:FormInputProcessor__uget_gameKeyEventFactory/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 12 ¤ J {{f:FormInputProcessor__uget_upGameKeyEventHandler/1}} ¤ JL 2
+          ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 12 ¤ J {{f:FormInputProcessor__uget_upGameKeyEventHandler/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 12 ¤ J {{f:jm_getInstanceForDevice_1__hI/2}} JAL 8 ¤ J {{f:FormInputProcessor__uget_upGameKeyEventHandler/1}} ¤ JL 2
+          ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 12 ¤ J {{f:jm_getInstanceForDevice_1__hI/2}} JAL 8 ¤ J {{f:FormInputProcessor__uget_upGameKeyEventHandler/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
-      ) ≠0 J {{f:jm_isEnter_1__hO/2}} JAL 9 ¤ J {{f:FormInputProcessor__uget_platformKeyFactory/1}} ¤ JL 2
+      ) ≠0 J {{f:jm_isEnter_1__hO__xInput/2}} JAL 9 ¤ J {{f:FormInputProcessor__uget_platformKeyFactory/1}} ¤ JL 2
     ) JZ
     ⨬(Jkeep|
       JBK

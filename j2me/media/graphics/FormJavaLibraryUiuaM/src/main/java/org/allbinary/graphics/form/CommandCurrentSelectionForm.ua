@@ -61,7 +61,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addAll_1__hA/2}} JAL 10 ¤ JL 2
+    ◌ J {{f:jm_addAll_1__hA__xABCustomItemA/2}} JAL 10 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -83,14 +83,14 @@
   Jret
 )
 # jend
-# jfn CommandCurrentSelectionForm__m_updateMeasurement_1__pO 2
+# jfn CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ◌ J {{f:jm_updateAll_2__hOU/3}} ⊂⊙(J {{f:jm_getAllitems_0/1}} ¤ JL 2) JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:ScrollCurrentSelectionForm__m_updateMeasurement_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -140,7 +140,7 @@
   Jret
 )
 # jend
-# jfn CommandCurrentSelectionForm__m_addAll_1__pA 2
+# jfn CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -163,7 +163,7 @@
   Jret
 )
 # jend
-# jfn CommandCurrentSelectionForm__m_addAt_2__pIO 3
+# jfn CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem 3
 (|2.2
   JLocals 16
   JS 5 JL 3
@@ -209,7 +209,7 @@
   Jret
 )
 # jend
-# jfn CommandCurrentSelectionForm__m_updateAll_2__pOA 3
+# jfn CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA 3
 (|2.2
   JLocals 9
   JS 5 JL 3
@@ -220,7 +220,7 @@
     JS 8 0
     ⨬(Jkeep|JBK) ¬ ≥ 0 JPreDecI 7
     ⨬(Jkeep|
-      ◌ J {{f:jm_preMeasurement_1__hO/2}} JAL 5 ¤ J {{f:jr_aget/2}} JAL 7 ¤ JL 6
+      ◌ J {{f:jm_preMeasurement_1__hO__xGraphics/2}} JAL 5 ¤ J {{f:jr_aget/2}} JAL 7 ¤ JL 6
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -237,7 +237,7 @@
   Jret
 )
 # jend
-# jfn CommandCurrentSelectionForm__m_updateAt_2__pIO 3
+# jfn CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem 3
 (|2.2
   JLocals 17
   JS 5 JL 3
@@ -279,7 +279,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 9 ¤ JL 16
+        ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 9 ¤ JL 16
         JX
       ) JZ
     |
@@ -302,7 +302,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 9 ¤ JL 16
+        ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 9 ¤ JL 16
         JX
       ) JZ
     ) ⨬(≠0 J {{f:J2MEUtil__s_isHTML_0/0}} []|Jyes) ≠0 J {{f:J2MEUtil__s_isJ2ME_0/0}} []
@@ -329,7 +329,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 8 ¤ JL 16
+        ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 8 ¤ JL 16
         JX
       ) JZ
     |
@@ -352,7 +352,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 8 ¤ JL 16
+        ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 8 ¤ JL 16
         JX
       ) JZ
     ) ⨬(≠0 J {{f:J2MEUtil__s_isHTML_0/0}} []|Jyes) ≠0 J {{f:J2MEUtil__s_isJ2ME_0/0}} []
@@ -381,14 +381,14 @@
   Jret
 )
 # jend
-# jfn CommandCurrentSelectionForm__m_append_1__pO 2
+# jfn CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  JS 5 J {{f:ScrollCurrentSelectionForm__m_append_1__hO/2}} JAL 4 ¤ JL 2
+  JS 5 J {{f:ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_addAt_2__hIO/3}} JAL 4 JAL 5 ¤ JL 2
+    ◌ J {{f:jm_addAt_2__hIO__xint_ABCustomItem/3}} JAL 4 JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -427,12 +427,12 @@
   Jret
 )
 # jend
-# jfn CommandCurrentSelectionForm__m_insert_2__pIO 3
+# jfn CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:ScrollCurrentSelectionForm__m_insert_2__hIO/3}} JAL 6 JAL 5 ¤ JL 2
+  ◌ J {{f:ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem/3}} JAL 6 JAL 5 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -440,12 +440,12 @@
   Jret
 )
 # jend
-# jfn CommandCurrentSelectionForm__m_set_2__pIO 3
+# jfn CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:ScrollCurrentSelectionForm__m_set_2__hIO/3}} JAL 6 JAL 5 ¤ JL 2
+  ◌ J {{f:ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem/3}} JAL 6 JAL 5 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -453,14 +453,14 @@
   Jret
 )
 # jend
-# jfn CommandCurrentSelectionForm__m_paint_1__pO 2
+# jfn CommandCurrentSelectionForm__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_process_1__hO/2}} JAL 4 ¤ J {{f:CommandCurrentSelectionForm__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:CommandCurrentSelectionForm__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:ScrollCurrentSelectionForm__m_paint_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -469,7 +469,7 @@
   Jret
 )
 # jend
-# jfn CommandCurrentSelectionForm__m_paintItem_5__pOIOII 6
+# jfn CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int 6
 (|2.2
   JLocals 13
   JS 8 JL 3
@@ -477,10 +477,10 @@
   JS 10 JL 5
   JS 11 JL 6
   JS 12 JL 7
-  ◌ J {{f:jm_paintXY_3__hOII/4}} JAL 12 JAL 11 JAL 8 ¤ J {{f:jr_aget/2}} JAL 9 ¤ J {{f:CommandCurrentSelectionForm__uget_selectedAnimationArray/1}} ¤ JL 2
+  ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} JAL 12 JAL 11 JAL 8 ¤ J {{f:jr_aget/2}} JAL 9 ¤ J {{f:CommandCurrentSelectionForm__uget_selectedAnimationArray/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JR J {{f:ScrollCurrentSelectionForm__m_paintItem_5__hOIOII/6}} JAL 12 JAL 11 JAL 10 JAL 9 JAL 8 ¤ JL 2
+    JR J {{f:ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int/6}} JAL 12 JAL 11 JAL 10 JAL 9 JAL 8 ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -488,7 +488,7 @@
   Jret
 )
 # jend
-# jfn CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII 6
+# jfn CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int 6
 (|2.2
   JLocals 13
   JS 8 JL 3
@@ -496,10 +496,10 @@
   JS 10 JL 5
   JS 11 JL 6
   JS 12 JL 7
-  ◌ J {{f:jm_paintXY_3__hOII/4}} JAL 12 JAL 11 JAL 8 ¤ J {{f:jr_aget/2}} JAL 9 ¤ J {{f:CommandCurrentSelectionForm__uget_unSelectedAnimationArray/1}} ¤ JL 2
+  ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} JAL 12 JAL 11 JAL 8 ¤ J {{f:jr_aget/2}} JAL 9 ¤ J {{f:CommandCurrentSelectionForm__uget_unSelectedAnimationArray/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JR J {{f:ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII/6}} JAL 12 JAL 11 JAL 10 JAL 9 JAL 8 ¤ JL 2
+    JR J {{f:ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int/6}} JAL 12 JAL 11 JAL 10 JAL 9 JAL 8 ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0

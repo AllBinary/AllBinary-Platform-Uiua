@@ -95,7 +95,7 @@
   Jret
 )
 # jend
-# jfn SWTProcessor__m_process_1__pO 2
+# jfn SWTProcessor__m_process_1__pO__xEclipseDisplay 2
 (|2.2
   JLocals 5
   JS 4 JL 3

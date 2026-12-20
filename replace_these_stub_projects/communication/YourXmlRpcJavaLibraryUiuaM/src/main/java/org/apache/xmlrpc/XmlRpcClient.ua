@@ -71,7 +71,7 @@
   Jret
 )
 # jend
-# jfn XmlRpcClient__m_execute_2__pSO 3
+# jfn XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -83,7 +83,7 @@
   Jret
 )
 # jend
-# jfn XmlRpcClient__m_executeWithCrypt_3__pSOO 4
+# jfn XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface 4
 (|2.2
   JLocals 9
   JS 6 JL 3

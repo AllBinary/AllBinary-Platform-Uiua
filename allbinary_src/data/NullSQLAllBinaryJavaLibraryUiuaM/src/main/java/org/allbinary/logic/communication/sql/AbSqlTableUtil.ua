@@ -110,7 +110,7 @@
   Jret
 )
 # jend
-# jfn AbSqlTableUtil__m_backupTable_1__pO 2
+# jfn AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -125,7 +125,7 @@
   Jret
 )
 # jend
-# jfn AbSqlTableUtil__m_restoreTable_2__pOO 3
+# jfn AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion 3
 (|2.2
   JLocals 9
   JS 5 JL 3

@@ -500,7 +500,7 @@
   Jret
 )
 # jend
-# jfn GameMidlet__m_commandAction_2__pOO 3
+# jfn GameMidlet__m_commandAction_2__pOO__xCommand_Displayable 3
 (|2.2
   JLocals 33
   JS 5 JL 3
@@ -733,7 +733,7 @@
                                                             JS 21 J {{f:jm_createGameLayerManager_0/1}} ¤ JL 2
                                                             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                                                             ⨬(Jkeep|
-                                                              ◌ J {{f:jm_setLoadGameForm_1__hO/2}} ⊂⊙(J {{f:LoadGameForm__new_4/4}} ⊂⊙(J {{f:jm_getForegroundBasicColor_0/1}} ¤ JL 21) ⊂⊙(J {{f:jm_getBackgroundBasicColor_0/1}} ¤ JL 21) ˜⊂{{l:jls_9581069e571f2eb1}} ¤ JL 2) ¤ JL 2
+                                                              ◌ J {{f:jm_setLoadGameForm_1__hO__xLoadGameForm/2}} ⊂⊙(J {{f:LoadGameForm__new_4/4}} ⊂⊙(J {{f:jm_getForegroundBasicColor_0/1}} ¤ JL 21) ⊂⊙(J {{f:jm_getBackgroundBasicColor_0/1}} ¤ JL 21) ˜⊂{{l:jls_9581069e571f2eb1}} ¤ JL 2) ¤ JL 2
                                                               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                                                             ) JZ
                                                           ) ˜= ⊙(J {{f:CommandForm__s_getNullCommandForm_0/0}} []) J {{f:jm_getLoadGameForm_0/1}} ¤ JL 2
@@ -823,7 +823,7 @@
                                                   JS 23 J {{f:jm_get_0/1}} ¤ J {{f:InGameOptionsFormFactory__s_getInstance_0/0}} []
                                                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                                                   ⨬(Jkeep|
-                                                    ◌ J {{f:jm_setDefault_1__hO/2}} JAL 23 ¤ J {{f:GameFeatureFormUtil__s_getInstance_0/0}} []
+                                                    ◌ J {{f:jm_setDefault_1__hO__xInGameOptionsForm/2}} JAL 23 ¤ J {{f:GameFeatureFormUtil__s_getInstance_0/0}} []
                                                     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                                                   ) JZ
                                                 ) ˜= ⊙(J {{f:InGameOptionsForm__sget_DEFAULT/0}} []) JL 5
@@ -855,7 +855,7 @@
                                                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                                                 ) JZ
                                                 ⨬(Jkeep|
-                                                  ◌ J {{f:jm_setItemStateListener_1__hO/2}} JAL 10 ¤ JL 23
+                                                  ◌ J {{f:jm_setItemStateListener_1__hO__xGameCanvasRunnableInterface/2}} JAL 10 ¤ JL 23
                                                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                                                 ) JZ
                                                 ⨬(Jkeep|
@@ -904,10 +904,10 @@
                                         Jkeep
                                       |
                                         JS 19 JL 17
-                                        ◌ J {{f:jm_updateCommand_1__hO/2}} JAL 5 ¤ JL 19
+                                        ◌ J {{f:jm_updateCommand_1__hO__xCommand/2}} JAL 5 ¤ JL 19
                                         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                                       ) ≠0 J {{f:jisa/2}} ˜⊂{{c:HighScoresCanvas}} ¤ JclassL JL 17
-                                    ) ≠0 J {{f:jm_isHighScoreCommand_1__hO/2}} JAL 5 ¤ J {{f:HighScoreCommandsFactory__s_getInstance_0/0}} []
+                                    ) ≠0 J {{f:jm_isHighScoreCommand_1__hO__xCommand/2}} JAL 5 ¤ J {{f:HighScoreCommandsFactory__s_getInstance_0/0}} []
                                   |
                                     JS 17 JL 6
                                     ⨬(
@@ -927,7 +927,7 @@
                                   ⨬(
                                     Jkeep
                                   |
-                                    ◌ J {{f:jm_setDefault_1__hO/2}} JAL 17 ¤ J {{f:GameFeatureFormUtil__s_getInstance_0/0}} []
+                                    ◌ J {{f:jm_setDefault_1__hO__xCommandForm/2}} JAL 17 ¤ J {{f:GameFeatureFormUtil__s_getInstance_0/0}} []
                                     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                                   ) ≠0 J {{f:jisa/2}} ˜⊂{{c:GameOptionsForm}} ¤ JclassL JL 17
                                 ) ˜= ⊙(J {{f:jgetf_DEFAULT_OPTIONS/1}} ¤ JL 9) JL 5
@@ -974,7 +974,7 @@
                               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                             ) JZ
                             ⨬(Jkeep|
-                              ◌ J {{f:jm_setDisplay_1__hO/2}} JAL 6 ¤ JL 2
+                              ◌ J {{f:jm_setDisplay_1__hO__xDisplayable/2}} JAL 6 ¤ JL 2
                               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                             ) JZ
                           ) ˜= ⊙(J {{f:jgetf_SET_MENU_DISPLAYABLE/1}} ¤ JL 9) JL 5
@@ -982,7 +982,7 @@
                           ◌ J {{f:jm_pauseAppBackground_1__hZ/2}} ˜⊂0 ¤ JL 2
                           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                           ⨬(Jkeep|
-                            ◌ J {{f:jm_setDisplay_1__hO/2}} JAL 6 ¤ JL 2
+                            ◌ J {{f:jm_setDisplay_1__hO__xDisplayable/2}} JAL 6 ¤ JL 2
                             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                           ) JZ
                         ) ˜= ⊙(J {{f:jgetf_SET_DISPLAYABLE/1}} ¤ J {{f:GameMidlet__uget_myCommandsFactory/1}} ¤ JL 2) JL 5
@@ -1035,9 +1035,9 @@
                       ◌ J {{f:jm_fireSuccess_1__hS/2}} ˜⊂{{l:jls_9b29b1c967e8be55}} ¤ J {{f:TextNotificationUtil__s_getInstance_0/0}} []
                       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                     |
-                      ◌ J {{f:jm_purchase_1__hO/2}} JAL 15 ¤ JL 13
+                      ◌ J {{f:jm_purchase_1__hO__xLockableFeature/2}} JAL 15 ¤ JL 13
                       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
-                    ) ⨬(Jno|˜=0 J {{f:jm_isPurchased_1__hO/2}} JAL 15 ¤ JL 13) > 0 J {{f:jm_size_0/1}} ¤ JL 14
+                    ) ⨬(Jno|˜=0 J {{f:jm_isPurchased_1__hO__xLockableFeature/2}} JAL 15 ¤ JL 13) > 0 J {{f:jm_size_0/1}} ¤ JL 14
                   ) JZ
                 ) ˜= ⊙(J {{f:jgetf_BUY_COMMAND/1}} ¤ JL 9) JL 5
               |
@@ -1076,7 +1076,7 @@
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) ˜= 0 J {{f:jm_size_0/1}} ¤ J {{f:jm_getEventListenerInterfaceListP_0/1}} ¤ J {{f:GameMidletEventHandler__s_getInstance_0/0}} []
             ⨬(Jkeep|
-              ◌ J {{f:jm_fireEvent_1__hO/2}} ⊂⊙(J {{f:DemoGameMidletEvent__new_2/2}} ⊂⊙(J {{f:jgetf_NONE/1}} ¤ J {{f:DemoGameMidletStateFactory__s_getInstance_0/0}} []) ¤ JL 2) ¤ J {{f:GameMidletEventHandler__s_getInstance_0/0}} []
+              ◌ J {{f:jm_fireEvent_1__hO__xDemoGameMidletEvent/2}} ⊂⊙(J {{f:DemoGameMidletEvent__new_2/2}} ⊂⊙(J {{f:jgetf_NONE/1}} ¤ J {{f:DemoGameMidletStateFactory__s_getInstance_0/0}} []) ¤ JL 2) ¤ J {{f:GameMidletEventHandler__s_getInstance_0/0}} []
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
           ) ˜= ⊙(J {{f:jgetf_EXIT_COMMAND/1}} ¤ JL 9) JL 5
@@ -1085,7 +1085,7 @@
           ◌ J {{f:jm_close_0/1}} ¤ JL 12
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
-            ◌ J {{f:jm_setDisplay_1__hO/2}} JAL 11 ¤ JL 2
+            ◌ J {{f:jm_setDisplay_1__hO__xDisplayable/2}} JAL 11 ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
@@ -1097,7 +1097,7 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_setDisplay_1__hO/2}} JAL 11 ¤ JL 2
+          ◌ J {{f:jm_setDisplay_1__hO__xDisplayable/2}} JAL 11 ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) ⨬(Jno|≠ ⊙(J {{f:jm_getType_0/1}} ¤ J {{f:NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE/0}} []) J {{f:jm_getType_0/1}} ¤ JL 10) ≠ JLa 11 J {{f:jm_getCurrent_0/1}} ¤ J {{f:jm_getDisplay_0/1}} ¤ JL 2
         ⨬(Jkeep|
@@ -1165,7 +1165,7 @@
   Jret
 )
 # jend
-# jfn GameMidlet__m_onEvent_1__pO 2
+# jfn GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1324,7 +1324,7 @@
   Jret
 )
 # jend
-# jfn GameMidlet__m_setGameCanvasRunnableInterface_1__pO 2
+# jfn GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1402,13 +1402,13 @@
       ⨬(Jkeep|
         JS 6 0
         ⍢(
-          JS 6 J {{f:jm_nextElement_1__hO/2}} JAL 5 ¤ J {{f:GameMidlet__uget_enumerationUtil/1}} ¤ JL 2
+          JS 6 J {{f:jm_nextElement_1__hO__xEnumeration/2}} JAL 5 ¤ J {{f:GameMidlet__uget_enumerationUtil/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
-            ◌ J {{f:jm_put_2__hOU/3}} ⊂⊙(J {{f:jm_get_1__hO/2}} JAL 6 ¤ JL 4) JAL 6 ¤ JL 3
+            ◌ J {{f:jm_put_2__hOU/3}} ⊂⊙(J {{f:jm_get_1__hO__xAny/2}} JAL 6 ¤ JL 4) JAL 6 ¤ JL 3
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
-        | ⨬(≠0 J {{f:jm_hasMoreElements_1__hO/2}} JAL 5 ¤ J {{f:GameMidlet__uget_enumerationUtil/1}} ¤ JL 2|Jno) JNZ
+        | ⨬(≠0 J {{f:jm_hasMoreElements_1__hO__xEnumeration/2}} JAL 5 ¤ J {{f:GameMidlet__uget_enumerationUtil/1}} ¤ JL 2|Jno) JNZ
         )
         JCB
         JX
@@ -1424,7 +1424,7 @@
   Jret
 )
 # jend
-# jfn GameMidlet__m_setLoadGameForm_1__pO 2
+# jfn GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm 2
 (|2.2
   JLocals 5
   JS 4 JL 3

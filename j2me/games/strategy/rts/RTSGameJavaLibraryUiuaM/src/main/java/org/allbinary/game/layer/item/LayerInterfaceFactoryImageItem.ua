@@ -80,13 +80,13 @@
   Jret
 )
 # jend
-# jfn LayerInterfaceFactoryImageItem__m_paintXY_3__pOII 4
+# jfn LayerInterfaceFactoryImageItem__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 11
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:ABCustomImageItem__m_paintXY_3__hOII/4}} JAL 8 JAL 7 JAL 6 ¤ JL 2
+  ◌ J {{f:ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int/4}} JAL 8 JAL 7 JAL 6 ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 9 J {{f:jr_alen/1}} ¤ J {{f:LayerInterfaceFactoryImageItem__uget_animationArray/1}} ¤ JL 2
@@ -95,7 +95,7 @@
       JS 10 0
       ⨬(Jkeep|JBK) ¬ ≥ 0 JPreDecI 9
       ⨬(Jkeep|
-        ◌ J {{f:jm_paintXY_3__hOII/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:jr_aget/2}} JAL 9 ¤ J {{f:LayerInterfaceFactoryImageItem__uget_animationArray/1}} ¤ JL 2
+        ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:jr_aget/2}} JAL 9 ¤ J {{f:LayerInterfaceFactoryImageItem__uget_animationArray/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

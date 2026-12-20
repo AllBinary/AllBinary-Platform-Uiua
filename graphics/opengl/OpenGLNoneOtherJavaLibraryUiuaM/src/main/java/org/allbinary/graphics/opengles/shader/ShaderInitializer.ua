@@ -94,7 +94,7 @@
   Jret
 )
 # jend
-# jfn ShaderInitializer__m_init_3__pOAA 4
+# jfn ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA 4
 (|2.2
   JLocals 9
   JS 6 JL 3

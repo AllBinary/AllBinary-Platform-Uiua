@@ -61,7 +61,7 @@
   Jret
 )
 # jend
-# jfn SpecialStrafeRightGameInputInterfaceProcessor__m_processEvent_2__pOO 3
+# jfn SpecialStrafeRightGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3

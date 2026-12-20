@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn HelpPaintable__m_updateMeasurement_1__pO 2
+# jfn HelpPaintable__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -131,7 +131,7 @@
   Jret
 )
 # jend
-# jfn HelpPaintable__m_setInputInfoP_1__pA 2
+# jfn HelpPaintable__m_setInputInfoP_1__pA__xStringA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -145,11 +145,11 @@
   Jret
 )
 # jend
-# jfn HelpPaintable__m_paint_1__pO 2
+# jfn HelpPaintable__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 9
   JS 4 JL 3
-  ◌ J {{f:jm_process_1__hO/2}} JAL 4 ¤ J {{f:HelpPaintable__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:HelpPaintable__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 5 J {{f:jm_getLastHalfWidth_0/1}} ¤ J {{f:HelpPaintable__uget_displayInfo/1}} ¤ JL 2

@@ -148,7 +148,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 6 J {{f:jm_parse_1__hO/2}} JAL 3 ¤ JL 5
+      JS 6 J {{f:jm_parse_1__hO__xInputStream/2}} JAL 3 ¤ JL 5
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -192,7 +192,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 6 J {{f:jm_parse_1__hO/2}} ⊂⊙(J {{f:StringBufferInputStream__new_1/1}} ¤ JL 3) ¤ JL 5
+      JS 6 J {{f:jm_parse_1__hO__xStringBufferInputStream/2}} ⊂⊙(J {{f:StringBufferInputStream__new_1/1}} ¤ JL 3) ¤ JL 5
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

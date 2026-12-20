@@ -106,7 +106,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createImageForRotation_1__hO/2}} JAL 9 ¤ J {{f:ImageCopyUtil__s_getInstance_0/0}} []) ˜⊂1 ¤ J {{f:AllBinaryJ2SEImageRotationAnimation__uget_twoImages/1}} ¤ JL 2
+    ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createImageForRotation_1__hO__xImage/2}} JAL 9 ¤ J {{f:ImageCopyUtil__s_getInstance_0/0}} []) ˜⊂1 ¤ J {{f:AllBinaryJ2SEImageRotationAnimation__uget_twoImages/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -128,13 +128,13 @@
   Jret
 )
 # jend
-# jfn AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO 2
+# jfn AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 0
   ⨬(Jkeep|JS 5 1) ⨬(≠ ⊙(J {{f:jm_intValue_0/1}} ¤ JL 4) J {{f:jm_intValue_0/1}} ¤ J {{f:jm_getBasicColorP_0/1}} ¤ JL 2|Jyes) ˜= 0 J {{f:jm_getBasicColorP_0/1}} ¤ JL 2
-  ◌ J {{f:ImageBaseRotationAnimation__m_setBasicColorP_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(
@@ -154,13 +154,13 @@
   Jret
 )
 # jend
-# jfn AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO 2
+# jfn AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 0
   ⨬(Jkeep|JS 5 1) ⨬(≠ ⊙(J {{f:jm_intValue_0/1}} ¤ JL 4) J {{f:jm_intValue_0/1}} ¤ J {{f:jm_getChangeBasicColor_0/1}} ¤ JL 2|Jyes) ˜= 0 J {{f:jm_getChangeBasicColor_0/1}} ¤ JL 2
-  ◌ J {{f:ImageBaseRotationAnimation__m_changeBasicColor_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ImageBaseRotationAnimation__m_changeBasicColor_1__hO__xBasicColor/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(
@@ -335,7 +335,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII 4
+# jfn AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3

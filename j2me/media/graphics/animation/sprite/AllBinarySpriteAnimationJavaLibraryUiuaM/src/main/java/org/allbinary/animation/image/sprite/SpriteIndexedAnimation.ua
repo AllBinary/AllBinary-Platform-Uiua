@@ -86,7 +86,7 @@
   Jret
 )
 # jend
-# jfn SpriteIndexedAnimation__m_setBasicColorP_1__pO 2
+# jfn SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -127,7 +127,7 @@
   Jret
 )
 # jend
-# jfn SpriteIndexedAnimation__m_paintFrame_4__pOIII 5
+# jfn SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -141,7 +141,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 7 ¤ J {{f:SpriteIndexedAnimation__uget_sprite/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 7 ¤ J {{f:SpriteIndexedAnimation__uget_sprite/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -150,7 +150,7 @@
   Jret
 )
 # jend
-# jfn SpriteIndexedAnimation__m_paintXY_3__pOII 4
+# jfn SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -159,7 +159,7 @@
   ◌ J {{f:jm_setPosition_2__hII/3}} JAL 8 JAL 7 ¤ J {{f:SpriteIndexedAnimation__uget_sprite/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 6 ¤ J {{f:SpriteIndexedAnimation__uget_sprite/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 6 ¤ J {{f:SpriteIndexedAnimation__uget_sprite/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -168,11 +168,11 @@
   Jret
 )
 # jend
-# jfn SpriteIndexedAnimation__m_paint_1__pO 2
+# jfn SpriteIndexedAnimation__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:SpriteIndexedAnimation__uget_sprite/1}} ¤ JL 2
+  ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:SpriteIndexedAnimation__uget_sprite/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -254,7 +254,7 @@
   Jret
 )
 # jend
-# jfn SpriteIndexedAnimation__m_setSequence_1__pA 2
+# jfn SpriteIndexedAnimation__m_setSequence_1__pA__xintA 2
 (|2.2
   JLocals 5
   JS 4 JL 3

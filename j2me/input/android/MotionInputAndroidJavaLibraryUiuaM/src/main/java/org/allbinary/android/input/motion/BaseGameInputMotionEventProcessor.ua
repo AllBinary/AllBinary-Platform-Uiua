@@ -73,7 +73,7 @@
   Jret
 )
 # jend
-# jfn BaseGameInputMotionEventProcessor__m_process_1__pO 2
+# jfn BaseGameInputMotionEventProcessor__m_process_1__pO__xMotionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3

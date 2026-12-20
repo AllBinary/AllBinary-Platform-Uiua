@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerLogHelper__m_setClosestGeographicMapCellHistory_2__pOO 3
+# jfn RTSLayerLogHelper__m_setClosestGeographicMapCellHistory_2__pOO__xPathFindingLayerInterface_BasicArrayList 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerLogHelper__m_trackTo_5__pOOIIS 6
+# jfn RTSLayerLogHelper__m_trackTo_5__pOOIIS__xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String 6
 (|2.2
   JLocals 13
   JS 8 JL 3
@@ -110,7 +110,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI 9
+# jfn RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI__xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int 9
 (|2.2
   JLocals 19
   JS 11 JL 3
@@ -125,7 +125,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerLogHelper__m_doneMoving_1__pO 2
+# jfn RTSLayerLogHelper__m_doneMoving_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -133,7 +133,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerLogHelper__m_closeEnough_1__pO 2
+# jfn RTSLayerLogHelper__m_closeEnough_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -141,7 +141,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerLogHelper__m_movingLeft_1__pO 2
+# jfn RTSLayerLogHelper__m_movingLeft_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -149,7 +149,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerLogHelper__m_movingRight_1__pO 2
+# jfn RTSLayerLogHelper__m_movingRight_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -157,7 +157,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerLogHelper__m_movingUp_1__pO 2
+# jfn RTSLayerLogHelper__m_movingUp_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -165,7 +165,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerLogHelper__m_movingDown_1__pO 2
+# jfn RTSLayerLogHelper__m_movingDown_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -173,7 +173,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerLogHelper__m_currentMoveEnded_1__pO 2
+# jfn RTSLayerLogHelper__m_currentMoveEnded_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -181,7 +181,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerLogHelper__m_evade_1__pO 2
+# jfn RTSLayerLogHelper__m_evade_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -189,7 +189,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerLogHelper__m_rotateLeft_1__pO 2
+# jfn RTSLayerLogHelper__m_rotateLeft_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -197,7 +197,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerLogHelper__m_rotateRight_1__pO 2
+# jfn RTSLayerLogHelper__m_rotateRight_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -205,7 +205,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerLogHelper__m_handle_2__pOO 3
+# jfn RTSLayerLogHelper__m_handle_2__pOO__xPathFindingLayerInterface_NamedAngle 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -214,7 +214,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerLogHelper__m_noRotation_1__pO 2
+# jfn RTSLayerLogHelper__m_noRotation_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -222,7 +222,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerLogHelper__m_notOnPath_4__pOOOO 5
+# jfn RTSLayerLogHelper__m_notOnPath_4__pOOOO__xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList 5
 (|2.2
   JLocals 11
   JS 7 JL 3

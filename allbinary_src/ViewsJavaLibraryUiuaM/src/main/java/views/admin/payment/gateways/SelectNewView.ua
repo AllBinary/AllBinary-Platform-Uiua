@@ -77,7 +77,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 5 J {{f:jm_difference_1__hO/2}} JAL 4 ¤ J {{f:BasicPaymentTypeUtil__s_getInstance_0/0}} []
+      JS 5 J {{f:jm_difference_1__hO__xBasicArrayList/2}} JAL 4 ¤ J {{f:BasicPaymentTypeUtil__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

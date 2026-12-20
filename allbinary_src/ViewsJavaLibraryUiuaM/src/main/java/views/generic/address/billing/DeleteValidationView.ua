@@ -79,7 +79,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:DeleteValidationView__uset_streetAddress/2}} ⊂⊙(J {{f:jm_get_1__hO/2}} ⊂⊙(J {{f:Integer__new_1/1}} ¤ J {{f:DeleteValidationView__uget_value/1}} ¤ JL 2) ¤ JL 3) ¤ JL 2
+    ◌ J {{f:DeleteValidationView__uset_streetAddress/2}} ⊂⊙(J {{f:jm_get_1__hO__xInteger/2}} ⊂⊙(J {{f:Integer__new_1/1}} ¤ J {{f:DeleteValidationView__uget_value/1}} ¤ JL 2) ¤ JL 3) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -114,7 +114,7 @@
   Jret
 )
 # jend
-# jfn DeleteValidationView__m_toValidationInfoNode_1__pO 2
+# jfn DeleteValidationView__m_toValidationInfoNode_1__pO__xDocument 2
 (|2.2
   JLocals 5
   JS 4 JL 3

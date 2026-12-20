@@ -75,7 +75,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationTypeJPanel__m_setInputAutomationTypeJComboBox_1__pO 2
+# jfn InputAutomationTypeJPanel__m_setInputAutomationTypeJComboBox_1__pO__xJComboBox 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -94,7 +94,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setModel_1__hO/2}} ⊂⊙(J {{f:DefaultComboBoxModel__new_1/1}} ¤ JrArrayOfL ˜⊂{{l:jls_ebe210bac08c9ceb}} ˜⊂{{l:jls_3d0979f1b942dfa0}} ˜⊂{{l:jls_a404d7356eec8c9b}} ¤ {{l:jls_5dacd3db68402318}}) ¤ J {{f:InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox/1}} ¤ JL 2
+    ◌ J {{f:jm_setModel_1__hO__xDefaultComboBoxModel/2}} ⊂⊙(J {{f:DefaultComboBoxModel__new_1/1}} ¤ JrArrayOfL ˜⊂{{l:jls_ebe210bac08c9ceb}} ˜⊂{{l:jls_3d0979f1b942dfa0}} ˜⊂{{l:jls_a404d7356eec8c9b}} ¤ {{l:jls_5dacd3db68402318}}) ¤ J {{f:InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -106,15 +106,15 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} JAL 3 ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGroupLayout/2}} JAL 3 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOIII/5}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂98 ˜⊂0 ⊂⊙(J {{f:InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:InputAutomationTypeJPanel__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
+    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOIII__xJComboBox_int_int_short/5}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂98 ˜⊂0 ⊂⊙(J {{f:InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:InputAutomationTypeJPanel__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:InputAutomationTypeJPanel__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
+    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:InputAutomationTypeJPanel__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|

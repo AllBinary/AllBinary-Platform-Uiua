@@ -94,14 +94,14 @@
   Jret
 )
 # jend
-# jfn GameLevelDisplayChangeEventListenersFactory__m_add_1__pO 2
+# jfn GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:GameLevelDisplayChangeEventListenersFactory__uget_list/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xDisplayChangeEventListener/2}} JAL 4 ¤ J {{f:GameLevelDisplayChangeEventListenersFactory__uget_list/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_addListenerInterface_1__hO/2}} JAL 4 ¤ J {{f:DisplayChangeEventHandler__s_getInstance_0/0}} []
+    ◌ J {{f:jm_addListenerInterface_1__hO__xDisplayChangeEventListener/2}} JAL 4 ¤ J {{f:DisplayChangeEventHandler__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -127,7 +127,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_removeListener_1__hO/2}} JAL 4 ¤ JL 3
+        ◌ J {{f:jm_removeListener_1__hO__xDisplayChangeEventListener/2}} JAL 4 ¤ JL 3
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

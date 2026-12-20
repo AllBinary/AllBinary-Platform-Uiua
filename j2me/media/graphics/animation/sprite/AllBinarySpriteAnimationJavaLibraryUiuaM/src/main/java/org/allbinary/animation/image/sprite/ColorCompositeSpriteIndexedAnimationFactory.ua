@@ -86,7 +86,7 @@
   Jret
 )
 # jend
-# jfn ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO 2
+# jfn ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation 2
 (|2.2
   JLocals 5
   JS 4 JL 3

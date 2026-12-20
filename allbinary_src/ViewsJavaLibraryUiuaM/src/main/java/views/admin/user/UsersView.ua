@@ -66,7 +66,7 @@
   Jret
 )
 # jend
-# jfn UsersView__m_toXmlNode_1__pO 2
+# jfn UsersView__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 12
   JS 4 JL 3
@@ -93,10 +93,10 @@
             ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_54c2c814e0bd60a8}} JAL 2 ˜⊂{{l:jls_89a07ea1cf63bec3}} ¤ J {{f:UsersView__uget_logUtil/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           |
-            JS 10 J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ J {{f:UserDomNode__new_1/1}} ¤ JL 9
+            JS 10 J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ J {{f:UserDomNode__new_1/1}} ¤ JL 9
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ⨬(Jkeep|
-              ◌ J {{f:jm_appendChild_1__hO/2}} JAL 10 ¤ JL 5
+              ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 10 ¤ JL 5
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
           ) ≠ 0 JL 9
@@ -144,7 +144,7 @@
 # jfn UsersView__m_addDomNodeInterfaces_0 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:jm_addDomNodeInterface_1__hO/2}} JAL 2 ¤ JL 2
+  ◌ J {{f:jm_addDomNodeInterface_1__hO__xDomNodeInterface/2}} JAL 2 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

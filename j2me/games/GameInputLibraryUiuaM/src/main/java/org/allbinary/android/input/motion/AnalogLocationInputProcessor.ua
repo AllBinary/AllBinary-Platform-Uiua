@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn AnalogLocationInputProcessor__m_process_2__pOO 3
+# jfn AnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput 3
 (|2.2
   JLocals 7
   JS 5 JL 3

@@ -107,7 +107,7 @@
                           ⨬(
                             Jkeep
                           |
-                            JS 12 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 9
+                            JS 12 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 9
                             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                             ⨬(Jkeep|
                               ◌ J {{f:jm_setMaxBlue_1__hU/2}} ⊂⊙(J {{f:Integer__s_valueOfString_1/1}} ¤ JL 12) ¤ J {{f:jm_getColorRangeInterface_0/1}} ¤ JL 2
@@ -115,7 +115,7 @@
                             ) JZ
                           ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionData__sget_MAX_BLUE/0}} []) ¤ J {{f:jm_getNodeName_0/1}} ¤ JL 9
                         |
-                          JS 12 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 9
+                          JS 12 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 9
                           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                           ⨬(Jkeep|
                             ◌ J {{f:jm_setMinBlue_1__hU/2}} ⊂⊙(J {{f:Integer__s_valueOfString_1/1}} ¤ JL 12) ¤ J {{f:jm_getColorRangeInterface_0/1}} ¤ JL 2
@@ -123,7 +123,7 @@
                           ) JZ
                         ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionData__sget_MIN_BLUE/0}} []) ¤ J {{f:jm_getNodeName_0/1}} ¤ JL 9
                       |
-                        JS 12 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 9
+                        JS 12 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 9
                         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                         ⨬(Jkeep|
                           ◌ J {{f:jm_setMaxGreen_1__hU/2}} ⊂⊙(J {{f:Integer__s_valueOfString_1/1}} ¤ JL 12) ¤ J {{f:jm_getColorRangeInterface_0/1}} ¤ JL 2
@@ -131,7 +131,7 @@
                         ) JZ
                       ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionData__sget_MAX_GREEN/0}} []) ¤ J {{f:jm_getNodeName_0/1}} ¤ JL 9
                     |
-                      JS 12 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 9
+                      JS 12 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 9
                       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                       ⨬(Jkeep|
                         ◌ J {{f:jm_setMinGreen_1__hU/2}} ⊂⊙(J {{f:Integer__s_valueOfString_1/1}} ¤ JL 12) ¤ J {{f:jm_getColorRangeInterface_0/1}} ¤ JL 2
@@ -139,7 +139,7 @@
                       ) JZ
                     ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionData__sget_MIN_GREEN/0}} []) ¤ J {{f:jm_getNodeName_0/1}} ¤ JL 9
                   |
-                    JS 12 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 9
+                    JS 12 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 9
                     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                     ⨬(Jkeep|
                       ◌ J {{f:jm_setMaxRed_1__hU/2}} ⊂⊙(J {{f:Integer__s_valueOfString_1/1}} ¤ JL 12) ¤ J {{f:jm_getColorRangeInterface_0/1}} ¤ JL 2
@@ -147,7 +147,7 @@
                     ) JZ
                   ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionData__sget_MAX_RED/0}} []) ¤ J {{f:jm_getNodeName_0/1}} ¤ JL 9
                 |
-                  JS 12 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 9
+                  JS 12 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 9
                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                   ⨬(Jkeep|
                     ◌ J {{f:jm_setMinRed_1__hU/2}} ⊂⊙(J {{f:Integer__s_valueOfString_1/1}} ¤ JL 12) ¤ J {{f:jm_getColorRangeInterface_0/1}} ¤ JL 2
@@ -155,7 +155,7 @@
                   ) JZ
                 ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionData__sget_MIN_RED/0}} []) ¤ J {{f:jm_getNodeName_0/1}} ¤ JL 9
               |
-                JS 11 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 9
+                JS 11 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 9
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                 ⨬(Jkeep|
                   ◌ J {{f:jsetf_y/2}} ⊂⊙(J {{f:Integer__s_valueOfString_1/1}} ¤ JL 11) ¤ J {{f:ColorAtActionScriptCondition__uget_point/1}} ¤ JL 2
@@ -163,7 +163,7 @@
                 ) JZ
               ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:ColorAtActionScriptConditionData__sget_LOCATION_Y/0}} []) ¤ J {{f:jm_getNodeName_0/1}} ¤ JL 9
             |
-              JS 10 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 9
+              JS 10 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 9
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ⨬(Jkeep|
                 ◌ J {{f:jsetf_x/2}} ⊂⊙(J {{f:Integer__s_valueOfString_1/1}} ¤ JL 10) ¤ J {{f:ColorAtActionScriptCondition__uget_point/1}} ¤ JL 2
@@ -255,7 +255,7 @@
   Jret
 )
 # jend
-# jfn ColorAtActionScriptCondition__m_setPoint_1__pO 2
+# jfn ColorAtActionScriptCondition__m_setPoint_1__pO__xPoint 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -325,11 +325,11 @@
   Jret
 )
 # jend
-# jfn ColorAtActionScriptCondition__m_toXmlNode_1__pO 2
+# jfn ColorAtActionScriptCondition__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  JS 5 J {{f:BasicProfileActionScriptCondition__m_toXmlNode_1__hO/2}} JAL 4 ¤ JL 2
+  JS 5 J {{f:BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNodeWithValueNodes_3__hOSO/3}} ⊂⊙(J {{f:jm_toHashMap_0/1}} ¤ JL 2) ⊂⊙(J {{f:ColorAtActionScriptConditionData__sget_NAME/0}} []) ¤ JL 4) ¤ JL 5
@@ -363,7 +363,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 9 J {{f:jm_get_1__hO/2}} JAL 8 ¤ JL 7
+    JS 9 J {{f:jm_get_1__hO__xInteger/2}} JAL 8 ¤ JL 7
     JX
   ) JZ
   ⨬(Jkeep|
@@ -371,7 +371,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ⨬(Jkeep|JR J {{f:BasicProfileActionScriptCondition__m_shouldProcess_1__hL/2}} JAL 4 ¤ JL 2) ≠0 J {{f:jm_isInRange_1__hO/2}} JAL 10 ¤ J {{f:ColorAtActionScriptCondition__uget_colorRangeInterface/1}} ¤ JL 2
+    ⨬(Jkeep|JR J {{f:BasicProfileActionScriptCondition__m_shouldProcess_1__hL/2}} JAL 4 ¤ JL 2) ≠0 J {{f:jm_isInRange_1__hO__xColor/2}} JAL 10 ¤ J {{f:ColorAtActionScriptCondition__uget_colorRangeInterface/1}} ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -407,7 +407,7 @@
   Jret
 )
 # jend
-# jfn ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO 2
+# jfn ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO__xColorRangeInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -72,7 +72,7 @@
   Jret
 )
 # jend
-# jfn BasicInputMappingHelpPaintable__m_update_2__pOO 3
+# jfn BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input 3
 (|2.2
   JLocals 17
   JS 5 JL 3
@@ -108,7 +108,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 14 J {{f:jm_getMappedInput_1__hO/2}} JAL 13 ¤ J {{f:jm_getInputMapping_0/1}} ¤ JL 7
+        JS 14 J {{f:jm_getMappedInput_1__hO__xGameKey/2}} JAL 13 ¤ J {{f:jm_getInputMapping_0/1}} ¤ JL 7
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -116,7 +116,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1/2}} ⊂⊙(J {{f:jr_strOf/1}} ¤ J {{f:jm_get_1__hO/2}} JAL 14 ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} JAL 8 ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 12) ¤ JL 9) JAL 15 ¤ JL 11
+        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1/2}} ⊂⊙(J {{f:jr_strOf/1}} ¤ J {{f:jm_get_1__hO__xBasicArrayList/2}} JAL 14 ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} JAL 8 ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 12) ¤ JL 9) JAL 15 ¤ JL 11
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -125,7 +125,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:HelpPaintable__m_setInputInfoP_1__hA/2}} JAL 11 ¤ JL 2
+    ◌ J {{f:HelpPaintable__m_setInputInfoP_1__hA__xStringA/2}} JAL 11 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -134,7 +134,7 @@
   Jret
 )
 # jend
-# jfn BasicInputMappingHelpPaintable__m_get_1__pO 2
+# jfn BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 12
   JS 4 JL 3

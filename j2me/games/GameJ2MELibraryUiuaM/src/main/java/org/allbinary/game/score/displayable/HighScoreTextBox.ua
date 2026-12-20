@@ -106,7 +106,7 @@
   Jret
 )
 # jend
-# jfn HighScoreTextBox__m_initCommands_1__pO 2
+# jfn HighScoreTextBox__m_initCommands_1__pO__xCommandListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -121,7 +121,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setCommandListener_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setCommandListener_1__hO__xCommandListener/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -212,14 +212,14 @@
   Jret
 )
 # jend
-# jfn HighScoreTextBox__m_paint_1__pO 2
+# jfn HighScoreTextBox__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:CustomTextBox__m_paint_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:CustomTextBox__m_paint_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:HighScoreTextBox__uget_paintable/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:HighScoreTextBox__uget_paintable/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

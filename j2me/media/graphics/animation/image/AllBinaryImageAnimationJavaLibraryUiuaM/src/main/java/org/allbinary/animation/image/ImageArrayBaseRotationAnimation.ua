@@ -59,7 +59,7 @@
   ⨬(Jkeep|
     ◌ J {{f:ImageArrayBaseRotationAnimation__initFields/1}} ¤ JL 2
     ◌ J {{f:ImageArrayBaseRotationAnimation__uset_originalImageArray/2}} JAL 6 ¤ JL 2
-    ◌ J {{f:jm_setImageArray_1__hU/2}} ⊂⊙(J {{f:jm_getImageArray_1__hA/2}} JAL 6 ¤ J {{f:ImageArrayBaseRotationAnimation__uget_imageModifierUtil/1}} ¤ JL 2) ¤ JL 2
+    ◌ J {{f:jm_setImageArray_1__hU/2}} ⊂⊙(J {{f:jm_getImageArray_1__hA__xImageA/2}} JAL 6 ¤ J {{f:ImageArrayBaseRotationAnimation__uget_imageModifierUtil/1}} ¤ JL 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -193,7 +193,7 @@
   Jret
 )
 # jend
-# jfn ImageArrayBaseRotationAnimation__m_setSequence_1__pA 2
+# jfn ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -211,7 +211,7 @@
   Jret
 )
 # jend
-# jfn ImageArrayBaseRotationAnimation__m_setImageArray_1__pA 2
+# jfn ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -225,7 +225,7 @@
   Jret
 )
 # jend
-# jfn ImageArrayBaseRotationAnimation__m_paintXY_3__pOII 4
+# jfn ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3

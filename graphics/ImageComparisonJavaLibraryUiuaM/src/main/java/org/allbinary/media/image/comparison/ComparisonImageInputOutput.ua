@@ -84,7 +84,7 @@
   Jret
 )
 # jend
-# jfn ComparisonImageInputOutput__m_save_1__pO 2
+# jfn ComparisonImageInputOutput__m_save_1__pO__xLong 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -95,7 +95,7 @@
       ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_SAVE/1}} ¤ JL 5) JAL 2 ⊂⊙(J {{f:jr_concat/2}} ⊂⊙(J {{f:jr_strOf/1}} ¤ JL 4) ¤ {{l:jls_c0a45b52d6ae7733}}) ¤ J {{f:ComparisonImageInputOutput__uget_logUtil/1}} ¤ JL 2
       JX
     |
-      JS 6 J {{f:jm_get_1__hO/2}} JAL 4 ¤ J {{f:ImageComparisonResultCacheSingleton__s_getInstance_0/0}} []
+      JS 6 J {{f:jm_get_1__hO__xLong/2}} JAL 4 ¤ J {{f:ImageComparisonResultCacheSingleton__s_getInstance_0/0}} []
       JX
       ⨬(Jkeep|
         ⨬(
@@ -118,7 +118,7 @@
   Jret
 )
 # jend
-# jfn ComparisonImageInputOutput__m_save_2__pOO 3
+# jfn ComparisonImageInputOutput__m_save_2__pOO__xImageComparisonResult_Long 3
 (|2.2
   JLocals 16
   JS 5 JL 3
@@ -182,7 +182,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 13 J {{f:ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO/1}} ¤ JL 5
+    JS 13 J {{f:ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO__xImageComparisonResult/1}} ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|

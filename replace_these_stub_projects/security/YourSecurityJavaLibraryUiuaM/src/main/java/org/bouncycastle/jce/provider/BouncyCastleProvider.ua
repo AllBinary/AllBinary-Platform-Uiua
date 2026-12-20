@@ -84,7 +84,7 @@
   Jret
 )
 # jend
-# jfn BouncyCastleProvider__m_setParameter_2__pSO 3
+# jfn BouncyCastleProvider__m_setParameter_2__pSO__xString_Any 3
 (|2.2
   JLocals 7
   JS 5 JL 3

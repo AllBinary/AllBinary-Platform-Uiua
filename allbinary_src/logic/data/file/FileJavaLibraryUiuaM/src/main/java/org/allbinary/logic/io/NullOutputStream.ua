@@ -86,7 +86,7 @@
   Jret
 )
 # jend
-# jfn NullOutputStream__m_write_3__pAII 4
+# jfn NullOutputStream__m_write_3__pAII__xbyteA_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3

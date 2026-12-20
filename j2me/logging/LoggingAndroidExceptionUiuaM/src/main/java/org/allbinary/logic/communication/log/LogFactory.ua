@@ -96,7 +96,7 @@
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
-  JR J {{f:LogFactory__s_getInstance_4__hSSSO/4}} JAL 9 JAL 8 JAL 7 ¤ JL 6
+  JR J {{f:LogFactory__s_getInstance_4__hSSSO__xString_String_String_Any/4}} JAL 9 JAL 8 JAL 7 ¤ JL 6
   ⨬(Jkeep|
     JR 0
   ) JZ

@@ -80,7 +80,7 @@
   Jret
 )
 # jend
-# jfn OpenGLBitmapFactory__m_createBitmap_3__pIIO 4
+# jfn OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -93,18 +93,18 @@
   Jret
 )
 # jend
-# jfn OpenGLBitmapFactory__m_decodeStream_1__pO 2
+# jfn OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:OpenGLBitmap__new_1/1}} ¤ J {{f:BitmapFactory__s_decodeStream_1__hO/1}} ¤ JL 4
+  JR J {{f:OpenGLBitmap__new_1/1}} ¤ J {{f:BitmapFactory__s_decodeStream_1__hO__xInputStream/1}} ¤ JL 4
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn OpenGLBitmapFactory__m_createBitmap_1__pO 2
+# jfn OpenGLBitmapFactory__m_createBitmap_1__pO__xImage 2
 (|2.2
   JLocals 5
   JS 4 JL 3

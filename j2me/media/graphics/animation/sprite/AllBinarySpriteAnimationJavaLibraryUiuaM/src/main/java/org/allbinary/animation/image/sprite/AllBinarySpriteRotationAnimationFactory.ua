@@ -69,7 +69,7 @@
   ◌ J {{f:AllBinarySpriteRotationAnimationFactory__clinit/0}} []
   JS 4 JL 2
   JS 5 JL 3
-  JR J {{f:AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO/4}} JAL 5 ˜⊂0 ˜⊂0 ¤ JL 4
+  JR J {{f:AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory/4}} JAL 5 ˜⊂0 ˜⊂0 ¤ JL 4
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -229,7 +229,7 @@
   Jret
 )
 # jend
-# jfn AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO 2
+# jfn AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation 2
 (|2.2
   JLocals 5
   JS 4 JL 3

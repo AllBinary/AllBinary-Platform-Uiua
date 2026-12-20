@@ -84,7 +84,7 @@
   Jret
 )
 # jend
-# jfn MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI 3
+# jfn MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int 3
 (|2.2
   JLocals 13
   JS 5 JL 3
@@ -112,11 +112,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setPreviousPoint_1__hO/2}} JAL 11 ¤ JL 7
+    ◌ J {{f:jm_setPreviousPoint_1__hO__xGPoint/2}} JAL 11 ¤ JL 7
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setCurrentPoint_1__hO/2}} JAL 12 ¤ JL 7
+    ◌ J {{f:jm_setCurrentPoint_1__hO__xGPoint/2}} JAL 12 ¤ JL 7
     JX
   ) JZ
   ⨬(Jkeep|

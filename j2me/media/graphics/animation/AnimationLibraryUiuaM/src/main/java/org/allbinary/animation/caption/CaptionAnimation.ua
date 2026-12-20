@@ -80,16 +80,16 @@
   Jret
 )
 # jend
-# jfn CaptionAnimation__m_paintXY_3__pOII 4
+# jfn CaptionAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_paintXY_3__hOII/4}} ⊂⊙(Ji + ⊙(J {{f:CaptionAnimation__uget_captionDy/1}} ¤ JL 2) JL 8) ⊂⊙(Ji + ⊙(J {{f:CaptionAnimation__uget_captionDx/1}} ¤ JL 2) JL 7) JAL 6 ¤ J {{f:CaptionAnimation__uget_animationInterface/1}} ¤ JL 2
+  ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} ⊂⊙(Ji + ⊙(J {{f:CaptionAnimation__uget_captionDy/1}} ¤ JL 2) JL 8) ⊂⊙(Ji + ⊙(J {{f:CaptionAnimation__uget_captionDx/1}} ¤ JL 2) JL 7) JAL 6 ¤ J {{f:CaptionAnimation__uget_animationInterface/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_paintXY_3__hOII/4}} ⊂⊙(Ji + ⊙(J {{f:CaptionAnimation__uget_dy/1}} ¤ JL 2) Ji + ⊙(J {{f:CaptionAnimation__uget_captionDy/1}} ¤ JL 2) JL 8) ⊂⊙(Ji + ⊙(J {{f:CaptionAnimation__uget_dx/1}} ¤ JL 2) Ji + ⊙(J {{f:CaptionAnimation__uget_captionDx/1}} ¤ JL 2) JL 7) JAL 6 ¤ J {{f:CaptionAnimation__uget_overlayAnimationInterface/1}} ¤ JL 2
+    ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} ⊂⊙(Ji + ⊙(J {{f:CaptionAnimation__uget_dy/1}} ¤ JL 2) Ji + ⊙(J {{f:CaptionAnimation__uget_captionDy/1}} ¤ JL 2) JL 8) ⊂⊙(Ji + ⊙(J {{f:CaptionAnimation__uget_dx/1}} ¤ JL 2) Ji + ⊙(J {{f:CaptionAnimation__uget_captionDx/1}} ¤ JL 2) JL 7) JAL 6 ¤ J {{f:CaptionAnimation__uget_overlayAnimationInterface/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -98,17 +98,17 @@
   Jret
 )
 # jend
-# jfn CaptionAnimation__m_paintThreedXYZ_4__pOIII 5
+# jfn CaptionAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_paintThreedXYZ_4__hOIII/5}} JAL 10 ⊂⊙(Ji + ⊙(J {{f:CaptionAnimation__uget_captionDy/1}} ¤ JL 2) JL 9) ⊂⊙(Ji + ⊙(J {{f:CaptionAnimation__uget_captionDx/1}} ¤ JL 2) JL 8) JAL 7 ¤ J {{f:CaptionAnimation__uget_animationInterface/1}} ¤ JL 2
+  ◌ J {{f:jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int/5}} JAL 10 ⊂⊙(Ji + ⊙(J {{f:CaptionAnimation__uget_captionDy/1}} ¤ JL 2) JL 9) ⊂⊙(Ji + ⊙(J {{f:CaptionAnimation__uget_captionDx/1}} ¤ JL 2) JL 8) JAL 7 ¤ J {{f:CaptionAnimation__uget_animationInterface/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_paintThreedXYZ_4__hOIII/5}} JAL 10 ⊂⊙(Ji + ⊙(J {{f:CaptionAnimation__uget_dy/1}} ¤ JL 2) Ji + ⊙(J {{f:CaptionAnimation__uget_captionDy/1}} ¤ JL 2) JL 9) ⊂⊙(Ji + ⊙(J {{f:CaptionAnimation__uget_dx/1}} ¤ JL 2) Ji + ⊙(J {{f:CaptionAnimation__uget_captionDx/1}} ¤ JL 2) JL 8) JAL 7 ¤ J {{f:CaptionAnimation__uget_overlayAnimationInterface/1}} ¤ JL 2
+    ◌ J {{f:jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int/5}} JAL 10 ⊂⊙(Ji + ⊙(J {{f:CaptionAnimation__uget_dy/1}} ¤ JL 2) Ji + ⊙(J {{f:CaptionAnimation__uget_captionDy/1}} ¤ JL 2) JL 9) ⊂⊙(Ji + ⊙(J {{f:CaptionAnimation__uget_dx/1}} ¤ JL 2) Ji + ⊙(J {{f:CaptionAnimation__uget_captionDx/1}} ¤ JL 2) JL 8) JAL 7 ¤ J {{f:CaptionAnimation__uget_overlayAnimationInterface/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

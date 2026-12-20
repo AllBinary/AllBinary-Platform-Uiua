@@ -79,7 +79,7 @@
   Jret
 )
 # jend
-# jfn BasicRandomAI__m_processAI_1__pO 2
+# jfn BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager 2
 (|2.2
   JLocals 13
   JS 4 JL 3

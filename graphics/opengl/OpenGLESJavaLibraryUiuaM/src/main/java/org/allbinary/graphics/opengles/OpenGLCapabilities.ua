@@ -204,7 +204,7 @@
   Jret
 )
 # jend
-# jfn OpenGLCapabilities__m_initCapabilities_1__pO 2
+# jfn OpenGLCapabilities__m_initCapabilities_1__pO__xGL10 2
 (|2.2
   JLocals 16
   JS 4 JL 3
@@ -346,7 +346,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_setImageFactory_1__hO/2}} ⊂⊙(J {{f:OpenGLESGL10ImageFactory__new_0/0}} []) ¤ JL 8
+          ◌ J {{f:jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory/2}} ⊂⊙(J {{f:OpenGLESGL10ImageFactory__new_0/0}} []) ¤ JL 8
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
       |
@@ -366,11 +366,11 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_setImageFactory_1__hO/2}} ⊂⊙(J {{f:OpenGLESGL10ImageFactory__new_0/0}} []) ¤ JL 8
+            ◌ J {{f:jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory/2}} ⊂⊙(J {{f:OpenGLESGL10ImageFactory__new_0/0}} []) ¤ JL 8
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         |
-          ◌ J {{f:jm_setImageFactory_1__hO/2}} ⊂⊙(J {{f:OpenGLESGL11VBOImageFactory__new_0/0}} []) ¤ JL 8
+          ◌ J {{f:jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory/2}} ⊂⊙(J {{f:OpenGLESGL11VBOImageFactory__new_0/0}} []) ¤ JL 8
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) ≠0 J {{f:OpenGLCapabilities__uget_vertexBufferObjectSupport/1}} ¤ JL 2
       ) ≠0 J {{f:jm_isDefault_1__hU/2}} ⊂⊙(J {{f:jgetf_OPENGL_AUTO_SELECT/1}} ¤ JL 7) ¤ JL 6
@@ -380,7 +380,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_glGetIntegerv_3__hIAI/4}} ˜⊂0 JAL 15 ⊂⊙(J {{f:GL10__sget_GL_MAX_TEXTURE_SIZE/0}} []) ¤ JL 4
+      ◌ J {{f:jm_glGetIntegerv_3__hIAI__xint_intA_int/4}} ˜⊂0 JAL 15 ⊂⊙(J {{f:GL10__sget_GL_MAX_TEXTURE_SIZE/0}} []) ¤ JL 4
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -415,7 +415,7 @@
   Jret
 )
 # jend
-# jfn OpenGLCapabilities__m_isExtension_1__pO 2
+# jfn OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -660,7 +660,7 @@
       JS 5 J {{f:Tokenizer__new_1/1}} ¤ J {{f:jgetf_SPACE/1}} ¤ JL 3
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
-        JS 6 J {{f:jm_getTokensFromString_2__hSO/3}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) ⊂⊙(J {{f:OpenGLCapabilities__uget_glExtensions/1}} ¤ JL 2) ¤ JL 5
+        JS 6 J {{f:jm_getTokensFromString_2__hSO__xString_BasicArrayListD/3}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) ⊂⊙(J {{f:OpenGLCapabilities__uget_glExtensions/1}} ¤ JL 2) ¤ JL 5
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|

@@ -61,7 +61,7 @@
   ) JZ
   ⨬(Jkeep|
     ◌ J {{f:GameNotificationEvent__uset_seconds/2}} JAL 10 ¤ JL 2
-    ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 11 ¤ JL 2
+    ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 11 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -133,7 +133,7 @@
   Jret
 )
 # jend
-# jfn GameNotificationEvent__m_setBasicColorP_1__pO 2
+# jfn GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3

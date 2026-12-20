@@ -46,7 +46,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:GameScrollMenuPaintable__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setColor_1__hO/2}} JAL 10 ¤ JL 2
+    ◌ J {{f:jm_setColor_1__hO__xBasicColor/2}} JAL 10 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -84,7 +84,7 @@
   Jret
 )
 # jend
-# jfn GameScrollMenuPaintable__m_onEvent_1__pO 2
+# jfn GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -92,7 +92,7 @@
   Jret
 )
 # jend
-# jfn GameScrollMenuPaintable__m_setColor_1__pO 2
+# jfn GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor 2
 (|2.2
   JLocals 12
   JS 4 JL 3
@@ -107,11 +107,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 4 ¤ J {{f:jm_getOwnershipPaintableInterface_0/1}} ¤ JL 5
+    ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ J {{f:jm_getOwnershipPaintableInterface_0/1}} ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setButtonBasicColor_1__hO/2}} JAL 4 ¤ JL 7
+    ◌ J {{f:jm_setButtonBasicColor_1__hO__xBasicColor/2}} JAL 4 ¤ JL 7
     JX
   ) JZ
   ⨬(Jkeep|
@@ -135,7 +135,7 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_setForegroundBasicColor_1__hO/2}} JAL 4 ¤ JL 9
+          ◌ J {{f:jm_setForegroundBasicColor_1__hO__xBasicColor/2}} JAL 4 ¤ JL 9
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) ≠ 0 JL 9
       ) JZ

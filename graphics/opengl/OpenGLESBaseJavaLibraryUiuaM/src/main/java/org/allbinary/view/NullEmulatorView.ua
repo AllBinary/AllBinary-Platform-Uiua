@@ -78,7 +78,7 @@
   Jret
 )
 # jend
-# jfn NullEmulatorView__m_setMidlet_1__pO 2
+# jfn NullEmulatorView__m_setMidlet_1__pO__xMIDlet 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -86,7 +86,7 @@
   Jret
 )
 # jend
-# jfn NullEmulatorView__m_onEmulatorInitComplete_1__pO 2
+# jfn NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -94,7 +94,7 @@
   Jret
 )
 # jend
-# jfn NullEmulatorView__m_onSetDisplayable_1__pO 2
+# jfn NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable 2
 (|2.2
   JLocals 5
   JS 4 JL 3

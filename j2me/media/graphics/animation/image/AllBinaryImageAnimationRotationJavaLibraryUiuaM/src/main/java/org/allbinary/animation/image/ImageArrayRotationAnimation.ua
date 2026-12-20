@@ -61,7 +61,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:ImageArrayRotationAnimation__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_initImageArray_3__hAOI/4}} JAL 9 JAL 8 JAL 7 ¤ JL 2
+    ◌ J {{f:jm_initImageArray_3__hAOI__xImageA_AngleInfo_int/4}} JAL 9 JAL 8 JAL 7 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -83,7 +83,7 @@
   Jret
 )
 # jend
-# jfn ImageArrayRotationAnimation__m_initImageArray_3__pAOI 4
+# jfn ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -109,11 +109,11 @@
   Jret
 )
 # jend
-# jfn ImageArrayRotationAnimation__m_setImageArray_1__pA 2
+# jfn ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:ImageArrayBaseRotationAnimation__m_setImageArray_1__hA/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ImageArrayBaseRotationAnimation__m_setImageArray_1__hA__xImageA/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_adjustAngle_1__hI/2}} ˜⊂0 ¤ J {{f:ImageArrayRotationAnimation__uget_angleInfo/1}} ¤ JL 2

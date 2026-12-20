@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn RandomPatrolFlockingFiringAIFactory__m_getInstance_3__pOOO 4
+# jfn RandomPatrolFlockingFiringAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput 4
 (|2.2
   JLocals 10
   JS 6 JL 3

@@ -78,7 +78,7 @@
   Jret
 )
 # jend
-# jfn SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII 8
+# jfn SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int 8
 (|2.2
   JLocals 17
   JS 10 JL 3

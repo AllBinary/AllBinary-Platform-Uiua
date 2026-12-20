@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn MirrorImageUtil__m_getImage_3__pOZZ 4
+# jfn MirrorImageUtil__m_getImage_3__pOZZ__xBufferedImage_boolean_boolean 4
 (|2.2
   JLocals 13
   JS 6 JL 3
@@ -172,7 +172,7 @@
   Jret
 )
 # jend
-# jfn MirrorImageUtil__m_getImages_3__pOZZ 4
+# jfn MirrorImageUtil__m_getImages_3__pOZZ__xBufferedImage_boolean_boolean 4
 (|2.2
   JLocals 21
   JS 6 JL 3

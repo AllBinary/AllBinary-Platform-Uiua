@@ -114,7 +114,7 @@
   Jret
 )
 # jend
-# jfn ResourceUtil__m_setClassLoader_1__pO 2
+# jfn ResourceUtil__m_setClassLoader_1__pO__xClassLoader 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -167,7 +167,7 @@
       JS 8 J {{f:jr_newArray/1}} ¤ J {{f:jm_available_0/1}} ¤ JL 7
       JX
       ⨬(Jkeep|
-        ◌ J {{f:jm_getByteArray_3__hOOA/4}} JAL 8 ⊂⊙(J {{f:ByteArrayOutputStream__new_0/0}} []) JAL 7 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
+        ◌ J {{f:jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA/4}} JAL 8 ⊂⊙(J {{f:ByteArrayOutputStream__new_0/0}} []) JAL 7 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
         JX
       ) JZ
       ⨬(Jkeep|
@@ -184,7 +184,7 @@
   Jret
 )
 # jend
-# jfn ResourceUtil__m_addResource_2__pSO 3
+# jfn ResourceUtil__m_addResource_2__pSO__xString_Integer 3
 (|2.2
   JLocals 7
   JS 5 JL 3

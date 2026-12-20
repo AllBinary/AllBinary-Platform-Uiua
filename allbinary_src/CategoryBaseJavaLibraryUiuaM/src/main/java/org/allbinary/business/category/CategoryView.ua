@@ -77,7 +77,7 @@
   Jret
 )
 # jend
-# jfn CategoryView__m_toXmlNode_1__pO 2
+# jfn CategoryView__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 15
   JS 4 JL 3
@@ -124,17 +124,17 @@
             JS 12 JL 10
             JS 11 J {{f:jm_getProperties_0/1}} ¤ JL 12
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
-          ) ≠0 J {{f:InterfaceUtil__s_isImplemented_2__hSO/2}} JAL 10 ¤ {{l:jls_a34438917ad78ab2}}
+          ) ≠0 J {{f:InterfaceUtil__s_isImplemented_2__hSO__xString_Any/2}} JAL 10 ¤ {{l:jls_a34438917ad78ab2}}
         |
           JS 11 JL 10
-        ) ≠0 J {{f:InterfaceUtil__s_isImplemented_2__hSO/2}} JAL 10 ¤ {{l:jls_c630fd44f434214f}}
+        ) ≠0 J {{f:InterfaceUtil__s_isImplemented_2__hSO__xString_Any/2}} JAL 10 ¤ {{l:jls_c630fd44f434214f}}
       ) JZ
       ⨬(Jkeep|
-        JS 14 J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ J {{f:CategoryPropertiesView__new_1/1}} ¤ JL 11
+        JS 14 J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ J {{f:CategoryPropertiesView__new_1/1}} ¤ JL 11
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendChild_1__hO/2}} JAL 14 ¤ JL 5
+        ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 14 ¤ JL 5
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

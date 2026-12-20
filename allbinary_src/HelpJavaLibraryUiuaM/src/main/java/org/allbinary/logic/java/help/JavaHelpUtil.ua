@@ -123,7 +123,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JR J {{f:jm_getHelpSet_1__hO/2}} JAL 6 ¤ JL 2
+      JR J {{f:jm_getHelpSet_1__hO__xURL/2}} JAL 6 ¤ JL 2
     ) JZ
     ⨬(Jkeep|
       JBK
@@ -153,7 +153,7 @@
   Jret
 )
 # jend
-# jfn JavaHelpUtil__m_getHelpSet_1__pO 2
+# jfn JavaHelpUtil__m_getHelpSet_1__pO__xURL 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -187,7 +187,7 @@
   Jret
 )
 # jend
-# jfn JavaHelpUtil__m_show_1__pO 2
+# jfn JavaHelpUtil__m_show_1__pO__xHelpSet 2
 (|2.2
   JLocals 7
   JS 4 JL 3

@@ -74,7 +74,7 @@
   Jret
 )
 # jend
-# jfn HtmlLengthInput__m_setMaxLength_1__pO 2
+# jfn HtmlLengthInput__m_setMaxLength_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn HtmlLengthInput__m_setSize_1__pO 2
+# jfn HtmlLengthInput__m_setSize_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3

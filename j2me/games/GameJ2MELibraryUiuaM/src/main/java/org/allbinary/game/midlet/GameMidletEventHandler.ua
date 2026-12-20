@@ -90,13 +90,13 @@
   Jret
 )
 # jend
-# jfn GameMidletEventHandler__m_process_2__pOO 3
+# jfn GameMidletEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface 3
 (|2.2
   JLocals 8
   JS 5 JL 3
   JS 6 JL 4
   JS 7 JL 6
-  ◌ J {{f:jm_onGameEnd_1__hO/2}} JAL 5 ¤ JL 7
+  ◌ J {{f:jm_onGameEnd_1__hO__xAllBinaryEventObject/2}} JAL 5 ¤ JL 7
   JX
   ⨬(Jkeep|
     JR 0

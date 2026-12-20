@@ -132,7 +132,7 @@
   Jret
 )
 # jend
-# jfn UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO 2
+# jfn UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO__xUserEmailEventConfigurationInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -143,7 +143,7 @@
     JX
   ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_EMAILLOGGING/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
   ⨬(Jkeep|
-    ◌ J {{f:jm_put_2__hSO/3}} JAL 4 ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 4) ¤ J {{f:UserEmailEventsConfiguration__uget_emailEventHashMap/1}} ¤ JL 2
+    ◌ J {{f:jm_put_2__hSO__xString_UserEmailEventConfigurationInterface/3}} JAL 4 ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 4) ¤ J {{f:UserEmailEventsConfiguration__uget_emailEventHashMap/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -152,7 +152,7 @@
   Jret
 )
 # jend
-# jfn UserEmailEventsConfiguration__m_getEventListener_3__pOOO 4
+# jfn UserEmailEventsConfiguration__m_getEventListener_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface 4
 (|2.2
   JLocals 10
   JS 6 JL 3
@@ -161,7 +161,7 @@
   JS 9 J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 7) ¤ J {{f:UserEmailEventsConfiguration__uget_emailEventHashMap/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JR J {{f:UserEmailEventListenerFactory__s_getInstance_3__hOOO/3}} JAL 8 JAL 9 ¤ JL 6
+    JR J {{f:UserEmailEventListenerFactory__s_getInstance_3__hOOO__xAbeClientInformationInterface_UserEmailEventConfigurationInterface_UserInterface/3}} JAL 8 JAL 9 ¤ JL 6
   ) JZ
   ⨬(Jkeep|
     JR 0

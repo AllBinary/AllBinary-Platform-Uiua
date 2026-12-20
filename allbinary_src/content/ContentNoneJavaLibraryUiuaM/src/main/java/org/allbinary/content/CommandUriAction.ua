@@ -94,7 +94,7 @@
   Jret
 )
 # jend
-# jfn CommandUriAction__m_add_2__pOS 3
+# jfn CommandUriAction__m_add_2__pOS__xCommand_String 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -103,7 +103,7 @@
   Jret
 )
 # jend
-# jfn CommandUriAction__m_process_1__pO 2
+# jfn CommandUriAction__m_process_1__pO__xCommand 2
 (|2.2
   JLocals 5
   JS 4 JL 3

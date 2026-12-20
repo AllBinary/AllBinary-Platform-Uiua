@@ -59,7 +59,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addListenerInterface_1__hO/2}} ⊂⊙(J {{f:GameMotionGestureListener__new_1/1}} ¤ J {{f:MotionGestureReceiveInterfaceFactory__s_getInstance_0/0}} []) ¤ JL 3
+    ◌ J {{f:jm_addListenerInterface_1__hO__xGameMotionGestureListener/2}} ⊂⊙(J {{f:GameMotionGestureListener__new_1/1}} ¤ J {{f:MotionGestureReceiveInterfaceFactory__s_getInstance_0/0}} []) ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|

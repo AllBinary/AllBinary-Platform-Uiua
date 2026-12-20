@@ -129,7 +129,7 @@
   Jret
 )
 # jend
-# jfn NullAnimationFactory__m_getInstanceAnimation_1__pO 2
+# jfn NullAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -140,7 +140,7 @@
   Jret
 )
 # jend
-# jfn NullAnimationFactory__m_setInitialScale_1__pO 2
+# jfn NullAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -182,7 +182,7 @@
   Jret
 )
 # jend
-# jfn NullAnimationFactory_1__m_paintXY_3__pOII 4
+# jfn NullAnimationFactory_1__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3

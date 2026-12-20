@@ -88,7 +88,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_init_2__hIO/3}} JAL 6 JAL 5 ¤ JL 2
+    ◌ J {{f:jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory/3}} JAL 6 JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -110,7 +110,7 @@
   Jret
 )
 # jend
-# jfn CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO 2
+# jfn CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -130,12 +130,12 @@
   Jret
 )
 # jend
-# jfn CountedLayerInterfaceFactoryPart__m_init_2__pIO 3
+# jfn CountedLayerInterfaceFactoryPart__m_init_2__pIO__xint_CountedPickedUpLayerInterfaceFactory 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_setCountedPickedUpLayerInterfaceFactory_1__hO/2}} JAL 6 ¤ JL 2
+  ◌ J {{f:jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory/2}} JAL 6 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:CountedLayerInterfaceFactoryPart__uset_total/2}} JAL 5 ¤ JL 2
@@ -144,7 +144,7 @@
   Jret
 )
 # jend
-# jfn CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII 5
+# jfn CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -158,7 +158,7 @@
     ◌ J {{f:jm_setTotal_1__hI/2}} ⊂⊙(Ji - 1 J {{f:CountedLayerInterfaceFactoryPart__uget_total/1}} ¤ JL 2) ¤ JL 2
     JX
     ⨬(Jkeep|
-      JR J {{f:jm_getNextInstance_4__hOIII/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:jm_getCountedPickedUpLayerInterfaceFactory_0/1}} ¤ JL 2
+      JR J {{f:jm_getNextInstance_4__hOIII__xABHashtable_int_int_int/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:jm_getCountedPickedUpLayerInterfaceFactory_0/1}} ¤ JL 2
     ) JZ
   ) > 0 J {{f:CountedLayerInterfaceFactoryPart__uget_total/1}} ¤ JL 2
   ⨬(Jkeep|
@@ -191,11 +191,11 @@
   Jret
 )
 # jend
-# jfn CountedLayerInterfaceFactoryPart__m_paint_1__pO 2
+# jfn CountedLayerInterfaceFactoryPart__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_process_1__hO/2}} JAL 4 ¤ J {{f:CountedLayerInterfaceFactoryPart__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:CountedLayerInterfaceFactoryPart__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -203,7 +203,7 @@
   Jret
 )
 # jend
-# jfn CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO 2
+# jfn CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -221,7 +221,7 @@
   Jret
 )
 # jend
-# jfn CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO 2
+# jfn CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO__xAnimation 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -269,7 +269,7 @@
   Jret
 )
 # jend
-# jfn CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO 2
+# jfn CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO__xCountedPickedUpLayerInterfaceFactory 2
 (|2.2
   JLocals 5
   JS 4 JL 3

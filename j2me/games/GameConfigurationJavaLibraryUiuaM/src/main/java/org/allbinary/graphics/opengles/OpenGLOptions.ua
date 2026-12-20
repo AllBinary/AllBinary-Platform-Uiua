@@ -75,7 +75,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_2__hSO/3}} JAL 4 ˜⊂{{l:jls_992823317bf8666a}} ¤ J {{f:GameFeatureChoiceGroups__s_getMultipleInstance_0/0}} []
+        ◌ J {{f:jm_add_2__hSO__xString_BasicArrayList/3}} JAL 4 ˜⊂{{l:jls_992823317bf8666a}} ¤ J {{f:GameFeatureChoiceGroups__s_getMultipleInstance_0/0}} []
         JX
       ) JZ
       ⨬(Jkeep|
@@ -91,7 +91,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_2__hSO/3}} JAL 5 ˜⊂{{l:jls_943142479ae25f41}} ¤ J {{f:GameFeatureChoiceGroups__s_getExclusiveInstance_0/0}} []
+        ◌ J {{f:jm_add_2__hSO__xString_BasicArrayList/3}} JAL 5 ˜⊂{{l:jls_943142479ae25f41}} ¤ J {{f:GameFeatureChoiceGroups__s_getExclusiveInstance_0/0}} []
         JX
       ) JZ
       ⨬(Jkeep|
@@ -107,7 +107,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_2__hSO/3}} JAL 6 ˜⊂{{l:jls_2577da45bbc28354}} ¤ J {{f:GameFeatureChoiceGroups__s_getExclusiveInstance_0/0}} []
+        ◌ J {{f:jm_add_2__hSO__xString_BasicArrayList/3}} JAL 6 ˜⊂{{l:jls_2577da45bbc28354}} ¤ J {{f:GameFeatureChoiceGroups__s_getExclusiveInstance_0/0}} []
         JX
       ) JZ
     ) ≠0 J {{f:jm_isFeature_1__hU/2}} ⊂⊙(J {{f:jgetf_OPENGL_OPTIONS/1}} ¤ JL 3) ¤ J {{f:Features__s_getInstance_0/0}} []

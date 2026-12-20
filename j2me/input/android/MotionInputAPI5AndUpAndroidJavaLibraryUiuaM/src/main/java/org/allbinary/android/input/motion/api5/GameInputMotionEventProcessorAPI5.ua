@@ -152,7 +152,7 @@
   Jret
 )
 # jend
-# jfn GameInputMotionEventProcessorAPI5__m_process_1__pO 2
+# jfn GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent 2
 (|2.2
   JLocals 18
   JS 4 JL 3

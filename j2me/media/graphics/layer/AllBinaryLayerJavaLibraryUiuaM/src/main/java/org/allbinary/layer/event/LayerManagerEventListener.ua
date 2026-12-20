@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn LayerManagerEventListener__m_onEvent_1__pO 2
+# jfn LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -67,7 +67,7 @@
   Jret
 )
 # jend
-# jfn LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO 2
+# jfn LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -75,7 +75,7 @@
   Jret
 )
 # jend
-# jfn LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO 2
+# jfn LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3

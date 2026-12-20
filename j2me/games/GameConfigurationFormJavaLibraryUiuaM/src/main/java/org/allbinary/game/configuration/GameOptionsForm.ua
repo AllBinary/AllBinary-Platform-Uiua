@@ -71,11 +71,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_initCommands_1__hO/2}} JAL 7 ¤ JL 2
+    ◌ J {{f:jm_initCommands_1__hO__xCommandListener/2}} JAL 7 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setItemStateListener_1__hO/2}} ⊂⊙(J {{f:GameFeatureItemStateListener__new_1/1}} ¤ JL 2) ¤ JL 2
+    ◌ J {{f:jm_setItemStateListener_1__hO__xGameFeatureItemStateListener/2}} ⊂⊙(J {{f:GameFeatureItemStateListener__new_1/1}} ¤ JL 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -101,14 +101,14 @@
   Jret
 )
 # jend
-# jfn GameOptionsForm__m_closeClientInformation_1__pO 2
+# jfn GameOptionsForm__m_closeClientInformation_1__pO__xAbeClientInformationInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ◌ J {{f:CommandForm__m_close_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_save_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_save_1__hO__xAbeClientInformationInterface/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -163,7 +163,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 5 J {{f:jm_getKeysAsArray_1__hO/2}} JAL 3 ¤ J {{f:HashtableUtil__s_getInstance_0/0}} []
+    JS 5 J {{f:jm_getKeysAsArray_1__hO__xABHashtable/2}} JAL 3 ¤ J {{f:HashtableUtil__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -176,7 +176,7 @@
       JS 9 0
       ⨬(Jkeep|JBK) ¬ < JLa 4 JL 8
       ⨬(Jkeep|
-        JS 6 J {{f:jm_get_1__hO/2}} ⊂⊙(J {{f:jr_aget/2}} JAL 8 ¤ JL 5) ¤ JL 3
+        JS 6 J {{f:jm_get_1__hO__xAny/2}} ⊂⊙(J {{f:jr_aget/2}} JAL 8 ¤ JL 5) ¤ JL 3
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -243,11 +243,11 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_setDefaultCommand_1__hO/2}} JAL 6 ¤ JL 10
+        ◌ J {{f:jm_setDefaultCommand_1__hO__xCommand/2}} JAL 6 ¤ JL 10
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_setItemCommandListener_1__hO/2}} ⊂⊙(J {{f:GameFeatureItemCommandListener__new_1/1}} ¤ JL 2) ¤ JL 10
+        ◌ J {{f:jm_setItemCommandListener_1__hO__xGameFeatureItemCommandListener/2}} ⊂⊙(J {{f:GameFeatureItemCommandListener__new_1/1}} ¤ JL 2) ¤ JL 10
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -265,7 +265,7 @@
   Jret
 )
 # jend
-# jfn GameOptionsForm__m_initCommands_1__pO 2
+# jfn GameOptionsForm__m_initCommands_1__pO__xCommandListener 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -284,7 +284,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setCommandListener_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setCommandListener_1__hO__xCommandListener/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -293,7 +293,7 @@
   Jret
 )
 # jend
-# jfn GameOptionsForm__m_save_1__pO 2
+# jfn GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface 2
 (|2.2
   JLocals 16
   JS 4 JL 3
@@ -316,11 +316,11 @@
           ⨬(
             Jkeep
           |
-            ◌ J {{f:GameConfigurationTextInput__s_update_1__hO/1}} ¤ JL 6
+            ◌ J {{f:GameConfigurationTextInput__s_update_1__hO__xTextField/1}} ¤ JL 6
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) ≠0 J {{f:jisa/2}} ˜⊂{{c:TextField}} ¤ JclassL JL 6
         |
-          ◌ J {{f:jm_update_1__hO/2}} JAL 6 ¤ J {{f:GameConfigurationUtil__s_getInstance_0/0}} []
+          ◌ J {{f:jm_update_1__hO__xGameConfigurationGauge/2}} JAL 6 ¤ J {{f:GameConfigurationUtil__s_getInstance_0/0}} []
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) ≠0 J {{f:jisa/2}} ˜⊂{{c:GameConfigurationGauge}} ¤ JclassL JL 6
       ) JZ
@@ -354,7 +354,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_loadAll_1__hO/2}} JAL 4 ¤ JL 11
+    ◌ J {{f:jm_loadAll_1__hO__xAbeClientInformationInterface/2}} JAL 4 ¤ JL 11
     JX
   ) JZ
   ⨬(Jkeep|
@@ -362,7 +362,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_save_2__hOO/3}} JAL 9 JAL 4 ¤ JL 11
+    ◌ J {{f:jm_save_2__hOO__xAbeClientInformationInterface_ABHashtable/3}} JAL 9 JAL 4 ¤ JL 11
     JX
   ) JZ
   ⨬(Jkeep|
@@ -382,7 +382,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_delete_2__hOI/3}} ⊂⊙(J {{f:jm_intValue_0/1}} ¤ JL 14) JAL 4 ¤ JL 11
+        ◌ J {{f:jm_delete_2__hOI__xAbeClientInformationInterface_int/3}} ⊂⊙(J {{f:jm_intValue_0/1}} ¤ JL 14) JAL 4 ¤ JL 11
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

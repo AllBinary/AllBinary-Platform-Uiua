@@ -119,7 +119,7 @@
   Jret
 )
 # jend
-# jfn MusicManager__m_nextSong_3__pOII 4
+# jfn MusicManager__m_nextSong_3__pOII__xSound_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -319,7 +319,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_startService_1__hO/2}} JAL 7 ¤ JL 4
+    ◌ J {{f:jm_startService_1__hO__xIntent/2}} JAL 7 ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
@@ -348,7 +348,7 @@
       JX
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_startService_1__hO/2}} JAL 7 ¤ JL 4
+      ◌ J {{f:jm_startService_1__hO__xIntent/2}} JAL 7 ¤ JL 4
       JX
     ) JZ
   ) ≠0 J {{f:jm_isServiceRunning_1__hS/2}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 5) ¤ J {{f:AndroidServicesUtil__s_getInstance_0/0}} []

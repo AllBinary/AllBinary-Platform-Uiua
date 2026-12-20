@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn GameFeatureFormUtil__m_getChoiceGroup_3__pOSI 4
+# jfn GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int 4
 (|2.2
   JLocals 19
   JS 6 JL 3
@@ -111,7 +111,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 11 J {{f:jm_get_1__hO/2}} JAL 7 ¤ JL 6
+    JS 11 J {{f:jm_get_1__hO__xAny/2}} JAL 7 ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
@@ -153,7 +153,7 @@
         |
           ◌ J {{f:jm_setSelectedIndex_2__hIZ/3}} ˜⊂1 JAL 16 ¤ JL 10
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
-        ) ≠0 J {{f:jm_isFeature_1__hO/2}} JAL 18 ¤ JL 12
+        ) ≠0 J {{f:jm_isFeature_1__hO__xFeature/2}} JAL 18 ¤ JL 12
       ) JZ
     | JZ
     )
@@ -169,7 +169,7 @@
   Jret
 )
 # jend
-# jfn GameFeatureFormUtil__m_addChoiceGroup_3__pOOI 4
+# jfn GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int 4
 (|2.2
   JLocals 17
   JS 6 JL 3
@@ -184,7 +184,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 13 J {{f:jm_getKeysAsArray_1__hO/2}} JAL 7 ¤ J {{f:HashtableUtil__s_getInstance_0/0}} []
+    JS 13 J {{f:jm_getKeysAsArray_1__hO__xABHashtable/2}} JAL 7 ¤ J {{f:HashtableUtil__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -208,7 +208,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendItem_2__hOO/3}} ⊂⊙(J {{f:jm_getChoiceGroup_3__hOSI/4}} JAL 8 JAL 14 JAL 7 ¤ JL 2) JAL 6 ¤ J {{f:GameFeatureFormUtil__uget_meUtil/1}} ¤ JL 2
+        ◌ J {{f:jm_appendItem_2__hOO/3}} ⊂⊙(J {{f:jm_getChoiceGroup_3__hOSI__xABHashtable_String_int/4}} JAL 8 JAL 14 JAL 7 ¤ JL 2) JAL 6 ¤ J {{f:GameFeatureFormUtil__uget_meUtil/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -222,7 +222,7 @@
   Jret
 )
 # jend
-# jfn GameFeatureFormUtil__m_setDefault_1__pO 2
+# jfn GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -244,11 +244,11 @@
           ⨬(
             Jkeep
           |
-            ◌ J {{f:jm_setDefault_1__hO/2}} JAL 8 ¤ J {{f:GameFeatureUtil__s_getInstance_0/0}} []
+            ◌ J {{f:jm_setDefault_1__hO__xChoiceGroup/2}} JAL 8 ¤ J {{f:GameFeatureUtil__s_getInstance_0/0}} []
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) ≠0 J {{f:jisa/2}} ˜⊂{{c:ChoiceGroup}} ¤ JclassL JL 8
         |
-          ◌ J {{f:jm_setDefault_1__hO/2}} JAL 8 ¤ J {{f:GameConfigurationUtil__s_getInstance_0/0}} []
+          ◌ J {{f:jm_setDefault_1__hO__xGameConfigurationGauge/2}} JAL 8 ¤ J {{f:GameConfigurationUtil__s_getInstance_0/0}} []
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) ≠0 J {{f:jisa/2}} ˜⊂{{c:GameConfigurationGauge}} ¤ JclassL JL 8
       ) JZ

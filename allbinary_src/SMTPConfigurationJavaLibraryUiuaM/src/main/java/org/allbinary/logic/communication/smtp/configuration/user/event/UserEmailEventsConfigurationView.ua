@@ -60,7 +60,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 6 J {{f:DomSearchHelper__s_getAllNodesNoThrow_2__hSO/2}} JAL 5 ¤ J {{f:UserEmailEventConfigurationData__sget_NAME/0}} []
+    JS 6 J {{f:DomSearchHelper__s_getAllNodesNoThrow_2__hSO__xString_NodeList/2}} JAL 5 ¤ J {{f:UserEmailEventConfigurationData__sget_NAME/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -147,7 +147,7 @@
   Jret
 )
 # jend
-# jfn UserEmailEventsConfigurationView__m_toXmlNode_1__pO 2
+# jfn UserEmailEventsConfigurationView__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 16
   JS 4 JL 3
@@ -198,7 +198,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ JL 15) ¤ JL 6
+        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ JL 15) ¤ JL 6
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

@@ -59,7 +59,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_initCommands_1__hO/2}} JAL 7 ¤ JL 2
+    ◌ J {{f:jm_initCommands_1__hO__xCommandListener/2}} JAL 7 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -81,7 +81,7 @@
   Jret
 )
 # jend
-# jfn LoadGameForm__m_initCommands_1__pO 2
+# jfn LoadGameForm__m_initCommands_1__pO__xCommandListener 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -104,7 +104,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setCommandListener_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setCommandListener_1__hO__xCommandListener/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -130,7 +130,7 @@
         ◌ J {{f:LoadGameForm__uset_areChoices/2}} ˜⊂0 ¤ JL 2
       ) JZ
     |
-      ◌ J {{f:jm_add_3__hOSI/4}} ⊂⊙(J {{f:Choice__sget_EXCLUSIVE/0}} []) ˜⊂{{l:jls_42f6c435eac3d83b}} JAL 3 ¤ JL 2
+      ◌ J {{f:jm_add_3__hOSI__xBasicArrayList_String_int/4}} ⊂⊙(J {{f:Choice__sget_EXCLUSIVE/0}} []) ˜⊂{{l:jls_42f6c435eac3d83b}} JAL 3 ¤ JL 2
       JX
       ⨬(Jkeep|
         ◌ J {{f:LoadGameForm__uset_areChoices/2}} ˜⊂1 ¤ JL 2
@@ -147,13 +147,13 @@
   Jret
 )
 # jend
-# jfn LoadGameForm__m_add_3__pOSI 4
+# jfn LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int 4
 (|2.2
   JLocals 10
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  JS 9 J {{f:jm_getChoiceGroup_3__hOSI/4}} JAL 8 JAL 7 JAL 6 ¤ JL 2
+  JS 9 J {{f:jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int/4}} JAL 8 JAL 7 JAL 6 ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(
@@ -173,7 +173,7 @@
   Jret
 )
 # jend
-# jfn LoadGameForm__m_getChoiceGroup_3__pOSI 4
+# jfn LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int 4
 (|2.2
   JLocals 16
   JS 6 JL 3

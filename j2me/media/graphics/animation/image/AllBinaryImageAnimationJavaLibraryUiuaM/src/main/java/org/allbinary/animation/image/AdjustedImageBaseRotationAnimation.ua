@@ -82,13 +82,13 @@
   Jret
 )
 # jend
-# jfn AdjustedImageBaseRotationAnimation__m_paintXY_3__pOII 4
+# jfn AdjustedImageBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:ImageBaseRotationAnimation__m_paintXY_3__hOII/4}} ⊂⊙(Ji + ⊙(J {{f:AdjustedImageBaseRotationAnimation__uget_dy/1}} ¤ JL 2) JL 8) ⊂⊙(Ji + ⊙(J {{f:AdjustedImageBaseRotationAnimation__uget_dx/1}} ¤ JL 2) JL 7) JAL 6 ¤ JL 2
+  ◌ J {{f:ImageBaseRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int/4}} ⊂⊙(Ji + ⊙(J {{f:AdjustedImageBaseRotationAnimation__uget_dy/1}} ¤ JL 2) JL 8) ⊂⊙(Ji + ⊙(J {{f:AdjustedImageBaseRotationAnimation__uget_dx/1}} ¤ JL 2) JL 7) JAL 6 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

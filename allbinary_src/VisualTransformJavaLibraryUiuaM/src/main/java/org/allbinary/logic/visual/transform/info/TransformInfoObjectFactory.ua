@@ -95,7 +95,7 @@
   Jret
 )
 # jend
-# jfn TransformInfoObjectFactory__m_getInstance_2__pOO 3
+# jfn TransformInfoObjectFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface 3
 (|2.2
   JLocals 14
   JS 5 JL 3
@@ -128,7 +128,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 10 J {{f:jm_getInstance_4__hOSAA/5}} JAL 8 JAL 9 ⊂⊙(J {{f:jm_getObjectFile_0/1}} ¤ JL 6) JAL 5 ¤ J {{f:AbeFactory__s_getInstance_0/0}} []
+      JS 10 J {{f:jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA/5}} JAL 8 JAL 9 ⊂⊙(J {{f:jm_getObjectFile_0/1}} ¤ JL 6) JAL 5 ¤ J {{f:AbeFactory__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

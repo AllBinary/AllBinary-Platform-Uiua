@@ -72,7 +72,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setPoint_1__hO/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_setPoint_1__hO__xGPoint/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -123,7 +123,7 @@
   Jret
 )
 # jend
-# jfn HudGraphicsPosition__m_setPoint_1__pO 2
+# jfn HudGraphicsPosition__m_setPoint_1__pO__xGPoint 2
 (|2.2
   JLocals 5
   JS 4 JL 3

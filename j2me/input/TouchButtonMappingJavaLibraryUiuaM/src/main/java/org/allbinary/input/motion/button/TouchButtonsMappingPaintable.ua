@@ -173,7 +173,7 @@
   Jret
 )
 # jend
-# jfn TouchButtonsMappingPaintable__m_paint_1__pO 2
+# jfn TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -198,7 +198,7 @@
           JS 10 0
           ⨬(Jkeep|JBK) ¬ ≥ 0 JL 9
           ⨬(Jkeep|
-            ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:jr_aget/2}} JAL 9 ¤ J {{f:jr_aget/2}} JAL 7 ¤ J {{f:TouchButtonsMappingPaintable__uget_paintableTable/1}} ¤ JL 2
+            ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:jr_aget/2}} JAL 9 ¤ J {{f:jr_aget/2}} JAL 7 ¤ J {{f:TouchButtonsMappingPaintable__uget_paintableTable/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         | JZ

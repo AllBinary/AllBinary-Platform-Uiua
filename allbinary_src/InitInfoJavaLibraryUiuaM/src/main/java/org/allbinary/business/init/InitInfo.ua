@@ -186,7 +186,7 @@
   Jret
 )
 # jend
-# jfn InitInfo__m_set_1__pO 2
+# jfn InitInfo__m_set_1__pO__xHashMap 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -413,7 +413,7 @@
   Jret
 )
 # jend
-# jfn InitInfo__m_setTestHtmlPath_1__pO 2
+# jfn InitInfo__m_setTestHtmlPath_1__pO__xAbPath 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -422,7 +422,7 @@
   Jret
 )
 # jend
-# jfn InitInfo__m_setMainPath_1__pO 2
+# jfn InitInfo__m_setMainPath_1__pO__xAbPath 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -431,7 +431,7 @@
   Jret
 )
 # jend
-# jfn InitInfo__m_isMainPathValid_1__pO 2
+# jfn InitInfo__m_isMainPathValid_1__pO__xAbPath 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -442,7 +442,7 @@
   Jret
 )
 # jend
-# jfn InitInfo__m_isTestHtmlPathValid_1__pO 2
+# jfn InitInfo__m_isTestHtmlPathValid_1__pO__xAbPath 2
 (|2.2
   JLocals 5
   JS 4 JL 3

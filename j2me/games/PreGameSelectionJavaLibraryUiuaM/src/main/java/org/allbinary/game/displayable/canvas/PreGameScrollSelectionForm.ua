@@ -65,7 +65,7 @@
   Jret
 )
 # jend
-# jfn PreGameScrollSelectionForm__m_init_1__pO 2
+# jfn PreGameScrollSelectionForm__m_init_1__pO__xRectangle 2
 (|2.2
   JLocals 5
   JS 4 JL 3

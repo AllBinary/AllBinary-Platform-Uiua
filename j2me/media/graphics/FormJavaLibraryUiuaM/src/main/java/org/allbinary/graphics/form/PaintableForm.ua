@@ -105,7 +105,7 @@
   Jret
 )
 # jend
-# jfn PaintableForm__m_init_2__pOO 3
+# jfn PaintableForm__m_init_2__pOO__xRectangle_FormType 3
 (|2.2
   JLocals 8
   JS 5 JL 3

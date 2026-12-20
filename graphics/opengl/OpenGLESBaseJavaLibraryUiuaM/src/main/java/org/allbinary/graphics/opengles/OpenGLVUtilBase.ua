@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn OpenGLVUtilBase__m_glTexEnvix_4__pOIII 5
+# jfn OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -70,7 +70,7 @@
   Jret
 )
 # jend
-# jfn OpenGLVUtilBase__m_glTexParameterix_4__pOIII 5
+# jfn OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -81,7 +81,7 @@
   Jret
 )
 # jend
-# jfn OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ 5
+# jfn OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean 5
 (|2.2
   JLocals 11
   JS 7 JL 3

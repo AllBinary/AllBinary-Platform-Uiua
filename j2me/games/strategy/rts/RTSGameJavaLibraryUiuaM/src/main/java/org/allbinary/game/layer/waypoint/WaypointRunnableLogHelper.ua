@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn WaypointRunnableLogHelper__m_start_1__pO 2
+# jfn WaypointRunnableLogHelper__m_start_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -97,7 +97,7 @@
   Jret
 )
 # jend
-# jfn WaypointRunnableLogHelper__m_end_1__pO 2
+# jfn WaypointRunnableLogHelper__m_end_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

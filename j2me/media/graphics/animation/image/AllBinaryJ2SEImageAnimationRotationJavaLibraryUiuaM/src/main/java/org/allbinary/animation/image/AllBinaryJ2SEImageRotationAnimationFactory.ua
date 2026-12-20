@@ -121,7 +121,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 7 J {{f:jm_createImage_5__hOIIII/6}} ⊂⊙(J {{f:jgetf_scaleHeight/1}} ¤ J {{f:AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_scaleWidth/1}} ¤ J {{f:AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_height/1}} ¤ J {{f:AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_width/1}} ¤ J {{f:AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor/1}} ¤ JL 2) JAL 6 ¤ J {{f:AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil/1}} ¤ JL 2
+    JS 7 J {{f:jm_createImage_5__hOIIII__xImage_int_int_int_int/6}} ⊂⊙(J {{f:jgetf_scaleHeight/1}} ¤ J {{f:AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_scaleWidth/1}} ¤ J {{f:AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_height/1}} ¤ J {{f:AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_width/1}} ¤ J {{f:AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor/1}} ¤ JL 2) JAL 6 ¤ J {{f:AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -129,11 +129,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 7 J {{f:jm_addImage_1__hO/2}} JAL 7 ¤ JL 8
+    JS 7 J {{f:jm_addImage_1__hO__xImage/2}} JAL 7 ¤ JL 8
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 9 J {{f:jm_createImageForRotation_1__hO/2}} JAL 7 ¤ JL 5
+    JS 9 J {{f:jm_createImageForRotation_1__hO__xImage/2}} JAL 7 ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|

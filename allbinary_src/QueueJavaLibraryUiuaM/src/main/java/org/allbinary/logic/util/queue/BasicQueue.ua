@@ -65,11 +65,11 @@
   Jret
 )
 # jend
-# jfn BasicQueue__m_offer_1__pO 2
+# jfn BasicQueue__m_offer_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:BasicQueue__uget_queueVector/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xAny/2}} JAL 4 ¤ J {{f:BasicQueue__uget_queueVector/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 1
@@ -80,11 +80,11 @@
   Jret
 )
 # jend
-# jfn BasicQueue__m_remove_1__pO 2
+# jfn BasicQueue__m_remove_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:BasicQueue__uget_queueVector/1}} ¤ JL 2
+  ◌ J {{f:jm_remove_1__hO__xAny/2}} JAL 4 ¤ J {{f:BasicQueue__uget_queueVector/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -98,7 +98,7 @@
   JS 3 J {{f:jm_get_1__hI/2}} ⊂⊙(Ji - 1 J {{f:jm_size_0/1}} ¤ J {{f:BasicQueue__uget_queueVector/1}} ¤ JL 2) ¤ J {{f:BasicQueue__uget_queueVector/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_remove_1__hO/2}} JAL 3 ¤ J {{f:BasicQueue__uget_queueVector/1}} ¤ JL 2
+    ◌ J {{f:jm_remove_1__hO__xAny/2}} JAL 3 ¤ J {{f:BasicQueue__uget_queueVector/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

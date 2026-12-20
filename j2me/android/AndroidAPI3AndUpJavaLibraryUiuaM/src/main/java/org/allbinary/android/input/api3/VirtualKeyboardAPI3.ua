@@ -121,7 +121,7 @@
   Jret
 )
 # jend
-# jfn VirtualKeyboardAPI3__m_onEvent_1__pO 2
+# jfn VirtualKeyboardAPI3__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -133,7 +133,7 @@
   Jret
 )
 # jend
-# jfn VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO 2
+# jfn VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3

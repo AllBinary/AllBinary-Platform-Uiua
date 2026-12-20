@@ -126,7 +126,7 @@
   Jret
 )
 # jend
-# jfn EmailInfo__m_init_3__pOSS 4
+# jfn EmailInfo__m_init_3__pOSS__xBasicEmailInfo_String_String 4
 (|2.2
   JLocals 9
   JS 6 JL 3

@@ -87,7 +87,7 @@
   Jret
 )
 # jend
-# jfn RaceTrackInfo__m_setId_1__pO 2
+# jfn RaceTrackInfo__m_setId_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -182,7 +182,7 @@
   Jret
 )
 # jend
-# jfn RaceTrackInfo__m_setForegroundBasicColor_1__pO 2
+# jfn RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -201,7 +201,7 @@
   Jret
 )
 # jend
-# jfn RaceTrackInfo__m_setBackgroundBasicColor_1__pO 2
+# jfn RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -220,7 +220,7 @@
   Jret
 )
 # jend
-# jfn RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO 2
+# jfn RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn AssignWaypointsUtil__m_set_2__pOO 3
+# jfn AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer 3
 (|2.2
   JLocals 15
   JS 5 JL 3
@@ -122,7 +122,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_setRtsLayer_1__hO/2}} JAL 11 ¤ J {{f:AssignWaypointsUtil__uget_WAYPOINT_EVENT/1}} ¤ JL 2
+          ◌ J {{f:jm_setRtsLayer_1__hO__xRTSLayer/2}} JAL 11 ¤ J {{f:AssignWaypointsUtil__uget_WAYPOINT_EVENT/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -142,7 +142,7 @@
       ⨬(
         Jkeep
       |
-        ◌ J {{f:jm_setRtsLayer_1__hO/2}} JAL 12 ¤ J {{f:AssignWaypointsUtil__uget_WAYPOINT_EVENT/1}} ¤ JL 2
+        ◌ J {{f:jm_setRtsLayer_1__hO__xPathFindingLayerInterface/2}} JAL 12 ¤ J {{f:AssignWaypointsUtil__uget_WAYPOINT_EVENT/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
           ◌ J {{f:jm_onWaypointEvent_1__hO/2}} ⊂⊙(J {{f:AssignWaypointsUtil__uget_WAYPOINT_EVENT/1}} ¤ JL 2) ¤ JL 8

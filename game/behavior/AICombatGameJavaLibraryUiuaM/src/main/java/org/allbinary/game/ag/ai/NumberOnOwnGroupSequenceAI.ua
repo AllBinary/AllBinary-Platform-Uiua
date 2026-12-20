@@ -66,7 +66,7 @@
   Jret
 )
 # jend
-# jfn NumberOnOwnGroupSequenceAI__m_processAI_1__pO 2
+# jfn NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -80,7 +80,7 @@
     ⨬(
       Jkeep
     |
-      JS 7 J {{f:jm_getGroupSizeFromInterface_1__hO/2}} JAL 5 ¤ J {{f:GroupLayerManagerListener__s_getInstance_0/0}} []
+      JS 7 J {{f:jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer/2}} JAL 5 ¤ J {{f:GroupLayerManagerListener__s_getInstance_0/0}} []
       JX
       ⨬(Jkeep|
         ⨬(
@@ -93,7 +93,7 @@
     ) > JLa 6 J {{f:jr_alen/1}} ¤ J {{f:NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam/1}} ¤ JL 2
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:SequenceAI__m_processAI_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

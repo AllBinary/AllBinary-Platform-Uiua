@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn InventoryColumnUtil__m_getColumnWhereLike_3__pOSS 4
+# jfn InventoryColumnUtil__m_getColumnWhereLike_3__pOSS__xInventoryEntity_String_String 4
 (|2.2
   JLocals 16
   JS 6 JL 3

@@ -62,7 +62,7 @@
       ⨬(
         Jkeep
       |
-        ◌ J {{f:jm_put_2__hSO/3}} JAL 6 ⊂⊙(J {{f:jgetf_KEY/1}} ¤ JL 5) ¤ J {{f:AbeClientLicense__uget_hashtable/1}} ¤ JL 2
+        ◌ J {{f:jm_put_2__hSO__xString_Any/3}} JAL 6 ⊂⊙(J {{f:jgetf_KEY/1}} ¤ JL 5) ¤ J {{f:AbeClientLicense__uget_hashtable/1}} ¤ JL 2
         JX
       ) ≠0 J {{f:jisa/2}} ˜⊂{{c:String}} ¤ JclassL JL 6
     ) ≠ 0 JL 6
@@ -104,11 +104,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setSpecial_1__hS/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_SPECIAL/1}} ¤ JL 5) ¤ JL 4) ¤ JL 11) ¤ JL 2
+    ◌ J {{f:jm_setSpecial_1__hS/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_SPECIAL/1}} ¤ JL 5) ¤ JL 4) ¤ JL 11) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 12 J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_LICENSE_TYPE/1}} ¤ JL 5) ¤ JL 4) ¤ JL 11
+    JS 12 J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_LICENSE_TYPE/1}} ¤ JL 5) ¤ JL 4) ¤ JL 11
     JX
   ) JZ
   ⨬(Jkeep|

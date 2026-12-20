@@ -114,12 +114,12 @@
   Jret
 )
 # jend
-# jfn GameConfigurationUtil__m_change_2__pOO 3
+# jfn GameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge 3
 (|2.2
   JLocals 9
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_update_1__hO/2}} JAL 6 ¤ JL 2
+  ◌ J {{f:jm_update_1__hO__xGameConfigurationGauge/2}} JAL 6 ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 7 J {{f:GameConfigurationSingleton__s_getInstance_0/0}} []
@@ -130,7 +130,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_updateChallange_2__hOO/3}} JAL 8 JAL 5 ¤ JL 2
+    ◌ J {{f:jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration/3}} JAL 8 JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -139,7 +139,7 @@
   Jret
 )
 # jend
-# jfn GameConfigurationUtil__m_update_1__pO 2
+# jfn GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -190,7 +190,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setValue_1__hO/2}} JAL 8 ¤ JL 6
+    ◌ J {{f:jm_setValue_1__hO__xInteger/2}} JAL 8 ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
@@ -199,7 +199,7 @@
   Jret
 )
 # jend
-# jfn GameConfigurationUtil__m_setDefault_1__pO 2
+# jfn GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -247,7 +247,7 @@
   Jret
 )
 # jend
-# jfn GameConfigurationUtil__m_updateChallange_2__pOO 3
+# jfn GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration 3
 (|2.2
   JLocals 16
   JS 5 JL 3

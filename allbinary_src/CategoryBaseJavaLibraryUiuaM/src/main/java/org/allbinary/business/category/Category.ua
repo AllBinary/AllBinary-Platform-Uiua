@@ -278,14 +278,14 @@
   Jret
 )
 # jend
-# jfn Category__m_addChildProperty_1__pO 2
+# jfn Category__m_addChildProperty_1__pO__xCategoryPropertiesInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:Category__uget_PROPERTIES/1}} ¤ JL 2) ¤ J {{f:Category__uget_typeVector/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JR J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:Category__uget_childCategoryVector/1}} ¤ JL 2
+    JR J {{f:jm_add_1__hO__xCategoryPropertiesInterface/2}} JAL 4 ¤ J {{f:Category__uget_childCategoryVector/1}} ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -293,11 +293,11 @@
   Jret
 )
 # jend
-# jfn Category__m_addChild_1__pO 2
+# jfn Category__m_addChild_1__pO__xCategoryInterface 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  ◌ J {{f:jm_removeDuplicateChild_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_removeDuplicateChild_1__hO__xCategoryInterface/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(
@@ -320,7 +320,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setHierarchy_1__hO/2}} JAL 5 ¤ JL 4
+    ◌ J {{f:jm_setHierarchy_1__hO__xCategoryHierarchyInterface/2}} JAL 5 ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
@@ -328,7 +328,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JR J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:Category__uget_childCategoryVector/1}} ¤ JL 2
+    JR J {{f:jm_add_1__hO__xCategoryInterface/2}} JAL 4 ¤ J {{f:Category__uget_childCategoryVector/1}} ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -346,7 +346,7 @@
   Jret
 )
 # jend
-# jfn Category__m_removeChild_1__pO 2
+# jfn Category__m_removeChild_1__pO__xCategoryInterface 2
 (|2.2
   JLocals 12
   JS 4 JL 3
@@ -375,7 +375,7 @@
             ⨬(
               Jkeep
             |
-              ◌ J {{f:jm_add_1__hO/2}} JAL 11 ¤ JL 5
+              ◌ J {{f:jm_add_1__hO__xCategoryInterface/2}} JAL 11 ¤ JL 5
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ⨬(Jkeep|
                 JS 6 1
@@ -390,7 +390,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_removal_1__hO/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_removal_1__hO__xBasicArrayList/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -402,7 +402,7 @@
   Jret
 )
 # jend
-# jfn Category__m_removal_1__pO 2
+# jfn Category__m_removal_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -420,7 +420,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 9 J {{f:jm_indexOf_1__hO/2}} JAL 8 ¤ J {{f:Category__uget_childCategoryVector/1}} ¤ JL 2
+        JS 9 J {{f:jm_indexOf_1__hO__xAny/2}} JAL 8 ¤ J {{f:Category__uget_childCategoryVector/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -442,7 +442,7 @@
   Jret
 )
 # jend
-# jfn Category__m_removeDuplicateChild_1__pO 2
+# jfn Category__m_removeDuplicateChild_1__pO__xCategoryInterface 2
 (|2.2
   JLocals 13
   JS 4 JL 3
@@ -476,7 +476,7 @@
               ⨬(
                 Jkeep
               |
-                ◌ J {{f:jm_add_1__hO/2}} JAL 12 ¤ JL 5
+                ◌ J {{f:jm_add_1__hO__xCategoryInterface/2}} JAL 12 ¤ JL 5
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                 ⨬(Jkeep|
                   JS 6 1
@@ -490,7 +490,7 @@
           ⨬(
             Jkeep
           |
-            ◌ J {{f:jm_add_1__hO/2}} JAL 11 ¤ JL 5
+            ◌ J {{f:jm_add_1__hO__xCategoryPropertiesInterface/2}} JAL 11 ¤ JL 5
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ⨬(Jkeep|
               JS 6 1
@@ -505,7 +505,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_removal_1__hO/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_removal_1__hO__xBasicArrayList/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -545,7 +545,7 @@
   Jret
 )
 # jend
-# jfn Category__m_setProperties_1__pO 2
+# jfn Category__m_setProperties_1__pO__xCategoryPropertiesInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -564,7 +564,7 @@
   Jret
 )
 # jend
-# jfn Category__m_setHierarchy_1__pO 2
+# jfn Category__m_setHierarchy_1__pO__xCategoryHierarchyInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -631,7 +631,7 @@
   Jret
 )
 # jend
-# jfn Category__m_toValidationInfoNode_1__pO 2
+# jfn Category__m_toValidationInfoNode_1__pO__xDocument 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -124,7 +124,7 @@
   Jret
 )
 # jend
-# jfn OpenGLUtil__m_onSurfaceCreated_1__pO 2
+# jfn OpenGLUtil__m_onSurfaceCreated_1__pO__xGL10 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -159,16 +159,16 @@
   Jret
 )
 # jend
-# jfn OpenGLUtil__m_onSurfaceCreated_2__pOO 3
+# jfn OpenGLUtil__m_onSurfaceCreated_2__pOO__xGL10_LoadTextures 3
 (|2.2
   JLocals 8
   JS 5 JL 3
   JS 6 JL 4
   ⍢(
-    ◌ J {{f:jm_load_1__hO/2}} JAL 5 ¤ JL 6
+    ◌ J {{f:jm_load_1__hO__xGL10/2}} JAL 5 ¤ JL 6
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jm_logError_1__hO/2}} JAL 5 ¤ J {{f:OpenGLLogUtil__s_getInstance_0/0}} []
+      ◌ J {{f:jm_logError_1__hO__xGL10/2}} JAL 5 ¤ J {{f:OpenGLLogUtil__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -194,7 +194,7 @@
   Jret
 )
 # jend
-# jfn OpenGLUtil__m_onSurfaceChanged_2__pOO 3
+# jfn OpenGLUtil__m_onSurfaceChanged_2__pOO__xGL10_OpenGLESGraphics 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -217,11 +217,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_update_1__hO/2}} JAL 6 ¤ JL 7
+    ◌ J {{f:jm_update_1__hO__xOpenGLESGraphics/2}} JAL 6 ¤ JL 7
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_update_1__hO/2}} JAL 5 ¤ J {{f:OpenGLImageCacheFactory__s_getInstance_0/0}} []
+    ◌ J {{f:jm_update_1__hO__xGL10/2}} JAL 5 ¤ J {{f:OpenGLImageCacheFactory__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -229,7 +229,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_set_1__hO/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_set_1__hO__xGL10/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -238,17 +238,17 @@
   Jret
 )
 # jend
-# jfn OpenGLUtil__m_addImage_1__pO 2
+# jfn OpenGLUtil__m_addImage_1__pO__xImage 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  JS 5 J {{f:jm_encapsulate_1__hO/2}} JAL 4 ¤ J {{f:OpenGLUtil__uget_preResourceImageUtil/1}} ¤ JL 2
+  JS 5 J {{f:jm_encapsulate_1__hO__xImage/2}} JAL 4 ¤ J {{f:OpenGLUtil__uget_preResourceImageUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_add_1__hO/2}} JAL 5 ¤ J {{f:OpenGLUtil__uget_list/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xImage/2}} JAL 5 ¤ J {{f:OpenGLUtil__uget_list/1}} ¤ JL 2
       JX
       ⨬(Jkeep|
         JR JL 5
@@ -275,20 +275,20 @@
   Jret
 )
 # jend
-# jfn OpenGLUtil__m_addRunnable_1__pO 2
+# jfn OpenGLUtil__m_addRunnable_1__pO__xRunnable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ⨬(
     Jkeep
   |
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:OpenGLUtil__uget_runnableList/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xRunnable/2}} JAL 4 ¤ J {{f:OpenGLUtil__uget_runnableList/1}} ¤ JL 2
     JX
     ⨬(Jkeep|
       ◌ J {{f:jm_add_1__hS/2}} ⊂⊙(J {{f:jgetf_SCALED_IMAGES/1}} ¤ J {{f:OpenGLUtil__uget_canvasStrings/1}} ¤ JL 2) ¤ J {{f:OpenGLUtil__uget_displayInfoSingleton/1}} ¤ JL 2
       JX
     ) JZ
-  ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:OpenGLUtil__uget_runnableList/1}} ¤ JL 2
+  ) ˜=0 J {{f:jm_contains_1__hO__xRunnable/2}} JAL 4 ¤ J {{f:OpenGLUtil__uget_runnableList/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -331,7 +331,7 @@
   Jret
 )
 # jend
-# jfn OpenGLUtil__m_set_1__pO 2
+# jfn OpenGLUtil__m_set_1__pO__xGL10 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -350,7 +350,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_set_1__hO/2}} JAL 4 ¤ JL 6
+        ◌ J {{f:jm_set_1__hO__xGL10/2}} JAL 4 ¤ JL 6
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

@@ -108,12 +108,12 @@
   Jret
 )
 # jend
-# jfn LayerCollisionUtil__m_isCollision_2__pOO 3
+# jfn LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  JR J {{f:jm_isCollision_2__hOO/3}} JAL 6 JAL 5 ¤ J {{f:LayerCollisionUtil__uget_collisionProcessor/1}} ¤ JL 2
+  JR J {{f:jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer/3}} JAL 6 JAL 5 ¤ J {{f:LayerCollisionUtil__uget_collisionProcessor/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ

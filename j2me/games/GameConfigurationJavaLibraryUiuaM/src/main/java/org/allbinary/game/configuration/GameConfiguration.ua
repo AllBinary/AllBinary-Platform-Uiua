@@ -94,7 +94,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setDefaultValue_1__hO/2}} JAL 8 ¤ JL 2
+    ◌ J {{f:jm_setDefaultValue_1__hO__xInteger/2}} JAL 8 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -102,11 +102,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMinValue_1__hO/2}} JAL 9 ¤ JL 2
+    ◌ J {{f:jm_setMinValue_1__hO__xInteger/2}} JAL 9 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMaxValue_1__hO/2}} JAL 10 ¤ JL 2
+    ◌ J {{f:jm_setMaxValue_1__hO__xInteger/2}} JAL 10 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -132,7 +132,7 @@
   Jret
 )
 # jend
-# jfn GameConfiguration__m_setValue_1__pO 2
+# jfn GameConfiguration__m_setValue_1__pO__xInteger 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -141,7 +141,7 @@
   |
     JS 5 J {{f:GameConfiguration__uget_value/1}} ¤ JL 2
     ◌ J {{f:GameConfiguration__uset_value/2}} JAL 4 ¤ JL 2
-    ◌ J {{f:jm_fireEvent_1__hO/2}} ⊂⊙(J {{f:GameFeatureEvent__new_2/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_appendint_1__hI/2}} ⊂⊙(J {{f:jm_intValue_0/1}} ¤ J {{f:GameConfiguration__uget_value/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_f26fca850d38662b}} ¤ J {{f:jm_appendint_1__hI/2}} ⊂⊙(J {{f:jm_intValue_0/1}} ¤ JL 5) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_c76950d2e53b2665}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:GameConfiguration__uget_name/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []) ¤ JL 2) ¤ J {{f:GameFeatureEventHandler__s_getInstance_0/0}} []
+    ◌ J {{f:jm_fireEvent_1__hO__xGameFeatureEvent/2}} ⊂⊙(J {{f:GameFeatureEvent__new_2/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_appendint_1__hI/2}} ⊂⊙(J {{f:jm_intValue_0/1}} ¤ J {{f:GameConfiguration__uget_value/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_f26fca850d38662b}} ¤ J {{f:jm_appendint_1__hI/2}} ⊂⊙(J {{f:jm_intValue_0/1}} ¤ JL 5) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_c76950d2e53b2665}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:GameConfiguration__uget_name/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []) ¤ JL 2) ¤ J {{f:GameFeatureEventHandler__s_getInstance_0/0}} []
     JX
   ) ≠ JLa 4 J {{f:GameConfiguration__uget_value/1}} ¤ JL 2
   ⨬(Jkeep|
@@ -160,7 +160,7 @@
   Jret
 )
 # jend
-# jfn GameConfiguration__m_setMaxValue_1__pO 2
+# jfn GameConfiguration__m_setMaxValue_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -179,7 +179,7 @@
   Jret
 )
 # jend
-# jfn GameConfiguration__m_setMinValue_1__pO 2
+# jfn GameConfiguration__m_setMinValue_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -217,7 +217,7 @@
   Jret
 )
 # jend
-# jfn GameConfiguration__m_setDefaultValue_1__pO 2
+# jfn GameConfiguration__m_setDefaultValue_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -309,7 +309,7 @@
   Jret
 )
 # jend
-# jfn GameConfiguration__m_setModifiable_1__pO 2
+# jfn GameConfiguration__m_setModifiable_1__pO__xBoolean 2
 (|2.2
   JLocals 5
   JS 4 JL 3

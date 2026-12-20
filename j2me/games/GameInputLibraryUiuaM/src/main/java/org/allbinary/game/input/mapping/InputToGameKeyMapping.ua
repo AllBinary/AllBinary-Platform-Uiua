@@ -161,7 +161,7 @@
   Jret
 )
 # jend
-# jfn InputToGameKeyMapping__m_addMapping_1__pO 2
+# jfn InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -179,7 +179,7 @@
       ⨬(
         Jkeep
       |
-        ◌ J {{f:jm_addAll_2__hOU/3}} ⊂⊙(J {{f:jm_getMappedInput_1__hO/2}} JAL 7 ¤ JL 4) JAL 7 ¤ JL 2
+        ◌ J {{f:jm_addAll_2__hOU/3}} ⊂⊙(J {{f:jm_getMappedInput_1__hO__xInput/2}} JAL 7 ¤ JL 4) JAL 7 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) ≠ ⊙(J {{f:jgetf_NONE/1}} ¤ J {{f:InputToGameKeyMapping__uget_gameKeyFactory/1}} ¤ JL 2) JL 7
     ) JZ
@@ -193,7 +193,7 @@
   Jret
 )
 # jend
-# jfn InputToGameKeyMapping__m_addAll_2__pOO 3
+# jfn InputToGameKeyMapping__m_addAll_2__pOO__xInput_BasicArrayList 3
 (|2.2
   JLocals 10
   JS 5 JL 3
@@ -209,7 +209,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_2__hOO/3}} JAL 9 JAL 5 ¤ JL 2
+      ◌ J {{f:jm_add_2__hOO__xInput_Input/3}} JAL 9 JAL 5 ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
   | JZ
@@ -222,15 +222,15 @@
   Jret
 )
 # jend
-# jfn InputToGameKeyMapping__m_add_2__pOO 3
+# jfn InputToGameKeyMapping__m_add_2__pOO__xInput_Input 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:InputMapping__m_add_2__hOO/3}} JAL 6 JAL 5 ¤ JL 2
+  ◌ J {{f:InputMapping__m_add_2__hOO__xInput_Input/3}} JAL 6 JAL 5 ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_set_2__hOO/3}} JAL 6 JAL 5 ¤ JL 2
+    ◌ J {{f:jm_set_2__hOO__xInput_Input/3}} JAL 6 JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -239,15 +239,15 @@
   Jret
 )
 # jend
-# jfn InputToGameKeyMapping__m_remove_2__pOO 3
+# jfn InputToGameKeyMapping__m_remove_2__pOO__xInput_Input 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_bd716ea559e27a2a}} JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 6 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_b94c0891000282f6}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 5 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_START_LABEL/1}} ¤ J {{f:CommonLabels__s_getInstance_0/0}} []) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:InputToGameKeyMapping__uget_logUtil/1}} ¤ JL 2
+  ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_bd716ea559e27a2a}} JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xInput/2}} JAL 6 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_b94c0891000282f6}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xInput/2}} JAL 5 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_START_LABEL/1}} ¤ J {{f:CommonLabels__s_getInstance_0/0}} []) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:InputToGameKeyMapping__uget_logUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:InputMapping__m_remove_2__hOO/3}} JAL 6 JAL 5 ¤ JL 2
+    ◌ J {{f:InputMapping__m_remove_2__hOO__xInput_Input/3}} JAL 6 JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -260,7 +260,7 @@
   Jret
 )
 # jend
-# jfn InputToGameKeyMapping__m_set_2__pOO 3
+# jfn InputToGameKeyMapping__m_set_2__pOO__xInput_Input 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -318,7 +318,7 @@
             ⨬(
               Jkeep
             |
-              ◌ J {{f:jm_add_1__hO/2}} JAL 9 ¤ JL 5
+              ◌ J {{f:jm_add_1__hO__xInput/2}} JAL 9 ¤ JL 5
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) ≠ 0 JL 9
           ) JZ
@@ -338,7 +338,7 @@
   Jret
 )
 # jend
-# jfn InputToGameKeyMapping__m_initGameKey_2__pOO 3
+# jfn InputToGameKeyMapping__m_initGameKey_2__pOO__xCanvas_GameKey 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -369,7 +369,7 @@
   Jret
 )
 # jend
-# jfn InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO 2
+# jfn InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -400,7 +400,7 @@
   Jret
 )
 # jend
-# jfn InputToGameKeyMapping__m_init_1__pO 2
+# jfn InputToGameKeyMapping__m_init_1__pO__xCanvas 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -408,7 +408,7 @@
     JS 5 J {{f:jr_newArray/1}} ¤ 0
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      JS 6 J {{f:jm_getSmallestCanvasGameKeyCode_1__hO/2}} JAL 4 ¤ JL 2
+      JS 6 J {{f:jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas/2}} JAL 4 ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -477,7 +477,7 @@
   Jret
 )
 # jend
-# jfn InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI 3
+# jfn InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI__xCanvas_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3

@@ -106,11 +106,11 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_2__hSO/3}} JAL 5 ⊂⊙(J {{f:jm_getUserName_0/1}} ¤ J {{f:PaymentHelper__uget_weblisketSession/1}} ¤ JL 2) ¤ JL 4
+      ◌ J {{f:jm_add_2__hSO__xString_PaymentInterface/3}} JAL 5 ⊂⊙(J {{f:jm_getUserName_0/1}} ¤ J {{f:PaymentHelper__uget_weblisketSession/1}} ¤ JL 2) ¤ JL 4
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_setDefault_2__hSO/3}} ⊂⊙(J {{f:Integer__new_1/1}} ¤ J {{f:jm_getLastId_1__hS/2}} ⊂⊙(J {{f:jm_getUserName_0/1}} ¤ J {{f:PaymentHelper__uget_weblisketSession/1}} ¤ JL 2) ¤ JL 4) ⊂⊙(J {{f:jm_getUserName_0/1}} ¤ J {{f:PaymentHelper__uget_weblisketSession/1}} ¤ JL 2) ¤ JL 4
+      ◌ J {{f:jm_setDefault_2__hSO__xString_Integer/3}} ⊂⊙(J {{f:Integer__new_1/1}} ¤ J {{f:jm_getLastId_1__hS/2}} ⊂⊙(J {{f:jm_getUserName_0/1}} ¤ J {{f:PaymentHelper__uget_weblisketSession/1}} ¤ JL 2) ¤ JL 4) ⊂⊙(J {{f:jm_getUserName_0/1}} ¤ J {{f:PaymentHelper__uget_weblisketSession/1}} ¤ JL 2) ¤ JL 4
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -165,7 +165,7 @@
     JS 4 J {{f:jm_getPaymentEntityInstance_0/1}} ¤ J {{f:PaymentEntityFactory__s_getInstance_0/0}} []
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jm_setDefault_2__hSO/3}} ⊂⊙(J {{f:Integer__new_1/1}} ¤ J {{f:PaymentHelper__uget_value/1}} ¤ JL 2) ⊂⊙(J {{f:jm_getUserName_0/1}} ¤ J {{f:PaymentHelper__uget_weblisketSession/1}} ¤ JL 2) ¤ JL 4
+      ◌ J {{f:jm_setDefault_2__hSO__xString_Integer/3}} ⊂⊙(J {{f:Integer__new_1/1}} ¤ J {{f:PaymentHelper__uget_value/1}} ¤ JL 2) ⊂⊙(J {{f:jm_getUserName_0/1}} ¤ J {{f:PaymentHelper__uget_weblisketSession/1}} ¤ JL 2) ¤ JL 4
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -220,7 +220,7 @@
     JS 4 J {{f:jm_getPaymentEntityInstance_0/1}} ¤ J {{f:PaymentEntityFactory__s_getInstance_0/0}} []
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jm_remove_2__hSO/3}} ⊂⊙(J {{f:Integer__new_1/1}} ¤ J {{f:PaymentHelper__uget_value/1}} ¤ JL 2) ⊂⊙(J {{f:jm_getUserName_0/1}} ¤ J {{f:PaymentHelper__uget_weblisketSession/1}} ¤ JL 2) ¤ JL 4
+      ◌ J {{f:jm_remove_2__hSO__xString_Integer/3}} ⊂⊙(J {{f:Integer__new_1/1}} ¤ J {{f:PaymentHelper__uget_value/1}} ¤ JL 2) ⊂⊙(J {{f:jm_getUserName_0/1}} ¤ J {{f:PaymentHelper__uget_weblisketSession/1}} ¤ JL 2) ¤ JL 4
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -231,7 +231,7 @@
       ⨬(
         Jkeep
       |
-        ◌ J {{f:jm_setDefault_2__hSO/3}} ⊂⊙(J {{f:Integer__new_1/1}} ¤ J {{f:jm_getLastId_1__hS/2}} ⊂⊙(J {{f:jm_getUserName_0/1}} ¤ J {{f:PaymentHelper__uget_weblisketSession/1}} ¤ JL 2) ¤ JL 4) ⊂⊙(J {{f:jm_getUserName_0/1}} ¤ J {{f:PaymentHelper__uget_weblisketSession/1}} ¤ JL 2) ¤ JL 4
+        ◌ J {{f:jm_setDefault_2__hSO__xString_Integer/3}} ⊂⊙(J {{f:Integer__new_1/1}} ¤ J {{f:jm_getLastId_1__hS/2}} ⊂⊙(J {{f:jm_getUserName_0/1}} ¤ J {{f:PaymentHelper__uget_weblisketSession/1}} ¤ JL 2) ¤ JL 4) ⊂⊙(J {{f:jm_getUserName_0/1}} ¤ J {{f:PaymentHelper__uget_weblisketSession/1}} ¤ JL 2) ¤ JL 4
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) ˜= 0 JL 5
     ) JZ

@@ -92,7 +92,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JR J {{f:CreateUserFactory__s_getInstance_1__hO/1}} ¤ JL 6
+    JR J {{f:CreateUserFactory__s_getInstance_1__hO__xHashMap/1}} ¤ JL 6
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -121,7 +121,7 @@
       JX
     ) JZ
     ⨬(Jkeep|
-      JR J {{f:CreateUserFactory__s_getInstance_1__hO/1}} ¤ JL 6
+      JR J {{f:CreateUserFactory__s_getInstance_1__hO__xHashMap/1}} ¤ JL 6
     ) JZ
   ) ≠ 0 JL 5
   ⨬(Jkeep|

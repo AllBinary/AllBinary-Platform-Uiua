@@ -42,11 +42,11 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:PermissionItemsTag__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setTagHelperFactory_1__hO/2}} ⊂⊙(J {{f:PermissionItemsHelperFactory__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setTagHelperFactory_1__hO__xPermissionItemsHelperFactory/2}} ⊂⊙(J {{f:PermissionItemsHelperFactory__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setTagRequestHelperFactory_1__hO/2}} ⊂⊙(J {{f:PermissionItemsRequestHelperFactory__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setTagRequestHelperFactory_1__hO__xPermissionItemsRequestHelperFactory/2}} ⊂⊙(J {{f:PermissionItemsRequestHelperFactory__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

@@ -52,7 +52,7 @@
     ◌ J {{f:RectangleAdjustedAnimation__uset_height/2}} JAL 9 ¤ JL 2
     ◌ J {{f:RectangleAdjustedAnimation__uset_offsetX/2}} JAL 10 ¤ JL 2
     ◌ J {{f:RectangleAdjustedAnimation__uset_offsetY/2}} JAL 11 ¤ JL 2
-    ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 12 ¤ JL 2
+    ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 12 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -81,7 +81,7 @@
   Jret
 )
 # jend
-# jfn RectangleAdjustedAnimation__m_paintXY_3__pOII 4
+# jfn RectangleAdjustedAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -145,11 +145,11 @@
   Jret
 )
 # jend
-# jfn RectangleAdjustedAnimation__m_setBasicColorP_1__pO 2
+# jfn RectangleAdjustedAnimation__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:Animation__m_setBasicColorP_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:Animation__m_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn ThirdPartyInApplicationPurchase__m_isPurchased_1__pO 2
+# jfn ThirdPartyInApplicationPurchase__m_isPurchased_1__pO__xLockableFeature 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -70,7 +70,7 @@
   Jret
 )
 # jend
-# jfn ThirdPartyInApplicationPurchase__m_onCreate_2__pOO 3
+# jfn ThirdPartyInApplicationPurchase__m_onCreate_2__pOO__xAny_Any 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -93,7 +93,7 @@
   Jret
 )
 # jend
-# jfn ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO 4
+# jfn ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO__xint_int_Any 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -103,7 +103,7 @@
   Jret
 )
 # jend
-# jfn ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO 2
+# jfn ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -118,7 +118,7 @@
   Jret
 )
 # jend
-# jfn ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO 2
+# jfn ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO__xLockableFeature 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -133,7 +133,7 @@
   Jret
 )
 # jend
-# jfn ThirdPartyInApplicationPurchase__m_add_1__pO 2
+# jfn ThirdPartyInApplicationPurchase__m_add_1__pO__xLockableFeature 2
 (|2.2
   JLocals 5
   JS 4 JL 3

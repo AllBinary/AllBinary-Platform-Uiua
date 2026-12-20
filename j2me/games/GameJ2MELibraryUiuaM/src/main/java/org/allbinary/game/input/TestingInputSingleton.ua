@@ -110,7 +110,7 @@
   Jret
 )
 # jend
-# jfn TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO 2
+# jfn TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -148,7 +148,7 @@
   Jret
 )
 # jend
-# jfn TestingInputSingleton__m_processInputList_2__pOO 3
+# jfn TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList 3
 (|2.2
   JLocals 12
   JS 5 JL 3
@@ -187,7 +187,7 @@
   Jret
 )
 # jend
-# jfn TestingInputSingleton__m_processInput_1__pO 2
+# jfn TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -203,11 +203,11 @@
   Jret
 )
 # jend
-# jfn TestingInputSingleton__m_paint_1__pO 2
+# jfn TestingInputSingleton__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:TestingInputSingleton__uget_testInputPaintable/1}} ¤ JL 2
+  ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:TestingInputSingleton__uget_testInputPaintable/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -260,7 +260,7 @@
   Jret
 )
 # jend
-# jfn TestingInputSingleton_1__m_processEvent_2__pOO 3
+# jfn TestingInputSingleton_1__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -308,7 +308,7 @@
   Jret
 )
 # jend
-# jfn TestingInputSingleton_2__m_processEvent_2__pOO 3
+# jfn TestingInputSingleton_2__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -356,7 +356,7 @@
   Jret
 )
 # jend
-# jfn TestingInputSingleton_3__m_processEvent_2__pOO 3
+# jfn TestingInputSingleton_3__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -404,7 +404,7 @@
   Jret
 )
 # jend
-# jfn TestingInputSingleton_4__m_processEvent_2__pOO 3
+# jfn TestingInputSingleton_4__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -452,7 +452,7 @@
   Jret
 )
 # jend
-# jfn TestingInputSingleton_5__m_processEvent_2__pOO 3
+# jfn TestingInputSingleton_5__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -500,7 +500,7 @@
   Jret
 )
 # jend
-# jfn TestingInputSingleton_6__m_processEvent_2__pOO 3
+# jfn TestingInputSingleton_6__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3

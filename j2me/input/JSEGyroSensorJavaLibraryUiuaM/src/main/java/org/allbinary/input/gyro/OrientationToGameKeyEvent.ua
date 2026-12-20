@@ -74,7 +74,7 @@
   Jret
 )
 # jend
-# jfn OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO 2
+# jfn OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -100,7 +100,7 @@
   Jret
 )
 # jend
-# jfn OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII 5
+# jfn OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3

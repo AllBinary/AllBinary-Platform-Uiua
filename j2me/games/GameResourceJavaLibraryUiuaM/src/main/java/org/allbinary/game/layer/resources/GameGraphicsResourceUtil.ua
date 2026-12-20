@@ -153,7 +153,7 @@
   ) JZ
   ⨬(Jkeep|
     ⨬(⨬(⨬(⨬(Jkeep|JS 4 J {{f:jgetf_IMAGE_ROTATION_ON_THE_FLY/1}} ¤ JL 3) ≠0 J {{f:jm_isFeature_1__hU/2}} ⊂⊙(J {{f:jgetf_IMAGE_ROTATION_ON_THE_FLY/1}} ¤ JL 3) ¤ JL 5|JS 4 J {{f:jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS/1}} ¤ JL 3) ≠0 J {{f:jm_isFeature_1__hU/2}} ⊂⊙(J {{f:jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS/1}} ¤ JL 3) ¤ JL 5|JS 4 J {{f:jgetf_SPRITE_FULL_GRAPHICS/1}} ¤ JL 3) ≠0 J {{f:jm_isFeature_1__hU/2}} ⊂⊙(J {{f:jgetf_SPRITE_FULL_GRAPHICS/1}} ¤ JL 3) ¤ JL 5|JS 4 J {{f:jgetf_IMAGE_TO_ARRAY_GRAPHICS/1}} ¤ JL 3) ≠0 J {{f:jm_isFeature_1__hU/2}} ⊂⊙(J {{f:jgetf_IMAGE_TO_ARRAY_GRAPHICS/1}} ¤ JL 3) ¤ JL 5
-    JR J {{f:jm_getStringForFeature_1__hO/2}} JAL 4 ¤ JL 2
+    JR J {{f:jm_getStringForFeature_1__hO__xGraphicsFeature/2}} JAL 4 ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -161,7 +161,7 @@
   Jret
 )
 # jend
-# jfn GameGraphicsResourceUtil__m_getStringForFeature_1__pO 2
+# jfn GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature 2
 (|2.2
   JLocals 8
   JS 4 JL 3

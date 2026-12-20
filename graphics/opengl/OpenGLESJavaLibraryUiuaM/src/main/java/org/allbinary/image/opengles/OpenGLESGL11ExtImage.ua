@@ -76,7 +76,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO 2
+# jfn OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -110,7 +110,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESGL11ExtImage__m_set_1__pO 2
+# jfn OpenGLESGL11ExtImage__m_set_1__pO__xGL 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -135,7 +135,7 @@
         ◌ J {{f:jm_logError_2__hOO/3}} JAL 2 JAL 5 ¤ J {{f:OpenGLLogUtil__s_getInstance_0/0}} []
         JX
       ) JZ
-    ) ≠0 J {{f:OpenGLESImage__m_initTexture_1__hO/2}} JAL 5 ¤ JL 2
+    ) ≠0 J {{f:OpenGLESImage__m_initTexture_1__hO__xGL11/2}} JAL 5 ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -143,7 +143,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESGL11ExtImage__m_draw_4__pOIII 5
+# jfn OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int 5
 (|2.2
   JLocals 12
   JS 7 JL 3

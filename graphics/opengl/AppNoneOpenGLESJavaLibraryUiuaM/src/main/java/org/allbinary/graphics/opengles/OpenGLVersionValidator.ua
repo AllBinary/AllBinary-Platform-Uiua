@@ -115,7 +115,7 @@
   Jret
 )
 # jend
-# jfn OpenGLVersionValidator__m_setShaderComposite_2__pOO 3
+# jfn OpenGLVersionValidator__m_setShaderComposite_2__pOO__xShaderComposite_Any 3
 (|2.2
   JLocals 7
   JS 5 JL 3

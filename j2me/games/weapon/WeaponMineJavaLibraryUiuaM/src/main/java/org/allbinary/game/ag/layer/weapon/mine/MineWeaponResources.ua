@@ -100,7 +100,7 @@
     JS 7 JL 4
     JS 8 JL 4
     JS 9 JrArrayOfL JAL 8 JAL 7 JAL 6 JAL 5 ¤ JL 4
-    ◌ J {{f:BasicGameResources__m_init_2__hSA/3}} JAL 9 JAL 3 ¤ JL 2
+    ◌ J {{f:BasicGameResources__m_init_2__hSA__xString_StringA/3}} JAL 9 JAL 3 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

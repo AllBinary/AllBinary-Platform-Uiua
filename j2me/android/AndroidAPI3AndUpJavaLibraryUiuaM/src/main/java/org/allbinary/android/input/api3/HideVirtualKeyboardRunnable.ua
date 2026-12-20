@@ -105,7 +105,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_hideSoftInputFromWindow_2__hOI/3}} ˜⊂0 JAL 7 ¤ JL 4
+        ◌ J {{f:jm_hideSoftInputFromWindow_2__hOI__xIBinder_int/3}} ˜⊂0 JAL 7 ¤ JL 4
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|

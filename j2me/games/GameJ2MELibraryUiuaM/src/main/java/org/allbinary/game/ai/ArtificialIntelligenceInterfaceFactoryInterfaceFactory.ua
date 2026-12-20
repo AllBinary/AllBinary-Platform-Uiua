@@ -105,11 +105,11 @@
   Jret
 )
 # jend
-# jfn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO 2
+# jfn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable 2
 (|2.2
   JLocals 8
   JS 4 JL 3
-  JS 5 J {{f:jm_get_1__hO/2}} ⊂⊙(J {{f:BasicAI__sget_ID/0}} []) ¤ JL 4
+  JS 5 J {{f:jm_get_1__hO__xAny/2}} ⊂⊙(J {{f:BasicAI__sget_ID/0}} []) ¤ JL 4
   JX
   ⨬(Jkeep|
     JS 6 J {{f:jm_intValue_0/1}} ¤ JL 5
@@ -128,11 +128,11 @@
   Jret
 )
 # jend
-# jfn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO 2
+# jfn ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface/2}} JAL 4 ¤ J {{f:ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

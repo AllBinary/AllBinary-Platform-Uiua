@@ -62,7 +62,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:AllMotionRectangles__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_createMotionRectangles_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_createMotionRectangles_1__hO__xImageComparisonResult/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -84,7 +84,7 @@
   Jret
 )
 # jend
-# jfn AllMotionRectangles__m_createMotionRectangles_1__pO 2
+# jfn AllMotionRectangles__m_createMotionRectangles_1__pO__xImageComparisonResult 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -106,7 +106,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_addPixelDeltaToAMotionRectangle_1__hO/2}} JAL 9 ¤ JL 2
+        ◌ J {{f:jm_addPixelDeltaToAMotionRectangle_1__hO__xPixelDelta/2}} JAL 9 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -120,7 +120,7 @@
   Jret
 )
 # jend
-# jfn AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO 2
+# jfn AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO__xPixelDelta 2
 (|2.2
   JLocals 12
   JS 4 JL 3
@@ -174,7 +174,7 @@
           ⨬(Jkeep|
             JR 1
           ) JZ
-        ) ≠0 J {{f:AllMotionRectangles__u_shouldPixelDeltaPartOfMotionRectangle_2__hOO/3}} JAL 4 JAL 9 ¤ JL 2
+        ) ≠0 J {{f:AllMotionRectangles__u_shouldPixelDeltaPartOfMotionRectangle_2__hOO__xMotionRectangle_PixelDelta/3}} JAL 4 JAL 9 ¤ JL 2
       ) JZ
     | JZ
     )
@@ -192,7 +192,7 @@
   Jret
 )
 # jend
-# jfn AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO 2
+# jfn AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO__xPixelDelta 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -206,21 +206,21 @@
       JX
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:jm_getPixelDeltaVector_0/1}} ¤ JL 6
+      ◌ J {{f:jm_add_1__hO__xPixelDelta/2}} JAL 4 ¤ J {{f:jm_getPixelDeltaVector_0/1}} ¤ JL 6
       JX
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 6 ¤ J {{f:jm_getVector_0/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xMotionRectangle/2}} JAL 6 ¤ J {{f:jm_getVector_0/1}} ¤ JL 2
       JX
     ) JZ
-  ) ˜=0 J {{f:AllMotionRectangles__u_addPixelDeltaToExistingMotionRectangle_1__hO/2}} JAL 4 ¤ JL 2
+  ) ˜=0 J {{f:AllMotionRectangles__u_addPixelDeltaToExistingMotionRectangle_1__hO__xPixelDelta/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO 3
+# jfn AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -234,7 +234,7 @@
   ) < ⊙(J {{f:jm_getY_0/1}} ¤ J {{f:jm_getPoint_0/1}} ¤ JL 6) J {{f:jgetf_y/1}} ¤ J {{f:jm_getRectangle_0/1}} ¤ JL 5
   ⨬(Jkeep|
     ⨬(Jkeep|JS 7 1) < ⊙(J {{f:jm_getX_0/1}} ¤ J {{f:jm_getPoint_0/1}} ¤ JL 6) J {{f:jgetf_x/1}} ¤ J {{f:jm_getRectangle_0/1}} ¤ JL 5
-    ⨬(Jkeep|JR J {{f:jm_isPixelDeltaLikelyPartOfMotionRectangle_2__hOO/3}} JAL 6 JAL 5 ¤ JL 2) ˜=0 JL 7
+    ⨬(Jkeep|JR J {{f:jm_isPixelDeltaLikelyPartOfMotionRectangle_2__hOO__xMotionRectangle_PixelDelta/3}} JAL 6 JAL 5 ¤ JL 2) ˜=0 JL 7
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -245,7 +245,7 @@
   Jret
 )
 # jend
-# jfn AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO 3
+# jfn AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta 3
 (|2.2
   JLocals 11
   JS 5 JL 3

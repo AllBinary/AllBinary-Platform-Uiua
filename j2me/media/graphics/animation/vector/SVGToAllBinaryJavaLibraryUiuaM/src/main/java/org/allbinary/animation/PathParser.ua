@@ -119,7 +119,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_toArrayType_1__hA/2}} JAL 9 ¤ JL 4
+    ◌ J {{f:jm_toArrayType_1__hA__xStringA/2}} JAL 9 ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
@@ -217,7 +217,7 @@
                     JS 26 Ji + JLa 13 JL 26
                     JS 27 Ji + JLa 14 JL 27
                   ) ˜= 99 JL 19
-                  ◌ J {{f:jm_flattenCubicBezier_12__hIIIIIIIIAAAI/13}} JAL 9 JAL 11 JAL 8 JAL 7 JAL 27 JAL 26 JAL 25 JAL 24 JAL 23 JAL 22 JAL 14 JAL 13 ¤ J {{f:PGUtil__s_getInstance_0/0}} []
+                  ◌ J {{f:jm_flattenCubicBezier_12__hIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int/13}} JAL 9 JAL 11 JAL 8 JAL 7 JAL 27 JAL 26 JAL 25 JAL 24 JAL 23 JAL 22 JAL 14 JAL 13 ¤ J {{f:PGUtil__s_getInstance_0/0}} []
                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                 ) JZ
                 ⨬(Jkeep|

@@ -74,7 +74,7 @@
   Jret
 )
 # jend
-# jfn AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO 2
+# jfn AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO__xDisplayInBrowserContraintsInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -83,7 +83,7 @@
   Jret
 )
 # jend
-# jfn AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO 2
+# jfn AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO__xTwoDimensionalConstraintInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -111,7 +111,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellPositionAreaBase__m_update_1__pO 2
+# jfn GeographicMapCellPositionAreaBase__m_update_1__pO__xBasicGeographicMap 2
 (|2.2
   JLocals 5
   JS 4 JL 3

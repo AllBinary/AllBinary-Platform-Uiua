@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn ImageToRotationImageArrayUtil__m_generate_3__pOII 4
+# jfn ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int 4
 (|2.2
   JLocals 14
   JS 6 JL 3
@@ -115,7 +115,7 @@
       JS 13 0
       ⨬(Jkeep|JBK) ¬ < JLa 10 JL 12
       ⨬(Jkeep|
-        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createRotatedImage_2__hOI/3}} ⊂⊙(Ji ˜JrImul JLa 7 JL 12) JAL 6 ¤ JL 9) JAL 12 ¤ JL 11
+        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createRotatedImage_2__hOI__xImage_int/3}} ⊂⊙(Ji ˜JrImul JLa 7 JL 12) JAL 6 ¤ JL 9) JAL 12 ¤ JL 11
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

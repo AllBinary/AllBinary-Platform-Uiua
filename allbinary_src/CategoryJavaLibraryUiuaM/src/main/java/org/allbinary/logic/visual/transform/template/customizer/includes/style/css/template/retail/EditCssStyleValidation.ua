@@ -142,7 +142,7 @@
   Jret
 )
 # jend
-# jfn EditCssStyleValidation__m_toValidationInfoNode_1__pO 2
+# jfn EditCssStyleValidation__m_toValidationInfoNode_1__pO__xDocument 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -153,7 +153,7 @@
   Jret
 )
 # jend
-# jfn EditCssStyleValidation__m_toXmlNode_1__pO 2
+# jfn EditCssStyleValidation__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -164,11 +164,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 6 ¤ JL 5
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 6 ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ J {{f:ColorsView__new_0/0}} []) ¤ JL 6
+    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ J {{f:ColorsView__new_0/0}} []) ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
@@ -187,7 +187,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ JL 10) ¤ JL 6
+        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ JL 10) ¤ JL 6
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

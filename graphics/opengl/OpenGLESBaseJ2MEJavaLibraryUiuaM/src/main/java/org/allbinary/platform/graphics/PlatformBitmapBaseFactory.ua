@@ -78,7 +78,7 @@
   Jret
 )
 # jend
-# jfn PlatformBitmapBaseFactory__m_createBitmap_1__pO 2
+# jfn PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage 2
 (|2.2
   JLocals 5
   JS 4 JL 3

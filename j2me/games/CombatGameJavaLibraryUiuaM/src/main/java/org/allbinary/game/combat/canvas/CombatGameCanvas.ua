@@ -99,14 +99,14 @@
   Jret
 )
 # jend
-# jfn CombatGameCanvas__m_initApp_1__pO 2
+# jfn CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ◌ J {{f:jm_CombatGameCanvas_init_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:AllBinaryGameCanvas__m_initApp_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

@@ -70,12 +70,12 @@
   Jret
 )
 # jend
-# jfn ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO 2
+# jfn ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   ⍢(
-    ◌ J {{f:CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent/2}} JAL 4 ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       ⨬(
@@ -112,12 +112,12 @@
   Jret
 )
 # jend
-# jfn ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO 2
+# jfn ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   ⍢(
-    ◌ J {{f:CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent/2}} JAL 4 ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       ⨬(
@@ -154,12 +154,12 @@
   Jret
 )
 # jend
-# jfn ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO 2
+# jfn ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   ⍢(
-    ◌ J {{f:CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent/2}} JAL 4 ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       ⨬(
@@ -196,12 +196,12 @@
   Jret
 )
 # jend
-# jfn ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO 2
+# jfn ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   ⍢(
-    ◌ J {{f:CommandFormInputProcessor__m_onMotionGestureEvent_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent/2}} JAL 4 ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       ⨬(

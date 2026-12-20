@@ -108,7 +108,7 @@
   Jret
 )
 # jend
-# jfn HighScoreUtil__m_setHighScoresArray_1__pA 2
+# jfn HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -199,7 +199,7 @@
   Jret
 )
 # jend
-# jfn HighScoreUtil__m_submit_1__pO 2
+# jfn HighScoreUtil__m_submit_1__pO__xMyCanvas 2
 (|2.2
   JLocals 6
   JS 4 JL 3

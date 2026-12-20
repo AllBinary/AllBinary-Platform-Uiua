@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn GameInputProcessor__m_processEvent_2__pOO 3
+# jfn GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn GameInputProcessor__m_processReleasedEvent_2__pOO 3
+# jfn GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -108,7 +108,7 @@
   Jret
 )
 # jend
-# jfn GameInputProcessor__m_processAnalog_3__pOOI 4
+# jfn GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -118,7 +118,7 @@
   Jret
 )
 # jend
-# jfn GameInputProcessor__m_process_2__pOO 3
+# jfn GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -127,7 +127,7 @@
   Jret
 )
 # jend
-# jfn GameInputProcessor__m_processReleased_2__pOO 3
+# jfn GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer 3
 (|2.2
   JLocals 7
   JS 5 JL 3

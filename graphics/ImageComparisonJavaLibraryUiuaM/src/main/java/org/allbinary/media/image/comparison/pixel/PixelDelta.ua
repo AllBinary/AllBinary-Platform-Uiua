@@ -45,11 +45,11 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:PixelDelta__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setPoint_1__hO/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_setPoint_1__hO__xGPoint/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setColorDelta_1__hO/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:jm_setColorDelta_1__hO__xColorDelta/2}} JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -91,7 +91,7 @@
   ◌ J {{f:PixelDelta__clinit/0}} []
   JS 4 JL 2
   JS 5 JL 3
-  JR J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_getKey_0/1}} ¤ JL 5) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_UNDERSCORE/1}} ¤ J {{f:CommonSeps__s_getInstance_0/0}} []) ¤ J {{f:jm_appendint_1__hI/2}} ⊂⊙(J {{f:jm_hashCode_1__hO/2}} JAL 4 ¤ J {{f:TsUtil__s_getInstance_0/0}} []) ¤ J {{f:StringMaker__new_0/0}} []
+  JR J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_getKey_0/1}} ¤ JL 5) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_UNDERSCORE/1}} ¤ J {{f:CommonSeps__s_getInstance_0/0}} []) ¤ J {{f:jm_appendint_1__hI/2}} ⊂⊙(J {{f:jm_hashCode_1__hO__xGPoint/2}} JAL 4 ¤ J {{f:TsUtil__s_getInstance_0/0}} []) ¤ J {{f:StringMaker__new_0/0}} []
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -108,7 +108,7 @@
   Jret
 )
 # jend
-# jfn PixelDelta__m_setPoint_1__pO 2
+# jfn PixelDelta__m_setPoint_1__pO__xGPoint 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -127,7 +127,7 @@
   Jret
 )
 # jend
-# jfn PixelDelta__m_setColorDelta_1__pO 2
+# jfn PixelDelta__m_setColorDelta_1__pO__xColorDelta 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn LogUtil__m_putL_1__pO 2
+# jfn LogUtil__m_putL_1__pO__xLog 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -118,7 +118,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_put_4__hSOSO/5}} JAL 8 JAL 7 JAL 6 JAL 5 ¤ JL 2
+    ◌ J {{f:jm_put_4__hSOSO__xString_Any_String_Any/5}} JAL 8 JAL 7 JAL 6 JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -127,13 +127,13 @@
   Jret
 )
 # jend
-# jfn LogUtil__m_putF_3__pSOS 4
+# jfn LogUtil__m_putF_3__pSOS__xString_Any_String 4
 (|2.2
   JLocals 11
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  JS 9 J {{f:PreLogUtil__s_getClassName_1__hO/1}} ¤ JL 7
+  JS 9 J {{f:PreLogUtil__s_getClassName_1__hO__xAny/1}} ¤ JL 7
   JX
   ⨬(Jkeep|
     ⨬(
@@ -175,14 +175,14 @@
   Jret
 )
 # jend
-# jfn LogUtil__m_put_4__pSOSO 5
+# jfn LogUtil__m_put_4__pSOSO__xString_Any_String_Any 5
 (|2.2
   JLocals 13
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  JS 11 J {{f:PreLogUtil__s_getClassName_1__hO/1}} ¤ JL 8
+  JS 11 J {{f:PreLogUtil__s_getClassName_1__hO__xAny/1}} ¤ JL 8
   JX
   ⨬(Jkeep|
     ⨬(
@@ -193,7 +193,7 @@
     ) ˜= 0 JL 11
   ) JZ
   ⨬(Jkeep|
-    JS 12 J {{f:jm_get_4__hSSSO/5}} JAL 10 JAL 7 JAL 9 JAL 11 ¤ J {{f:LogUtil__uget_logFormatUtil/1}} ¤ JL 2
+    JS 12 J {{f:jm_get_4__hSSSO__xString_String_String_Any/5}} JAL 10 JAL 7 JAL 9 JAL 11 ¤ J {{f:LogUtil__uget_logFormatUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -201,7 +201,7 @@
       ◌ J {{f:jm_debug_1__hS/2}} ⊂⊙(J {{f:jr_concat/2}} JAL 12 ¤ J {{f:LogUtil__uget_LOG_SUCCESS/1}} ¤ JL 2) ¤ J {{f:PlayN__s_log_0/0}} []
       JX
     |
-      ◌ J {{f:jm_error_2__hSO/3}} JAL 10 ⊂⊙(J {{f:jr_concat/2}} JAL 12 ¤ J {{f:LogUtil__uget_LOG_SUCCESS/1}} ¤ JL 2) ¤ J {{f:PlayN__s_log_0/0}} []
+      ◌ J {{f:jm_error_2__hSO__xString_Throwable/3}} JAL 10 ⊂⊙(J {{f:jr_concat/2}} JAL 12 ¤ J {{f:LogUtil__uget_LOG_SUCCESS/1}} ¤ JL 2) ¤ J {{f:PlayN__s_log_0/0}} []
       JX
     ) ≠ 0 JL 10
   ) JZ

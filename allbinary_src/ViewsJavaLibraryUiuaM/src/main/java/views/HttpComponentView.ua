@@ -110,7 +110,7 @@
   Jret
 )
 # jend
-# jfn HttpComponentView__m_setTransformDocumentInterface_1__pO 2
+# jfn HttpComponentView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -119,11 +119,11 @@
   Jret
 )
 # jend
-# jfn HttpComponentView__m_addDomNodeInterface_1__pO 2
+# jfn HttpComponentView__m_addDomNodeInterface_1__pO__xDomNodeInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:HttpComponentView__uget_domNodeInterfaceVector/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xDomNodeInterface/2}} JAL 4 ¤ J {{f:HttpComponentView__uget_domNodeInterfaceVector/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -199,20 +199,20 @@
   JS 3 J {{f:jm_getDataDocument_0/1}} ¤ J {{f:jm_getTransformInfoInterface_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JS 4 J {{f:DomNodeHelper__s_getFirstChildElement_1__hO/1}} ¤ JL 3
+    JS 4 J {{f:DomNodeHelper__s_getFirstChildElement_1__hO__xDocument/1}} ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|
     ⨬(
       Jkeep
     |
-      JS 5 J {{f:jm_importNode_2__hOZ/3}} ˜⊂1 JAL 4 ¤ J {{f:jm_getDoc_0/1}} ¤ J {{f:jm_getTransformDocumentInterface_0/1}} ¤ JL 2
+      JS 5 J {{f:jm_importNode_2__hOZ__xNode_boolean/3}} ˜⊂1 JAL 4 ¤ J {{f:jm_getDoc_0/1}} ¤ J {{f:jm_getTransformDocumentInterface_0/1}} ¤ JL 2
       JX
       ⨬(Jkeep|
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_appendChild_1__hO/2}} JAL 5 ¤ J {{f:jm_getBaseNode_0/1}} ¤ J {{f:jm_getTransformDocumentInterface_0/1}} ¤ JL 2
+          ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 5 ¤ J {{f:jm_getBaseNode_0/1}} ¤ J {{f:jm_getTransformDocumentInterface_0/1}} ¤ JL 2
           JX
         ) ≠ 0 JL 5
       ) JZ

@@ -187,7 +187,7 @@
   ⨬(Jkeep|
     JS 11 JG {{g:jexc}}
     JGS {{g:jexc}} 0
-    ◌ J {{f:jm_close_1__hO/2}} JAL 3 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
+    ◌ J {{f:jm_close_1__hO__xOutputStream/2}} JAL 3 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|

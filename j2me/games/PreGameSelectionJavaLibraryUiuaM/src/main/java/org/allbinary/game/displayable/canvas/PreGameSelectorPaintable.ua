@@ -88,18 +88,18 @@
   Jret
 )
 # jend
-# jfn PreGameSelectorPaintable__m_paint_1__pO 2
+# jfn PreGameSelectorPaintable__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ◌ J {{f:jm_setColor_1__hI/2}} ⊂⊙(J {{f:jm_intValue_0/1}} ¤ J {{f:jgetf_WHITE/1}} ¤ J {{f:BasicColorFactory__s_getInstance_0/0}} []) ¤ JL 4
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_3__hOSI/4}} ˜⊂0 ⊂⊙(J {{f:PreGameSelectorPaintable__uget_title/1}} ¤ JL 2) JAL 4 ¤ J {{f:PreGameSelectorPaintable__uget_canvasDrawLineString/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_3__hOSI__xGraphics_String_int/4}} ˜⊂0 ⊂⊙(J {{f:PreGameSelectorPaintable__uget_title/1}} ¤ JL 2) JAL 4 ¤ J {{f:PreGameSelectorPaintable__uget_canvasDrawLineString/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:jm_getPreGameSelectionForm_0/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:jm_getPreGameSelectionForm_0/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

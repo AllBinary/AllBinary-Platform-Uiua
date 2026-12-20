@@ -90,44 +90,44 @@
   Jret
 )
 # jend
-# jfn ABHashtable__m_contains_1__pO 2
+# jfn ABHashtable__m_contains_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:Hashtable__m_contains_1__hO/2}} JAL 4 ¤ JL 2
+  JR J {{f:Hashtable__m_contains_1__hO__xAny/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ABHashtable__m_containsValue_1__pO 2
+# jfn ABHashtable__m_containsValue_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:Hashtable__m_containsValue_1__hO/2}} JAL 4 ¤ JL 2
+  JR J {{f:Hashtable__m_containsValue_1__hO__xAny/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ABHashtable__m_containsKey_1__pO 2
+# jfn ABHashtable__m_containsKey_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:Hashtable__m_containsKey_1__hO/2}} JAL 4 ¤ JL 2
+  JR J {{f:Hashtable__m_containsKey_1__hO__xAny/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ABHashtable__m_get_1__pO 2
+# jfn ABHashtable__m_get_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:Hashtable__m_get_1__hO/2}} JAL 4 ¤ JL 2
+  JR J {{f:Hashtable__m_get_1__hO__xAny/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -165,11 +165,11 @@
   Jret
 )
 # jend
-# jfn ABHashtable__m_equals_1__pO 2
+# jfn ABHashtable__m_equals_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:Hashtable__m_equals_1__hO/2}} JAL 4 ¤ JL 2
+  JR J {{f:Hashtable__m_equals_1__hO__xAny/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ

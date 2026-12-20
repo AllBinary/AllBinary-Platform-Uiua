@@ -133,7 +133,7 @@
   Jret
 )
 # jend
-# jfn NullPathFindingLayer__m_handleCost_1__pO 2
+# jfn NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -167,7 +167,7 @@
   Jret
 )
 # jend
-# jfn NullPathFindingLayer__m_setTarget_1__pO 2
+# jfn NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -179,7 +179,7 @@
   Jret
 )
 # jend
-# jfn NullPathFindingLayer__m_init_2__pOO 3
+# jfn NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -192,7 +192,7 @@
   Jret
 )
 # jend
-# jfn NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO 2
+# jfn NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -204,7 +204,7 @@
   Jret
 )
 # jend
-# jfn NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO 2
+# jfn NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -216,7 +216,7 @@
   Jret
 )
 # jend
-# jfn NullPathFindingLayer__m_teleportTo_1__pO 2
+# jfn NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -309,7 +309,7 @@
   Jret
 )
 # jend
-# jfn NullPathFindingLayer__m_buildingChase_2__pOO 3
+# jfn NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition 3
 (|2.2
   JLocals 7
   JS 5 JL 3

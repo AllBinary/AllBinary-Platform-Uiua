@@ -115,7 +115,7 @@
   Jret
 )
 # jend
-# jfn RaceTrackData__m_setMapArray_1__pA 2
+# jfn RaceTrackData__m_setMapArray_1__pA__xintAA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -134,7 +134,7 @@
   Jret
 )
 # jend
-# jfn RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA 2
+# jfn RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -201,7 +201,7 @@
   Jret
 )
 # jend
-# jfn RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA 2
+# jfn RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -220,7 +220,7 @@
   Jret
 )
 # jend
-# jfn RaceTrackData__m_setTileSetImage_1__pO 2
+# jfn RaceTrackData__m_setTileSetImage_1__pO__xImage 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -239,7 +239,7 @@
   Jret
 )
 # jend
-# jfn RaceTrackData__m_setMiniTileSetImage_1__pO 2
+# jfn RaceTrackData__m_setMiniTileSetImage_1__pO__xImage 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -286,7 +286,7 @@
   Jret
 )
 # jend
-# jfn RaceTrackData__m_setId_1__pO 2
+# jfn RaceTrackData__m_setId_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3

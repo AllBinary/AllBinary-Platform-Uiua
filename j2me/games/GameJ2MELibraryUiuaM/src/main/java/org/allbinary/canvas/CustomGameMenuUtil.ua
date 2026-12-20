@@ -76,7 +76,7 @@
       ) ≠0 J {{f:J2MEUtil__s_isHTML_0/0}} []
     |
       Jkeep
-    ) ≠0 J {{f:AppletUtil__s_isAppletLoader_1__hO/1}} ¤ JL 3
+    ) ≠0 J {{f:AppletUtil__s_isAppletLoader_1__hO__xMyCanvas/1}} ¤ JL 3
   ) JZ
   ⨬(Jkeep|
     JR 0

@@ -164,7 +164,7 @@
   Jret
 )
 # jend
-# jfn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO 5
+# jfn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor 5
 (|2.2
   JLocals 29
   JS 7 JL 3
@@ -196,7 +196,7 @@
       JX
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_setTypeface_1__hO/2}} JAL 17 ¤ JL 21
+      ◌ J {{f:jm_setTypeface_1__hO__xTypeface/2}} JAL 17 ¤ JL 21
       JX
     ) JZ
     ⨬(Jkeep|
@@ -268,11 +268,11 @@
       JX
     ) JZ
     ⨬(Jkeep|
-      JS 28 J {{f:AndroidImmutableImage__s_create_1__hO/1}} ¤ JL 19
+      JS 28 J {{f:AndroidImmutableImage__s_create_1__hO__xBitmap/1}} ¤ JL 19
       JX
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:TrueTypeFontUtil__uset_fontImage/2}} ⊂⊙(J {{f:jm_encapsulate_1__hO/2}} JAL 28 ¤ J {{f:TrueTypeFontUtil__uget_preResourceImageUtil/1}} ¤ JL 2) ¤ JL 2
+      ◌ J {{f:TrueTypeFontUtil__uset_fontImage/2}} ⊂⊙(J {{f:jm_encapsulate_1__hO__xImage/2}} JAL 28 ¤ J {{f:TrueTypeFontUtil__uget_preResourceImageUtil/1}} ¤ JL 2) ¤ JL 2
       JX
     ) JZ
     ⨬(Jkeep|
@@ -294,7 +294,7 @@
   JS 8 J {{f:Paint__new_0/0}} []
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_setTypeface_1__hO/2}} JAL 7 ¤ JL 8
+    ◌ J {{f:jm_setTypeface_1__hO__xTypeface/2}} JAL 7 ¤ JL 8
     JX
   ) JZ
   ⨬(Jkeep|

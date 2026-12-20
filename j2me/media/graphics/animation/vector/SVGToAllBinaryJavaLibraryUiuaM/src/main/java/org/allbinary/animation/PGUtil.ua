@@ -75,7 +75,7 @@
   Jret
 )
 # jend
-# jfn PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI 13
+# jfn PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int 13
 (|2.2
   JLocals 39
   JS 15 JL 3

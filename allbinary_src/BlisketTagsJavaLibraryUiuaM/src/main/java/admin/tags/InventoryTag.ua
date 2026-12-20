@@ -43,11 +43,11 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:InventoryTag__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setTagHelperFactory_1__hO/2}} ⊂⊙(J {{f:InventoryHelperFactory__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setTagHelperFactory_1__hO__xInventoryHelperFactory/2}} ⊂⊙(J {{f:InventoryHelperFactory__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setTagRequestHelperFactory_1__hO/2}} ⊂⊙(J {{f:InventoryRequestHelperFactory__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setTagRequestHelperFactory_1__hO__xInventoryRequestHelperFactory/2}} ⊂⊙(J {{f:InventoryRequestHelperFactory__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -98,7 +98,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_put_2__hSO/3}} JAL 3 ⊂⊙(J {{f:AbTagData__sget_PARENT/0}} []) ¤ J {{f:jm_getPropertiesHashMap_0/1}} ¤ JL 2
+            ◌ J {{f:jm_put_2__hSO__xString_Tag/3}} JAL 3 ⊂⊙(J {{f:AbTagData__sget_PARENT/0}} []) ¤ J {{f:jm_getPropertiesHashMap_0/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|

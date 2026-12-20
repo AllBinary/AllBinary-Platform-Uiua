@@ -123,15 +123,15 @@
   Jret
 )
 # jend
-# jfn FileUtil__m_write_2__pOO 3
+# jfn FileUtil__m_write_2__pOO__xInputStream_AbFile 3
 (|2.2
   JLocals 8
   JS 5 JL 3
   JS 6 JL 4
-  JS 7 J {{f:jm_getInstanceForAbFile_1__hO/2}} JAL 6 ¤ J {{f:DataOutputStreamFactory__s_getInstance_0/0}} []
+  JS 7 J {{f:jm_getInstanceForAbFile_1__hO__xAbFile/2}} JAL 6 ¤ J {{f:DataOutputStreamFactory__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_write_2__hOO/3}} JAL 7 JAL 5 ¤ JL 2
+    ◌ J {{f:jm_write_2__hOO__xInputStream_AbDataOutputStream/3}} JAL 7 JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -140,13 +140,13 @@
   Jret
 )
 # jend
-# jfn FileUtil__m_write_2__pOO 3
+# jfn FileUtil__m_write_2__pOO__xInputStream_AbDataOutputStream 3
 (|2.2
   JLocals 8
   JS 5 JL 3
   JS 6 JL 4
   ⍢(
-    JS 6 J {{f:jm_get_3__hOOA/4}} ⊂⊙(J {{f:jr_newArray/1}} ¤ 16384) JAL 6 JAL 5 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
+    JS 6 J {{f:jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA/4}} ⊂⊙(J {{f:jr_newArray/1}} ¤ 16384) JAL 6 JAL 5 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       ◌ J {{f:jm_flush_0/1}} ¤ JL 6
@@ -160,7 +160,7 @@
   JCB
   JS 7 JG {{g:jexc}}
   JGS {{g:jexc}} 0
-  ◌ J {{f:jm_close_1__hO/2}} JAL 6 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
+  ◌ J {{f:jm_close_1__hO__xAbDataOutputStream/2}} JAL 6 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
     ⨬(Jkeep|JGS {{g:jexc}} JL 7) ˜= 0 JG {{g:jexc}}
@@ -172,14 +172,14 @@
   Jret
 )
 # jend
-# jfn FileUtil__m_write_3__pOOA 4
+# jfn FileUtil__m_write_3__pOOA__xInputStream_AbDataOutputStream_byteA 4
 (|2.2
   JLocals 10
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
   ⍢(
-    JS 7 J {{f:jm_get_3__hOOA/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
+    JS 7 J {{f:jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       ◌ J {{f:jm_flush_0/1}} ¤ JL 7
@@ -193,7 +193,7 @@
   JCB
   JS 9 JG {{g:jexc}}
   JGS {{g:jexc}} 0
-  ◌ J {{f:jm_close_1__hO/2}} JAL 7 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
+  ◌ J {{f:jm_close_1__hO__xAbDataOutputStream/2}} JAL 7 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
     ⨬(Jkeep|JGS {{g:jexc}} JL 9) ˜= 0 JG {{g:jexc}}
@@ -205,13 +205,13 @@
   Jret
 )
 # jend
-# jfn FileUtil__m_copy_2__pOO 3
+# jfn FileUtil__m_copy_2__pOO__xAbFileInputStream_AbDataOutputStream 3
 (|2.2
   JLocals 8
   JS 5 JL 3
   JS 6 JL 4
   ⍢(
-    JS 6 J {{f:jm_get_3__hOOA/4}} ⊂⊙(J {{f:jr_newArray/1}} ¤ 16384) JAL 6 JAL 5 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
+    JS 6 J {{f:jm_get_3__hOOA__xAbFileInputStream_AbDataOutputStream_byteA/4}} ⊂⊙(J {{f:jr_newArray/1}} ¤ 16384) JAL 6 JAL 5 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       ◌ J {{f:jm_flush_0/1}} ¤ JL 6
@@ -225,10 +225,10 @@
   JCB
   JS 7 JG {{g:jexc}}
   JGS {{g:jexc}} 0
-  ◌ J {{f:jm_close_1__hO/2}} JAL 6 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
+  ◌ J {{f:jm_close_1__hO__xAbDataOutputStream/2}} JAL 6 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_close_1__hO/2}} JAL 5 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
+    ◌ J {{f:jm_close_1__hO__xAbFileInputStream/2}} JAL 5 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -241,7 +241,7 @@
   Jret
 )
 # jend
-# jfn FileUtil__m_fixPath_4__pOOOS 5
+# jfn FileUtil__m_fixPath_4__pOOOS__xAbFile_AbPath_AbPath_String 5
 (|2.2
   JLocals 17
   JS 7 JL 3
@@ -263,7 +263,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_create_1__hO/2}} JAL 14 ¤ J {{f:FileUtil__uget_directory/1}} ¤ JL 2
+    ◌ J {{f:jm_create_1__hO__xAbPath/2}} JAL 14 ¤ J {{f:FileUtil__uget_directory/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -291,14 +291,14 @@
   Jret
 )
 # jend
-# jfn FileUtil__m_copyToCloud_4__pOOOS 5
+# jfn FileUtil__m_copyToCloud_4__pOOOS__xAbFile_AbPath_AbPath_String 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_copyToCloud_6__hOOOSZZ/7}} ˜⊂0 ˜⊂0 JAL 10 JAL 9 JAL 8 JAL 7 ¤ JL 2
+  ◌ J {{f:jm_copyToCloud_6__hOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean/7}} ˜⊂0 ˜⊂0 JAL 10 JAL 9 JAL 8 JAL 7 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -306,7 +306,7 @@
   Jret
 )
 # jend
-# jfn FileUtil__m_copyToCloud_6__pOOOSZZ 7
+# jfn FileUtil__m_copyToCloud_6__pOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean 7
 (|2.2
   JLocals 21
   JS 9 JL 3
@@ -316,10 +316,10 @@
   JS 13 JL 7
   JS 14 JL 8
   ⍢(
-    JS 15 J {{f:jm_fixPath_4__hOOOS/5}} JAL 12 JAL 11 JAL 10 JAL 9 ¤ JL 2
+    JS 15 J {{f:jm_fixPath_4__hOOOS__xAbFile_AbPath_AbPath_String/5}} JAL 12 JAL 11 JAL 10 JAL 9 ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      JS 16 J {{f:AbFile__s_createAbFileFromAbPath_1__hO/1}} ¤ JL 15
+      JS 16 J {{f:AbFile__s_createAbFileFromAbPath_1__hO__xAbPath/1}} ¤ JL 15
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -356,10 +356,10 @@
         ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_FILE/1}} ¤ J {{f:FileUtil__uget_logConfigTypeFactory/1}} ¤ JL 2) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
       |
         JR 0
-      ) ˜=0 J {{f:jm_copyPrepare_4__hOOZZ/5}} JAL 14 JAL 13 JAL 16 JAL 9 ¤ JL 2
+      ) ˜=0 J {{f:jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean/5}} JAL 14 JAL 13 JAL 16 JAL 9 ¤ JL 2
     ) JZ
     ⨬(Jkeep|
-      JS 18 J {{f:jm_getInstanceForAbFile_1__hO/2}} JAL 16 ¤ J {{f:DataOutputStreamFactory__s_getInstance_0/0}} []
+      JS 18 J {{f:jm_getInstanceForAbFile_1__hO__xAbFile/2}} JAL 16 ¤ J {{f:DataOutputStreamFactory__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -367,7 +367,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_copy_2__hOO/3}} JAL 18 JAL 19 ¤ JL 2
+      ◌ J {{f:jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream/3}} JAL 18 JAL 19 ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -419,12 +419,12 @@
   Jret
 )
 # jend
-# jfn FileUtil__m_copyToCloud_2__pOO 3
+# jfn FileUtil__m_copyToCloud_2__pOO__xAbFile_AbFile 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_copyToCloud_4__hOOZZ/5}} ˜⊂0 ˜⊂0 JAL 6 JAL 5 ¤ JL 2
+  ◌ J {{f:jm_copyToCloud_4__hOOZZ__xAbFile_AbFile_boolean_boolean/5}} ˜⊂0 ˜⊂0 JAL 6 JAL 5 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -432,7 +432,7 @@
   Jret
 )
 # jend
-# jfn FileUtil__m_copyToCloud_4__pOOZZ 5
+# jfn FileUtil__m_copyToCloud_4__pOOZZ__xAbFile_AbFile_boolean_boolean 5
 (|2.2
   JLocals 15
   JS 7 JL 3
@@ -476,10 +476,10 @@
         ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_FILE/1}} ¤ J {{f:FileUtil__uget_logConfigTypeFactory/1}} ¤ JL 2) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
       |
         JR 0
-      ) ˜=0 J {{f:jm_copyPrepare_4__hOOZZ/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ JL 2
+      ) ˜=0 J {{f:jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ JL 2
     ) JZ
     ⨬(Jkeep|
-      JS 12 J {{f:jm_getInstanceForAbFile_1__hO/2}} JAL 8 ¤ J {{f:DataOutputStreamFactory__s_getInstance_0/0}} []
+      JS 12 J {{f:jm_getInstanceForAbFile_1__hO__xAbFile/2}} JAL 8 ¤ J {{f:DataOutputStreamFactory__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -487,7 +487,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_copy_2__hOO/3}} JAL 12 JAL 13 ¤ JL 2
+      ◌ J {{f:jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream/3}} JAL 12 JAL 13 ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -539,7 +539,7 @@
   Jret
 )
 # jend
-# jfn FileUtil__m_copyPrepare_4__pOOZZ 5
+# jfn FileUtil__m_copyPrepare_4__pOOZZ__xAbFile_AbFile_boolean_boolean 5
 (|2.2
   JLocals 12
   JS 7 JL 3
@@ -668,12 +668,12 @@
   Jret
 )
 # jend
-# jfn FileUtil__m_copyFile_2__pOO 3
+# jfn FileUtil__m_copyFile_2__pOO__xAbFile_AbFile 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_copyFile_4__hOOZZ/5}} ˜⊂0 ˜⊂0 JAL 6 JAL 5 ¤ JL 2
+  ◌ J {{f:jm_copyFile_4__hOOZZ__xAbFile_AbFile_boolean_boolean/5}} ˜⊂0 ˜⊂0 JAL 6 JAL 5 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -681,7 +681,7 @@
   Jret
 )
 # jend
-# jfn FileUtil__m_copyFile_4__pOOZZ 5
+# jfn FileUtil__m_copyFile_4__pOOZZ__xAbFile_AbFile_boolean_boolean 5
 (|2.2
   JLocals 15
   JS 7 JL 3
@@ -724,18 +724,18 @@
       ) JZ
     ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_FILE/1}} ¤ J {{f:FileUtil__uget_logConfigTypeFactory/1}} ¤ JL 2) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
     ⨬(Jkeep|
-      ⨬(Jkeep|JR 0) ˜=0 J {{f:jm_copyPrepare_4__hOOZZ/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ JL 2
+      ⨬(Jkeep|JR 0) ˜=0 J {{f:jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ JL 2
     ) JZ
     ⨬(Jkeep|
-      JS 12 J {{f:jm_getInstanceForAbFile_1__hO/2}} JAL 8 ¤ J {{f:DataOutputStreamFactory__s_getInstance_0/0}} []
+      JS 12 J {{f:jm_getInstanceForAbFile_1__hO__xAbFile/2}} JAL 8 ¤ J {{f:DataOutputStreamFactory__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 13 J {{f:AbFileInputStream__s_createFromAbFile_1__hO/1}} ¤ JL 7
+      JS 13 J {{f:AbFileInputStream__s_createFromAbFile_1__hO__xAbFile/1}} ¤ JL 7
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_copy_2__hOO/3}} JAL 12 JAL 13 ¤ JL 2
+      ◌ J {{f:jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream/3}} JAL 12 JAL 13 ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -835,7 +835,7 @@
   Jret
 )
 # jend
-# jfn FileUtil__m_copyDirectoryPortion_6__pOOZZII 7
+# jfn FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_int 7
 (|2.2
   JLocals 29
   JS 9 JL 3
@@ -844,7 +844,7 @@
   JS 12 JL 6
   JS 13 JL 7
   JS 14 JL 8
-  JS 15 J {{f:AbFile__s_createAbFileFromAbPath_1__hO/1}} ¤ JL 9
+  JS 15 J {{f:AbFile__s_createAbFileFromAbPath_1__hO__xAbPath/1}} ¤ JL 9
   JX
   ⨬(Jkeep|
     ⨬(
@@ -855,7 +855,7 @@
     ) ˜=0 J {{f:jm_isDirectory_0/1}} ¤ JL 15
   ) JZ
   ⨬(Jkeep|
-    JS 16 J {{f:jm_search_2__hOZ/3}} ˜⊂1 JAL 15 ¤ J {{f:FileUtil__uget_directory/1}} ¤ JL 2
+    JS 16 J {{f:jm_search_2__hOZ__xAbFile_boolean/3}} ˜⊂1 JAL 15 ¤ J {{f:FileUtil__uget_directory/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -943,11 +943,11 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            JS 28 J {{f:AbFile__s_createAbFileFromAbPath_1__hO/1}} ¤ J {{f:AbPath__new_2/2}} ⊂⊙(J {{f:jgetf_EMPTY_STRING/1}} ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ JL 27
+            JS 28 J {{f:AbFile__s_createAbFileFromAbPath_1__hO__xAbPath/1}} ¤ J {{f:AbPath__new_2/2}} ⊂⊙(J {{f:jgetf_EMPTY_STRING/1}} ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ JL 27
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_copyFile_4__hOOZZ/5}} JAL 12 JAL 11 JAL 28 JAL 22 ¤ JL 2
+            ◌ J {{f:jm_copyFile_4__hOOZZ__xAbFile_AbFile_boolean_boolean/5}} JAL 12 JAL 11 JAL 28 JAL 22 ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         |
@@ -965,7 +965,7 @@
   Jret
 )
 # jend
-# jfn FileUtil__m_copyDirectory_2__pOO 3
+# jfn FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile 3
 (|2.2
   JLocals 16
   JS 5 JL 3
@@ -998,7 +998,7 @@
       ) JZ
     ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_FILE/1}} ¤ J {{f:FileUtil__uget_logConfigTypeFactory/1}} ¤ JL 2) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
     ⨬(Jkeep|
-      JS 8 J {{f:FileUtil__s_getNewDirectory_1__hO/1}} ¤ JL 5
+      JS 8 J {{f:FileUtil__s_getNewDirectory_1__hO__xAbFile/1}} ¤ JL 5
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -1011,7 +1011,7 @@
       |
         ◌ J {{f:jthrow/1}} ¤ J {{f:Exception__new_1/1}} ¤ J {{f:jr_concat/2}} ⊂⊙(J {{f:jr_strOf/1}} ¤ JL 9) ¤ {{l:jls_6ab78281fde63b6b}}
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
-      ) ˜=0 J {{f:jm_create_1__hO/2}} JAL 9 ¤ J {{f:FileUtil__uget_directory/1}} ¤ JL 2
+      ) ˜=0 J {{f:jm_create_1__hO__xAbPath/2}} JAL 9 ¤ J {{f:FileUtil__uget_directory/1}} ¤ JL 2
     ) JZ
     ⨬(Jkeep|
       JS 10 J {{f:FileWrapperUtil__s_wrapFiles_1__hU/1}} ¤ J {{f:jm_listFiles_0/1}} ¤ JL 5
@@ -1072,7 +1072,7 @@
               ◌ J {{f:jthrow/1}} ¤ J {{f:Exception__new_1/1}} ¤ {{l:jls_5b625af082b015fa}}
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             |
-              ◌ J {{f:jm_copyDirectory_2__hOU/3}} ⊂⊙(J {{f:AbFile__s_createAbFileFromAbPath_1__hO/1}} ¤ JL 9) JAL 12 ¤ JL 2
+              ◌ J {{f:jm_copyDirectory_2__hOU/3}} ⊂⊙(J {{f:AbFile__s_createAbFileFromAbPath_1__hO__xAbPath/1}} ¤ JL 9) JAL 12 ¤ JL 2
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) ≠0 J {{f:jm_isDirectory_0/1}} ¤ JL 12
           |
@@ -1136,7 +1136,7 @@
   Jret
 )
 # jend
-# jfn FileUtil__m_copy_2__pOO 3
+# jfn FileUtil__m_copy_2__pOO__xAbPath_AbPath 3
 (|2.2
   JLocals 17
   JS 5 JL 3
@@ -1186,11 +1186,11 @@
       ) ˜= 0 JL 6
     ) JZ
     ⨬(Jkeep|
-      JS 9 J {{f:AbFile__s_createAbFileFromAbPath_1__hO/1}} ¤ JL 5
+      JS 9 J {{f:AbFile__s_createAbFileFromAbPath_1__hO__xAbPath/1}} ¤ JL 5
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 10 J {{f:AbFile__s_createAbFileFromAbPath_1__hO/1}} ¤ JL 6
+      JS 10 J {{f:AbFile__s_createAbFileFromAbPath_1__hO__xAbPath/1}} ¤ JL 6
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -1206,7 +1206,7 @@
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_FILE/1}} ¤ J {{f:FileUtil__uget_logConfigTypeFactory/1}} ¤ JL 2) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
             ⨬(Jkeep|
-              ◌ J {{f:jm_copyDirectory_2__hOO/3}} JAL 10 JAL 9 ¤ JL 2
+              ◌ J {{f:jm_copyDirectory_2__hOO__xAbFile_AbFile/3}} JAL 10 JAL 9 ¤ JL 2
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
             ⨬(Jkeep|
@@ -1245,14 +1245,14 @@
                       ◌ J {{f:jthrow/1}} ¤ J {{f:Exception__new_1/1}} ¤ {{l:jls_5b625af082b015fa}}
                       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                     |
-                      ◌ J {{f:jm_copyDirectory_2__hOO/3}} JAL 10 JAL 11 ¤ JL 2
+                      ◌ J {{f:jm_copyDirectory_2__hOO__xAbFile_AbFile/3}} JAL 10 JAL 11 ¤ JL 2
                       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                     ) ≠0 J {{f:jm_isDirectory_0/1}} ¤ JL 11
                   |
-                    JS 15 J {{f:AbFile__s_createAbFileWithChild_2__hOS/2}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 11) ¤ JL 10
+                    JS 15 J {{f:AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String/2}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 11) ¤ JL 10
                     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                     ⨬(Jkeep|
-                      ◌ J {{f:jm_copyFile_2__hOO/3}} JAL 15 JAL 11 ¤ JL 2
+                      ◌ J {{f:jm_copyFile_2__hOO__xAbFile_AbFile/3}} JAL 15 JAL 11 ¤ JL 2
                       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                     ) JZ
                   ) ≠0 J {{f:jm_isFile_0/1}} ¤ JL 11
@@ -1274,7 +1274,7 @@
         ) ⨬(Jno|≠0 J {{f:jm_isDirectory_0/1}} ¤ JL 10) ≠0 J {{f:jm_isDirectory_0/1}} ¤ JL 9
       |
         ⨬(
-          ◌ J {{f:jm_copyFile_2__hOO/3}} JAL 10 JAL 9 ¤ JL 2
+          ◌ J {{f:jm_copyFile_2__hOO__xAbFile_AbFile/3}} JAL 10 JAL 9 ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
             ⨬(
@@ -1309,10 +1309,10 @@
             ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_FILE/1}} ¤ J {{f:FileUtil__uget_logConfigTypeFactory/1}} ¤ JL 2) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
           ) JZ
         |
-          JS 11 J {{f:AbFile__s_createAbFileWithChild_2__hOS/2}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 9) ¤ JL 10
+          JS 11 J {{f:AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String/2}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 9) ¤ JL 10
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
-            ◌ J {{f:jm_copyFile_2__hOO/3}} JAL 11 JAL 9 ¤ JL 2
+            ◌ J {{f:jm_copyFile_2__hOO__xAbFile_AbFile/3}} JAL 11 JAL 9 ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
@@ -1410,7 +1410,7 @@
   Jret
 )
 # jend
-# jfn FileUtil__m_shouldSkip_2__pOA 3
+# jfn FileUtil__m_shouldSkip_2__pOA__xAbFile_StringA 3
 (|2.2
   JLocals 11
   JS 5 JL 3
@@ -1482,7 +1482,7 @@
   JCB
   JS 10 JG {{g:jexc}}
   JGS {{g:jexc}} 0
-  ◌ J {{f:jm_close_1__hO/2}} JAL 7 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
+  ◌ J {{f:jm_close_1__hO__xAbDataOutputStream/2}} JAL 7 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
     ⨬(Jkeep|JGS {{g:jexc}} JL 10) ˜= 0 JG {{g:jexc}}
@@ -1494,13 +1494,13 @@
   Jret
 )
 # jend
-# jfn FileUtil__m_loadFileAsList_3__pOIA 4
+# jfn FileUtil__m_loadFileAsList_3__pOIA__xAbFile_int_byteA 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  JR J {{f:jm_loadFileAsList_3__hOIA/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:FileUtil2__s_getInstance_0/0}} []
+  JR J {{f:jm_loadFileAsList_3__hOIA__xAbFile_int_byteA/4}} JAL 8 JAL 7 JAL 6 ¤ J {{f:FileUtil2__s_getInstance_0/0}} []
   ⨬(Jkeep|
     JR 0
   ) JZ

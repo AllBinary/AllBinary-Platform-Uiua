@@ -176,7 +176,7 @@
   JLocals 7
   ⍢(
     JS 3 {{l:jls_ed952f0208971c4d}}
-    JS 4 J {{f:jm_restoreTable_2__hOO/3}} ⊂⊙(J {{f:PaymentTransactionHelper__uget_portion/1}} ¤ JL 2) ⊂⊙(J {{f:TransactionEntity__new_0/0}} []) ¤ J {{f:AbSqlTableUtil__s_getInstance_0/0}} []
+    JS 4 J {{f:jm_restoreTable_2__hOO__xTransactionEntity_Portion/3}} ⊂⊙(J {{f:PaymentTransactionHelper__uget_portion/1}} ¤ JL 2) ⊂⊙(J {{f:TransactionEntity__new_0/0}} []) ¤ J {{f:AbSqlTableUtil__s_getInstance_0/0}} []
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       ⨬(
@@ -227,7 +227,7 @@
   JLocals 7
   ⍢(
     JS 3 {{l:jls_ed952f0208971c4d}}
-    JS 4 J {{f:jm_backupTable_1__hO/2}} ⊂⊙(J {{f:TransactionEntity__new_0/0}} []) ¤ J {{f:AbSqlTableUtil__s_getInstance_0/0}} []
+    JS 4 J {{f:jm_backupTable_1__hO__xTransactionEntity/2}} ⊂⊙(J {{f:TransactionEntity__new_0/0}} []) ¤ J {{f:AbSqlTableUtil__s_getInstance_0/0}} []
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       ⨬(

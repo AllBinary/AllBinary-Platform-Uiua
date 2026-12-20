@@ -107,11 +107,11 @@
                   ◌ J {{f:jthrow/1}} ¤ J {{f:Exception__new_1/1}} ¤ {{l:jls_573685f27843c624}}
                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                 |
-                  ◌ J {{f:jm_setImageTypes_1__hO/2}} ⊂⊙(J {{f:ImageTypes__new_1/1}} ¤ JL 9) ¤ JL 2
+                  ◌ J {{f:jm_setImageTypes_1__hO__xImageTypes/2}} ⊂⊙(J {{f:ImageTypes__new_1/1}} ¤ JL 9) ¤ JL 2
                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                 ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:ImageActionScriptOutputData__sget_TYPES/0}} []) ¤ J {{f:jm_getNodeName_0/1}} ¤ JL 9
               |
-                JS 10 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 9
+                JS 10 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 9
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                 ⨬(Jkeep|
                   ◌ J {{f:jm_setSaved_1__hZ/2}} ⊂⊙(J {{f:jm_booleanValue_0/1}} ¤ J {{f:Boolean__new_1/1}} ¤ JL 10) ¤ JL 2
@@ -119,7 +119,7 @@
                 ) JZ
               ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:ImageActionScriptOutputData__sget_DISPLAY/0}} []) ¤ J {{f:jm_getNodeName_0/1}} ¤ JL 9
             |
-              JS 10 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 9
+              JS 10 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 9
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ⨬(Jkeep|
                 ◌ J {{f:jm_setSaved_1__hZ/2}} ⊂⊙(J {{f:jm_booleanValue_0/1}} ¤ J {{f:Boolean__new_1/1}} ¤ JL 10) ¤ JL 2
@@ -168,7 +168,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:ImageActionScriptOutput__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setImageTypes_1__hO/2}} ⊂⊙(J {{f:ImageTypes__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setImageTypes_1__hO__xImageTypes/2}} ⊂⊙(J {{f:ImageTypes__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -234,22 +234,22 @@
   Jret
 )
 # jend
-# jfn ImageActionScriptOutput__m_toXmlNode_1__pO 2
+# jfn ImageActionScriptOutput__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 7
   JS 4 JL 3
-  JS 5 J {{f:BasicProfileActionScriptOutput__m_toXmlNode_1__hO/2}} JAL 4 ¤ JL 2
+  JS 5 J {{f:BasicProfileActionScriptOutput__m_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 6 J {{f:ModDomHelper__s_createNodeWithValueNodes_3__hOSO/3}} ⊂⊙(J {{f:jm_toHashMap_0/1}} ¤ JL 2) ⊂⊙(J {{f:ImageActionScriptOutputData__sget_NAME/0}} []) ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ J {{f:jm_getImageTypes_0/1}} ¤ JL 2) ¤ JL 6
+    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ J {{f:jm_getImageTypes_0/1}} ¤ JL 2) ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 6 ¤ JL 5
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 6 ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
@@ -261,7 +261,7 @@
   Jret
 )
 # jend
-# jfn ImageActionScriptOutput__m_process_1__pO 2
+# jfn ImageActionScriptOutput__m_process_1__pO__xLong 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -381,7 +381,7 @@
   Jret
 )
 # jend
-# jfn ImageActionScriptOutput__m_setImageTypes_1__pO 2
+# jfn ImageActionScriptOutput__m_setImageTypes_1__pO__xImageTypes 2
 (|2.2
   JLocals 5
   JS 4 JL 3

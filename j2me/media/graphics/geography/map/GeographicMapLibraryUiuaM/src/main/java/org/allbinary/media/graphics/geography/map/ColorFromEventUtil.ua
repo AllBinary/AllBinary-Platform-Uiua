@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn ColorFromEventUtil__m_getForegroundColor_1__pO 2
+# jfn ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas 2
 (|2.2
   JLocals 9
   JS 4 JL 3

@@ -47,11 +47,11 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:OrderHistoryTag__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setTagHelperFactory_1__hO/2}} ⊂⊙(J {{f:OrderHistoryHelperFactory__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setTagHelperFactory_1__hO__xOrderHistoryHelperFactory/2}} ⊂⊙(J {{f:OrderHistoryHelperFactory__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setTagRequestHelperFactory_1__hO/2}} ⊂⊙(J {{f:OrderHistoryRequestHelperFactory__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setTagRequestHelperFactory_1__hO__xOrderHistoryRequestHelperFactory/2}} ⊂⊙(J {{f:OrderHistoryRequestHelperFactory__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -101,12 +101,12 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          JS 6 J {{f:jm_getMethod_2__hSA/3}} JAL 8 ˜⊂{{l:jls_29e318a7bcd91fb1}} ¤ JL 5
+          JS 6 J {{f:jm_getMethod_2__hSA__xString_ClassA/3}} JAL 8 ˜⊂{{l:jls_29e318a7bcd91fb1}} ¤ JL 5
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
           JS 9 JrArrayOfL ¤ J {{f:OrderHistoryTag__uget_status/1}} ¤ JL 2
-          JS 7 J {{f:jm_invoke_2__hOA/3}} JAL 9 JAL 4 ¤ JL 6
+          JS 7 J {{f:jm_invoke_2__hOA__xAny_AnyA/3}} JAL 9 JAL 4 ¤ JL 6
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|

@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn DisposalUtil__m_disposeImage_1__pO 2
+# jfn DisposalUtil__m_disposeImage_1__pO__xImage 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -97,7 +97,7 @@
   Jret
 )
 # jend
-# jfn DisposalUtil__m_disposeResource_1__pO 2
+# jfn DisposalUtil__m_disposeResource_1__pO__xResource 2
 (|2.2
   JLocals 5
   JS 4 JL 3

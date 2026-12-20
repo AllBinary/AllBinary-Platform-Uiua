@@ -63,14 +63,14 @@
   Jret
 )
 # jend
-# jfn StoreFrontOrdersHistoryStatisticsView__m_toXmlNode_1__pO 2
+# jfn StoreFrontOrdersHistoryStatisticsView__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 7
   JS 4 JL 3
   JS 5 J {{f:jm_toHashMap_0/1}} ¤ J {{f:StoreFrontOrdersHistoryStatisticsView__uget_storeFrontOrdersHistoryStatisticsInterface/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JS 6 J {{f:ModDomHelper__s_createNameValueNodes_3__hOSO/3}} JAL 5 ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:StoreFrontOrdersHistoryStatisticsData__s_getInstance_0/0}} []) ¤ JL 4
+    JS 6 J {{f:ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap/3}} JAL 5 ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:StoreFrontOrdersHistoryStatisticsData__s_getInstance_0/0}} []) ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|

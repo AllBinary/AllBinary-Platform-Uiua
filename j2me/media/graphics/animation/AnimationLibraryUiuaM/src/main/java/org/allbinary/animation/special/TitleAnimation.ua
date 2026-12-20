@@ -154,7 +154,7 @@
   Jret
 )
 # jend
-# jfn TitleAnimation__m_setSequence_1__pA 2
+# jfn TitleAnimation__m_setSequence_1__pA__xintA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -269,7 +269,7 @@
   Jret
 )
 # jend
-# jfn TitleAnimation__m_paintFrameXY_4__pOIII 5
+# jfn TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -279,7 +279,7 @@
   ◌ J {{f:jm_setFrame_1__hI/2}} JAL 8 ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_paintXY_3__hOII/4}} JAL 10 JAL 9 JAL 7 ¤ JL 2
+    ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} JAL 10 JAL 9 JAL 7 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -288,7 +288,7 @@
   Jret
 )
 # jend
-# jfn TitleAnimation__m_paintXY_3__pOII 4
+# jfn TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 14
   JS 6 JL 3
@@ -327,7 +327,7 @@
         ) ≠ ⊙(J {{f:TitleAnimation__uget_CLEAR_COLOR/1}} ¤ JL 2) J {{f:jr_aget/2}} JAL 12 ¤ J {{f:TitleAnimation__uget_basicColorArray/1}} ¤ JL 2
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_paintXY_3__hOII/4}} JAL 11 JAL 10 JAL 6 ¤ J {{f:jr_aget/2}} JAL 12 ¤ J {{f:TitleAnimation__uget_animationInterfaceArray/1}} ¤ JL 2
+        ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} JAL 11 JAL 10 JAL 6 ¤ J {{f:jr_aget/2}} JAL 12 ¤ J {{f:TitleAnimation__uget_animationInterfaceArray/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

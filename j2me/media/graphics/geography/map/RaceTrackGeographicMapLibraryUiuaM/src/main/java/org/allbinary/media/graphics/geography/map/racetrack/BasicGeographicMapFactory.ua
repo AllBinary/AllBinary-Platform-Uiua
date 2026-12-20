@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn BasicGeographicMapFactory__m_getInstance_5__pOOOOO 6
+# jfn BasicGeographicMapFactory__m_getInstance_5__pOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory 6
 (|2.2
   JLocals 13
   JS 8 JL 3
@@ -67,7 +67,7 @@
   JS 10 JL 5
   JS 11 JL 6
   JS 12 JL 7
-  JR J {{f:BasicGeographicMap__new_9/9}} JAL 12 ⊂⊙(J {{f:GeographicMapCellPositionBaseFactory__new_0/0}} []) JAL 11 ⊂⊙(J {{f:jgetf_CLEAR_COLOR/1}} ¤ J {{f:BasicColorFactory__s_getInstance_0/0}} []) ⊂⊙(J {{f:jgetf_CLEAR_COLOR/1}} ¤ J {{f:BasicColorFactory__s_getInstance_0/0}} []) ⊂⊙(J {{f:jm_getMiniInstance_1__hO/2}} JAL 9 ¤ JL 10) ⊂⊙(J {{f:jm_getCellTypeIdToGeographicMapCellTypeArray_0/1}} ¤ JL 9) ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 8) ¤ J {{f:jm_getAt_1__hI/2}} ⊂⊙(Ji + 1 Ji + 100 J {{f:jm_intValue_0/1}} ¤ J {{f:jm_getId_0/1}} ¤ JL 8) ¤ J {{f:SmallIntegerSingletonFactory__s_getInstance_0/0}} []
+  JR J {{f:BasicGeographicMap__new_9/9}} JAL 12 ⊂⊙(J {{f:GeographicMapCellPositionBaseFactory__new_0/0}} []) JAL 11 ⊂⊙(J {{f:jgetf_CLEAR_COLOR/1}} ¤ J {{f:BasicColorFactory__s_getInstance_0/0}} []) ⊂⊙(J {{f:jgetf_CLEAR_COLOR/1}} ¤ J {{f:BasicColorFactory__s_getInstance_0/0}} []) ⊂⊙(J {{f:jm_getMiniInstance_1__hO__xRaceTrackData/2}} JAL 9 ¤ JL 10) ⊂⊙(J {{f:jm_getCellTypeIdToGeographicMapCellTypeArray_0/1}} ¤ JL 9) ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 8) ¤ J {{f:jm_getAt_1__hI/2}} ⊂⊙(Ji + 1 Ji + 100 J {{f:jm_intValue_0/1}} ¤ J {{f:jm_getId_0/1}} ¤ JL 8) ¤ J {{f:SmallIntegerSingletonFactory__s_getInstance_0/0}} []
   ⨬(Jkeep|
     JR 0
   ) JZ

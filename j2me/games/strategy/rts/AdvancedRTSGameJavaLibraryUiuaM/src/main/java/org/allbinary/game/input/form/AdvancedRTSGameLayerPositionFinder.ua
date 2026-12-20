@@ -90,17 +90,17 @@
   Jret
 )
 # jend
-# jfn AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO 2
+# jfn AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  JS 5 J {{f:jm_getLayerInterface_1__hO/2}} JAL 4 ¤ J {{f:DropCellPositionHistory__s_getInstance_0/0}} []
+  JS 5 J {{f:jm_getLayerInterface_1__hO__xGeographicMapCellPosition/2}} JAL 4 ¤ J {{f:DropCellPositionHistory__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
     ⨬(
       Jkeep
     |
-      JS 5 J {{f:jm_getLayerInterface_1__hO/2}} JAL 4 ¤ J {{f:WaypointCellPositionHistory__s_getInstance_0/0}} []
+      JS 5 J {{f:jm_getLayerInterface_1__hO__xGeographicMapCellPosition/2}} JAL 4 ¤ J {{f:WaypointCellPositionHistory__s_getInstance_0/0}} []
       JX
     ) ˜= ⊙(J {{f:AllBinaryLayer__sget_NULL_ALLBINARY_LAYER/0}} []) JL 5
   ) JZ

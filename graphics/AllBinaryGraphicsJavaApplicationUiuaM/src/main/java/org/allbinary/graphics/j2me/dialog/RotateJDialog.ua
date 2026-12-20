@@ -125,7 +125,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:RotateJDialog_1__new_1/1}} ¤ JL 2) ¤ J {{f:RotateJDialog__uget_jButton1/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:RotateJDialog_1__new_1/1}} ¤ JL 2) ¤ J {{f:RotateJDialog__uget_jButton1/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -133,15 +133,15 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} JAL 3 ¤ J {{f:RotateJDialog__uget_jPanel1/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGroupLayout/2}} JAL 3 ¤ J {{f:RotateJDialog__uget_jPanel1/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_2__hII/3}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂62 ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:RotateJDialog__uget_jButton1/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂62 ˜⊂62 ˜⊂62 ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
+    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_2__hII/3}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂62 ¤ J {{f:jm_addComponent_1__hO__xJButton/2}} ⊂⊙(J {{f:RotateJDialog__uget_jButton1/1}} ¤ JL 2) ¤ J {{f:jm_addGap_3__hIII/4}} ˜⊂62 ˜⊂62 ˜⊂62 ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:RotateJDialog__uget_jButton1/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
+    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJButton/2}} ⊂⊙(J {{f:RotateJDialog__uget_jButton1/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|
@@ -149,15 +149,15 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} JAL 4 ¤ J {{f:RotateJDialog__u_getContentPane_0/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGroupLayout/2}} JAL 4 ¤ J {{f:RotateJDialog__u_getContentPane_0/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_5__hOUUUI/6}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ⊂⊙(J {{f:RotateJDialog__uget_jPanel1/1}} ¤ JL 2) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_5__hOUUIU/6}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ˜⊂31 ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ⊂⊙(J {{f:RotateJDialog__uget_angleIncrementJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_5__hOUUII/6}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂31 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ⊂⊙(J {{f:RotateJDialog__uget_totalRotationJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_UNRELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:RotateJDialog__uget_jLabel2/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:RotateJDialog__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 4) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ JL 4
+    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_5__hOUUUI/6}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ⊂⊙(J {{f:RotateJDialog__uget_jPanel1/1}} ¤ JL 2) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_5__hOUUIU/6}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ˜⊂31 ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ⊂⊙(J {{f:RotateJDialog__uget_angleIncrementJTextField/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_5__hOUUII/6}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂31 ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ⊂⊙(J {{f:RotateJDialog__uget_totalRotationJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_UNRELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:RotateJDialog__uget_jLabel2/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:RotateJDialog__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 4) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:RotateJDialog__uget_jPanel1/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_3__hUII/4}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂16 ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:RotateJDialog__uget_jLabel2/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:RotateJDialog__uget_totalRotationJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:RotateJDialog__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:RotateJDialog__uget_angleIncrementJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 4) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ JL 4
+    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:RotateJDialog__uget_jPanel1/1}} ¤ JL 2) ¤ J {{f:jm_addPreferredGap_3__hUII/4}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂16 ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:RotateJDialog__uget_jLabel2/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:RotateJDialog__uget_totalRotationJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:LayoutStyle__sget_ComponentPlacement/0}} []) ¤ J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:RotateJDialog__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_addComponent_4__hOUUU/5}} ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_DEFAULT_SIZE/0}} []) ⊂⊙(J {{f:GroupLayout__sget_PREFERRED_SIZE/0}} []) ⊂⊙(J {{f:RotateJDialog__uget_angleIncrementJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 4) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 4) ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
@@ -170,7 +170,7 @@
   Jret
 )
 # jend
-# jfn RotateJDialog__m_jButton1ActionPerformed_1__pO 2
+# jfn RotateJDialog__m_jButton1ActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -221,7 +221,7 @@
   JLocals 4
   ◌ J {{f:RotateJDialog__clinit/0}} []
   JS 3 JL 2
-  ◌ J {{f:EventQueue__s_invokeLater_1__hO/1}} ¤ J {{f:RotateJDialog_2__new_1/1}} ¤ 0
+  ◌ J {{f:EventQueue__s_invokeLater_1__hO__xARunnable/1}} ¤ J {{f:RotateJDialog_2__new_1/1}} ¤ 0
   JX
   ⨬(Jkeep|
     JR 0
@@ -263,11 +263,11 @@
   Jret
 )
 # jend
-# jfn RotateJDialog_1__m_actionPerformed_1__pO 2
+# jfn RotateJDialog_1__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:RotateJDialog_1__u_jButton1ActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:RotateJDialog_1__u_jButton1ActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -315,7 +315,7 @@
   JS 3 J {{f:RotateJDialog__new_2/2}} ˜⊂1 ¤ J {{f:JFrame__new_0/0}} []
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_addWindowListener_1__hO/2}} ⊂⊙(J {{f:RotateJDialog_3__new_1/1}} ¤ JL 2) ¤ JL 3
+    ◌ J {{f:jm_addWindowListener_1__hO__xWindowAdapter/2}} ⊂⊙(J {{f:RotateJDialog_3__new_1/1}} ¤ JL 2) ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|
@@ -362,7 +362,7 @@
   Jret
 )
 # jend
-# jfn RotateJDialog_3__m_windowClosing_1__pO 2
+# jfn RotateJDialog_3__m_windowClosing_1__pO__xAwtWindowEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3

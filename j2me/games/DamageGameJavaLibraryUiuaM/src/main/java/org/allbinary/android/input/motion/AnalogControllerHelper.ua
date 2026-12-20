@@ -83,7 +83,7 @@
   Jret
 )
 # jend
-# jfn AnalogControllerHelper__m_right_2__pOI 3
+# jfn AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -101,7 +101,7 @@
   Jret
 )
 # jend
-# jfn AnalogControllerHelper__m_left_2__pOI 3
+# jfn AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -119,7 +119,7 @@
   Jret
 )
 # jend
-# jfn AnalogControllerHelper__m_up_2__pOI 3
+# jfn AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -137,7 +137,7 @@
   Jret
 )
 # jend
-# jfn AnalogControllerHelper__m_down_2__pOI 3
+# jfn AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3

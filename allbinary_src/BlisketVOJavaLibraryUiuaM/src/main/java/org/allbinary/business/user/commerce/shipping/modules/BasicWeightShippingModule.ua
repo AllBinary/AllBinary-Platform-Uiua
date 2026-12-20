@@ -73,7 +73,7 @@
   Jret
 )
 # jend
-# jfn BasicWeightShippingModule__m_getCost_1__pO 2
+# jfn BasicWeightShippingModule__m_getCost_1__pO__xOrderInterface 2
 (|2.2
   JLocals 7
   JS 4 JL 3

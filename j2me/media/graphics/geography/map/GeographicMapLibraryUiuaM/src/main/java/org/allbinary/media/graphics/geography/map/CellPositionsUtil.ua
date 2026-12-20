@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn CellPositionsUtil__m_getAll_5__pOOIIO 6
+# jfn CellPositionsUtil__m_getAll_5__pOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList 6
 (|2.2
   JLocals 21
   JS 8 JL 3
@@ -142,7 +142,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_add_1__hO/2}} JAL 20 ¤ JL 12
+            ◌ J {{f:jm_add_1__hO__xGeographicMapCellPosition/2}} JAL 20 ¤ JL 12
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         | JZ
@@ -164,7 +164,7 @@
   Jret
 )
 # jend
-# jfn CellPositionsUtil__m_getAllSurrounding_3__pOOO 4
+# jfn CellPositionsUtil__m_getAllSurrounding_3__pOOO__xBasicGeographicMap_BasicArrayList_BasicArrayList 4
 (|2.2
   JLocals 16
   JS 6 JL 3
@@ -202,9 +202,9 @@
             ⨬(
               Jkeep
             |
-              ◌ J {{f:jm_add_1__hO/2}} JAL 15 ¤ JL 8
+              ◌ J {{f:jm_add_1__hO__xGeographicMapCellPosition/2}} JAL 15 ¤ JL 8
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
-            ) ⨬(Jno|˜=0 J {{f:jm_contains_1__hO/2}} JAL 15 ¤ JL 7) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 15 ¤ JL 8
+            ) ⨬(Jno|˜=0 J {{f:jm_contains_1__hO__xGeographicMapCellPosition/2}} JAL 15 ¤ JL 7) ˜=0 J {{f:jm_contains_1__hO__xGeographicMapCellPosition/2}} JAL 15 ¤ JL 8
           ) JZ
         | JZ
         )
@@ -225,7 +225,7 @@
   Jret
 )
 # jend
-# jfn CellPositionsUtil__m_getAllSurroundingAt_3__pOOO 4
+# jfn CellPositionsUtil__m_getAllSurroundingAt_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_BasicArrayList 4
 (|2.2
   JLocals 16
   JS 6 JL 3
@@ -265,7 +265,7 @@
           JS 15 J {{f:jm_getAt_2__hII/3}} JAL 11 JAL 12 ¤ JL 9
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
-            ◌ J {{f:jm_add_1__hO/2}} JAL 15 ¤ JL 8
+            ◌ J {{f:jm_add_1__hO__xGeographicMapCellPosition/2}} JAL 15 ¤ JL 8
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
         ) ≠0 J {{f:jm_isOnTileLayer_2__hII/3}} JAL 11 JAL 12 ¤ JL 10

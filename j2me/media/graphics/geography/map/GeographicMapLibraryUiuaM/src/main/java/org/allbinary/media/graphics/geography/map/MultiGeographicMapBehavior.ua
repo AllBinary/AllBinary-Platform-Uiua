@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO 4
+# jfn MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition 4
 (|2.2
   JLocals 13
   JS 6 JL 3
@@ -73,7 +73,7 @@
     JS 12 0
     ⨬(Jkeep|JBK) ¬ ≥ 0 JPreDecI 11
     ⨬(Jkeep|
-      JS 10 J {{f:jm_getCellTypeAt_1__hO/2}} JAL 8 ¤ J {{f:jr_aget/2}} JAL 11 ¤ JL 6
+      JS 10 J {{f:jm_getCellTypeAt_1__hO__xGeographicMapCellPosition/2}} JAL 8 ¤ J {{f:jr_aget/2}} JAL 11 ¤ JL 6
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

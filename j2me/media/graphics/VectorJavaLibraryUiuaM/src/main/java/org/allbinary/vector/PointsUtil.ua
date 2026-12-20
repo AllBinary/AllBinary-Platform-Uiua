@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn PointsUtil__m_adjustXY_3__pAII 4
+# jfn PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int 4
 (|2.2
   JLocals 16
   JS 6 JL 3
@@ -156,19 +156,19 @@
   Jret
 )
 # jend
-# jfn PointsUtil__m_adjust_2__pAI 3
+# jfn PointsUtil__m_adjust_2__pAI__xintAA_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  JR J {{f:jm_adjust_3__hAII/4}} JAL 6 JAL 6 JAL 5 ¤ JL 2
+  JR J {{f:jm_adjust_3__hAII__xintAA_int_int/4}} JAL 6 JAL 6 JAL 5 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn PointsUtil__m_adjust_3__pAII 4
+# jfn PointsUtil__m_adjust_3__pAII__xintAA_int_int 4
 (|2.2
   JLocals 12
   JS 6 JL 3

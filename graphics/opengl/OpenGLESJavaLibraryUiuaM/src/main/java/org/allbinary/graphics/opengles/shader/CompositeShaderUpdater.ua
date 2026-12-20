@@ -115,7 +115,7 @@
   Jret
 )
 # jend
-# jfn CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI 4
+# jfn CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -125,7 +125,7 @@
   Jret
 )
 # jend
-# jfn CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO 2
+# jfn CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10 2
 (|2.2
   JLocals 5
   JS 4 JL 3

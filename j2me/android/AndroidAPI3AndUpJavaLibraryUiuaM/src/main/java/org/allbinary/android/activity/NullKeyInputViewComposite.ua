@@ -78,7 +78,7 @@
   Jret
 )
 # jend
-# jfn NullKeyInputViewComposite__m_setKeyInputView_1__pO 2
+# jfn NullKeyInputViewComposite__m_setKeyInputView_1__pO__xView 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -108,7 +108,7 @@
   Jret
 )
 # jend
-# jfn NullKeyInputViewComposite__m_runOnUiThread_1__pO 2
+# jfn NullKeyInputViewComposite__m_runOnUiThread_1__pO__xRunnable 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -75,7 +75,7 @@
   Jret
 )
 # jend
-# jfn OpenGLGLUUtils__m_makeByteBuffer_2__pOZ 3
+# jfn OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -88,7 +88,7 @@
   Jret
 )
 # jend
-# jfn OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ 9
+# jfn OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean 9
 (|2.2
   JLocals 19
   JS 11 JL 3
@@ -107,7 +107,7 @@
   Jret
 )
 # jend
-# jfn OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ 9
+# jfn OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean 9
 (|2.2
   JLocals 19
   JS 11 JL 3

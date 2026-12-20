@@ -53,7 +53,7 @@
     ◌ J {{f:AllBinaryJ2METiledLayer__initFields/1}} ¤ JL 2
     ◌ J {{f:AllBinaryJ2METiledLayer__uset_tiledLayerP/2}} JAL 8 ¤ JL 2
     ◌ J {{f:AllBinaryJ2METiledLayer__uset_debugColor/2}} JAL 10 ¤ JL 2
-    ◌ J {{f:jm_setCells_1__hA/2}} JAL 9 ¤ JL 2
+    ◌ J {{f:jm_setCells_1__hA__xintAA/2}} JAL 9 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -75,11 +75,11 @@
   Jret
 )
 # jend
-# jfn AllBinaryJ2METiledLayer__m_paint_1__pO 2
+# jfn AllBinaryJ2METiledLayer__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:AllBinaryJ2METiledLayer__uget_tiledLayerP/1}} ¤ JL 2
+  ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:AllBinaryJ2METiledLayer__uget_tiledLayerP/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -87,7 +87,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryJ2METiledLayer__m_paintDebug_1__pO 2
+# jfn AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics 2
 (|2.2
   JLocals 22
   JS 4 JL 3
@@ -198,7 +198,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setFont_1__hO/2}} JAL 5 ¤ JL 4
+    ◌ J {{f:jm_setFont_1__hO__xFont/2}} JAL 5 ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|

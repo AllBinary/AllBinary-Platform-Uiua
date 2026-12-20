@@ -69,11 +69,11 @@
   Jret
 )
 # jend
-# jfn WaypointInfoHudPaintable__m_updateMeasurement_1__pO 2
+# jfn WaypointInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  ◌ J {{f:SelectionHudPaintable__m_updateMeasurement_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 5 J {{f:jm_getFont_0/1}} ¤ JL 4
@@ -109,7 +109,7 @@
   Jret
 )
 # jend
-# jfn WaypointInfoHudPaintable__m_setRtsLayer_1__pO 2
+# jfn WaypointInfoHudPaintable__m_setRtsLayer_1__pO__xRTSLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -128,14 +128,14 @@
   Jret
 )
 # jend
-# jfn WaypointInfoHudPaintable__m_paint_1__pO 2
+# jfn WaypointInfoHudPaintable__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:SelectionHudPaintable__m_paint_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:SelectionHudPaintable__m_paint_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_2__hOI/3}} ⊂⊙(J {{f:WaypointInfoHudPaintable__uget_textLine2Y/1}} ¤ JL 2) JAL 4 ¤ J {{f:WaypointInfoHudPaintable__uget_keyvalueDrawString/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_2__hOI__xGraphics_int/3}} ⊂⊙(J {{f:WaypointInfoHudPaintable__uget_textLine2Y/1}} ¤ JL 2) JAL 4 ¤ J {{f:WaypointInfoHudPaintable__uget_keyvalueDrawString/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

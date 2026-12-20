@@ -69,7 +69,7 @@
 # jfn UserView__m_addDomNodeInterfaces_0 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:jm_addDomNodeInterface_1__hO/2}} ⊂⊙(J {{f:UserDomNode__new_1/1}} ¤ J {{f:UserView__uget_user/1}} ¤ JL 2) ¤ JL 2
+  ◌ J {{f:jm_addDomNodeInterface_1__hO__xDomNodeInterface/2}} ⊂⊙(J {{f:UserDomNode__new_1/1}} ¤ J {{f:UserView__uget_user/1}} ¤ JL 2) ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

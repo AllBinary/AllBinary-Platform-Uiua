@@ -160,7 +160,7 @@
   Jret
 )
 # jend
-# jfn GameKeyEventFactory__m_getInstanceForKey_2__pOI 3
+# jfn GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -176,7 +176,7 @@
   Jret
 )
 # jend
-# jfn GameKeyEventFactory__m_getInstanceForInput_2__pOO 3
+# jfn GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input 3
 (|2.2
   JLocals 8
   JS 5 JL 3

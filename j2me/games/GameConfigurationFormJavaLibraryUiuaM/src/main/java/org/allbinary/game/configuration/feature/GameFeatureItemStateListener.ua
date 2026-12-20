@@ -130,16 +130,16 @@
   ⨬(
     Jkeep
   |
-    ◌ J {{f:jm_add_1__hO/2}} JAL 3 ¤ J {{f:GameFeatureItemStateListener__sget_toggleList/0}} []
+    ◌ J {{f:jm_add_1__hO__xGameFeature/2}} JAL 3 ¤ J {{f:GameFeatureItemStateListener__sget_toggleList/0}} []
     JX
-  ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 3 ¤ J {{f:GameFeatureItemStateListener__sget_toggleList/0}} []
+  ) ˜=0 J {{f:jm_contains_1__hO__xGameFeature/2}} JAL 3 ¤ J {{f:GameFeatureItemStateListener__sget_toggleList/0}} []
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn GameFeatureItemStateListener__m_itemStateChanged_1__pO 2
+# jfn GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -159,10 +159,10 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
             ⨬(
-              ◌ J {{f:jm_updateMultiple_1__hO/2}} JAL 4 ¤ JL 6
+              ◌ J {{f:jm_updateMultiple_1__hO__xChoiceGroup/2}} JAL 4 ¤ JL 6
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             |
-              ◌ J {{f:jm_updateExclusiveForChoiceGroup_1__hO/2}} JAL 4 ¤ JL 6
+              ◌ J {{f:jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup/2}} JAL 4 ¤ JL 6
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) ≠0 J {{f:jm_isExclusive_1__hS/2}} JAL 5 ¤ JL 6
           ) JZ

@@ -79,7 +79,7 @@
   Jret
 )
 # jend
-# jfn FakeLayerManager__m_setGeographicMapInterface_1__pA 2
+# jfn FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA 2
 (|2.2
   JLocals 5
   JS 4 JL 3

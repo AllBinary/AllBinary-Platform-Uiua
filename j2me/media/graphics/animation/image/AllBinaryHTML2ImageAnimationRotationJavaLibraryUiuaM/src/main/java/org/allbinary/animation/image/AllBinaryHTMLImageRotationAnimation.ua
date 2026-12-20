@@ -74,7 +74,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createImage_1__hO/2}} JAL 9 ¤ J {{f:ImageCopyUtil__s_getInstance_0/0}} []) ˜⊂1 ¤ J {{f:AllBinaryHTMLImageRotationAnimation__uget_twoImages/1}} ¤ JL 2
+    ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createImage_1__hO__xImage/2}} JAL 9 ¤ J {{f:ImageCopyUtil__s_getInstance_0/0}} []) ˜⊂1 ¤ J {{f:AllBinaryHTMLImageRotationAnimation__uget_twoImages/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -104,7 +104,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO 2
+# jfn AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO__xImage 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -120,7 +120,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 9 J {{f:jm_get_1__hO/2}} JAL 6 ¤ JL 8
+    JS 9 J {{f:jm_get_1__hO__xHtmlImage/2}} JAL 6 ¤ JL 8
     JX
   ) JZ
   ⨬(Jkeep|
@@ -136,13 +136,13 @@
   Jret
 )
 # jend
-# jfn AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO 2
+# jfn AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 0
   ⨬(Jkeep|JS 5 1) ⨬(≠ ⊙(J {{f:jm_intValue_0/1}} ¤ JL 4) J {{f:jm_intValue_0/1}} ¤ J {{f:jm_getBasicColorP_0/1}} ¤ JL 2|Jyes) ˜= 0 J {{f:jm_getBasicColorP_0/1}} ¤ JL 2
-  ◌ J {{f:ImageBaseRotationAnimation__m_setBasicColorP_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(
@@ -277,7 +277,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryHTMLImageRotationAnimation__m_paintXY_3__pOII 4
+# jfn AllBinaryHTMLImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3

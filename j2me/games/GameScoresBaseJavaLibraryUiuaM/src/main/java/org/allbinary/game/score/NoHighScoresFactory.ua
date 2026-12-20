@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn NoHighScoresFactory__m_fetchHighScores_2__pOO 3
+# jfn NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener 3
 (|2.2
   JLocals 7
   JS 5 JL 3

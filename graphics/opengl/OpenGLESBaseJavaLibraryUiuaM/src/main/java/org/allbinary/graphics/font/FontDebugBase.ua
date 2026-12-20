@@ -80,7 +80,7 @@
   Jret
 )
 # jend
-# jfn FontDebugBase__m_debugMetrics_4__pODOO 5
+# jfn FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -91,7 +91,7 @@
   Jret
 )
 # jend
-# jfn FontDebugBase__m_debugDpi_2__pIO 3
+# jfn FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -100,7 +100,7 @@
   Jret
 )
 # jend
-# jfn FontDebugBase__m_debugDimension_4__pODIO 5
+# jfn FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker 5
 (|2.2
   JLocals 11
   JS 7 JL 3

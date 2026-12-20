@@ -75,7 +75,7 @@
   Jret
 )
 # jend
-# jfn MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO 2
+# jfn MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -94,7 +94,7 @@
   Jret
 )
 # jend
-# jfn MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO 2
+# jfn MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -103,7 +103,7 @@
   Jret
 )
 # jend
-# jfn MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO 2
+# jfn MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 8
   JS 4 JL 3

@@ -130,7 +130,7 @@
         JS 8 J {{f:jm_get_1__hI/2}} ˜⊂0 ¤ JL 7
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
-          JS 9 J {{f:jm_getPaymentGatewayInterface_2__hSO/3}} JAL 8 ⊂⊙(J {{f:jm_getStoreName_0/1}} ¤ J {{f:OrderHelper__uget_weblisketSession/1}} ¤ JL 2) ¤ JL 6
+          JS 9 J {{f:jm_getPaymentGatewayInterface_2__hSO__xString_BasicPaymentType/3}} JAL 8 ⊂⊙(J {{f:jm_getStoreName_0/1}} ¤ J {{f:OrderHelper__uget_weblisketSession/1}} ¤ JL 2) ¤ JL 6
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -270,7 +270,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 4 J {{f:jm_process_2__hSO/3}} JAL 3 ⊂⊙(J {{f:jm_getUserName_0/1}} ¤ J {{f:OrderHelper__uget_weblisketSession/1}} ¤ JL 2) ¤ J {{f:OrderProcessorUtil__s_getInstance_0/0}} []
+      JS 4 J {{f:jm_process_2__hSO__xString_Order/3}} JAL 3 ⊂⊙(J {{f:jm_getUserName_0/1}} ¤ J {{f:OrderHelper__uget_weblisketSession/1}} ¤ JL 2) ¤ J {{f:OrderProcessorUtil__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

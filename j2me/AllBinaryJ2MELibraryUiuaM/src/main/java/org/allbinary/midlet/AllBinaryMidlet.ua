@@ -131,7 +131,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryMidlet__m_setDisplay_1__pO 2
+# jfn AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -144,7 +144,7 @@
       JS 5 J {{f:jm_getTitle_0/1}} ¤ JL 4
       JX
       ⨬(Jkeep|
-        ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:AllBinaryMidlet__uget_SET_DISPLAY/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 4 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:AllBinaryMidlet__uget__DISPLAY_/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} JAL 5 ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:AllBinaryMidlet__uget_SETTING_/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:AllBinaryMidlet__uget_logUtil/1}} ¤ JL 2
+        ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:AllBinaryMidlet__uget_SET_DISPLAY/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xDisplayable/2}} JAL 4 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:AllBinaryMidlet__uget__DISPLAY_/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} JAL 5 ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:AllBinaryMidlet__uget_SETTING_/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:AllBinaryMidlet__uget_logUtil/1}} ¤ JL 2
         JX
       ) JZ
     ) ≠ ⊙(J {{f:NullCanvas__sget_NULL_CANVAS/0}} []) JL 4
@@ -154,7 +154,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setCurrent_1__hO/2}} JAL 4 ¤ JL 6
+    ◌ J {{f:jm_setCurrent_1__hO__xDisplayable/2}} JAL 4 ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
@@ -272,11 +272,11 @@
   Jret
 )
 # jend
-# jfn AllBinaryMidlet__m_setStartStateHashtable_1__pO 2
+# jfn AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_f66077772872247b}} JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 4 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_START_LABEL/1}} ¤ J {{f:CommonLabels__s_getInstance_0/0}} []) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:AllBinaryMidlet__uget_logUtil/1}} ¤ JL 2
+  ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_f66077772872247b}} JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xABHashtable/2}} JAL 4 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_START_LABEL/1}} ¤ J {{f:CommonLabels__s_getInstance_0/0}} []) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:AllBinaryMidlet__uget_logUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:AllBinaryMidlet__uset_hashtable/2}} JAL 4 ¤ JL 2
@@ -313,7 +313,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryMidlet__m_commandAction_2__pOO 3
+# jfn AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable 3
 (|2.2
   JLocals 7
   JS 5 JL 3

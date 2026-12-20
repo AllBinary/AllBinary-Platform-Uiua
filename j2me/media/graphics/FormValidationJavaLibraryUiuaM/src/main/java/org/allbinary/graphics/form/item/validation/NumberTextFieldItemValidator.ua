@@ -69,7 +69,7 @@
   Jret
 )
 # jend
-# jfn NumberTextFieldItemValidator__m_isNumberValid_1__pO 2
+# jfn NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -80,7 +80,7 @@
   Jret
 )
 # jend
-# jfn NumberTextFieldItemValidator__m_toNumberVector_1__pO 2
+# jfn NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3

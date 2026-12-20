@@ -70,7 +70,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellPositionEventUtil__m_update_1__pO 2
+# jfn GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -86,7 +86,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellPositionEventUtil__m_remove_1__pO 2
+# jfn GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking 2
 (|2.2
   JLocals 5
   JS 4 JL 3

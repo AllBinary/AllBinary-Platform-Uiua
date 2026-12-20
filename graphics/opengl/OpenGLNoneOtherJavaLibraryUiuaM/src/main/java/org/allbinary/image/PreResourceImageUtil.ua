@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn PreResourceImageUtil__m_encapsulate_1__pO 2
+# jfn PreResourceImageUtil__m_encapsulate_1__pO__xImage 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -100,7 +100,7 @@
   Jret
 )
 # jend
-# jfn PreResourceImageUtil__m_updateGL_2__pOO 3
+# jfn PreResourceImageUtil__m_updateGL_2__pOO__xGL_Image 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -109,7 +109,7 @@
   Jret
 )
 # jend
-# jfn PreResourceImageUtil__m_update_2__pOO 3
+# jfn PreResourceImageUtil__m_update_2__pOO__xGraphics_Image 3
 (|2.2
   JLocals 7
   JS 5 JL 3

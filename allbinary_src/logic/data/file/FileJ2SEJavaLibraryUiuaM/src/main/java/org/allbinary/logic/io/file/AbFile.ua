@@ -375,11 +375,11 @@
   Jret
 )
 # jend
-# jfn AbFile__m_listWithFilter_1__pO 2
+# jfn AbFile__m_listWithFilter_1__pO__xFilenameFilter 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_list_1__hO/2}} JAL 4 ¤ J {{f:AbFile__uget_file/1}} ¤ JL 2
+  JR J {{f:jm_list_1__hO__xFilenameFilter/2}} JAL 4 ¤ J {{f:AbFile__uget_file/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -396,22 +396,22 @@
   Jret
 )
 # jend
-# jfn AbFile__m_listFilesFileNameFilter_1__pO 2
+# jfn AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_listFiles_1__hO/2}} JAL 4 ¤ J {{f:AbFile__uget_file/1}} ¤ JL 2
+  JR J {{f:jm_listFiles_1__hO__xFilenameFilter/2}} JAL 4 ¤ J {{f:AbFile__uget_file/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn AbFile__m_listFilesFileFilter_1__pO 2
+# jfn AbFile__m_listFilesFileFilter_1__pO__xFileFilter 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_listFiles_1__hO/2}} JAL 4 ¤ J {{f:AbFile__uget_file/1}} ¤ JL 2
+  JR J {{f:jm_listFiles_1__hO__xFileFilter/2}} JAL 4 ¤ J {{f:AbFile__uget_file/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -438,7 +438,7 @@
   Jret
 )
 # jend
-# jfn AbFile__m_renameTo_1__pO 2
+# jfn AbFile__m_renameTo_1__pO__xAbFile 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -579,18 +579,18 @@
   Jret
 )
 # jend
-# jfn AbFile__m_compareTo_1__pO 2
+# jfn AbFile__m_compareTo_1__pO__xFile 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_compareTo_1__hO/2}} JAL 4 ¤ J {{f:AbFile__uget_file/1}} ¤ JL 2
+  JR J {{f:jm_compareTo_1__hO__xFile/2}} JAL 4 ¤ J {{f:AbFile__uget_file/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn AbFile__m_equals_1__pO 2
+# jfn AbFile__m_equals_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3

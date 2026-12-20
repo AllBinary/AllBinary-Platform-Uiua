@@ -102,7 +102,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerUtil__m_createWeaponProperties_3__pOII 4
+# jfn RTSLayerUtil__m_createWeaponProperties_3__pOII__xWeaponProperties_int_int 4
 (|2.2
   JLocals 11
   JS 6 JL 3
@@ -124,7 +124,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerUtil__m_downgrade_1__pO 2
+# jfn RTSLayerUtil__m_downgrade_1__pO__xRTSLayer 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -165,7 +165,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerUtil__m_upgrade_1__pO 2
+# jfn RTSLayerUtil__m_upgrade_1__pO__xRTSLayer 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -217,7 +217,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerUtil__m_getWeaponPropertiesCost_1__pO 2
+# jfn RTSLayerUtil__m_getWeaponPropertiesCost_1__pO__xWeaponProperties 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -236,7 +236,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerUtil__m_getCost_1__pO 2
+# jfn RTSLayerUtil__m_getCost_1__pO__xRTSLayer 2
 (|2.2
   JLocals 12
   JS 4 JL 3
@@ -262,7 +262,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 5 Ji + ⊙(J {{f:jm_getWeaponPropertiesCost_1__hO/2}} JAL 9 ¤ JL 2) JL 5
+        JS 5 Ji + ⊙(J {{f:jm_getWeaponPropertiesCost_1__hO__xWeaponProperties/2}} JAL 9 ¤ JL 2) JL 5
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -279,7 +279,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerUtil__m_getDowngradeCost_1__pO 2
+# jfn RTSLayerUtil__m_getDowngradeCost_1__pO__xRTSLayer 2
 (|2.2
   JLocals 14
   JS 4 JL 3
@@ -307,11 +307,11 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 10 J {{f:jm_getWeaponPropertiesCost_1__hO/2}} ⊂⊙(J {{f:jm_createWeaponProperties_3__hOII/4}} ⊂⊙(J {{f:jm_getLevel_0/1}} ¤ JL 4) ⊂⊙(Ji - 1 J {{f:jm_getLevel_0/1}} ¤ JL 4) JAL 9 ¤ JL 2) ¤ JL 2
+        JS 10 J {{f:jm_getWeaponPropertiesCost_1__hO/2}} ⊂⊙(J {{f:jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int/4}} ⊂⊙(J {{f:jm_getLevel_0/1}} ¤ JL 4) ⊂⊙(Ji - 1 J {{f:jm_getLevel_0/1}} ¤ JL 4) JAL 9 ¤ JL 2) ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 11 J {{f:jm_getWeaponPropertiesCost_1__hO/2}} JAL 9 ¤ JL 2
+        JS 11 J {{f:jm_getWeaponPropertiesCost_1__hO__xWeaponProperties/2}} JAL 9 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -336,7 +336,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerUtil__m_getUpgradeCost_1__pO 2
+# jfn RTSLayerUtil__m_getUpgradeCost_1__pO__xRTSLayer 2
 (|2.2
   JLocals 14
   JS 4 JL 3
@@ -364,11 +364,11 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 10 J {{f:jm_getWeaponPropertiesCost_1__hO/2}} ⊂⊙(J {{f:jm_createWeaponProperties_3__hOII/4}} ⊂⊙(J {{f:jm_getLevel_0/1}} ¤ JL 4) ⊂⊙(Ji + 1 J {{f:jm_getLevel_0/1}} ¤ JL 4) JAL 9 ¤ JL 2) ¤ JL 2
+        JS 10 J {{f:jm_getWeaponPropertiesCost_1__hO/2}} ⊂⊙(J {{f:jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int/4}} ⊂⊙(J {{f:jm_getLevel_0/1}} ¤ JL 4) ⊂⊙(Ji + 1 J {{f:jm_getLevel_0/1}} ¤ JL 4) JAL 9 ¤ JL 2) ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 11 J {{f:jm_getWeaponPropertiesCost_1__hO/2}} JAL 9 ¤ JL 2
+        JS 11 J {{f:jm_getWeaponPropertiesCost_1__hO__xWeaponProperties/2}} JAL 9 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -392,7 +392,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerUtil__m_destroyAndClear_1__pO 2
+# jfn RTSLayerUtil__m_destroyAndClear_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -425,7 +425,7 @@
   Jret
 )
 # jend
-# jfn RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO 2
+# jfn RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -436,7 +436,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setGeographicMapInterface_1__hA/2}} ⊂⊙(JrArrayOfL ¤ JL 4) ¤ JL 6
+    ◌ J {{f:jm_setGeographicMapInterface_1__hA__xBasicGeographicMapA/2}} ⊂⊙(JrArrayOfL ¤ JL 4) ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|

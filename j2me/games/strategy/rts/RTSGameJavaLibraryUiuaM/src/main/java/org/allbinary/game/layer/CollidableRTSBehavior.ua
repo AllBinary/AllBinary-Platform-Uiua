@@ -61,7 +61,7 @@
   Jret
 )
 # jend
-# jfn CollidableRTSBehavior__m_isCollision_2__pOO 3
+# jfn CollidableRTSBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
 (|2.2
   JLocals 9
   JS 5 JL 3
@@ -69,12 +69,12 @@
   JS 7 J {{f:CollisionTypeFactory__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    JS 8 J {{f:jm_getCollisionTypeWith_1__hO/2}} JAL 5 ¤ J {{f:jm_getCollidableInferface_0/1}} ¤ JL 6
+    JS 8 J {{f:jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer/2}} JAL 5 ¤ J {{f:jm_getCollidableInferface_0/1}} ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
     ⨬(
-      ⨬(⨬(JR 1|JR 0) ⨬(≤ ⊙(J {{f:jm_getX2_0/1}} ¤ JL 5) J {{f:jm_getXP_0/1}} ¤ JL 6|Jyes) ⨬(≤ ⊙(J {{f:jm_getY2_0/1}} ¤ JL 5) J {{f:jm_getYP_0/1}} ¤ JL 6|Jyes) ⨬(≥ ⊙(J {{f:jm_getYP_0/1}} ¤ JL 5) J {{f:jm_getY2_0/1}} ¤ JL 6|Jyes) ≥ ⊙(J {{f:jm_getXP_0/1}} ¤ JL 5) J {{f:jm_getX2_0/1}} ¤ JL 6|JR J {{f:CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO/3}} JAL 6 JAL 5 ¤ JL 2) ˜= ⊙(J {{f:jgetf_COLLISION/1}} ¤ JL 7) JL 8
+      ⨬(⨬(JR 1|JR 0) ⨬(≤ ⊙(J {{f:jm_getX2_0/1}} ¤ JL 5) J {{f:jm_getXP_0/1}} ¤ JL 6|Jyes) ⨬(≤ ⊙(J {{f:jm_getY2_0/1}} ¤ JL 5) J {{f:jm_getYP_0/1}} ¤ JL 6|Jyes) ⨬(≥ ⊙(J {{f:jm_getYP_0/1}} ¤ JL 5) J {{f:jm_getY2_0/1}} ¤ JL 6|Jyes) ≥ ⊙(J {{f:jm_getXP_0/1}} ¤ JL 5) J {{f:jm_getX2_0/1}} ¤ JL 6|JR J {{f:CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer/3}} JAL 6 JAL 5 ¤ JL 2) ˜= ⊙(J {{f:jgetf_COLLISION/1}} ¤ JL 7) JL 8
     |
       Jkeep
     ) ˜= ⊙(J {{f:jgetf_PICKUP/1}} ¤ JL 7) JL 8
@@ -88,7 +88,7 @@
   Jret
 )
 # jend
-# jfn CollidableRTSBehavior__m_collide_2__pOO 3
+# jfn CollidableRTSBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
 (|2.2
   JLocals 9
   JS 5 JL 3
@@ -96,16 +96,16 @@
   JS 7 J {{f:CollisionTypeFactory__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    JS 8 J {{f:jm_getCollisionTypeWith_1__hO/2}} JAL 5 ¤ J {{f:jm_getCollidableInferface_0/1}} ¤ JL 6
+    JS 8 J {{f:jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer/2}} JAL 5 ¤ J {{f:jm_getCollidableInferface_0/1}} ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
     ⨬(
       ⨬(
-        ◌ J {{f:jm_collideNone_2__hOO/3}} JAL 6 JAL 5 ¤ JL 2
+        ◌ J {{f:jm_collideNone_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer/3}} JAL 6 JAL 5 ¤ JL 2
         JX
       |
-        ◌ J {{f:CollidableDestroyableDamageableBehavior__m_collide_2__hOO/3}} JAL 6 JAL 5 ¤ JL 2
+        ◌ J {{f:CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer/3}} JAL 6 JAL 5 ¤ JL 2
         JX
       ) ˜= ⊙(J {{f:jgetf_COLLISION/1}} ¤ JL 7) JL 8
     |
@@ -118,7 +118,7 @@
   Jret
 )
 # jend
-# jfn CollidableRTSBehavior__m_collideNone_2__pOO 3
+# jfn CollidableRTSBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
 (|2.2
   JLocals 7
   JS 5 JL 3

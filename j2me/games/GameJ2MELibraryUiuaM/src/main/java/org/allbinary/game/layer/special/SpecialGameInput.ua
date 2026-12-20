@@ -101,7 +101,7 @@
   Jret
 )
 # jend
-# jfn SpecialGameInput__m_fire_2__pOO 3
+# jfn SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -110,7 +110,7 @@
   Jret
 )
 # jend
-# jfn SpecialGameInput__m_special1_2__pOO 3
+# jfn SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -119,7 +119,7 @@
   Jret
 )
 # jend
-# jfn SpecialGameInput__m_special2_2__pOO 3
+# jfn SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -128,7 +128,7 @@
   Jret
 )
 # jend
-# jfn SpecialGameInput__m_special3_2__pOO 3
+# jfn SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -137,7 +137,7 @@
   Jret
 )
 # jend
-# jfn SpecialGameInput__m_special4_2__pOO 3
+# jfn SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -146,7 +146,7 @@
   Jret
 )
 # jend
-# jfn SpecialGameInput__m_special5_2__pOO 3
+# jfn SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -155,7 +155,7 @@
   Jret
 )
 # jend
-# jfn SpecialGameInput__m_paint_1__pO 2
+# jfn SpecialGameInput__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -163,7 +163,7 @@
   Jret
 )
 # jend
-# jfn SpecialGameInput__m_paintThreed_1__pO 2
+# jfn SpecialGameInput__m_paintThreed_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3

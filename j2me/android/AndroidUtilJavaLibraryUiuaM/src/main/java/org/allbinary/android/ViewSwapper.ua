@@ -82,7 +82,7 @@
   Jret
 )
 # jend
-# jfn ViewSwapper__m_setMainViews_1__pA 2
+# jfn ViewSwapper__m_setMainViews_1__pA__xViewA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -91,7 +91,7 @@
   Jret
 )
 # jend
-# jfn ViewSwapper__m_setTopViewArray_1__pA 2
+# jfn ViewSwapper__m_setTopViewArray_1__pA__xViewA 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -46,7 +46,7 @@
   JS 14 JL 7
   JS 15 JL 8
   JS 16 JL 9
-  ◌ J {{f:BaseRaceTrackGeographicMap__init_7/8}} JAL 15 JAL 14 JAL 13 ⊂⊙(J {{f:jm_getInstance_5__hOOOOO/6}} JAL 15 JAL 13 JAL 12 JAL 11 JAL 10 ¤ J {{f:BasicGeographicMapFactory__new_0/0}} []) ⊂⊙(J {{f:jm_getInstance_2__hOO/3}} JAL 11 JAL 10 ¤ JL 12) JAL 11 JAL 10 ¤ JL 2
+  ◌ J {{f:BaseRaceTrackGeographicMap__init_7/8}} JAL 15 JAL 14 JAL 13 ⊂⊙(J {{f:jm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory/6}} JAL 15 JAL 13 JAL 12 JAL 11 JAL 10 ¤ J {{f:BasicGeographicMapFactory__new_0/0}} []) ⊂⊙(J {{f:jm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData/3}} JAL 11 JAL 10 ¤ JL 12) JAL 11 JAL 10 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:RaceTrackGeographicMap__initFields/1}} ¤ JL 2
@@ -82,7 +82,7 @@
   Jret
 )
 # jend
-# jfn RaceTrackGeographicMap__m_isValid_1__pO 2
+# jfn RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 7
   JS 4 JL 3

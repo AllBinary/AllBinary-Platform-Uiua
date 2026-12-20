@@ -90,18 +90,18 @@
   Jret
 )
 # jend
-# jfn NumberStringHud__m_updateMeasurement_1__pO 2
+# jfn NumberStringHud__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 J {{f:jm_getFont_0/1}} ¤ JL 4
   JX
   ⨬(Jkeep|
-    ◌ J {{f:NumberStringHud__uset_offset/2}} ⊂⊙(Ji + ⊙(J {{f:MyFontProcessor__s_defaultCharWidth_1__hO/1}} ¤ JL 5) J {{f:jm_stringWidth_1__hS/2}} ⊂⊙(J {{f:NumberStringHud__uget_prependString/1}} ¤ JL 2) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:NumberStringHud__uset_offset/2}} ⊂⊙(Ji + ⊙(J {{f:MyFontProcessor__s_defaultCharWidth_1__hO__xFont/1}} ¤ JL 5) J {{f:jm_stringWidth_1__hS/2}} ⊂⊙(J {{f:NumberStringHud__uget_prependString/1}} ¤ JL 2) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:BasicHud__m_updateMeasurement_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:BasicHud__m_updateMeasurement_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -162,7 +162,7 @@
   Jret
 )
 # jend
-# jfn NumberStringHud__m_paint_1__pO 2
+# jfn NumberStringHud__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -174,13 +174,13 @@
   Jret
 )
 # jend
-# jfn NumberStringHud__m_paintXY_3__pOII 4
+# jfn NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 13
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_process_1__hO/2}} JAL 6 ¤ J {{f:NumberStringHud__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 6 ¤ J {{f:NumberStringHud__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 9 J {{f:NumberStringHud__uget_PREPEND_STRING/1}} ¤ JL 2
@@ -191,11 +191,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_drawChars_6__hAIIIII/7}} ˜⊂0 JAL 8 JAL 7 JAL 10 ˜⊂0 JAL 9 ¤ JL 6
+    ◌ J {{f:jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int/7}} ˜⊂0 JAL 8 JAL 7 JAL 10 ˜⊂0 JAL 9 ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_drawChars_6__hAIIIII/7}} ˜⊂0 JAL 8 ⊂⊙(Ji ˜- ⊙(J {{f:NumberStringHud__uget_offset/1}} ¤ JL 2) JL 7) JAL 12 ˜⊂0 JAL 11 ¤ JL 6
+    ◌ J {{f:jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int/7}} ˜⊂0 JAL 8 ⊂⊙(Ji ˜- ⊙(J {{f:NumberStringHud__uget_offset/1}} ¤ JL 2) JL 7) JAL 12 ˜⊂0 JAL 11 ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
@@ -204,7 +204,7 @@
   Jret
 )
 # jend
-# jfn NumberStringHud__m_paintThreed_1__pO 2
+# jfn NumberStringHud__m_paintThreed_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -184,7 +184,7 @@
   Jret
 )
 # jend
-# jfn AbFileItem__m_write_1__pO 2
+# jfn AbFileItem__m_write_1__pO__xFile 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -196,7 +196,7 @@
   Jret
 )
 # jend
-# jfn AbFileItem__m_write_1__pO 2
+# jfn AbFileItem__m_write_1__pO__xAbFile 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -278,7 +278,7 @@
   Jret
 )
 # jend
-# jfn AbFileItem__m_setHeaders_1__pO 2
+# jfn AbFileItem__m_setHeaders_1__pO__xFileItemHeaders 2
 (|2.2
   JLocals 5
   JS 4 JL 3

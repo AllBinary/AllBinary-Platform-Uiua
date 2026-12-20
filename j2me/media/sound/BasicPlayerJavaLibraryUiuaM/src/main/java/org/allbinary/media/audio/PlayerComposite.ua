@@ -81,11 +81,11 @@
   Jret
 )
 # jend
-# jfn PlayerComposite__m_addPlayerListener_1__pO 2
+# jfn PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_addPlayerListener_1__hO/2}} JAL 4 ¤ J {{f:PlayerComposite__uget_player/1}} ¤ JL 2
+  ◌ J {{f:jm_addPlayerListener_1__hO__xPlayerListener/2}} JAL 4 ¤ J {{f:PlayerComposite__uget_player/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -93,11 +93,11 @@
   Jret
 )
 # jend
-# jfn PlayerComposite__m_removePlayerListener_1__pO 2
+# jfn PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_removePlayerListener_1__hO/2}} JAL 4 ¤ J {{f:PlayerComposite__uget_player/1}} ¤ JL 2
+  ◌ J {{f:jm_removePlayerListener_1__hO__xPlayerListener/2}} JAL 4 ¤ J {{f:PlayerComposite__uget_player/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

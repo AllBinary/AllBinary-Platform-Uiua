@@ -212,14 +212,14 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 9 J {{f:AbFile__s_createAbFile_1__hO/1}} ¤ JL 8
+      JS 9 J {{f:AbFile__s_createAbFile_1__hO__xAbPath/1}} ¤ JL 8
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
       ⨬(
         Jkeep
       |
-        ◌ J {{f:jm_backupFile_3__hOSS/4}} JAL 6 JAL 5 JAL 8 ¤ JL 2
+        ◌ J {{f:jm_backupFile_3__hOSS__xAbPath_String_String/4}} JAL 6 JAL 5 JAL 8 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
           ◌ J {{f:jm_delete_0/1}} ¤ JL 9
@@ -270,7 +270,7 @@
   Jret
 )
 # jend
-# jfn AbSqlTableUtil__m_backupFile_3__pOSS 4
+# jfn AbSqlTableUtil__m_backupFile_3__pOSS__xAbPath_String_String 4
 (|2.2
   JLocals 17
   JS 6 JL 3
@@ -337,7 +337,7 @@
       ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_SQLLOGGING/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:Directory__s_create_1__hO/1}} ¤ JL 14
+      ◌ J {{f:Directory__s_create_1__hO__xAbPath/1}} ¤ JL 14
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -349,7 +349,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_copy_2__hOO/3}} JAL 14 JAL 6 ¤ J {{f:FileUtil__s_getInstance_0/0}} []
+      ◌ J {{f:jm_copy_2__hOO__xAbPath_AbPath/3}} JAL 14 JAL 6 ¤ J {{f:FileUtil__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -440,7 +440,7 @@
   Jret
 )
 # jend
-# jfn AbSqlTableUtil__m_backupTable_1__pO 2
+# jfn AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable 2
 (|2.2
   JLocals 20
   JS 4 JL 3
@@ -462,7 +462,7 @@
             ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:AbSqlTableUtil__uget_METHOD_BACKUP_TABLE/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jr_concat/2}} JAL 8 ¤ J {{f:AbSqlTableUtil__uget_ERROR_CREATING/1}} ¤ JL 2) ¤ J {{f:AbSqlTableUtil__uget_logUtil/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_SQLLOGGING/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
-        ) ˜=0 J {{f:Directory__s_create_1__hO/1}} ¤ J {{f:AbPath__new_1/1}} ¤ JL 8
+        ) ˜=0 J {{f:Directory__s_create_1__hO__xAbPath/1}} ¤ J {{f:AbPath__new_1/1}} ¤ JL 8
       ) JZ
       ⨬(Jkeep|
         JS 9 J {{f:jm_executeSQLStatement_1__hS/2}} JAL 7 ¤ JL 4
@@ -550,7 +550,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_close_1__hO/2}} JAL 14 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
+        ◌ J {{f:jm_close_1__hO__xOutputStream/2}} JAL 14 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -589,7 +589,7 @@
   Jret
 )
 # jend
-# jfn AbSqlTableUtil__m_restoreTable_2__pOO 3
+# jfn AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion 3
 (|2.2
   JLocals 19
   JS 5 JL 3
@@ -617,7 +617,7 @@
               ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:AbSqlTableUtil__uget_METHOD_RESTORE_TABLE/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jr_concat/2}} JAL 8 ¤ J {{f:AbSqlTableUtil__uget_ERROR_CREATING/1}} ¤ JL 2) ¤ J {{f:AbSqlTableUtil__uget_logUtil/1}} ¤ JL 2
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_SQLLOGGING/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
-          ) ≠0 J {{f:Directory__s_create_1__hO/1}} ¤ J {{f:AbPath__new_1/1}} ¤ JL 8
+          ) ≠0 J {{f:Directory__s_create_1__hO__xAbPath/1}} ¤ J {{f:AbPath__new_1/1}} ¤ JL 8
         ) ˜= 0 JL 9
       ) JZ
       ⨬(Jkeep|

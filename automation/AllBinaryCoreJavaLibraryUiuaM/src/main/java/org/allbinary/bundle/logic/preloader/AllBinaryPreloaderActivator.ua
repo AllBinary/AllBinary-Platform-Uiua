@@ -117,7 +117,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryPreloaderActivator__m_start_1__pO 2
+# jfn AllBinaryPreloaderActivator__m_start_1__pO__xBundleContext 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -162,7 +162,7 @@
   JS 3 J {{f:jm_createHashtable_0/1}} ¤ J {{f:StdUtil__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    JS 4 J {{f:jm_registerService_3__hSOO/4}} JAL 3 ⊂⊙(J {{f:CryptServiceFactory__new_0/0}} []) ⊂⊙(J {{f:AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME/1}} ¤ JL 2) ¤ J {{f:AllBinaryPreloaderActivator__sget_context/0}} []
+    JS 4 J {{f:jm_registerService_3__hSOO__xString_CryptServiceFactory_ABHashtable/4}} JAL 3 ⊂⊙(J {{f:CryptServiceFactory__new_0/0}} []) ⊂⊙(J {{f:AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME/1}} ¤ JL 2) ¤ J {{f:AllBinaryPreloaderActivator__sget_context/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -187,7 +187,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryPreloaderActivator__m_stop_1__pO 2
+# jfn AllBinaryPreloaderActivator__m_stop_1__pO__xBundleContext 2
 (|2.2
   JLocals 5
   JS 4 JL 3

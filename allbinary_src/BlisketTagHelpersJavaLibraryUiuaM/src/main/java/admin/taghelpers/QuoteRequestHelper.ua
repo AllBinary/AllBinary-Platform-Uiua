@@ -118,7 +118,7 @@
     JS 3 J {{f:jm_toVector_0/1}} ¤ J {{f:QuoteRequestHelper__uget_quoteRequest/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jm_insert_1__hO/2}} JAL 3 ¤ J {{f:jm_getQuoteRequestEntityInstance_0/1}} ¤ J {{f:QuoteRequestEntityFactory__s_getInstance_0/0}} []
+      ◌ J {{f:jm_insert_1__hO__xBasicArrayList/2}} JAL 3 ¤ J {{f:jm_getQuoteRequestEntityInstance_0/1}} ¤ J {{f:QuoteRequestEntityFactory__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -173,7 +173,7 @@
     JS 3 J {{f:jm_toHashMap_0/1}} ¤ J {{f:QuoteRequestHelper__uget_quoteRequest/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jm_update_2__hSO/3}} JAL 3 ⊂⊙(J {{f:jm_getUserName_0/1}} ¤ J {{f:QuoteRequestHelper__uget_quoteRequest/1}} ¤ JL 2) ¤ J {{f:jm_getQuoteRequestEntityInstance_0/1}} ¤ J {{f:QuoteRequestEntityFactory__s_getInstance_0/0}} []
+      ◌ J {{f:jm_update_2__hSO__xString_HashMap/3}} JAL 3 ⊂⊙(J {{f:jm_getUserName_0/1}} ¤ J {{f:QuoteRequestHelper__uget_quoteRequest/1}} ¤ JL 2) ¤ J {{f:jm_getQuoteRequestEntityInstance_0/1}} ¤ J {{f:QuoteRequestEntityFactory__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

@@ -102,7 +102,7 @@
   Jret
 )
 # jend
-# jfn WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO 3
+# jfn WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -143,7 +143,7 @@
   Jret
 )
 # jend
-# jfn WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO 3
+# jfn WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -184,7 +184,7 @@
   Jret
 )
 # jend
-# jfn WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO 4
+# jfn WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList 4
 (|2.2
   JLocals 10
   JS 6 JL 3
@@ -201,7 +201,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 8 ¤ J {{f:WaypointSelectedLogHelper__uget_stringUtil/1}} ¤ JL 2) ¤ JL 9
+    ◌ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xBasicArrayList/2}} JAL 8 ¤ J {{f:WaypointSelectedLogHelper__uget_stringUtil/1}} ¤ JL 2) ¤ JL 9
     JX
   ) JZ
   ⨬(Jkeep|
@@ -214,7 +214,7 @@
   Jret
 )
 # jend
-# jfn WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS 5
+# jfn WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String 5
 (|2.2
   JLocals 12
   JS 7 JL 3
@@ -257,7 +257,7 @@
   Jret
 )
 # jend
-# jfn WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO 6
+# jfn WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList 6
 (|2.2
   JLocals 14
   JS 8 JL 3
@@ -292,7 +292,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 12 ¤ J {{f:WaypointSelectedLogHelper__uget_stringUtil/1}} ¤ JL 2) ¤ JL 13
+    ◌ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xBasicArrayList/2}} JAL 12 ¤ J {{f:WaypointSelectedLogHelper__uget_stringUtil/1}} ¤ JL 2) ¤ JL 13
     JX
   ) JZ
   ⨬(Jkeep|
@@ -305,7 +305,7 @@
   Jret
 )
 # jend
-# jfn WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO 3
+# jfn WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList 3
 (|2.2
   JLocals 9
   JS 5 JL 3
@@ -337,7 +337,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 6 ¤ J {{f:WaypointSelectedLogHelper__uget_stringUtil/1}} ¤ JL 2) ¤ JL 8
+    ◌ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xBasicArrayList/2}} JAL 6 ¤ J {{f:WaypointSelectedLogHelper__uget_stringUtil/1}} ¤ JL 2) ¤ JL 8
     JX
   ) JZ
   ⨬(Jkeep|
@@ -350,7 +350,7 @@
   Jret
 )
 # jend
-# jfn WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO 2
+# jfn WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -362,7 +362,7 @@
   Jret
 )
 # jend
-# jfn WaypointSelectedLogHelper__m_needToMove_2__pOO 3
+# jfn WaypointSelectedLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -375,7 +375,7 @@
   Jret
 )
 # jend
-# jfn WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO 2
+# jfn WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -387,7 +387,7 @@
   Jret
 )
 # jend
-# jfn WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO 4
+# jfn WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -396,7 +396,7 @@
   ⨬(
     Jkeep
   |
-    ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_0f86d03219a12bd5}} JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 8 ¤ J {{f:WaypointSelectedLogHelper__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_a61697f7b41498b8}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 6) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:WaypointSelectedLogHelper__uget_logUtil/1}} ¤ JL 2
+    ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_0f86d03219a12bd5}} JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xGeographicMapCellPosition/2}} JAL 8 ¤ J {{f:WaypointSelectedLogHelper__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_a61697f7b41498b8}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 6) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:WaypointSelectedLogHelper__uget_logUtil/1}} ¤ JL 2
     JX
   ) ˜= 0 JL 7
   ⨬(Jkeep|
@@ -405,7 +405,7 @@
   Jret
 )
 # jend
-# jfn WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO 4
+# jfn WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -414,7 +414,7 @@
   ⨬(
     Jkeep
   |
-    ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_a666d1a104af84a9}} JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 8 ¤ J {{f:WaypointSelectedLogHelper__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_ca8e8b4d2f6f9a44}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 6) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:WaypointSelectedLogHelper__uget_logUtil/1}} ¤ JL 2
+    ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_a666d1a104af84a9}} JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xGeographicMapCellPosition/2}} JAL 8 ¤ J {{f:WaypointSelectedLogHelper__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_ca8e8b4d2f6f9a44}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 6) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:WaypointSelectedLogHelper__uget_logUtil/1}} ¤ JL 2
     JX
   ) ≠ JLa 8 JL 7
   ⨬(Jkeep|

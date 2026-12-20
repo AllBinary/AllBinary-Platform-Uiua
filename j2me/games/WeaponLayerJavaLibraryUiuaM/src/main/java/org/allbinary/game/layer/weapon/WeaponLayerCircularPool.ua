@@ -60,7 +60,7 @@
   Jret
 )
 # jend
-# jfn WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO 9
+# jfn WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface 9
 (|2.2
   JLocals 20
   JS 11 JL 3
@@ -78,7 +78,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_init_5__hOIIOO/6}} JAL 18 JAL 17 JAL 16 JAL 15 JAL 11 ¤ JL 19
+    ◌ J {{f:jm_init_5__hOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface/6}} JAL 18 JAL 17 JAL 16 JAL 15 JAL 11 ¤ JL 19
     JX
   ) JZ
   ⨬(Jkeep|

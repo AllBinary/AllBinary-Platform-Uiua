@@ -99,11 +99,11 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:BasicWeaponPart__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_init_4__hOOOO/5}} JAL 12 JAL 11 JAL 10 JAL 9 ¤ JL 2
+    ◌ J {{f:jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship/5}} JAL 12 JAL 11 JAL 10 JAL 9 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setAnimationInterface_1__hO/2}} JAL 8 ¤ JL 2
+    ◌ J {{f:jm_setAnimationInterface_1__hO__xAnimation/2}} JAL 8 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -125,17 +125,17 @@
   Jret
 )
 # jend
-# jfn BasicWeaponPart__m_init_4__pOOOO 5
+# jfn BasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  ◌ J {{f:jm_setOwnerLayerInterface_1__hO/2}} JAL 7 ¤ JL 2
+  ◌ J {{f:jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer/2}} JAL 7 ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_setWeaponProperties_1__hO/2}} JAL 8 ¤ JL 2
+    ◌ J {{f:jm_setWeaponProperties_1__hO__xWeaponProperties/2}} JAL 8 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -146,7 +146,7 @@
   Jret
 )
 # jend
-# jfn BasicWeaponPart__m_process_3__pOII 4
+# jfn BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -160,7 +160,7 @@
   Jret
 )
 # jend
-# jfn BasicWeaponPart__m_processScore_5__pOIIOO 6
+# jfn BasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface 6
 (|2.2
   JLocals 13
   JS 8 JL 3
@@ -186,7 +186,7 @@
   Jret
 )
 # jend
-# jfn BasicWeaponPart__m_setOwnerLayerInterface_1__pO 2
+# jfn BasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -205,7 +205,7 @@
   Jret
 )
 # jend
-# jfn BasicWeaponPart__m_setAnimationInterface_1__pO 2
+# jfn BasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -214,7 +214,7 @@
   Jret
 )
 # jend
-# jfn BasicWeaponPart__m_paint_1__pO 2
+# jfn BasicWeaponPart__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -229,7 +229,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paintXY_3__hOII/4}} JAL 7 JAL 6 JAL 4 ¤ J {{f:BasicWeaponPart__uget_animationInterface/1}} ¤ JL 2
+    ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} JAL 7 JAL 6 JAL 4 ¤ J {{f:BasicWeaponPart__uget_animationInterface/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -238,7 +238,7 @@
   Jret
 )
 # jend
-# jfn BasicWeaponPart__m_paintThreed_1__pO 2
+# jfn BasicWeaponPart__m_paintThreed_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -256,7 +256,7 @@
   Jret
 )
 # jend
-# jfn BasicWeaponPart__m_setWeaponProperties_1__pO 2
+# jfn BasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -58,7 +58,7 @@
     ) ≠ ⊙(J {{f:NullImage__sget_NULL_IMAGE/0}} []) J {{f:AllBinaryScreenRelationalImageAnimationInterfaceFactory__uget_lastImage/1}} ¤ JL 2
   ) JZ
   ⨬(Jkeep|
-    JS 8 J {{f:jm_getScaleImage_1__hO/2}} JAL 5 ¤ J {{f:ScreenRelationalUtil__s_getInstance_0/0}} []
+    JS 8 J {{f:jm_getScaleImage_1__hO__xImage/2}} JAL 5 ¤ J {{f:ScreenRelationalUtil__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|

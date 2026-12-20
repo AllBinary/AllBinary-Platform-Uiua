@@ -69,7 +69,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:NewWorkAreaJDialog_1__new_1/1}} ¤ JL 2) ¤ JL 11
+        ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:NewWorkAreaJDialog_1__new_1/1}} ¤ JL 2) ¤ JL 11
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -77,19 +77,19 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂2 ¤ 5) ¤ J {{f:jm_getContentPane_0/1}} ¤ JL 2
+        ◌ J {{f:jm_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂2 ¤ 5) ¤ J {{f:jm_getContentPane_0/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:JLabel__new_1/1}} ¤ {{l:jls_8e61fe090df5fb3c}}) ¤ J {{f:jm_getContentPane_0/1}} ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xJLabel/2}} ⊂⊙(J {{f:JLabel__new_1/1}} ¤ {{l:jls_8e61fe090df5fb3c}}) ¤ J {{f:jm_getContentPane_0/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:JLabel__new_1/1}} ¤ {{l:jls_4fd2605ab4febfae}}) ¤ J {{f:jm_getContentPane_0/1}} ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xJLabel/2}} ⊂⊙(J {{f:JLabel__new_1/1}} ¤ {{l:jls_4fd2605ab4febfae}}) ¤ J {{f:jm_getContentPane_0/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:JLabel__new_1/1}} ¤ {{l:jls_d9aceb7d02a14b61}}) ¤ J {{f:jm_getContentPane_0/1}} ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xJLabel/2}} ⊂⊙(J {{f:JLabel__new_1/1}} ¤ {{l:jls_d9aceb7d02a14b61}}) ¤ J {{f:jm_getContentPane_0/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -97,7 +97,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:JLabel__new_1/1}} ¤ {{l:jls_48e1207d20ba9317}}) ¤ J {{f:jm_getContentPane_0/1}} ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xJLabel/2}} ⊂⊙(J {{f:JLabel__new_1/1}} ¤ {{l:jls_48e1207d20ba9317}}) ¤ J {{f:jm_getContentPane_0/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -105,7 +105,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:JLabel__new_1/1}} ¤ {{l:jls_dd5a19c51bdd02fd}}) ¤ J {{f:jm_getContentPane_0/1}} ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xJLabel/2}} ⊂⊙(J {{f:JLabel__new_1/1}} ¤ {{l:jls_dd5a19c51bdd02fd}}) ¤ J {{f:jm_getContentPane_0/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -113,7 +113,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_add_1__hO/2}} JAL 11 ¤ J {{f:jm_getContentPane_0/1}} ¤ JL 2
+        ◌ J {{f:jm_add_1__hO__xJButton/2}} JAL 11 ¤ J {{f:jm_getContentPane_0/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -184,11 +184,11 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂1 ¤ 1) ¤ JL 6
+      ◌ J {{f:jm_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂1 ¤ 1) ¤ JL 6
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 6 ¤ J {{f:NewWorkAreaJDialog__uget_parent/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xWorkAreaJPanelInterface/2}} JAL 6 ¤ J {{f:NewWorkAreaJDialog__uget_parent/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -221,7 +221,7 @@
 # jfn NewWorkAreaJDialog__m_initComponents_0 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:NewWorkAreaJDialog__u_addWindowListener_1__hO/2}} ⊂⊙(J {{f:NewWorkAreaJDialog_2__new_1/1}} ¤ JL 2) ¤ JL 2
+  ◌ J {{f:NewWorkAreaJDialog__u_addWindowListener_1__hO__xWindowAdapter/2}} ⊂⊙(J {{f:NewWorkAreaJDialog_2__new_1/1}} ¤ JL 2) ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:NewWorkAreaJDialog__u_pack_0/1}} ¤ JL 2
@@ -233,7 +233,7 @@
   Jret
 )
 # jend
-# jfn NewWorkAreaJDialog__m_closeDialog_1__pO 2
+# jfn NewWorkAreaJDialog__m_closeDialog_1__pO__xAwtWindowEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -310,7 +310,7 @@
   Jret
 )
 # jend
-# jfn NewWorkAreaJDialog_1__m_actionPerformed_1__pO 2
+# jfn NewWorkAreaJDialog_1__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -370,11 +370,11 @@
   Jret
 )
 # jend
-# jfn NewWorkAreaJDialog_2__m_windowClosing_1__pO 2
+# jfn NewWorkAreaJDialog_2__m_windowClosing_1__pO__xAwtWindowEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:NewWorkAreaJDialog_2__u_closeDialog_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:NewWorkAreaJDialog_2__u_closeDialog_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

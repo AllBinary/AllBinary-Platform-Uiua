@@ -133,7 +133,7 @@
   Jret
 )
 # jend
-# jfn NullInputRobot__m_keyPress_1__pO 2
+# jfn NullInputRobot__m_keyPress_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -145,7 +145,7 @@
   Jret
 )
 # jend
-# jfn NullInputRobot__m_keyRelease_1__pO 2
+# jfn NullInputRobot__m_keyRelease_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -157,7 +157,7 @@
   Jret
 )
 # jend
-# jfn NullInputRobot__m_mouseMove_2__pOO 3
+# jfn NullInputRobot__m_mouseMove_2__pOO__xInteger_Integer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -170,7 +170,7 @@
   Jret
 )
 # jend
-# jfn NullInputRobot__m_mousePress_1__pO 2
+# jfn NullInputRobot__m_mousePress_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -182,7 +182,7 @@
   Jret
 )
 # jend
-# jfn NullInputRobot__m_mouseRelease_1__pO 2
+# jfn NullInputRobot__m_mouseRelease_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -194,7 +194,7 @@
   Jret
 )
 # jend
-# jfn NullInputRobot__m_createScreenCapture_1__pO 2
+# jfn NullInputRobot__m_createScreenCapture_1__pO__xRectangle 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -205,7 +205,7 @@
   Jret
 )
 # jend
-# jfn NullInputRobot__m_delay_1__pO 2
+# jfn NullInputRobot__m_delay_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -223,7 +223,7 @@
   Jret
 )
 # jend
-# jfn NullInputRobot__m_getPixelColor_2__pOO 3
+# jfn NullInputRobot__m_getPixelColor_2__pOO__xInteger_Integer 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -245,7 +245,7 @@
   Jret
 )
 # jend
-# jfn NullInputRobot__m_mouseWheel_1__pO 2
+# jfn NullInputRobot__m_mouseWheel_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -253,7 +253,7 @@
   Jret
 )
 # jend
-# jfn NullInputRobot__m_setAutoDelay_1__pO 2
+# jfn NullInputRobot__m_setAutoDelay_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -286,11 +286,11 @@
   Jret
 )
 # jend
-# jfn NullInputRobot__m_mouseMove_1__pO 2
+# jfn NullInputRobot__m_mouseMove_1__pO__xPoint 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:AbstractInputRobot__m_mouseMove_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:AbstractInputRobot__m_mouseMove_1__hO__xPoint/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -298,11 +298,11 @@
   Jret
 )
 # jend
-# jfn NullInputRobot__m_mouseMoveToTarget_1__pO 2
+# jfn NullInputRobot__m_mouseMoveToTarget_1__pO__xRectangle 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:AbstractInputRobot__m_mouseMoveToTarget_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:AbstractInputRobot__m_mouseMoveToTarget_1__hO__xRectangle/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -310,13 +310,13 @@
   Jret
 )
 # jend
-# jfn NullInputRobot__m_mouseMoveToTarget_3__pOOO 4
+# jfn NullInputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:AbstractInputRobot__m_mouseMoveToTarget_3__hOOO/4}} JAL 8 JAL 7 JAL 6 ¤ JL 2
+  ◌ J {{f:AbstractInputRobot__m_mouseMoveToTarget_3__hOOO__xRectangle_Integer_Integer/4}} JAL 8 JAL 7 JAL 6 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

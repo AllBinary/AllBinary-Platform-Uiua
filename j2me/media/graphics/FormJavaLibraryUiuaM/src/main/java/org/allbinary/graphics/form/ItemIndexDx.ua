@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn ItemIndexDx__m_getDx_4__pIOII 5
+# jfn ItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3

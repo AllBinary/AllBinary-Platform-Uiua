@@ -57,7 +57,7 @@
       JS 5 J {{f:Tokenizer__new_1/1}} ¤ J {{f:jgetf_AMPERSAND/1}} ¤ J {{f:CommonSeps__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
-        JS 6 J {{f:jm_getTokensFromString_2__hSO/3}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) JAL 4 ¤ JL 5
+        JS 6 J {{f:jm_getTokensFromString_2__hSO__xString_BasicArrayListD/3}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) JAL 4 ¤ JL 5
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -65,11 +65,11 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 8 J {{f:jm_getTokens_1__hO/2}} JAL 6 ¤ JL 7
+        JS 8 J {{f:jm_getTokens_1__hO__xBasicArrayList/2}} JAL 6 ¤ JL 7
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_putAll_1__hO/2}} JAL 8 ¤ J {{f:TransactionResult__uget_keyValuePairs/1}} ¤ JL 2
+        ◌ J {{f:jm_putAll_1__hO__xABHashtable/2}} JAL 8 ¤ J {{f:TransactionResult__uget_keyValuePairs/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|

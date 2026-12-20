@@ -39,7 +39,7 @@
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:AbFileInputStream__init_1/2}} ⊂⊙(J {{f:jm_getPath_0/1}} ¤ J {{f:AbFileNativeUtil__s_get_1__hO/1}} ¤ JL 4) ¤ JL 2
+  ◌ J {{f:AbFileInputStream__init_1/2}} ⊂⊙(J {{f:jm_getPath_0/1}} ¤ J {{f:AbFileNativeUtil__s_get_1__hO__xAbFile/1}} ¤ JL 4) ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:AbFileLocalInputStream__initFields/1}} ¤ JL 2

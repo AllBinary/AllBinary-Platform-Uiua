@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn UnitItemArrayFactory__m_createFlagItem_2__pOO 3
+# jfn UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface 3
 (|2.2
   JLocals 9
   JS 5 JL 3
@@ -107,7 +107,7 @@
     ) ≥ 0 JL 8
   ) JZ
   ⨬(Jkeep|
-    JR J {{f:jm_createNamedFlagItem_3__hOSO/4}} JAL 6 JAL 7 JAL 5 ¤ JL 2
+    JR J {{f:jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface/4}} JAL 6 JAL 7 JAL 5 ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -115,7 +115,7 @@
   Jret
 )
 # jend
-# jfn UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO 4
+# jfn UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface 4
 (|2.2
   JLocals 12
   JS 6 JL 3
@@ -160,7 +160,7 @@
   Jret
 )
 # jend
-# jfn UnitItemArrayFactory__m_indexOf_1__pO 2
+# jfn UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources 2
 (|2.2
   JLocals 7
   JS 4 JL 3

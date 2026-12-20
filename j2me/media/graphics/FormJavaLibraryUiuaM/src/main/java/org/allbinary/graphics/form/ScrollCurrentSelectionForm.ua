@@ -90,12 +90,12 @@
   Jret
 )
 # jend
-# jfn ScrollCurrentSelectionForm__m_init_2__pOO 3
+# jfn ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType 3
 (|2.2
   JLocals 8
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:ScrollSelectionForm__m_init_2__hOO/3}} JAL 6 JAL 5 ¤ JL 2
+  ◌ J {{f:ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType/3}} JAL 6 JAL 5 ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 7 J {{f:FormTypeFactory__s_getInstance_0/0}} []
@@ -143,7 +143,7 @@
   Jret
 )
 # jend
-# jfn ScrollCurrentSelectionForm__m_updateMeasurement_1__pO 2
+# jfn ScrollCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -275,21 +275,21 @@
   Jret
 )
 # jend
-# jfn ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII 5
+# jfn ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII__xint_ABCustomItem_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  JR J {{f:jm_getDiffX_1__hO/2}} JAL 8 ¤ JL 2
+  JR J {{f:jm_getDiffX_1__hO__xABCustomItem/2}} JAL 8 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII 5
+# jfn ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII__xint_ABCustomItem_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -303,21 +303,21 @@
   Jret
 )
 # jend
-# jfn ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII 5
+# jfn ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  JR Ji + ⊙(J {{f:ScrollCurrentSelectionForm__uget_halfBorder/1}} ¤ JL 2) J {{f:jm_getDiffX_1__hO/2}} JAL 8 ¤ JL 2
+  JR Ji + ⊙(J {{f:ScrollCurrentSelectionForm__uget_halfBorder/1}} ¤ JL 2) J {{f:jm_getDiffX_1__hO__xABCustomItem/2}} JAL 8 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn ScrollCurrentSelectionForm__m_getDiffX_1__pO 2
+# jfn ScrollCurrentSelectionForm__m_getDiffX_1__pO__xABCustomItem 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -348,7 +348,7 @@
   Jret
 )
 # jend
-# jfn ScrollCurrentSelectionForm__m_paint_1__pO 2
+# jfn ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 15
   JS 4 JL 3
@@ -385,22 +385,22 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          JS 13 J {{f:jm_getDx_4__hIOII/5}} ⊂⊙(J {{f:ScrollCurrentSelectionForm__uget_dy/1}} ¤ JL 2) ⊂⊙(J {{f:ScrollCurrentSelectionForm__uget_dx/1}} ¤ JL 2) JAL 10 JAL 11 ¤ J {{f:ScrollCurrentSelectionForm__uget_preItemIndexDx/1}} ¤ JL 2
+          JS 13 J {{f:jm_getDx_4__hIOII__xint_ABCustomItem_int_int/5}} ⊂⊙(J {{f:ScrollCurrentSelectionForm__uget_dy/1}} ¤ JL 2) ⊂⊙(J {{f:ScrollCurrentSelectionForm__uget_dx/1}} ¤ JL 2) JAL 10 JAL 11 ¤ J {{f:ScrollCurrentSelectionForm__uget_preItemIndexDx/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
           ⨬(
-            JS 5 J {{f:jm_paintUnselectedItem_5__hOIOII/6}} JAL 7 ⊂⊙(Ji + JLa 13 JL 6) JAL 10 JAL 11 JAL 4 ¤ JL 2
+            JS 5 J {{f:jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int/6}} JAL 7 ⊂⊙(Ji + JLa 13 JL 6) JAL 10 JAL 11 JAL 4 ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ⨬(Jkeep|
-              ◌ J {{f:jm_paint_4__hOIII/5}} JAL 7 ⊂⊙(Ji + JLa 13 JL 6) JAL 11 JAL 4 ¤ J {{f:ScrollCurrentSelectionForm__uget_paintable/1}} ¤ JL 2
+              ◌ J {{f:jm_paint_4__hOIII__xGraphics_int_int_int/5}} JAL 7 ⊂⊙(Ji + JLa 13 JL 6) JAL 11 JAL 4 ¤ J {{f:ScrollCurrentSelectionForm__uget_paintable/1}} ¤ JL 2
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
           |
-            JS 5 J {{f:jm_paintItem_5__hOIOII/6}} JAL 7 ⊂⊙(Ji + JLa 13 JL 6) JAL 10 JAL 11 JAL 4 ¤ JL 2
+            JS 5 J {{f:jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int/6}} JAL 7 ⊂⊙(Ji + JLa 13 JL 6) JAL 10 JAL 11 JAL 4 ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ⨬(Jkeep|
-              ◌ J {{f:jm_paint_4__hOIII/5}} JAL 7 ⊂⊙(Ji + JLa 13 JL 6) JAL 11 JAL 4 ¤ J {{f:ScrollCurrentSelectionForm__uget_paintable/1}} ¤ JL 2
+              ◌ J {{f:jm_paint_4__hOIII__xGraphics_int_int_int/5}} JAL 7 ⊂⊙(Ji + JLa 13 JL 6) JAL 11 JAL 4 ¤ J {{f:ScrollCurrentSelectionForm__uget_paintable/1}} ¤ JL 2
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
           ) ˜= ⊙(J {{f:jm_getSelectedIndex_0/1}} ¤ JL 2) JL 11

@@ -100,11 +100,11 @@
   Jret
 )
 # jend
-# jfn UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO 2
+# jfn UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2
 (|2.2
   JLocals 7
   JS 4 JL 3
-  ◌ J {{f:RTSFormInput__m_setAllBinaryGameLayerManager_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 5 JL 4
@@ -125,7 +125,7 @@
   Jret
 )
 # jend
-# jfn UnitRTSFormInput__m_processGameSpecific_5__pOOOOI 6
+# jfn UnitRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int 6
 (|2.2
   JLocals 22
   JS 8 JL 3
@@ -133,7 +133,7 @@
   JS 10 JL 5
   JS 11 JL 6
   JS 12 JL 7
-  ◌ J {{f:RTSFormInput__m_process_1__hO/2}} JAL 10 ¤ JL 2
+  ◌ J {{f:RTSFormInput__m_process_1__hO__xAllBinaryLayerManager/2}} JAL 10 ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 13 JL 8
@@ -167,11 +167,11 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_update_1__hO/2}} JAL 19 ¤ J {{f:jgetf_geographicMapCellPositionAreaBase/1}} ¤ JL 17
+        ◌ J {{f:jm_update_1__hO__xBasicGeographicMap/2}} JAL 19 ¤ J {{f:jgetf_geographicMapCellPositionAreaBase/1}} ¤ JL 17
         JX
       ) JZ
     |
-      ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_getInstance_3__hOOO/4}} JAL 15 JAL 11 JAL 10 ¤ JL 2) JAL 12 ¤ J {{f:UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray/1}} ¤ JL 2
+      ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition/4}} JAL 15 JAL 11 JAL 10 ¤ JL 2) JAL 12 ¤ J {{f:UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray/1}} ¤ JL 2
       JX
     ) ˜= ⊙(J {{f:CollidableDestroyableDamageableLayer__s_getNullInstance_0/0}} []) J {{f:jr_aget/2}} JAL 12 ¤ J {{f:UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray/1}} ¤ JL 2
   ) JZ
@@ -188,7 +188,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_attemptBuild_5__hOOOOI/6}} JAL 12 JAL 21 JAL 10 JAL 9 JAL 13 ¤ JL 2
+    ◌ J {{f:jm_attemptBuild_5__hOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int/6}} JAL 12 JAL 21 JAL 10 JAL 9 JAL 13 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -197,7 +197,7 @@
   Jret
 )
 # jend
-# jfn UnitRTSFormInput__m_attemptBuild_5__pOOOOI 6
+# jfn UnitRTSFormInput__m_attemptBuild_5__pOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int 6
 (|2.2
   JLocals 18
   JS 8 JL 3
@@ -256,7 +256,7 @@
         ) ˜=0 J {{f:jm_implmentsArtificialIntelligenceCompositeInterface_0/1}} ¤ JL 9
       ) JZ
     |
-      ◌ J {{f:jm_construct_1__hO/2}} JAL 9 ¤ JL 11
+      ◌ J {{f:jm_construct_1__hO__xRTSPlayerLayerInterface/2}} JAL 9 ¤ JL 11
       JX
       ⨬(Jkeep|
         ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:CollidableDestroyableDamageableLayer__s_getNullInstance_0/0}} []) JAL 12 ¤ J {{f:UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray/1}} ¤ JL 2
@@ -271,11 +271,11 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_set_2__hOO/3}} JAL 8 JAL 11 ¤ J {{f:AssignWaypointsUtil__s_getInstance_0/0}} []
+        ◌ J {{f:jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer/3}} JAL 8 JAL 11 ¤ J {{f:AssignWaypointsUtil__s_getInstance_0/0}} []
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendAt_2__hOI/3}} ⊂⊙(J {{f:PlayersSingletonFactory__sget_total/0}} []) JAL 11 ¤ JL 10
+        ◌ J {{f:jm_appendAt_2__hOI__xRTSLayer_int/3}} ⊂⊙(J {{f:PlayersSingletonFactory__sget_total/0}} []) JAL 11 ¤ JL 10
         JX
       ) JZ
       ⨬(Jkeep|
@@ -284,7 +284,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_addUnit_1__hO/2}} JAL 11 ¤ JL 17
+        ◌ J {{f:jm_addUnit_1__hO__xRTSLayer/2}} JAL 11 ¤ JL 17
         JX
       ) JZ
       ⨬(Jkeep|

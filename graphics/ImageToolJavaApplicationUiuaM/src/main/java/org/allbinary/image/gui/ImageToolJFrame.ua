@@ -253,7 +253,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setMinimumSize_1__hO/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂250 ¤ 350) ¤ J {{f:ImageToolJFrame__uget_analysisActionJDialog/1}} ¤ JL 2
+    ◌ J {{f:jm_setMinimumSize_1__hO__xDimension/2}} ⊂⊙(J {{f:Dimension__new_2/2}} ˜⊂250 ¤ 350) ¤ J {{f:ImageToolJFrame__uget_analysisActionJDialog/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -289,7 +289,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame_1__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_okJButton/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:ImageToolJFrame_1__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_okJButton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -297,15 +297,15 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} JAL 3 ¤ J {{f:jm_getContentPane_0/1}} ¤ J {{f:ImageToolJFrame__uget_analysisActionJDialog/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGroupLayout/2}} JAL 3 ¤ J {{f:jm_getContentPane_0/1}} ¤ J {{f:ImageToolJFrame__uget_analysisActionJDialog/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_2__hUU/3}} ⊂⊙(J {{f:jm_add_3__hIII/4}} ˜⊂25 ˜⊂25 ˜⊂25 ¤ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_titleJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_5__hUOUII/6}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂61 ⊂⊙(J {{f:jgetf_DEFAULT_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:ImageToolJFrame__uget_maxJLabel/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_2__hUU/3}} ⊂⊙(J {{f:jm_addPreferredGap_3__hUII/4}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂17 ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:jgetf_LayoutStyle/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_2__hUU/3}} ⊂⊙(J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_4__hOUIU/5}} ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ˜⊂43 ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:ImageToolJFrame__uget_maxGreenJTextField/1}} ¤ JL 2) ¤ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_maxBlueJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_add_3__hIII/4}} ˜⊂1 ˜⊂1 ˜⊂1 ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_2__hUO/3}} ⊂⊙(J {{f:ImageToolJFrame__uget_maxRedJTextField/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_createParallelGroup_2__hUZ/3}} ˜⊂0 ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:jgetf_LayoutStyle/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_2__hUO/3}} ⊂⊙(J {{f:ImageToolJFrame__uget_okJButton/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_5__hUOUII/6}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂42 ⊂⊙(J {{f:jgetf_DEFAULT_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:ImageToolJFrame__uget_minRedJTextField/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_2__hUO/3}} ⊂⊙(J {{f:ImageToolJFrame__uget_minGreenJTextField/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_2__hUO/3}} ⊂⊙(J {{f:ImageToolJFrame__uget_minBlueJTextField/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_createParallelGroup_2__hUZ/3}} ˜⊂0 ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_add_5__hUOUII/6}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂58 ⊂⊙(J {{f:jgetf_DEFAULT_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:ImageToolJFrame__uget_minJLabel/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_add_3__hIII/4}} ˜⊂29 ˜⊂29 ˜⊂29 ¤ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_colorRangeJLabel/1}} ¤ JL 2) ¤ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_redJLabel/1}} ¤ JL 2) ¤ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_greenJLabel/1}} ¤ JL 2) ¤ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_blueJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ JL 3
+    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_2__hUU/3}} ⊂⊙(J {{f:jm_add_3__hIII/4}} ˜⊂25 ˜⊂25 ˜⊂25 ¤ J {{f:jm_add_1__hO__xJLabel/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_titleJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_5__hUOUII/6}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂61 ⊂⊙(J {{f:jgetf_DEFAULT_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:ImageToolJFrame__uget_maxJLabel/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_2__hUU/3}} ⊂⊙(J {{f:jm_addPreferredGap_3__hUII/4}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂17 ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:jgetf_LayoutStyle/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_2__hUU/3}} ⊂⊙(J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_4__hOUIU/5}} ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ˜⊂43 ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:ImageToolJFrame__uget_maxGreenJTextField/1}} ¤ JL 2) ¤ J {{f:jm_add_1__hO__xJTextField/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_maxBlueJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_add_3__hIII/4}} ˜⊂1 ˜⊂1 ˜⊂1 ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_2__hUO/3}} ⊂⊙(J {{f:ImageToolJFrame__uget_maxRedJTextField/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_createParallelGroup_2__hUZ/3}} ˜⊂0 ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:jgetf_LayoutStyle/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_2__hUO/3}} ⊂⊙(J {{f:ImageToolJFrame__uget_okJButton/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_5__hUOUII/6}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂42 ⊂⊙(J {{f:jgetf_DEFAULT_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:ImageToolJFrame__uget_minRedJTextField/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_2__hUO/3}} ⊂⊙(J {{f:ImageToolJFrame__uget_minGreenJTextField/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_2__hUO/3}} ⊂⊙(J {{f:ImageToolJFrame__uget_minBlueJTextField/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_createParallelGroup_2__hUZ/3}} ˜⊂0 ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_add_5__hUOUII/6}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂58 ⊂⊙(J {{f:jgetf_DEFAULT_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:ImageToolJFrame__uget_minJLabel/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_add_3__hIII/4}} ˜⊂29 ˜⊂29 ˜⊂29 ¤ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_1__hO__xJLabel/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_colorRangeJLabel/1}} ¤ JL 2) ¤ J {{f:jm_add_1__hO__xJLabel/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_redJLabel/1}} ¤ JL 2) ¤ J {{f:jm_add_1__hO__xJLabel/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_greenJLabel/1}} ¤ JL 2) ¤ J {{f:jm_add_1__hO__xJLabel/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_blueJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_2__hUI/3}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ⊂⊙(J {{f:jgetf_DEFAULT_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_okJButton/1}} ¤ JL 2) ¤ J {{f:jm_add_3__hIII/4}} ˜⊂16 ˜⊂16 ˜⊂16 ¤ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_4__hOUUU/5}} ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_DEFAULT_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:ImageToolJFrame__uget_maxBlueJTextField/1}} ¤ JL 2) ¤ J {{f:jm_add_4__hOUUU/5}} ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_DEFAULT_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:ImageToolJFrame__uget_minBlueJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_blueJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:jgetf_LayoutStyle/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_4__hOUUU/5}} ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_DEFAULT_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:ImageToolJFrame__uget_maxGreenJTextField/1}} ¤ JL 2) ¤ J {{f:jm_add_4__hOUUU/5}} ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_DEFAULT_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:ImageToolJFrame__uget_minGreenJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_greenJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:jgetf_LayoutStyle/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_4__hOUUU/5}} ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_DEFAULT_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:ImageToolJFrame__uget_maxRedJTextField/1}} ¤ JL 2) ¤ J {{f:jm_add_4__hOUUU/5}} ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_DEFAULT_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:ImageToolJFrame__uget_minRedJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_redJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:jgetf_LayoutStyle/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_maxJLabel/1}} ¤ JL 2) ¤ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_colorRangeJLabel/1}} ¤ JL 2) ¤ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_minJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:jgetf_LayoutStyle/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_titleJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ JL 3
+    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_2__hUI/3}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ⊂⊙(J {{f:jgetf_DEFAULT_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_1__hO__xJButton/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_okJButton/1}} ¤ JL 2) ¤ J {{f:jm_add_3__hIII/4}} ˜⊂16 ˜⊂16 ˜⊂16 ¤ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_4__hOUUU/5}} ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_DEFAULT_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:ImageToolJFrame__uget_maxBlueJTextField/1}} ¤ JL 2) ¤ J {{f:jm_add_4__hOUUU/5}} ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_DEFAULT_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:ImageToolJFrame__uget_minBlueJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_add_1__hO__xJLabel/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_blueJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:jgetf_LayoutStyle/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_4__hOUUU/5}} ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_DEFAULT_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:ImageToolJFrame__uget_maxGreenJTextField/1}} ¤ JL 2) ¤ J {{f:jm_add_4__hOUUU/5}} ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_DEFAULT_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:ImageToolJFrame__uget_minGreenJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_add_1__hO__xJLabel/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_greenJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:jgetf_LayoutStyle/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_4__hOUUU/5}} ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_DEFAULT_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:ImageToolJFrame__uget_maxRedJTextField/1}} ¤ JL 2) ¤ J {{f:jm_add_4__hOUUU/5}} ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_DEFAULT_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:jgetf_PREFERRED_SIZE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ⊂⊙(J {{f:ImageToolJFrame__uget_minRedJTextField/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_add_1__hO__xJLabel/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_redJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:jgetf_LayoutStyle/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_1__hU/2}} ⊂⊙(J {{f:jm_add_1__hO__xJLabel/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_maxJLabel/1}} ¤ JL 2) ¤ J {{f:jm_add_1__hO__xJLabel/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_colorRangeJLabel/1}} ¤ JL 2) ¤ J {{f:jm_add_1__hO__xJLabel/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_minJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_BASELINE/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ J {{f:jm_addPreferredGap_1__hU/2}} ⊂⊙(J {{f:jgetf_RELATED/1}} ¤ J {{f:jgetf_LayoutStyle/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ J {{f:jm_add_1__hO__xJLabel/2}} ⊂⊙(J {{f:ImageToolJFrame__uget_titleJLabel/1}} ¤ JL 2) ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:jgetf_GroupLayout/1}} ¤ J {{f:jgetf_layout/1}} ¤ J {{f:org__sget_jdesktop/0}} []) ¤ JL 3) ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|
@@ -313,11 +313,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂0 ¤ 1) ¤ J {{f:ImageToolJFrame__u_getContentPane_0/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂0 ¤ 1) ¤ J {{f:ImageToolJFrame__u_getContentPane_0/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂0 ¤ 1) ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGridLayout/2}} ⊂⊙(J {{f:GridLayout__new_2/2}} ˜⊂0 ¤ 1) ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -329,7 +329,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame_2__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_fileJMenu/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:ImageToolJFrame_2__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_fileJMenu/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -337,7 +337,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame_3__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_openImageJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:ImageToolJFrame_3__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_openImageJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -353,7 +353,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame_4__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_processingJMenu/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:ImageToolJFrame_4__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_processingJMenu/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -361,7 +361,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame_5__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_analyzeJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:ImageToolJFrame_5__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_analyzeJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -373,7 +373,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame_6__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_generateMirrorSpriteMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:ImageToolJFrame_6__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_generateMirrorSpriteMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -385,7 +385,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame_7__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_generateRotationSpriteJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:ImageToolJFrame_7__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_generateRotationSpriteJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -397,7 +397,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame_8__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_generateSpriteSplitterMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:ImageToolJFrame_8__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_generateSpriteSplitterMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -409,7 +409,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame_9__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_generateRotationMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:ImageToolJFrame_9__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_generateRotationMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -421,7 +421,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame_10__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_createStripImageJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:ImageToolJFrame_10__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_createStripImageJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -433,7 +433,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame_11__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_mirrorJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:ImageToolJFrame_11__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_mirrorJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -445,7 +445,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame_12__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_scaleImagesJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:ImageToolJFrame_12__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_scaleImagesJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -457,7 +457,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame_13__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_canvasImagesJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:ImageToolJFrame_13__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_canvasImagesJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -469,7 +469,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addActionListener_1__hO/2}} ⊂⊙(J {{f:ImageToolJFrame_14__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_createIconImagesJMenuItem/1}} ¤ JL 2
+    ◌ J {{f:jm_addActionListener_1__hO__xActionListener/2}} ⊂⊙(J {{f:ImageToolJFrame_14__new_1/1}} ¤ JL 2) ¤ J {{f:ImageToolJFrame__uget_createIconImagesJMenuItem/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -494,7 +494,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO 2
+# jfn ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -506,7 +506,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 5 ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xImageUnifierJPanel/2}} JAL 5 ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -537,7 +537,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame__m_okJButtonActionPerformed_1__pO 2
+# jfn ImageToolJFrame__m_okJButtonActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -553,7 +553,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:ImageAnalysisResultsJPanel__new_1/1}} ¤ JL 5) ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xImageAnalysisResultsJPanel/2}} ⊂⊙(J {{f:ImageAnalysisResultsJPanel__new_1/1}} ¤ JL 5) ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -588,7 +588,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame__m_processingJMenuActionPerformed_1__pO 2
+# jfn ImageToolJFrame__m_processingJMenuActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -596,7 +596,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO 2
+# jfn ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -630,7 +630,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame__m_onFiles_1__pA 2
+# jfn ImageToolJFrame__m_onFiles_1__pA__xFileA 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -638,7 +638,7 @@
     ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_ffa9ee3828a1071e}} JAL 2 ⊂⊙(J {{f:jr_concat/2}} ˜⊂{{l:jls_141ff13a7e027b3b}} ¤ J {{f:jr_concat/2}} ⊂⊙(J {{f:jr_strOfLong/1}} ¤ J {{f:jr_alen/1}} ¤ JL 4) ¤ {{l:jls_670eceefeaac07f9}}) ¤ J {{f:ImageToolJFrame__uget_logUtil/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:Arrays__s_sort_2__hAO/2}} ⊂⊙(J {{f:ImageToolJFrame_15__new_1/1}} ¤ JL 2) ¤ JL 4
+      ◌ J {{f:Arrays__s_sort_2__hAO__xFileA_Comparator/2}} ⊂⊙(J {{f:ImageToolJFrame_15__new_1/1}} ¤ JL 2) ¤ JL 4
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -708,7 +708,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame__m_fileJMenuActionPerformed_1__pO 2
+# jfn ImageToolJFrame__m_fileJMenuActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -716,7 +716,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO 2
+# jfn ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -750,7 +750,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO 2
+# jfn ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -766,7 +766,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 5 ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xRotationSpriteImageJPanel/2}} JAL 5 ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -797,7 +797,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO 2
+# jfn ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -813,7 +813,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 5 ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xSpriteSplitterImageJPanel/2}} JAL 5 ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -844,7 +844,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO 2
+# jfn ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -860,7 +860,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 5 ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xRotationImageJPanel/2}} JAL 5 ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -891,7 +891,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO 2
+# jfn ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -907,7 +907,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 5 ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xResizeImageJPanel/2}} JAL 5 ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -938,7 +938,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO 2
+# jfn ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -954,7 +954,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 5 ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xCreateIconImagesJPanel/2}} JAL 5 ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -985,7 +985,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO 2
+# jfn ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -1001,7 +1001,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 5 ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xCanvasImageJPanel/2}} JAL 5 ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -1032,7 +1032,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO 2
+# jfn ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -1048,7 +1048,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 5 ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xMirrorSpriteImageJPanel/2}} JAL 5 ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -1079,7 +1079,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO 2
+# jfn ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -1095,7 +1095,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_add_1__hO/2}} JAL 5 ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
+      ◌ J {{f:jm_add_1__hO__xMirrorImageJPanel/2}} JAL 5 ¤ J {{f:ImageToolJFrame__uget_jPanel1/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -1174,7 +1174,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame__m_setMaxBlueJTextField_1__pO 2
+# jfn ImageToolJFrame__m_setMaxBlueJTextField_1__pO__xJTextField 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1193,7 +1193,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame__m_setMaxGreenJTextField_1__pO 2
+# jfn ImageToolJFrame__m_setMaxGreenJTextField_1__pO__xJTextField 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1212,7 +1212,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame__m_setMaxRedJTextField_1__pO 2
+# jfn ImageToolJFrame__m_setMaxRedJTextField_1__pO__xJTextField 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1231,7 +1231,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame__m_setMinBlueJTextField_1__pO 2
+# jfn ImageToolJFrame__m_setMinBlueJTextField_1__pO__xJTextField 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1250,7 +1250,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame__m_setMinGreenJTextField_1__pO 2
+# jfn ImageToolJFrame__m_setMinGreenJTextField_1__pO__xJTextField 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1269,7 +1269,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame__m_setMinRedJTextField_1__pO 2
+# jfn ImageToolJFrame__m_setMinRedJTextField_1__pO__xJTextField 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1312,11 +1312,11 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame_1__m_actionPerformed_1__pO 2
+# jfn ImageToolJFrame_1__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:ImageToolJFrame_1__u_okJButtonActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ImageToolJFrame_1__u_okJButtonActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1358,11 +1358,11 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame_2__m_actionPerformed_1__pO 2
+# jfn ImageToolJFrame_2__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:ImageToolJFrame_2__u_fileJMenuActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ImageToolJFrame_2__u_fileJMenuActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1404,11 +1404,11 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame_3__m_actionPerformed_1__pO 2
+# jfn ImageToolJFrame_3__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:ImageToolJFrame_3__u_openImageJMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ImageToolJFrame_3__u_openImageJMenuItemActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1450,11 +1450,11 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame_4__m_actionPerformed_1__pO 2
+# jfn ImageToolJFrame_4__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:ImageToolJFrame_4__u_processingJMenuActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ImageToolJFrame_4__u_processingJMenuActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1496,11 +1496,11 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame_5__m_actionPerformed_1__pO 2
+# jfn ImageToolJFrame_5__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:ImageToolJFrame_5__u_analyzeJMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ImageToolJFrame_5__u_analyzeJMenuItemActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1542,11 +1542,11 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame_6__m_actionPerformed_1__pO 2
+# jfn ImageToolJFrame_6__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:ImageToolJFrame_6__u_generateMirrorSpriteMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ImageToolJFrame_6__u_generateMirrorSpriteMenuItemActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1588,11 +1588,11 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame_7__m_actionPerformed_1__pO 2
+# jfn ImageToolJFrame_7__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:ImageToolJFrame_7__u_generateRotationSpriteJMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ImageToolJFrame_7__u_generateRotationSpriteJMenuItemActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1634,11 +1634,11 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame_8__m_actionPerformed_1__pO 2
+# jfn ImageToolJFrame_8__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:ImageToolJFrame_8__u_generateSpriteSplitterMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ImageToolJFrame_8__u_generateSpriteSplitterMenuItemActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1680,11 +1680,11 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame_9__m_actionPerformed_1__pO 2
+# jfn ImageToolJFrame_9__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:ImageToolJFrame_9__u_generateRotationMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ImageToolJFrame_9__u_generateRotationMenuItemActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1726,11 +1726,11 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame_10__m_actionPerformed_1__pO 2
+# jfn ImageToolJFrame_10__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:ImageToolJFrame_10__u_createStripImageJMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ImageToolJFrame_10__u_createStripImageJMenuItemActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1772,11 +1772,11 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame_11__m_actionPerformed_1__pO 2
+# jfn ImageToolJFrame_11__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:ImageToolJFrame_11__u_mirrorJMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ImageToolJFrame_11__u_mirrorJMenuItemActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1818,11 +1818,11 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame_12__m_actionPerformed_1__pO 2
+# jfn ImageToolJFrame_12__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:ImageToolJFrame_12__u_scaleImagesJMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ImageToolJFrame_12__u_scaleImagesJMenuItemActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1864,11 +1864,11 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame_13__m_actionPerformed_1__pO 2
+# jfn ImageToolJFrame_13__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:ImageToolJFrame_13__u_canvasImagesJMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ImageToolJFrame_13__u_canvasImagesJMenuItemActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1910,11 +1910,11 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame_14__m_actionPerformed_1__pO 2
+# jfn ImageToolJFrame_14__m_actionPerformed_1__pO__xActionEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:ImageToolJFrame_14__u_createIconsJMenuItemActionPerformed_1__hU/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:ImageToolJFrame_14__u_createIconsJMenuItemActionPerformed_1__hU__xActionEvent/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1956,7 +1956,7 @@
   Jret
 )
 # jend
-# jfn ImageToolJFrame_15__m_compare_2__pOO 3
+# jfn ImageToolJFrame_15__m_compare_2__pOO__xFile_File 3
 (|2.2
   JLocals 9
   JS 5 JL 3

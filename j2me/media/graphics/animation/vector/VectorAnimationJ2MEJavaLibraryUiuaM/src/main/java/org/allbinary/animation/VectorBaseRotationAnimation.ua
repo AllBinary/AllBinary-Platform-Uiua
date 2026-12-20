@@ -51,11 +51,11 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:VectorBaseRotationAnimation__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setPoints_1__hA/2}} JAL 8 ¤ JL 2
+    ◌ J {{f:jm_setPoints_1__hA__xintAAA/2}} JAL 8 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 9 ¤ JL 2
+    ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 9 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -141,7 +141,7 @@
   Jret
 )
 # jend
-# jfn VectorBaseRotationAnimation__m_setSequence_1__pA 2
+# jfn VectorBaseRotationAnimation__m_setSequence_1__pA__xintA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -159,7 +159,7 @@
   Jret
 )
 # jend
-# jfn VectorBaseRotationAnimation__m_paintXY_3__pOII 4
+# jfn VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 17
   JS 6 JL 3
@@ -241,7 +241,7 @@
   Jret
 )
 # jend
-# jfn VectorBaseRotationAnimation__m_setPoints_1__pA 2
+# jfn VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -264,11 +264,11 @@
   Jret
 )
 # jend
-# jfn VectorBaseRotationAnimation__m_setBasicColorP_1__pO 2
+# jfn VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:RotationAnimation__m_setBasicColorP_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:RotationAnimation__m_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

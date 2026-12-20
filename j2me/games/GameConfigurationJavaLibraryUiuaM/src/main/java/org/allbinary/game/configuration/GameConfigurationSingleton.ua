@@ -120,11 +120,11 @@
   Jret
 )
 # jend
-# jfn GameConfigurationSingleton__m_add_1__pO 2
+# jfn GameConfigurationSingleton__m_add_1__pO__xGameConfiguration 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:GameConfigurationSingleton__uget_list/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xGameConfiguration/2}} JAL 4 ¤ J {{f:GameConfigurationSingleton__uget_list/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

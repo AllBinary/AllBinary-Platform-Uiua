@@ -69,14 +69,14 @@
   Jret
 )
 # jend
-# jfn MotionRectanglesImageInputOutput__m_save_1__pO 2
+# jfn MotionRectanglesImageInputOutput__m_save_1__pO__xLong 2
 (|2.2
   JLocals 8
   JS 4 JL 3
   JS 5 J {{f:CommonStrings__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    JS 6 J {{f:jm_get_1__hO/2}} JAL 4 ¤ J {{f:AllMotionRectanglesResultsCacheSingleton__s_getInstance_0/0}} []
+    JS 6 J {{f:jm_get_1__hO__xLong/2}} JAL 4 ¤ J {{f:AllMotionRectanglesResultsCacheSingleton__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -87,23 +87,11 @@
       JS 7 J {{f:jm_getMotionRectangles_0/1}} ¤ JL 6
       JX
       ⨬(Jkeep|
-        ◌ J {{f:jm_save_2__hOO/3}} JAL 4 JAL 7 ¤ JL 2
+        ◌ J {{f:jm_save_2__hOO__xMotionRectangles_Long/3}} JAL 4 JAL 7 ¤ JL 2
         JX
       ) JZ
       ⨬(Jkeep|
-        JS 6 J {{f:jm_get_1__hO/2}} JAL 4 ¤ J {{f:ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0/0}} []
-        JX
-      ) JZ
-      ⨬(Jkeep|
-        JS 7 J {{f:jm_getMotionRectangles_0/1}} ¤ JL 6
-        JX
-      ) JZ
-      ⨬(Jkeep|
-        ◌ J {{f:jm_save_2__hOO/3}} JAL 4 JAL 7 ¤ JL 2
-        JX
-      ) JZ
-      ⨬(Jkeep|
-        JS 6 J {{f:jm_get_1__hO/2}} JAL 4 ¤ J {{f:ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0/0}} []
+        JS 6 J {{f:jm_get_1__hO__xLong/2}} JAL 4 ¤ J {{f:ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0/0}} []
         JX
       ) JZ
       ⨬(Jkeep|
@@ -111,7 +99,19 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_save_2__hOO/3}} JAL 4 JAL 7 ¤ JL 2
+        ◌ J {{f:jm_save_2__hOO__xMotionRectangles_Long/3}} JAL 4 JAL 7 ¤ JL 2
+        JX
+      ) JZ
+      ⨬(Jkeep|
+        JS 6 J {{f:jm_get_1__hO__xLong/2}} JAL 4 ¤ J {{f:ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0/0}} []
+        JX
+      ) JZ
+      ⨬(Jkeep|
+        JS 7 J {{f:jm_getMotionRectangles_0/1}} ¤ JL 6
+        JX
+      ) JZ
+      ⨬(Jkeep|
+        ◌ J {{f:jm_save_2__hOO__xMotionRectangles_Long/3}} JAL 4 JAL 7 ¤ JL 2
         JX
       ) JZ
     ) ≠ 0 JL 6
@@ -122,7 +122,7 @@
   Jret
 )
 # jend
-# jfn MotionRectanglesImageInputOutput__m_save_2__pOO 3
+# jfn MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long 3
 (|2.2
   JLocals 29
   JS 5 JL 3
@@ -233,7 +233,7 @@
       JS 18 0
       ⨬(Jkeep|JBK) ¬ > ⊙(J {{f:MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES/1}} ¤ JL 2) JL 17
       ⨬(Jkeep|
-        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_remove_1__hO/2}} JAL 15 ¤ JL 16) JAL 17 ¤ JL 12
+        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_remove_1__hO__xBufferedImageInfo/2}} JAL 15 ¤ JL 16) JAL 17 ¤ JL 12
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

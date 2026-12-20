@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO 5
+# jfn NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput 5
 (|2.2
   JLocals 11
   JS 7 JL 3

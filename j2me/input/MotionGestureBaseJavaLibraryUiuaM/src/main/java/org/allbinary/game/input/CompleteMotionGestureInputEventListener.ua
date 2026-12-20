@@ -45,7 +45,7 @@
   Jret
 )
 # jend
-# jfn CompleteMotionGestureInputEventListener__m_onEvent_1__pO 2
+# jfn CompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -53,7 +53,7 @@
   Jret
 )
 # jend
-# jfn CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO 2
+# jfn CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -133,11 +133,11 @@
   Jret
 )
 # jend
-# jfn ImageCacheBase__m_getImage_1__pO 2
+# jfn ImageCacheBase__m_getImage_1__pO__xAny 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  JS 5 J {{f:jm_get_1__hO/2}} JAL 4 ¤ J {{f:ImageCacheBase__uget_hashtable/1}} ¤ JL 2
+  JS 5 J {{f:jm_get_1__hO__xAny/2}} JAL 4 ¤ J {{f:ImageCacheBase__uget_hashtable/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(Jkeep|JR J {{f:NullImage__sget_NULL_IMAGE/0}} []) ˜= 0 JL 5
@@ -260,7 +260,7 @@
   Jret
 )
 # jend
-# jfn ImageCacheBase__m_getWithKey_1__pO 2
+# jfn ImageCacheBase__m_getWithKey_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -285,12 +285,12 @@
   Jret
 )
 # jend
-# jfn ImageCacheBase__m_createImageFromInputStream_2__pOO 3
+# jfn ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  JR J {{f:jm_createImageFromInputStream_2__hOO/3}} JAL 6 JAL 5 ¤ J {{f:ImageCacheBase__uget_imageFactory/1}} ¤ JL 2
+  JR J {{f:jm_createImageFromInputStream_2__hOO__xAny_InputStream/3}} JAL 6 JAL 5 ¤ J {{f:ImageCacheBase__uget_imageFactory/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -385,7 +385,7 @@
   Jret
 )
 # jend
-# jfn ImageCacheBase__m_init_1__pO 2
+# jfn ImageCacheBase__m_init_1__pO__xImage 2
 (|2.2
   JLocals 5
   JS 4 JL 3

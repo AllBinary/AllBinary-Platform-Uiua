@@ -66,7 +66,7 @@
   Jret
 )
 # jend
-# jfn ColorChangeEvent__m_setBasicColorP_1__pO 2
+# jfn ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -77,7 +77,7 @@
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_setStoreName_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:StoreFrontData__s_getInstance_0/0}} []) ¤ JL 7) ¤ JL 2
+      ◌ J {{f:jm_setStoreName_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:StoreFrontData__s_getInstance_0/0}} []) ¤ JL 7) ¤ JL 2
       JX
     ) ˜= 0 J {{f:jm_getStoreName_0/1}} ¤ JL 2
   ) JZ
@@ -157,11 +157,11 @@
   Jret
 )
 # jend
-# jfn WeblisketSession__m_setRole_1__pO 2
+# jfn WeblisketSession__m_setRole_1__pO__xUserRole 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_setAttribute_2__hSO/3}} JAL 4 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:UserRoleData__sget_NAME/0}} []) ¤ J {{f:WeblisketSession__uget_session/1}} ¤ JL 2
+  ◌ J {{f:jm_setAttribute_2__hSO__xString_UserRole/3}} JAL 4 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:UserRoleData__sget_NAME/0}} []) ¤ J {{f:WeblisketSession__uget_session/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -169,11 +169,11 @@
   Jret
 )
 # jend
-# jfn WeblisketSession__m_setAttempts_1__pO 2
+# jfn WeblisketSession__m_setAttempts_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_setAttribute_2__hSO/3}} JAL 4 ⊂⊙(J {{f:WeblisketSessionData__sget_ATTEMPTS/0}} []) ¤ J {{f:WeblisketSession__uget_session/1}} ¤ JL 2
+  ◌ J {{f:jm_setAttribute_2__hSO__xString_Integer/3}} JAL 4 ⊂⊙(J {{f:WeblisketSessionData__sget_ATTEMPTS/0}} []) ¤ J {{f:WeblisketSession__uget_session/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -324,7 +324,7 @@
         ) ˜= 0 JL 5
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_setAttribute_2__hSO/3}} JAL 5 JAL 4 ¤ J {{f:WeblisketSession__uget_session/1}} ¤ JL 2
+        ◌ J {{f:jm_setAttribute_2__hSO__xString_OrderInterface/3}} JAL 5 JAL 4 ¤ J {{f:WeblisketSession__uget_session/1}} ¤ JL 2
         JX
       ) JZ
       ⨬(Jkeep|

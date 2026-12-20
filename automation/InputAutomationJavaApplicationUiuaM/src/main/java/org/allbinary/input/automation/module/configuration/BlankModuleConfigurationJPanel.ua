@@ -79,15 +79,15 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayout_1__hO/2}} JAL 3 ¤ JL 2
+    ◌ J {{f:jm_setLayout_1__hO__xGroupLayout/2}} JAL 3 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_2__hUU/3}} ⊂⊙(J {{f:jm_addGap_3__hIII/4}} ˜⊂225 ˜⊂225 ˜⊂225 ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:BlankModuleConfigurationJPanel__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_addContainerGap_2__hII/3}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂231 ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
+    ◌ J {{f:jm_setHorizontalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_2__hUU/3}} ⊂⊙(J {{f:jm_addGap_3__hIII/4}} ˜⊂225 ˜⊂225 ˜⊂225 ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:BlankModuleConfigurationJPanel__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_addContainerGap_2__hII/3}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂231 ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ⊂⊙(J {{f:jgetf_TRAILING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_2__hII/3}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂362 ¤ J {{f:jm_addComponent_1__hO/2}} ⊂⊙(J {{f:BlankModuleConfigurationJPanel__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
+    ◌ J {{f:jm_setVerticalGroup_1__hU/2}} ⊂⊙(J {{f:jm_addGroup_1__hU/2}} ⊂⊙(J {{f:jm_addContainerGap_2__hII/3}} ⊂⊙(J {{f:Short__sget_MAX_VALUE/0}} []) ˜⊂362 ¤ J {{f:jm_addComponent_1__hO__xJLabel/2}} ⊂⊙(J {{f:BlankModuleConfigurationJPanel__uget_jLabel1/1}} ¤ JL 2) ¤ J {{f:jm_addContainerGap_0/1}} ¤ J {{f:jm_createSequentialGroup_0/1}} ¤ JL 3) ¤ J {{f:jm_createParallelGroup_1__hU/2}} ⊂⊙(J {{f:jgetf_LEADING/1}} ¤ J {{f:GroupLayout__sget_Alignment/0}} []) ¤ JL 3) ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|

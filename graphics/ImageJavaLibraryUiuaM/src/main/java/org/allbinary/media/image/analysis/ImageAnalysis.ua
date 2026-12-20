@@ -95,7 +95,7 @@
   Jret
 )
 # jend
-# jfn ImageAnalysis__m_process_2__pAO 3
+# jfn ImageAnalysis__m_process_2__pAO__xBufferedImageA_ColorRangeInterface 3
 (|2.2
   JLocals 11
   JS 5 JL 3
@@ -165,7 +165,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            JS 15 J {{f:jm_get_1__hO/2}} JAL 14 ¤ J {{f:ColorCacheFactory__s_getInstance_0/0}} []
+            JS 15 J {{f:jm_get_1__hO__xInteger/2}} JAL 14 ¤ J {{f:ColorCacheFactory__s_getInstance_0/0}} []
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
@@ -173,7 +173,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:ImageAnalysis__s_processColorRangeResults_3__hOOO/3}} JAL 16 JAL 5 ¤ JL 6
+            ◌ J {{f:ImageAnalysis__s_processColorRangeResults_3__hOOO__xImageAnalysisResults_ColorRangeInterface_Color/3}} JAL 16 JAL 5 ¤ JL 6
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
@@ -243,7 +243,7 @@
   |
     ◌ J {{f:jm_addMatchingPixelsChecked_0/1}} ¤ J {{f:jm_getImageColorRangeResults_0/1}} ¤ JL 5
     JX
-  ) ≠0 J {{f:jm_isInRange_1__hO/2}} JAL 7 ¤ JL 6
+  ) ≠0 J {{f:jm_isInRange_1__hO__xColor/2}} JAL 7 ¤ JL 6
   ⨬(Jkeep|
     ◌ J {{f:jm_addTotalPixelsChecked_0/1}} ¤ J {{f:jm_getImageColorRangeResults_0/1}} ¤ JL 5
     JX

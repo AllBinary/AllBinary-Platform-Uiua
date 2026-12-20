@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA 3
+# jfn PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA 3
 (|2.2
   JLocals 9
   JS 5 JL 3
@@ -110,7 +110,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_init_3__hOOA/4}} JAL 6 JAL 8 JAL 5 ¤ JL 2
+    ◌ J {{f:jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA/4}} JAL 6 JAL 8 JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

@@ -99,11 +99,11 @@
     ) JZ
     ⨬(Jkeep|
       JS 6 JrArrayOfL ¤ J {{f:CustomLoaderTag__uget_webappPath/1}} ¤ JL 2
-      JS 7 J {{f:jm_getMethod_2__hSA/3}} JAL 5 ˜⊂{{l:jls_48ff17f8b9aa1a22}} ¤ JL 4
+      JS 7 J {{f:jm_getMethod_2__hSA__xString_ClassA/3}} JAL 5 ˜⊂{{l:jls_48ff17f8b9aa1a22}} ¤ JL 4
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_invoke_2__hOA/3}} JAL 6 JAL 3 ¤ JL 7
+      ◌ J {{f:jm_invoke_2__hOA__xAny_AnyA/3}} JAL 6 JAL 3 ¤ JL 7
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

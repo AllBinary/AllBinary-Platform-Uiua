@@ -81,13 +81,13 @@
   Jret
 )
 # jend
-# jfn CustomTextAnimation__m_paintXY_3__pOII 4
+# jfn CustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int 4
 (|2.2
   JLocals 10
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_process_1__hO/2}} JAL 6 ¤ J {{f:CustomTextAnimation__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 6 ¤ J {{f:CustomTextAnimation__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 9 J {{f:jm_getFont_0/1}} ¤ JL 6
@@ -98,11 +98,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:TextAnimation__m_paintXYNoUpdate_3__hOII/4}} JAL 8 JAL 7 JAL 6 ¤ JL 2
+    ◌ J {{f:TextAnimation__m_paintXYNoUpdate_3__hOII__xGraphics_int_int/4}} JAL 8 JAL 7 JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setFont_2__hOO/3}} JAL 6 JAL 9 ¤ J {{f:CustomTextAnimation__uget_fontDebugFactory/1}} ¤ JL 2
+    ◌ J {{f:jm_setFont_2__hOO__xFont_Graphics/3}} JAL 6 JAL 9 ¤ J {{f:CustomTextAnimation__uget_fontDebugFactory/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -133,12 +133,12 @@
   Jret
 )
 # jend
-# jfn CustomTextAnimation__m_setTextWithOnMeasure_2__pSO 3
+# jfn CustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:TextAnimation__m_setTextWithOnMeasure_2__hSO/3}} JAL 6 JAL 5 ¤ JL 2
+  ◌ J {{f:TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener/3}} JAL 6 JAL 5 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

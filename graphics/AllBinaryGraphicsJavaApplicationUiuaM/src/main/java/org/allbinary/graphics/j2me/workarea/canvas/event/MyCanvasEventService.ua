@@ -217,7 +217,7 @@
   JLocals 4
   ◌ J {{f:MyCanvasEventService__clinit/0}} []
   JS 3 JL 2
-  ◌ J {{f:jm_add_2__hOO/3}} JAL 3 ⊂⊙(J {{f:jr_classNameOf/1}} ¤ JL 3) ¤ J {{f:MyCanvasEventService__sget_listenerList/0}} []
+  ◌ J {{f:jm_add_2__hOO__xClass_EventListener/3}} JAL 3 ⊂⊙(J {{f:jr_classNameOf/1}} ¤ JL 3) ¤ J {{f:MyCanvasEventService__sget_listenerList/0}} []
   JX
   ⨬(Jkeep|
     JR 0
@@ -230,7 +230,7 @@
   JLocals 4
   ◌ J {{f:MyCanvasEventService__clinit/0}} []
   JS 3 JL 2
-  ◌ J {{f:jm_remove_2__hOO/3}} JAL 3 ⊂⊙(J {{f:jr_classNameOf/1}} ¤ JL 3) ¤ J {{f:MyCanvasEventService__sget_listenerList/0}} []
+  ◌ J {{f:jm_remove_2__hOO__xClass_EventListener/3}} JAL 3 ⊂⊙(J {{f:jr_classNameOf/1}} ¤ JL 3) ¤ J {{f:MyCanvasEventService__sget_listenerList/0}} []
   JX
   ⨬(Jkeep|
     JR 0
@@ -265,31 +265,31 @@
                       ⨬(
                         Jkeep
                       |
-                        ◌ J {{f:jm_center_1__hO/2}} JAL 3 ¤ J {{f:jr_aget/2}} ⊂⊙(Ji + 1 JL 5) ¤ JL 4
+                        ◌ J {{f:jm_center_1__hO__xMyCanvasEvent/2}} JAL 3 ¤ J {{f:jr_aget/2}} ⊂⊙(Ji + 1 JL 5) ¤ JL 4
                         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                       ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:MyCanvasEventService__sget_CENTER/0}} []) ¤ J {{f:jm_getCommand_0/1}} ¤ JL 3
                     |
-                      ◌ J {{f:jm_autoExplode_1__hO/2}} JAL 3 ¤ J {{f:jr_aget/2}} ⊂⊙(Ji + 1 JL 5) ¤ JL 4
+                      ◌ J {{f:jm_autoExplode_1__hO__xMyCanvasEvent/2}} JAL 3 ¤ J {{f:jr_aget/2}} ⊂⊙(Ji + 1 JL 5) ¤ JL 4
                       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                     ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:MyCanvasEventService__sget_AUTOEXPLODE/0}} []) ¤ J {{f:jm_getCommand_0/1}} ¤ JL 3
                   |
-                    ◌ J {{f:jm_explode_1__hO/2}} JAL 3 ¤ J {{f:jr_aget/2}} ⊂⊙(Ji + 1 JL 5) ¤ JL 4
+                    ◌ J {{f:jm_explode_1__hO__xMyCanvasEvent/2}} JAL 3 ¤ J {{f:jr_aget/2}} ⊂⊙(Ji + 1 JL 5) ¤ JL 4
                     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                   ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:MyCanvasEventService__sget_EXPLODE/0}} []) ¤ J {{f:jm_getCommand_0/1}} ¤ JL 3
                 |
-                  ◌ J {{f:jm_rotate_1__hO/2}} JAL 3 ¤ J {{f:jr_aget/2}} ⊂⊙(Ji + 1 JL 5) ¤ JL 4
+                  ◌ J {{f:jm_rotate_1__hO__xMyCanvasEvent/2}} JAL 3 ¤ J {{f:jr_aget/2}} ⊂⊙(Ji + 1 JL 5) ¤ JL 4
                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                 ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:MyCanvasEventService__sget_ROTATE/0}} []) ¤ J {{f:jm_getCommand_0/1}} ¤ JL 3
               |
-                ◌ J {{f:jm_select_1__hO/2}} JAL 3 ¤ J {{f:jr_aget/2}} ⊂⊙(Ji + 1 JL 5) ¤ JL 4
+                ◌ J {{f:jm_select_1__hO__xMyCanvasEvent/2}} JAL 3 ¤ J {{f:jr_aget/2}} ⊂⊙(Ji + 1 JL 5) ¤ JL 4
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:MyCanvasEventService__sget_SELECT/0}} []) ¤ J {{f:jm_getCommand_0/1}} ¤ JL 3
             |
-              ◌ J {{f:jm_duplicate_1__hO/2}} JAL 3 ¤ J {{f:jr_aget/2}} ⊂⊙(Ji + 1 JL 5) ¤ JL 4
+              ◌ J {{f:jm_duplicate_1__hO__xMyCanvasEvent/2}} JAL 3 ¤ J {{f:jr_aget/2}} ⊂⊙(Ji + 1 JL 5) ¤ JL 4
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:MyCanvasEventService__sget_DUPLICATE/0}} []) ¤ J {{f:jm_getCommand_0/1}} ¤ JL 3
           |
-            ◌ J {{f:jm_delete_1__hO/2}} JAL 3 ¤ J {{f:jr_aget/2}} ⊂⊙(Ji + 1 JL 5) ¤ JL 4
+            ◌ J {{f:jm_delete_1__hO__xMyCanvasEvent/2}} JAL 3 ¤ J {{f:jr_aget/2}} ⊂⊙(Ji + 1 JL 5) ¤ JL 4
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:MyCanvasEventService__sget_DELETE/0}} []) ¤ J {{f:jm_getCommand_0/1}} ¤ JL 3
         ) ˜= ⊙(J {{f:jr_classNameOf/1}} ¤ J {{f:jr_aget/2}} ⊂⊙(Ji + 1 JL 5) ¤ JL 4) J {{f:jr_aget/2}} JAL 5 ¤ JL 4

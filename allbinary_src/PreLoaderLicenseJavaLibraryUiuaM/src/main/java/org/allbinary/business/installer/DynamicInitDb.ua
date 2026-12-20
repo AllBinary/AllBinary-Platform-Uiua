@@ -43,7 +43,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:DynamicInitDb__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setHelper_1__hU/2}} ⊂⊙(J {{f:InitDbHelperFactory__s_getInstance_1__hO/1}} ¤ JL 4) ¤ JL 2
+    ◌ J {{f:jm_setHelper_1__hU/2}} ⊂⊙(J {{f:InitDbHelperFactory__s_getInstance_1__hO__xAbeClientInformationInterface/1}} ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -74,7 +74,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:DynamicInitDb__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setHelper_1__hU/2}} ⊂⊙(J {{f:InitDbHelperFactory__s_getInstance_2__hOO/2}} JAL 6 ¤ JL 5) ¤ JL 2
+    ◌ J {{f:jm_setHelper_1__hU/2}} ⊂⊙(J {{f:InitDbHelperFactory__s_getInstance_2__hOO__xAbeClientInformationInterface_DatabaseConnectionInfoInterface/2}} JAL 6 ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

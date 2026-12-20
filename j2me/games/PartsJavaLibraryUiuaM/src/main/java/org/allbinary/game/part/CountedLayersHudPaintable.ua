@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn CountedLayersHudPaintable__m_updateMeasurement_1__pO 2
+# jfn CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -128,11 +128,11 @@
   Jret
 )
 # jend
-# jfn CountedLayersHudPaintable__m_paint_1__pO 2
+# jfn CountedLayersHudPaintable__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 16
   JS 4 JL 3
-  ◌ J {{f:jm_process_1__hO/2}} JAL 4 ¤ J {{f:CountedLayersHudPaintable__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:CountedLayersHudPaintable__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 5 J {{f:jm_getLastWidth_0/1}} ¤ J {{f:CountedLayersHudPaintable__uget_displayInfoSingleton/1}} ¤ JL 2
@@ -173,7 +173,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ JL 12
+            ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ JL 12
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
@@ -181,7 +181,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ JL 10
+            ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ JL 10
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
@@ -189,7 +189,7 @@
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
-            ◌ J {{f:jm_drawChars_6__hAIIIII/7}} ˜⊂0 JAL 9 ⊂⊙(Ji ˜- ⊙(J {{f:jm_getXOffset_0/1}} ¤ JL 10) JL 6) ⊂⊙(J {{f:jr_alen/1}} ¤ JL 13) ˜⊂0 JAL 13 ¤ JL 4
+            ◌ J {{f:jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int/7}} ˜⊂0 JAL 9 ⊂⊙(Ji ˜- ⊙(J {{f:jm_getXOffset_0/1}} ¤ JL 10) JL 6) ⊂⊙(J {{f:jr_alen/1}} ¤ JL 13) ˜⊂0 JAL 13 ¤ JL 4
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
           ⨬(Jkeep|
@@ -220,7 +220,7 @@
   Jret
 )
 # jend
-# jfn CountedLayersHudPaintable__m_paintThreed_1__pO 2
+# jfn CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -148,7 +148,7 @@
   Jret
 )
 # jend
-# jfn RawKeyEventHandler__m_addListeners_1__pO 2
+# jfn RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -167,7 +167,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_addListener_1__hO/2}} JAL 5 ¤ JL 2
+        ◌ J {{f:jm_addListener_1__hO__xRawKeyEventListener/2}} JAL 5 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -181,43 +181,43 @@
   Jret
 )
 # jend
-# jfn RawKeyEventHandler__m_addListenerSingleThreaded_1__pO 2
+# jfn RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ⨬(
     Jkeep
   |
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:RawKeyEventHandler__uget_eventListenerInterfaceList/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xRawKeyEventListener/2}} JAL 4 ¤ J {{f:RawKeyEventHandler__uget_eventListenerInterfaceList/1}} ¤ JL 2
     JX
-  ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:RawKeyEventHandler__uget_eventListenerInterfaceList/1}} ¤ JL 2
+  ) ˜=0 J {{f:jm_contains_1__hO__xRawKeyEventListener/2}} JAL 4 ¤ J {{f:RawKeyEventHandler__uget_eventListenerInterfaceList/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn RawKeyEventHandler__m_addListener_1__pO 2
+# jfn RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ⨬(
     Jkeep
   |
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:RawKeyEventHandler__uget_eventListenerInterfaceList/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xRawKeyEventListener/2}} JAL 4 ¤ J {{f:RawKeyEventHandler__uget_eventListenerInterfaceList/1}} ¤ JL 2
     JX
-  ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:RawKeyEventHandler__uget_eventListenerInterfaceList/1}} ¤ JL 2
+  ) ˜=0 J {{f:jm_contains_1__hO__xRawKeyEventListener/2}} JAL 4 ¤ J {{f:RawKeyEventHandler__uget_eventListenerInterfaceList/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO 2
+# jfn RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xRawKeyEventListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:RawKeyEventHandler__uget_eventListenerInterfaceList/1}} ¤ JL 2
+  ◌ J {{f:jm_remove_1__hO__xRawKeyEventListener/2}} JAL 4 ¤ J {{f:RawKeyEventHandler__uget_eventListenerInterfaceList/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -225,11 +225,11 @@
   Jret
 )
 # jend
-# jfn RawKeyEventHandler__m_removeListener_1__pO 2
+# jfn RawKeyEventHandler__m_removeListener_1__pO__xRawKeyEventListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:RawKeyEventHandler__uget_eventListenerInterfaceList/1}} ¤ JL 2
+  ◌ J {{f:jm_remove_1__hO__xRawKeyEventListener/2}} JAL 4 ¤ J {{f:RawKeyEventHandler__uget_eventListenerInterfaceList/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -250,7 +250,7 @@
       JS 9 J {{f:jm_get_1__hI/2}} JAL 10 ¤ J {{f:RawKeyEventHandler__uget_eventListenerInterfaceList/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
-        ◌ J {{f:jm_process_4__hIIZO/5}} JAL 9 JAL 8 JAL 7 JAL 6 ¤ JL 2
+        ◌ J {{f:jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener/5}} JAL 9 JAL 8 JAL 7 JAL 6 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -287,7 +287,7 @@
   Jret
 )
 # jend
-# jfn RawKeyEventHandler__m_process_4__pIIZO 5
+# jfn RawKeyEventHandler__m_process_4__pIIZO__xint_int_boolean_RawKeyEventListener 5
 (|2.2
   JLocals 11
   JS 7 JL 3

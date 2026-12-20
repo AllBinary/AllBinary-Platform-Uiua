@@ -125,7 +125,7 @@
   Jret
 )
 # jend
-# jfn BasicPlatormGeographicMapCellType__m_isType_1__pO 2
+# jfn BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType 2
 (|2.2
   JLocals 5
   JS 4 JL 3

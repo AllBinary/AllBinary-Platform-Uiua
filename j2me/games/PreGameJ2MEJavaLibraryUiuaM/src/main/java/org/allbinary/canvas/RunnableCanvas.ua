@@ -142,7 +142,7 @@
         JX
       ) ≠0 JL 8
     |
-      ◌ J {{f:jm_initCommands_1__hO/2}} JAL 6 ¤ JL 2
+      ◌ J {{f:jm_initCommands_1__hO__xCommandListener/2}} JAL 6 ¤ JL 2
       JX
     ) ≠ 0 JL 6
   ) JZ
@@ -165,7 +165,7 @@
   Jret
 )
 # jend
-# jfn RunnableCanvas__m_initCommands_1__pO 2
+# jfn RunnableCanvas__m_initCommands_1__pO__xCommandListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -187,7 +187,7 @@
   Jret
 )
 # jend
-# jfn RunnableCanvas__m_setThread_1__pO 2
+# jfn RunnableCanvas__m_setThread_1__pO__xThread 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -48,7 +48,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:UpdateValidationUserView__initFields/1}} ¤ JL 2
-    ◌ J {{f:UpdateValidationUserView__uset_user/2}} ⊂⊙(J {{f:NewUserFactory__s_getInstance_1__hO/1}} ¤ JL 4) ¤ JL 2
+    ◌ J {{f:UpdateValidationUserView__uset_user/2}} ⊂⊙(J {{f:NewUserFactory__s_getInstance_1__hO__xTransformInfoInterface/1}} ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -200,7 +200,7 @@
   Jret
 )
 # jend
-# jfn UpdateValidationUserView__m_toValidationInfoNode_1__pO 2
+# jfn UpdateValidationUserView__m_toValidationInfoNode_1__pO__xDocument 2
 (|2.2
   JLocals 5
   JS 4 JL 3

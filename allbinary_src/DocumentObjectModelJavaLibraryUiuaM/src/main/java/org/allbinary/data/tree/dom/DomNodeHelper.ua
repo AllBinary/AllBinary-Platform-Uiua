@@ -125,10 +125,10 @@
   ◌ J {{f:DomNodeHelper__clinit/0}} []
   JS 4 JL 2
   JS 5 JL 3
-  JS 6 J {{f:DomSearchHelper__s_getNode_2__hSO/2}} JAL 5 ¤ JL 4
+  JS 6 J {{f:DomSearchHelper__s_getNode_2__hSO__xString_NodeList/2}} JAL 5 ¤ JL 4
   JX
   ⨬(Jkeep|
-    JR J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 6
+    JR J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 6
   ) JZ
   ⨬(Jkeep|
     JR 0

@@ -91,7 +91,7 @@
   Jret
 )
 # jend
-# jfn ImageUnifierProperties__m_setRows_1__pO 2
+# jfn ImageUnifierProperties__m_setRows_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -110,7 +110,7 @@
   Jret
 )
 # jend
-# jfn ImageUnifierProperties__m_setColumns_1__pO 2
+# jfn ImageUnifierProperties__m_setColumns_1__pO__xInteger 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -129,7 +129,7 @@
   Jret
 )
 # jend
-# jfn ImageUnifierProperties__m_setImageUnifierCell_1__pO 2
+# jfn ImageUnifierProperties__m_setImageUnifierCell_1__pO__xImageUnifierCell 2
 (|2.2
   JLocals 5
   JS 4 JL 3

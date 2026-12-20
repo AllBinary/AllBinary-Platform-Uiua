@@ -102,7 +102,7 @@
   Jret
 )
 # jend
-# jfn ImageArrayRotationUtil__m_process_3__pOSO 4
+# jfn ImageArrayRotationUtil__m_process_3__pOSO__xImageProcessorInput_String_ImageProcessedVisitor 4
 (|2.2
   JLocals 14
   JS 6 JL 3
@@ -142,7 +142,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_visit_3__hOSI/4}} JAL 12 JAL 7 JAL 10 ¤ JL 8
+        ◌ J {{f:jm_visit_3__hOSI__xBufferedImage_String_int/4}} JAL 12 JAL 7 JAL 10 ¤ JL 8
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

@@ -163,7 +163,7 @@
       JS 9 0
       ⨬(Jkeep|JBK) ¬ < JLa 6 JL 8
       ⨬(Jkeep|
-        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createImage_5__hOIIII/6}} ⊂⊙(J {{f:jgetf_scaleHeight/1}} ¤ J {{f:AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_scaleWidth/1}} ¤ J {{f:AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 7) ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 7) JAL 7 ¤ J {{f:AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil/1}} ¤ JL 2) JAL 8 ¤ JL 5
+        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:jm_createImage_5__hOIIII__xImage_int_int_int_int/6}} ⊂⊙(J {{f:jgetf_scaleHeight/1}} ¤ J {{f:AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jgetf_scaleWidth/1}} ¤ J {{f:AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties/1}} ¤ JL 2) ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 7) ⊂⊙(J {{f:jm_getWidth_0/1}} ¤ JL 7) JAL 7 ¤ J {{f:AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil/1}} ¤ JL 2) JAL 8 ¤ JL 5
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -188,7 +188,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA 2
+# jfn AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA 2
 (|2.2
   JLocals 5
   JS 4 JL 3

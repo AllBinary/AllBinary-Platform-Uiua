@@ -60,7 +60,7 @@
   Jret
 )
 # jend
-# jfn MachineAccessControlAddress__m_compareTo_1__pO 2
+# jfn MachineAccessControlAddress__m_compareTo_1__pO__xHardwareComponentInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

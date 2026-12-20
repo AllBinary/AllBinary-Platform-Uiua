@@ -79,11 +79,11 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 12 J {{f:jm_getNewTotal_1__hO/2}} JAL 11 ¤ JL 2
+        JS 12 J {{f:jm_getNewTotal_1__hO__xUserRole/2}} JAL 11 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_put_2__hOO/3}} JAL 12 JAL 11 ¤ J {{f:StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap/1}} ¤ JL 2
+        ◌ J {{f:jm_put_2__hOO__xUserRole_Long/3}} JAL 12 JAL 11 ¤ J {{f:StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -110,11 +110,11 @@
   Jret
 )
 # jend
-# jfn StoreFrontUsersStatistics__m_getNewTotal_1__pO 2
+# jfn StoreFrontUsersStatistics__m_getNewTotal_1__pO__xUserRole 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  JS 5 J {{f:jm_get_1__hO/2}} JAL 4 ¤ J {{f:StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap/1}} ¤ JL 2
+  JS 5 J {{f:jm_get_1__hO__xUserRole/2}} JAL 4 ¤ J {{f:StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ⨬(
@@ -189,7 +189,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 10 J {{f:jm_get_1__hO/2}} JAL 5 ¤ J {{f:StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap/1}} ¤ JL 2
+        JS 10 J {{f:jm_get_1__hO__xUserRole/2}} JAL 5 ¤ J {{f:StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|

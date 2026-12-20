@@ -83,7 +83,7 @@
   Jret
 )
 # jend
-# jfn GeographicPathFinderBase__m_searchTotalPath_3__pOOI 4
+# jfn GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -97,7 +97,7 @@
   Jret
 )
 # jend
-# jfn GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO 5
+# jfn GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState 5
 (|2.2
   JLocals 11
   JS 7 JL 3

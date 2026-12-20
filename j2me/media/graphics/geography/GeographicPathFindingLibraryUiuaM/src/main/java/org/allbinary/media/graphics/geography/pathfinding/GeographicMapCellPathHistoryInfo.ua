@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO 2
+# jfn GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -109,7 +109,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO 2
+# jfn GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -128,7 +128,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO 2
+# jfn GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -147,7 +147,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO 2
+# jfn GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -166,7 +166,7 @@
   Jret
 )
 # jend
-# jfn GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO 2
+# jfn GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -68,7 +68,7 @@
   Jret
 )
 # jend
-# jfn HighScoresHelperBase__m_setHighScoresArray_1__pA 2
+# jfn HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -115,7 +115,7 @@
   Jret
 )
 # jend
-# jfn HighScoresHelperBase__m_setSelectedHighScores_1__pO 2
+# jfn HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores 2
 (|2.2
   JLocals 5
   JS 4 JL 3

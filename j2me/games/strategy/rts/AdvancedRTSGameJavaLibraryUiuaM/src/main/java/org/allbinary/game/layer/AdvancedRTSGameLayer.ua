@@ -92,14 +92,14 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setWaypointBehavior_1__hO/2}} ⊂⊙(J {{f:WaypointBehaviorBase__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase/2}} ⊂⊙(J {{f:WaypointBehaviorBase__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
     ◌ J {{f:AdvancedRTSGameLayer__uset_shakeListener/2}} ⊂⊙(J {{f:jgetf_shakeListener/1}} ¤ JL 23) ¤ JL 2
     ◌ J {{f:AdvancedRTSGameLayer__uset_vibration/2}} ⊂⊙(J {{f:jgetf_vibration/1}} ¤ JL 23) ¤ JL 2
     ◌ J {{f:AdvancedRTSGameLayer__uset_duration/2}} ⊂⊙(J {{f:jgetf_duration/1}} ¤ JL 23) ¤ JL 2
-    ◌ J {{f:jm_setParentLayer_1__hO/2}} JAL 22 ¤ JL 2
+    ◌ J {{f:jm_setParentLayer_1__hO__xPathFindingLayerInterface/2}} JAL 22 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -121,11 +121,11 @@
   Jret
 )
 # jend
-# jfn AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO 2
+# jfn AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:RTSLayer__m_updateWaypointBehavior_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_setAllBinaryGameLayerManager_1__hU/2}} ⊂⊙(J {{f:AdvancedRTSGameLayer__uget_allBinaryGameLayerManagerP/1}} ¤ JL 2) ¤ J {{f:jm_getWaypoint_0/1}} ¤ J {{f:jm_getWaypointBehavior_0/1}} ¤ JL 2
@@ -137,7 +137,7 @@
   Jret
 )
 # jend
-# jfn AdvancedRTSGameLayer__m_initVisibility_1__pO 2
+# jfn AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -155,14 +155,14 @@
   Jret
 )
 # jend
-# jfn AdvancedRTSGameLayer__m_construct_1__pO 2
+# jfn AdvancedRTSGameLayer__m_construct_1__pO__xRTSPlayerLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:RTSLayer__m_construct_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_initVisibility_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_initVisibility_1__hO__xRTSPlayerLayerInterface/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -217,7 +217,7 @@
   Jret
 )
 # jend
-# jfn AdvancedRTSGameLayer__m_setParentLayer_1__pO 2
+# jfn AdvancedRTSGameLayer__m_setParentLayer_1__pO__xPathFindingLayerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -236,7 +236,7 @@
   Jret
 )
 # jend
-# jfn AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO 2
+# jfn AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO__xWaypointBehaviorBase 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -306,7 +306,7 @@
   Jret
 )
 # jend
-# jfn AdvancedRTSGameLayer__m_buildingChase_2__pOO 3
+# jfn AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition 3
 (|2.2
   JLocals 12
   JS 5 JL 3
@@ -314,7 +314,7 @@
   JS 7 J {{f:jm_getCurrentGeographicMapCellPosition_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    JS 8 J {{f:jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO/3}} JAL 6 JAL 7 ¤ J {{f:GeographicMapDirectionUtil__s_getInstance_0/0}} []
+    JS 8 J {{f:jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition/3}} JAL 6 JAL 7 ¤ J {{f:GeographicMapDirectionUtil__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -460,7 +460,7 @@
   JS 4 J {{f:jr_aget/2}} ˜⊂0 ¤ J {{f:jm_getGeographicMapInterface_0/1}} ¤ JL 3
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_update_1__hO/2}} JAL 4 ¤ J {{f:AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase/1}} ¤ JL 2
+    ◌ J {{f:jm_update_1__hO__xBasicGeographicMap/2}} JAL 4 ¤ J {{f:AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -513,7 +513,7 @@
   Jret
 )
 # jend
-# jfn AdvancedRTSGameLayer__m_onDestroyed_1__pO 2
+# jfn AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent 2
 (|2.2
   JLocals 8
   JS 4 JL 3

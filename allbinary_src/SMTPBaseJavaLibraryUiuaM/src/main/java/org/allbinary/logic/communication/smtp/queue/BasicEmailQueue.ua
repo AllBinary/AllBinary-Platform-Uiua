@@ -121,14 +121,14 @@
   Jret
 )
 # jend
-# jfn BasicEmailQueue__m_offer_1__pO 2
+# jfn BasicEmailQueue__m_offer_1__pO__xEmailInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_offer_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_offer_1__hO__xAny/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_post_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_post_1__hO__xEmailInterface/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -140,11 +140,11 @@
   Jret
 )
 # jend
-# jfn BasicEmailQueue__m_remove_1__pO 2
+# jfn BasicEmailQueue__m_remove_1__pO__xEmailInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_remove_1__hO__xAny/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -162,20 +162,20 @@
   Jret
 )
 # jend
-# jfn BasicEmailQueue__m_post_1__pO 2
+# jfn BasicEmailQueue__m_post_1__pO__xEmailInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ⨬(
     Jkeep
   |
-    ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_remove_1__hO__xEmailInterface/2}} JAL 4 ¤ JL 2
     JX
     ⨬(Jkeep|
       ◌ J {{f:jm_processAllUnsent_0/1}} ¤ JL 2
       JX
     ) JZ
-  ) ≠0 J {{f:jm_send_1__hO/2}} JAL 4 ¤ JL 2
+  ) ≠0 J {{f:jm_send_1__hO__xEmailInterface/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -202,13 +202,13 @@
         ⨬(
           Jkeep
         |
-          ◌ J {{f:jm_remove_1__hO/2}} JAL 6 ¤ JL 2
+          ◌ J {{f:jm_remove_1__hO__xEmailInterface/2}} JAL 6 ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ⨬(Jkeep|
             ◌ J {{f:jm_processAllUnsent_0/1}} ¤ JL 2
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) JZ
-        ) ≠0 J {{f:jm_send_1__hO/2}} JAL 6 ¤ JL 2
+        ) ≠0 J {{f:jm_send_1__hO__xEmailInterface/2}} JAL 6 ¤ JL 2
       ) JZ
     | JZ
     )
@@ -221,7 +221,7 @@
   Jret
 )
 # jend
-# jfn BasicEmailQueue__m_send_1__pO 2
+# jfn BasicEmailQueue__m_send_1__pO__xEmailInterface 2
 (|2.2
   JLocals 6
   JS 4 JL 3

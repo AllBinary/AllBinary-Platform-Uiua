@@ -93,7 +93,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 9 ¤ JL 2
+    ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 9 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -124,7 +124,7 @@
   Jret
 )
 # jend
-# jfn StartIntermissionPaintable__m_updateMeasurement_1__pO 2
+# jfn StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -144,11 +144,11 @@
   Jret
 )
 # jend
-# jfn StartIntermissionPaintable__m_paint_1__pO 2
+# jfn StartIntermissionPaintable__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 10
   JS 4 JL 3
-  ◌ J {{f:jm_process_1__hO/2}} JAL 4 ¤ J {{f:StartIntermissionPaintable__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:StartIntermissionPaintable__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 5 J {{f:jm_getFont_0/1}} ¤ JL 4
@@ -197,7 +197,7 @@
   ) JZ
   ⨬(Jkeep|
     ◌ J {{f:StartIntermissionPaintable__uset_hasChanged/2}} ˜⊂0 ¤ JL 2
-    ◌ J {{f:jm_setFont_2__hOO/3}} JAL 4 JAL 5 ¤ J {{f:StartIntermissionPaintable__uget_fontDebugFactory/1}} ¤ JL 2
+    ◌ J {{f:jm_setFont_2__hOO__xFont_Graphics/3}} JAL 4 JAL 5 ¤ J {{f:StartIntermissionPaintable__uget_fontDebugFactory/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -237,7 +237,7 @@
   Jret
 )
 # jend
-# jfn StartIntermissionPaintable__m_setBasicColorP_1__pO 2
+# jfn StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3

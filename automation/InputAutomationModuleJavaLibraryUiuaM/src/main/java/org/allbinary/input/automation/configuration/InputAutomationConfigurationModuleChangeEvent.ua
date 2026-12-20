@@ -44,7 +44,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:InputAutomationConfigurationModuleChangeEvent__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setInputAutomationModuleConfiguration_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setInputAutomationModuleConfiguration_1__hO__xInputAutomationModuleConfiguration/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -76,7 +76,7 @@
   Jret
 )
 # jend
-# jfn InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO 2
+# jfn InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO__xInputAutomationModuleConfiguration 2
 (|2.2
   JLocals 5
   JS 4 JL 3

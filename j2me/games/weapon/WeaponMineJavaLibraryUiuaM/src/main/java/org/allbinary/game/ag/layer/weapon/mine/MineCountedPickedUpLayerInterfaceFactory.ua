@@ -125,17 +125,17 @@
   Jret
 )
 # jend
-# jfn MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII 5
+# jfn MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int 5
 (|2.2
   JLocals 14
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  JS 11 J {{f:jm_get_1__hO/2}} ⊂⊙(J {{f:jm_getAt_1__hI/2}} ˜⊂0 ¤ J {{f:MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory/1}} ¤ JL 2) ¤ JL 7
+  JS 11 J {{f:jm_get_1__hO__xAny/2}} ⊂⊙(J {{f:jm_getAt_1__hI/2}} ˜⊂0 ¤ J {{f:MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory/1}} ¤ JL 2) ¤ JL 7
   JX
   ⨬(Jkeep|
-    JS 12 J {{f:jm_get_1__hO/2}} ⊂⊙(J {{f:jm_getAt_1__hI/2}} ˜⊂1 ¤ J {{f:MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory/1}} ¤ JL 2) ¤ JL 7
+    JS 12 J {{f:jm_get_1__hO__xAny/2}} ⊂⊙(J {{f:jm_getAt_1__hI/2}} ˜⊂1 ¤ J {{f:MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory/1}} ¤ JL 2) ¤ JL 7
     JX
   ) JZ
   ⨬(Jkeep|

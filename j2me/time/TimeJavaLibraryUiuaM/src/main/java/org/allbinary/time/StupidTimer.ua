@@ -62,7 +62,7 @@
   Jret
 )
 # jend
-# jfn StupidTimer__m_visitBool_1__pO 2
+# jfn StupidTimer__m_visitBool_1__pO__xVisitor 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -81,14 +81,14 @@
   Jret
 )
 # jend
-# jfn StupidTimer__m_visit_2__pOO 3
+# jfn StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper 3
 (|2.2
   JLocals 10
   JS 5 JL 3
   JS 6 JL 4
   JS 7 0
   JS 8 {{l:jls_cef04c44009862f2}}
-  ◌ J {{f:PreLogUtil__s_put_3__hSOS/3}} ⊂⊙(J {{f:jgetf_VISIT/1}} ¤ J {{f:StupidTimer__uget_commonStrings/1}} ¤ JL 2) JAL 2 ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 5 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} JAL 8 ¤ J {{f:StringMaker__new_0/0}} []
+  ◌ J {{f:PreLogUtil__s_put_3__hSOS/3}} ⊂⊙(J {{f:jgetf_VISIT/1}} ¤ J {{f:StupidTimer__uget_commonStrings/1}} ¤ JL 2) JAL 2 ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xVisitor/2}} JAL 5 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} JAL 8 ¤ J {{f:StringMaker__new_0/0}} []
   JX
   ⨬(Jkeep|
     JS 9 0
@@ -112,7 +112,7 @@
           JBK
         ) ≠0 J {{f:jm_isTimeTNT_0/1}} ¤ JL 6
       ) JZ
-    | ⨬(≠0 J {{f:jm_visitBool_1__hO/2}} JAL 5 ¤ JL 2|Jno) JNZ
+    | ⨬(≠0 J {{f:jm_visitBool_1__hO__xVisitor/2}} JAL 5 ¤ JL 2|Jno) JNZ
     )
     JCB
     JX
@@ -122,7 +122,7 @@
       ◌ J {{f:PreLogUtil__s_put_3__hSOS/3}} ⊂⊙(J {{f:jgetf_VISIT/1}} ¤ J {{f:StupidTimer__uget_commonStrings/1}} ¤ JL 2) JAL 2 ¤ J {{f:jm_toString_0/1}} ¤ JL 6
       JX
     |
-      ◌ J {{f:jm_put_4__hSOSO/5}} ⊂⊙(J {{f:Exception__new_1/1}} ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 5 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_eb1b8ec1ca8f491a}} ¤ J {{f:StringMaker__new_0/0}} []) ⊂⊙(J {{f:jgetf_VISIT/1}} ¤ J {{f:StupidTimer__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jgetf_EXCEPTION/1}} ¤ J {{f:StupidTimer__uget_commonStrings/1}} ¤ JL 2) ¤ J {{f:StupidTimer__uget_logUtil/1}} ¤ JL 2
+      ◌ J {{f:jm_put_4__hSOSO/5}} ⊂⊙(J {{f:Exception__new_1/1}} ¤ J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xVisitor/2}} JAL 5 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_eb1b8ec1ca8f491a}} ¤ J {{f:StringMaker__new_0/0}} []) ⊂⊙(J {{f:jgetf_VISIT/1}} ¤ J {{f:StupidTimer__uget_commonStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jgetf_EXCEPTION/1}} ¤ J {{f:StupidTimer__uget_commonStrings/1}} ¤ JL 2) ¤ J {{f:StupidTimer__uget_logUtil/1}} ¤ JL 2
       JX
     ) ≠0 JL 7
   ) JZ

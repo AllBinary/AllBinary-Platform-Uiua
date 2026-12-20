@@ -115,7 +115,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:User__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_getFormData_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_getFormData_1__hO__xHashMap/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -141,7 +141,7 @@
   Jret
 )
 # jend
-# jfn User__m_getFormData_1__pO 2
+# jfn User__m_getFormData_1__pO__xHashMap 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -152,7 +152,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 6 J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_PASSWORD/0}} []) ¤ JL 4) ¤ JL 5
+    JS 6 J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_PASSWORD/0}} []) ¤ JL 4) ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
@@ -163,20 +163,20 @@
     ⨬(
       Jkeep
     |
-      ◌ J {{f:User__uset_userName/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:WeblisketSessionData__sget_REMOVABLEUSERNAME/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+      ◌ J {{f:User__uset_userName/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:WeblisketSessionData__sget_REMOVABLEUSERNAME/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
       JX
       ⨬(Jkeep|
-        JS 6 J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:WeblisketSessionData__sget_REMOVABLEPASSWORD/0}} []) ¤ JL 4) ¤ JL 5
+        JS 6 J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:WeblisketSessionData__sget_REMOVABLEPASSWORD/0}} []) ¤ JL 4) ¤ JL 5
         JX
       ) JZ
     ) ⨬(Jno|≠0 J {{f:jm_isEmpty_1__hS/2}} JAL 6 ¤ JL 7) ≠0 J {{f:jm_isEmpty_1__hS/2}} ⊂⊙(J {{f:User__uget_userName/1}} ¤ JL 2) ¤ JL 7
   ) JZ
   ⨬(Jkeep|
-    JS 8 J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_ENCRYPTION/1}} ¤ J {{f:EntryData__s_getInstance_0/0}} []) ¤ JL 4) ¤ JL 5
+    JS 8 J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_ENCRYPTION/1}} ¤ J {{f:EntryData__s_getInstance_0/0}} []) ¤ JL 4) ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 9 J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_SECRET/0}} []) ¤ JL 4) ¤ JL 5
+    JS 9 J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_SECRET/0}} []) ¤ JL 4) ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
@@ -184,83 +184,83 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:User__uset_prefixName/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_PREFIXNAME/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:User__uset_prefixName/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_PREFIXNAME/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:User__uset_firstName/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_FIRSTNAME/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:User__uset_firstName/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_FIRSTNAME/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:User__uset_lastName/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_LASTNAME/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:User__uset_lastName/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_LASTNAME/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:User__uset_middleName/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_MIDDLENAME/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:User__uset_middleName/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_MIDDLENAME/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:User__uset_suffixName/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_SUFFIXNAME/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:User__uset_suffixName/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_SUFFIXNAME/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:User__uset_company/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_COMPANY/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:User__uset_company/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_COMPANY/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:User__uset_positionAtCompany/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_POSITIONATCOMPANY/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:User__uset_positionAtCompany/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_POSITIONATCOMPANY/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:User__uset_mainEmail/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_MAINEMAIL/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:User__uset_mainEmail/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_MAINEMAIL/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:User__uset_secondaryEmail/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_SECONDARYEMAIL/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:User__uset_secondaryEmail/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_SECONDARYEMAIL/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:User__uset_homePhone/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_HOMEPHONE/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:User__uset_homePhone/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_HOMEPHONE/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:User__uset_cellPhone/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_CELLPHONE/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:User__uset_cellPhone/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_CELLPHONE/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:User__uset_workPhone/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_WORKPHONE/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:User__uset_workPhone/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_WORKPHONE/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:User__uset_otherContact/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_OTHERCONTACT/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:User__uset_otherContact/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_OTHERCONTACT/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:User__uset_electronicDevice/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_ELECTRONICDEVICE/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:User__uset_electronicDevice/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_ELECTRONICDEVICE/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:User__uset_fax/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_FAX/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:User__uset_fax/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_FAX/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:User__uset_role/2}} ⊂⊙(J {{f:UserRoleB__s_getRole_1__hO/1}} ¤ J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:UserRoleData__sget_NAME/0}} []) ¤ JL 4) ¤ JL 2
+    ◌ J {{f:User__uset_role/2}} ⊂⊙(J {{f:UserRoleB__s_getRole_1__hO__xString/1}} ¤ J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:UserRoleData__sget_NAME/0}} []) ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:User__uset_permissions/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_PERMISSIONS/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:User__uset_permissions/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:UserData__sget_PERMISSIONS/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
     ⨬(
       ⨬(Jkeep|◌ J {{f:User__uset_permissions/2}} ˜⊂{{l:jls_a572a4946dbff944}} ¤ JL 2) ˜= 0 J {{f:User__uget_permissions/1}} ¤ JL 2
     |
-      ◌ J {{f:User__uset_permissions/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:StoreFrontData__s_getInstance_0/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+      ◌ J {{f:User__uset_permissions/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:StoreFrontData__s_getInstance_0/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
       JX
     ) ⨬(Jno|˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:jgetf_NAME/1}} ¤ J {{f:StoreFrontData__s_getInstance_0/0}} []) ¤ J {{f:User__uget_permissions/1}} ¤ JL 2) ˜=0 J {{f:jm_isEmpty_1__hS/2}} ⊂⊙(J {{f:User__uget_permissions/1}} ¤ JL 2) ¤ JL 7
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:User__uset_enable/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_ENABLE/1}} ¤ J {{f:EntryData__s_getInstance_0/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:User__uset_enable/2}} ⊂⊙(J {{f:jm_getNonNull_1__hO__xString/2}} ⊂⊙(J {{f:jm_get_1__hS/2}} ⊂⊙(J {{f:jgetf_ENABLE/1}} ¤ J {{f:EntryData__s_getInstance_0/0}} []) ¤ JL 4) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -541,7 +541,7 @@
   Jret
 )
 # jend
-# jfn User__m_setRole_1__pO 2
+# jfn User__m_setRole_1__pO__xUserRole 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1076,7 +1076,7 @@
   Jret
 )
 # jend
-# jfn User__m_validateSession_1__pO 2
+# jfn User__m_validateSession_1__pO__xWeblisketSessionInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1096,7 +1096,7 @@
   Jret
 )
 # jend
-# jfn User__m_updateSession_1__pO 2
+# jfn User__m_updateSession_1__pO__xWeblisketSessionInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1134,7 +1134,7 @@
   Jret
 )
 # jend
-# jfn User__m_toValidationInfoNode_1__pO 2
+# jfn User__m_toValidationInfoNode_1__pO__xDocument 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1155,7 +1155,7 @@
   Jret
 )
 # jend
-# jfn User__m_setUserConfigurationInterface_1__pO 2
+# jfn User__m_setUserConfigurationInterface_1__pO__xUserConfigurationInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

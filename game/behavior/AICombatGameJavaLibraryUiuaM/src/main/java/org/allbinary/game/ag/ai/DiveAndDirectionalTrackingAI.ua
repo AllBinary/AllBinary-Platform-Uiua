@@ -131,7 +131,7 @@
   Jret
 )
 # jend
-# jfn DiveAndDirectionalTrackingAI__m_processAI_1__pO 2
+# jfn DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -154,7 +154,7 @@
         JX
       ) JZ
     |
-      ◌ J {{f:jm_target_1__hO/2}} JAL 4 ¤ JL 2
+      ◌ J {{f:jm_target_1__hO__xAllBinaryLayerManager/2}} JAL 4 ¤ JL 2
       JX
     ) ˜=0 J {{f:DiveAndDirectionalTrackingAI__uget_diveP/1}} ¤ JL 2
   ) JZ
@@ -184,7 +184,7 @@
   Jret
 )
 # jend
-# jfn DiveAndDirectionalTrackingAI__m_target_1__pO 2
+# jfn DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager 2
 (|2.2
   JLocals 15
   JS 4 JL 3
@@ -248,7 +248,7 @@
     |
       ⨬(
         ⨬(
-          ◌ J {{f:jm_processAI_1__hO/2}} JAL 4 ¤ J {{f:DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface/1}} ¤ JL 2
+          ◌ J {{f:jm_processAI_1__hO__xAllBinaryLayerManager/2}} JAL 4 ¤ J {{f:DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface/1}} ¤ JL 2
           JX
         |
           ◌ J {{f:jm_horizontalTargeting_1__hI/2}} JAL 11 ¤ JL 2
@@ -482,7 +482,7 @@
   Jret
 )
 # jend
-# jfn DiveAndDirectionalTrackingAI__m_onEvent_1__pO 2
+# jfn DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -494,11 +494,11 @@
   Jret
 )
 # jend
-# jfn DiveAndDirectionalTrackingAI__m_onMovement_1__pO 2
+# jfn DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:DiveAndDirectionalTrackingAI__uget_list/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xTrackingEvent/2}} JAL 4 ¤ J {{f:DiveAndDirectionalTrackingAI__uget_list/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -506,7 +506,7 @@
   Jret
 )
 # jend
-# jfn DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO 2
+# jfn DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -526,7 +526,7 @@
   Jret
 )
 # jend
-# jfn DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO 2
+# jfn DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection 2
 (|2.2
   JLocals 6
   JS 4 JL 3

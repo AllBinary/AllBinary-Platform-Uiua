@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn SelectionToolFactory__m_getInstance_1__pO 2
+# jfn SelectionToolFactory__m_getInstance_1__pO__xCanvasJPanel 2
 (|2.2
   JLocals 5
   JS 4 JL 3

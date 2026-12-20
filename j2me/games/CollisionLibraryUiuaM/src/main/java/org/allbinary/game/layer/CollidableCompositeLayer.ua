@@ -139,7 +139,7 @@
   Jret
 )
 # jend
-# jfn CollidableCompositeLayer__m_setCollidableInferface_1__pO 2
+# jfn CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -158,14 +158,14 @@
   Jret
 )
 # jend
-# jfn CollidableCompositeLayer__m_toStringAppend_1__pO 2
+# jfn CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 J {{f:CommonSeps__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    ◌ J {{f:AllBinaryGameLayer__m_toStringAppend_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -188,7 +188,7 @@
   JS 3 J {{f:StringMaker__new_0/0}} []
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_toStringAppend_1__hO/2}} JAL 3 ¤ JL 2
+    ◌ J {{f:jm_toStringAppend_1__hO__xStringMaker/2}} JAL 3 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

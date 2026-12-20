@@ -256,14 +256,14 @@
   Jret
 )
 # jend
-# jfn NullGameCanvas__m_initCommands_1__pO 2
+# jfn NullGameCanvas__m_initCommands_1__pO__xCommandListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ◌ J {{f:jm_removeAllCommands_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_setCommandListener_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setCommandListener_1__hO__xCommandListener/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -280,7 +280,7 @@
   Jret
 )
 # jend
-# jfn NullGameCanvas__m_draw_1__pO 2
+# jfn NullGameCanvas__m_draw_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3

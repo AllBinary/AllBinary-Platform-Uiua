@@ -94,27 +94,27 @@
   Jret
 )
 # jend
-# jfn TouchButtonRecognizer__m_processRelease_2__pOI 3
+# jfn TouchButtonRecognizer__m_processRelease_2__pOI__xTouchButtonInput_int 3
 (|2.2
   JLocals 8
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_release_2__hOI/3}} JAL 6 JAL 5 ¤ J {{f:TouchButtonRecognizer__uget_releaseHelper/1}} ¤ JL 2
+  ◌ J {{f:jm_release_2__hOI__xTouchButtonInput_int/3}} JAL 6 JAL 5 ¤ J {{f:TouchButtonRecognizer__uget_releaseHelper/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 7 J {{f:jm_getGameKeyEvent_0/1}} ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 7 ¤ J {{f:TouchButtonRecognizer__uget_upGameKeyEventHandler/1}} ¤ JL 2
+    ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 7 ¤ J {{f:TouchButtonRecognizer__uget_upGameKeyEventHandler/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 7 ¤ J {{f:jm_getInstanceForDevice_1__hI/2}} JAL 6 ¤ J {{f:TouchButtonRecognizer__uget_upGameKeyEventHandler/1}} ¤ JL 2
+    ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 7 ¤ J {{f:jm_getInstanceForDevice_1__hI/2}} JAL 6 ¤ J {{f:TouchButtonRecognizer__uget_upGameKeyEventHandler/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_remove_1__hO/2}} JAL 5 ¤ J {{f:TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton/1}} ¤ JL 2
+    ◌ J {{f:jm_remove_1__hO__xTouchButtonInput/2}} JAL 5 ¤ J {{f:TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -162,7 +162,7 @@
             JS 9 J {{f:jm_getTouchButtonInput_0/1}} ¤ JL 13
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ⨬(Jkeep|
-              ◌ J {{f:jm_processRelease_2__hOI/3}} JAL 8 JAL 9 ¤ JL 2
+              ◌ J {{f:jm_processRelease_2__hOI__xTouchButtonInput_int/3}} JAL 8 JAL 9 ¤ JL 2
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
             ⨬(Jkeep|
@@ -181,13 +181,13 @@
     ◌ J {{f:TouchButtonRecognizer__uset_lastPressedTouchButtonInput/2}} ⊂⊙(J {{f:jgetf_NONE/1}} ¤ J {{f:BasicTouchInputFactory__s_getInstance_0/0}} []) ¤ JL 2
     JX
     ⨬(Jkeep|
-      ◌ J {{f:jm_processRelease_2__hOI/3}} JAL 8 JAL 9 ¤ JL 2
+      ◌ J {{f:jm_processRelease_2__hOI__xTouchButtonInput_int/3}} JAL 8 JAL 9 ¤ JL 2
       JX
     ) JZ
     ⨬(Jkeep|
       JR 1
     ) JZ
-  ) ≠0 J {{f:jm_contains_1__hO/2}} JAL 9 ¤ J {{f:TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton/1}} ¤ JL 2
+  ) ≠0 J {{f:jm_contains_1__hO__xTouchButtonInput/2}} JAL 9 ¤ J {{f:TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -239,11 +239,11 @@
             ⨬(
               Jkeep
             |
-              ◌ J {{f:jm_release_2__hOI/3}} JAL 8 JAL 13 ¤ J {{f:TouchButtonRecognizer__uget_releaseHelper/1}} ¤ JL 2
+              ◌ J {{f:jm_release_2__hOI__xTouchButtonInput_int/3}} JAL 8 JAL 13 ¤ J {{f:TouchButtonRecognizer__uget_releaseHelper/1}} ¤ JL 2
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ⨬(Jkeep|
                 ◌ J {{f:TouchButtonRecognizer__uset_lastPressedTouchButtonInput/2}} JAL 13 ¤ JL 2
-                ◌ J {{f:jm_add_1__hO/2}} JAL 13 ¤ J {{f:TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton/1}} ¤ JL 2
+                ◌ J {{f:jm_add_1__hO__xTouchButtonInput/2}} JAL 13 ¤ J {{f:TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton/1}} ¤ JL 2
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
               ⨬(Jkeep|
@@ -251,14 +251,14 @@
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
               ⨬(Jkeep|
-                ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 14 ¤ J {{f:TouchButtonRecognizer__uget_downGameKeyEventHandler/1}} ¤ JL 2
+                ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 14 ¤ J {{f:TouchButtonRecognizer__uget_downGameKeyEventHandler/1}} ¤ JL 2
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
               ⨬(Jkeep|
-                ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 14 ¤ J {{f:jm_getInstanceForDevice_1__hI/2}} JAL 8 ¤ J {{f:TouchButtonRecognizer__uget_downGameKeyEventHandler/1}} ¤ JL 2
+                ◌ J {{f:jm_fireEvent_1__hO__xGameKeyEvent/2}} JAL 14 ¤ J {{f:jm_getInstanceForDevice_1__hI/2}} JAL 8 ¤ J {{f:TouchButtonRecognizer__uget_downGameKeyEventHandler/1}} ¤ JL 2
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
-            ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 13 ¤ J {{f:TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton/1}} ¤ JL 2
+            ) ˜=0 J {{f:jm_contains_1__hO__xTouchButtonInput/2}} JAL 13 ¤ J {{f:TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton/1}} ¤ JL 2
           ) JZ
           ⨬(Jkeep|
             JR 1

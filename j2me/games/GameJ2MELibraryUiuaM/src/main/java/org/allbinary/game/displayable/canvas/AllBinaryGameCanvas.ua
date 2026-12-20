@@ -363,7 +363,7 @@
   ) JZ
   ⨬(Jkeep|
     ◌ J {{f:AllBinaryGameCanvas__uset_gameInitializationInterfaceFactoryInterface/2}} JAL 11 ¤ JL 2
-    ◌ J {{f:jm_init_2__hOZ/3}} JAL 12 JAL 9 ¤ JL 2
+    ◌ J {{f:jm_init_2__hOZ__xAllBinaryGameLayerManager_boolean/3}} JAL 12 JAL 9 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -419,7 +419,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_updateMeasurement_1__pO 2
+# jfn AllBinaryGameCanvas__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -427,7 +427,7 @@
     JS 5 J {{f:jm_getFont_0/1}} ¤ JL 4
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
-      ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_UPDATE_MEASUREMENT/1}} ¤ J {{f:AllBinaryGameCanvas__uget_canvasStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_appendint_1__hI/2}} ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 5) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_FD_HEIGHT/1}} ¤ J {{f:AllBinaryGameCanvas__uget_canvasStrings/1}} ¤ JL 2) ¤ J {{f:jm_appendint_1__hI/2}} ⊂⊙(J {{f:MyFontProcessor__s_defaultCharWidth_1__hO/1}} ¤ JL 5) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_FD_WIDTH/1}} ¤ J {{f:AllBinaryGameCanvas__uget_canvasStrings/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_START/1}} ¤ J {{f:AllBinaryGameCanvas__uget_commonStrings/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:AllBinaryGameCanvas__uget_logUtil/1}} ¤ JL 2
+      ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_UPDATE_MEASUREMENT/1}} ¤ J {{f:AllBinaryGameCanvas__uget_canvasStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_appendint_1__hI/2}} ⊂⊙(J {{f:jm_getHeight_0/1}} ¤ JL 5) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_FD_HEIGHT/1}} ¤ J {{f:AllBinaryGameCanvas__uget_canvasStrings/1}} ¤ JL 2) ¤ J {{f:jm_appendint_1__hI/2}} ⊂⊙(J {{f:MyFontProcessor__s_defaultCharWidth_1__hO__xFont/1}} ¤ JL 5) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_FD_WIDTH/1}} ¤ J {{f:AllBinaryGameCanvas__uget_canvasStrings/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_START/1}} ¤ J {{f:AllBinaryGameCanvas__uget_commonStrings/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:AllBinaryGameCanvas__uget_logUtil/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -435,7 +435,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_updateMeasurement_1__hO/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_myFormUtil/1}} ¤ JL 2
+      ◌ J {{f:jm_updateMeasurement_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_myFormUtil/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -447,7 +447,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_init_1__hO/2}} JAL 6 ¤ JL 7
+      ◌ J {{f:jm_init_1__hO__xRectangle/2}} JAL 6 ¤ JL 7
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -457,7 +457,7 @@
         JS 8 J {{f:jm_getPopupMenuInputProcessor_0/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
-          ◌ J {{f:jm_init_1__hO/2}} JAL 6 ¤ JL 8
+          ◌ J {{f:jm_init_1__hO__xRectangle/2}} JAL 6 ¤ JL 8
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
       ) ≠ ⊙(J {{f:NoMenuInputProcessor__s_getInstance_0/0}} []) J {{f:jm_getPopupMenuInputProcessor_0/1}} ¤ JL 2
@@ -515,7 +515,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_onEvent_1__pO 2
+# jfn AllBinaryGameCanvas__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -527,7 +527,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO 2
+# jfn AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -562,7 +562,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO 2
+# jfn AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO__xDisplayChangeEvent 2
 (|2.2
   JLocals 7
   JS 4 JL 3
@@ -573,7 +573,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_init_2__hOO/3}} JAL 5 JAL 6 ¤ J {{f:AllBinaryGameCanvas__uget_menuForm/1}} ¤ JL 2
+    ◌ J {{f:jm_init_2__hOO__xRectangle_FormType/3}} JAL 5 JAL 6 ¤ J {{f:AllBinaryGameCanvas__uget_menuForm/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -638,10 +638,10 @@
       ⨬(
         Jkeep
       |
-        ◌ J {{f:jm_setOpenMenuPaintable_1__hO/2}} ⊂⊙(J {{f:BasicPopupMenuPaintable__new_3/3}} ⊂⊙(J {{f:jm_getForegroundBasicColor_0/1}} ¤ J {{f:AllBinaryGameCanvas__uget_gameLayerManager/1}} ¤ JL 2) ⊂⊙(J {{f:jm_getBackgroundBasicColor_0/1}} ¤ J {{f:AllBinaryGameCanvas__uget_gameLayerManager/1}} ¤ JL 2) ¤ JL 4) ¤ JL 2
+        ◌ J {{f:jm_setOpenMenuPaintable_1__hO__xBasicPopupMenuPaintable/2}} ⊂⊙(J {{f:BasicPopupMenuPaintable__new_3/3}} ⊂⊙(J {{f:jm_getForegroundBasicColor_0/1}} ¤ J {{f:AllBinaryGameCanvas__uget_gameLayerManager/1}} ¤ JL 2) ⊂⊙(J {{f:jm_getBackgroundBasicColor_0/1}} ¤ J {{f:AllBinaryGameCanvas__uget_gameLayerManager/1}} ¤ JL 2) ¤ JL 4) ¤ JL 2
         JX
         ⨬(Jkeep|
-          ◌ J {{f:jm_setPopupMenuInputProcessor_1__hO/2}} ⊂⊙(J {{f:PopupMenuInputProcessor__new_4/4}} JAL 4 JAL 2 ˜⊂¯1 ¤ J {{f:BasicArrayListD__new_0/0}} []) ¤ JL 2
+          ◌ J {{f:jm_setPopupMenuInputProcessor_1__hO__xPopupMenuInputProcessor/2}} ⊂⊙(J {{f:PopupMenuInputProcessor__new_4/4}} JAL 4 JAL 2 ˜⊂¯1 ¤ J {{f:BasicArrayListD__new_0/0}} []) ¤ JL 2
           JX
         ) JZ
       ) ≠0 J {{f:jm_isFeature_1__hU/2}} ⊂⊙(J {{f:jgetf_TOUCH_ENABLED/1}} ¤ J {{f:AllBinaryGameCanvas__uget_touchFeatureFactory/1}} ¤ JL 2) ¤ JL 3
@@ -735,7 +735,7 @@
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_setFormPaintable_1__hO/2}} ⊂⊙(J {{f:FormPaintable__new_1/1}} ¤ JL 8) ¤ JL 2
+      ◌ J {{f:jm_setFormPaintable_1__hO__xFormPaintable/2}} ⊂⊙(J {{f:FormPaintable__new_1/1}} ¤ JL 8) ¤ JL 2
       JX
     ) ≠ ⊙(J {{f:ScrollSelectionFormNoneFactory__s_getInstance_0/0}} []) JL 8
   ) JZ
@@ -825,7 +825,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_init_2__hOO/3}} JAL 10 JAL 11 ¤ JL 3
+    ◌ J {{f:jm_init_2__hOO__xRectangle_FormType/3}} JAL 10 JAL 11 ¤ JL 3
     JX
   ) JZ
   ⨬(Jkeep|
@@ -1066,7 +1066,7 @@
 # jfn AllBinaryGameCanvas__m_setProcessGameProcessorInit_0 1
 (|2.2
   ⊂[0 0]
-  ◌ J {{f:jm_setProcessGameProcessor_1__hO/2}} ⊂⊙(J {{f:GameProcessor__new_1/1}} ¤ JL 2) ¤ JL 2
+  ◌ J {{f:jm_setProcessGameProcessor_1__hO__xGameProcessor/2}} ⊂⊙(J {{f:GameProcessor__new_1/1}} ¤ JL 2) ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1085,7 +1085,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_init_2__pOZ 3
+# jfn AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean 3
 (|2.2
   JLocals 9
   JS 5 JL 3
@@ -1097,7 +1097,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setLayerManager_1__hO/2}} JAL 5 ¤ JL 2
+    ◌ J {{f:jm_setLayerManager_1__hO__xAllBinaryGameLayerManager/2}} JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -1150,7 +1150,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setEndGameStatePaintable_1__hO/2}} ⊂⊙(J {{f:EndGamePaintable__new_1/1}} ¤ JL 2) ¤ JL 2
+    ◌ J {{f:jm_setEndGameStatePaintable_1__hO__xEndGamePaintable/2}} ⊂⊙(J {{f:EndGamePaintable__new_1/1}} ¤ JL 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -1207,7 +1207,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_initConfigurable_1__pO 2
+# jfn AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -1283,11 +1283,11 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_initApp_1__pO 2
+# jfn AllBinaryGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_initConfigurable_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:jm_initConfigurable_1__hO__xAbeClientInformationInterface/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_processorInit_0/1}} ¤ JL 2
@@ -1325,7 +1325,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 3 ¤ J {{f:GameInitializedEventHandler__s_getInstance_0/0}} []
+    ◌ J {{f:jm_fireEvent_1__hO__xGameInitializedEvent/2}} JAL 3 ¤ J {{f:GameInitializedEventHandler__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -1346,7 +1346,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO 2
+# jfn AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO__xBaseTouchInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1416,7 +1416,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_initCommands_1__pO 2
+# jfn AllBinaryGameCanvas__m_initCommands_1__pO__xCommandListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1427,7 +1427,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setCommandListener_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setCommandListener_1__hO__xCommandListener/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -1503,7 +1503,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_itemStateChanged_1__pO 2
+# jfn AllBinaryGameCanvas__m_itemStateChanged_1__pO__xLcduiItem 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -1522,10 +1522,10 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
           ⨬(
-            ◌ J {{f:jm_updateMultiple_1__hO/2}} JAL 4 ¤ JL 6
+            ◌ J {{f:jm_updateMultiple_1__hO__xChoiceGroup/2}} JAL 4 ¤ JL 6
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           |
-            ◌ J {{f:jm_updateExclusiveForChoiceGroup_1__hO/2}} JAL 4 ¤ JL 6
+            ◌ J {{f:jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup/2}} JAL 4 ¤ JL 6
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
           ) ≠0 J {{f:jm_isExclusive_1__hS/2}} JAL 5 ¤ JL 6
         ) JZ
@@ -1625,7 +1625,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setLayerManager_1__pO 2
+# jfn AllBinaryGameCanvas__m_setLayerManager_1__pO__xAllBinaryGameLayerManager 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -1721,11 +1721,11 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setGameState_1__pO 2
+# jfn AllBinaryGameCanvas__m_setGameState_1__pO__xGameState 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_SET_GAME_STATE/1}} ¤ J {{f:AllBinaryGameCanvas__uget_gameStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_GAME_STATE/1}} ¤ J {{f:AllBinaryGameCanvas__uget_gameStrings/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:AllBinaryGameCanvas__uget_logUtil/1}} ¤ JL 2
+  ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_SET_GAME_STATE/1}} ¤ J {{f:AllBinaryGameCanvas__uget_gameStrings/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xGameState/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_GAME_STATE/1}} ¤ J {{f:AllBinaryGameCanvas__uget_gameStrings/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:AllBinaryGameCanvas__uget_logUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:AllBinaryGameCanvas__uset_gameState/2}} JAL 4 ¤ JL 2
@@ -1819,7 +1819,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_removeKeyInputListener_1__hO/2}} JAL 5 ¤ JL 2
+        ◌ J {{f:jm_removeKeyInputListener_1__hO__xPlayerGameInput/2}} JAL 5 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -1837,11 +1837,11 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_removeKeyInputListener_1__pO 2
+# jfn AllBinaryGameCanvas__m_removeKeyInputListener_1__pO__xPlayerGameInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_removeListener_1__hO/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_gameKeyEventHandler/1}} ¤ JL 2
+  ◌ J {{f:jm_removeListener_1__hO__xPlayerGameInput/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_gameKeyEventHandler/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -1915,18 +1915,18 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO 2
+# jfn AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO__xResourceLoadingLevel 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 J {{f:jgetf_EVENT/1}} ¤ J {{f:GameInitializationUtil__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_setResourceLoadingLevel_1__hO/2}} JAL 4 ¤ JL 5
+    ◌ J {{f:jm_setResourceLoadingLevel_1__hO__xResourceLoadingLevel/2}} JAL 4 ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 5 ¤ J {{f:GameInitializedEventHandler__s_getInstance_0/0}} []
+    ◌ J {{f:jm_fireEvent_1__hO__xGameInitializedEvent/2}} JAL 5 ¤ J {{f:GameInitializedEventHandler__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -1946,7 +1946,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_fireEvent_1__hO/2}} JAL 5 ¤ J {{f:GameInitializedEventHandler__s_getInstance_0/0}} []
+    ◌ J {{f:jm_fireEvent_1__hO__xGameInitializedEvent/2}} JAL 5 ¤ J {{f:GameInitializedEventHandler__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -2113,7 +2113,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_addKeyInputListener_1__hO/2}} JAL 3 ¤ JL 2
+        ◌ J {{f:jm_addKeyInputListener_1__hO__xPlayerGameInput/2}} JAL 3 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -2127,11 +2127,11 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_addKeyInputListener_1__pO 2
+# jfn AllBinaryGameCanvas__m_addKeyInputListener_1__pO__xPlayerGameInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_addListenerForPlayer_2__hOI/3}} ⊂⊙(J {{f:jm_getPlayerInputId_0/1}} ¤ JL 4) JAL 4 ¤ J {{f:GameKeyEventHandler__s_getInstance_0/0}} []
+  ◌ J {{f:jm_addListenerForPlayer_2__hOI__xPlayerGameInput_int/3}} ⊂⊙(J {{f:jm_getPlayerInputId_0/1}} ¤ JL 4) JAL 4 ¤ J {{f:GameKeyEventHandler__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
     JR 0
@@ -2139,7 +2139,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO 2
+# jfn AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO__xDemoPaintableInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -2161,7 +2161,7 @@
     ⨬(
       Jkeep
     |
-      JS 4 J {{f:jm_get_1__hO/2}} ⊂⊙(J {{f:GameInfo__sget_LEVEL_NAME/0}} []) ¤ JL 3
+      JS 4 J {{f:jm_get_1__hO__xAny/2}} ⊂⊙(J {{f:GameInfo__sget_LEVEL_NAME/0}} []) ¤ JL 3
       JX
       ⨬(Jkeep|
         JS 5 J {{f:jm_intValue_0/1}} ¤ J {{f:Integer__s_valueOfString_1/1}} ¤ JL 4
@@ -2197,11 +2197,11 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO 2
+# jfn AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO__xABHashtable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_e48f269ad7358895}} JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_START_LABEL/1}} ¤ J {{f:AllBinaryGameCanvas__uget_commonLabels/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:AllBinaryGameCanvas__uget_logUtil/1}} ¤ JL 2
+  ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_e48f269ad7358895}} JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xABHashtable/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jgetf_START_LABEL/1}} ¤ J {{f:AllBinaryGameCanvas__uget_commonLabels/1}} ¤ JL 2) ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:AllBinaryGameCanvas__uget_logUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:AllBinaryGameCanvas__uset_hashtable/2}} JAL 4 ¤ JL 2
@@ -2224,7 +2224,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_c945a774a27a7f75}} JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 3 ¤ J {{f:AllBinaryGameCanvas__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_1ea65a061fba19a8}} ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:AllBinaryGameCanvas__uget_logUtil/1}} ¤ JL 2
+    ◌ J {{f:jm_putF_3__hSOS/4}} ˜⊂{{l:jls_c945a774a27a7f75}} JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xABHashtable/2}} JAL 3 ¤ J {{f:AllBinaryGameCanvas__uget_stringUtil/1}} ¤ JL 2) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_1ea65a061fba19a8}} ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:AllBinaryGameCanvas__uget_logUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -2236,7 +2236,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_paintGameOver_1__pO 2
+# jfn AllBinaryGameCanvas__m_paintGameOver_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -2248,18 +2248,18 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_draw_1__pO 2
+# jfn AllBinaryGameCanvas__m_draw_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_colorFillPaintable/1}} ¤ JL 2
+  ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_colorFillPaintable/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_setBasicColorP_2__hOU/3}} ⊂⊙(J {{f:jm_getForegroundBasicColor_0/1}} ¤ J {{f:AllBinaryGameCanvas__uget_gameLayerManager/1}} ¤ JL 2) JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_basicSetColorUtil/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_gameSpecificPaintable/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_gameSpecificPaintable/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -2268,11 +2268,11 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_clear_1__pO 2
+# jfn AllBinaryGameCanvas__m_clear_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_colorFillPaintable/1}} ¤ JL 2
+  ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_colorFillPaintable/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -2280,26 +2280,26 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_paint_1__pO 2
+# jfn AllBinaryGameCanvas__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_process_1__hO/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_nextRefresh_0/1}} ¤ J {{f:AllBinaryGameCanvas__uget_baseGameStatistics/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_draw_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_draw_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_menuPaintable/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_menuPaintable/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_progressPaintable/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_progressPaintable/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -2308,7 +2308,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_paintThreed_1__pO 2
+# jfn AllBinaryGameCanvas__m_paintThreed_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -2323,22 +2323,22 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_nonBotPaint_1__pO 2
+# jfn AllBinaryGameCanvas__m_nonBotPaint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_endGamePaintable/1}} ¤ JL 2
+  ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_endGamePaintable/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_intermissionPaintable/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_intermissionPaintable/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paintIntermission_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_paintIntermission_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_touchPaintable/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_touchPaintable/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -2347,7 +2347,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_paintIntermission_1__pO 2
+# jfn AllBinaryGameCanvas__m_paintIntermission_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -2929,7 +2929,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ 6
+# jfn AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean 6
 (|2.2
   JLocals 13
   JS 8 JL 3
@@ -2945,7 +2945,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ 6
+# jfn AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean 6
 (|2.2
   JLocals 15
   JS 8 JL 3
@@ -2971,7 +2971,7 @@
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_runTask_1__hO/2}} ⊂⊙(J {{f:SaveHighScoreRunnable__new_2/2}} JAL 14 ¤ JL 12) ¤ J {{f:SecondaryThreadPool__s_getInstance_0/0}} []
+      ◌ J {{f:jm_runTask_1__hO__xSaveHighScoreRunnable/2}} ⊂⊙(J {{f:SaveHighScoreRunnable__new_2/2}} JAL 14 ¤ JL 12) ¤ J {{f:SecondaryThreadPool__s_getInstance_0/0}} []
       JX
     ) ≠0 JL 11
   ) JZ
@@ -3020,7 +3020,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setProgressPaintable_1__pO 2
+# jfn AllBinaryGameCanvas__m_setProgressPaintable_1__pO__xPaintableInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -3049,7 +3049,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setTouchPaintableP_1__pO 2
+# jfn AllBinaryGameCanvas__m_setTouchPaintableP_1__pO__xPaintable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -3068,7 +3068,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setEndGamePaintable_1__pO 2
+# jfn AllBinaryGameCanvas__m_setEndGamePaintable_1__pO__xPaintable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -3087,7 +3087,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO 2
+# jfn AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO__xPaintable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -3116,7 +3116,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO 2
+# jfn AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO__xPaintable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -3160,7 +3160,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_removeListener_1__hO/2}} JAL 3 ¤ J {{f:AllBinaryGameCanvas__uget_gameKeyEventHandler/1}} ¤ JL 2
+      ◌ J {{f:jm_removeListener_1__hO__xPlayerGameInput/2}} JAL 3 ¤ J {{f:AllBinaryGameCanvas__uget_gameKeyEventHandler/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
   | JZ
@@ -3177,11 +3177,11 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_addPlayerGameInput_1__pO 2
+# jfn AllBinaryGameCanvas__m_addPlayerGameInput_1__pO__xPlayerGameInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_localPlayerGameInputList/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xPlayerGameInput/2}} JAL 4 ¤ J {{f:AllBinaryGameCanvas__uget_localPlayerGameInputList/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -3189,7 +3189,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO 2
+# jfn AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -3218,7 +3218,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setMenuForm_1__pO 2
+# jfn AllBinaryGameCanvas__m_setMenuForm_1__pO__xScrollSelectionForm 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -3246,7 +3246,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO 2
+# jfn AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO__xPaintable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -3265,7 +3265,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setGameInputProcessor_1__pO 2
+# jfn AllBinaryGameCanvas__m_setGameInputProcessor_1__pO__xProcessor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -3284,7 +3284,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setEndGameProcessor_1__pO 2
+# jfn AllBinaryGameCanvas__m_setEndGameProcessor_1__pO__xProcessor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -3303,7 +3303,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO 2
+# jfn AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO__xPaintable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -3322,7 +3322,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO 2
+# jfn AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO__xPaintable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -3341,7 +3341,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO 2
+# jfn AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO__xInitUpdatePaintable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -3360,7 +3360,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setMainStateProcessor_1__pO 2
+# jfn AllBinaryGameCanvas__m_setMainStateProcessor_1__pO__xProcessor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -3379,7 +3379,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO 2
+# jfn AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO__xProcessor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -3398,7 +3398,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO 2
+# jfn AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO__xPaintable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -3417,7 +3417,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO 2
+# jfn AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO__xBasicMenuInputProcessor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -3466,7 +3466,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setInputProcessor_1__pO 2
+# jfn AllBinaryGameCanvas__m_setInputProcessor_1__pO__xInputProcessor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -3485,7 +3485,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setMenuPaintable_1__pO 2
+# jfn AllBinaryGameCanvas__m_setMenuPaintable_1__pO__xPaintable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -3504,7 +3504,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setFormPaintable_1__pO 2
+# jfn AllBinaryGameCanvas__m_setFormPaintable_1__pO__xPaintable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -3523,7 +3523,7 @@
   Jret
 )
 # jend
-# jfn AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO 2
+# jfn AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO__xPaintable 2
 (|2.2
   JLocals 5
   JS 4 JL 3

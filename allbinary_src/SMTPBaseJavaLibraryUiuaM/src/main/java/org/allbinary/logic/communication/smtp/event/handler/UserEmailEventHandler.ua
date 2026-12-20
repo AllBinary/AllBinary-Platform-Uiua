@@ -65,7 +65,7 @@
   Jret
 )
 # jend
-# jfn UserEmailEventHandler__m_receiveEmailInfo_2__pOO 3
+# jfn UserEmailEventHandler__m_receiveEmailInfo_2__pOO__xUserEmailEventNameData_EmailInfo 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -80,7 +80,7 @@
   Jret
 )
 # jend
-# jfn UserEmailEventHandler__m_addListener_1__pO 2
+# jfn UserEmailEventHandler__m_addListener_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -98,7 +98,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_addListener_1__hO/2}} JAL 8 ¤ JL 2
+        ◌ J {{f:jm_addListener_1__hO__xUserEmailEventListenerInterface/2}} JAL 8 ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -112,11 +112,11 @@
   Jret
 )
 # jend
-# jfn UserEmailEventHandler__m_addListener_1__pO 2
+# jfn UserEmailEventHandler__m_addListener_1__pO__xUserEmailEventListenerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:UserEmailEventHandler__uget_emailVector/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xUserEmailEventListenerInterface/2}} JAL 4 ¤ J {{f:UserEmailEventHandler__uget_emailVector/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -124,11 +124,11 @@
   Jret
 )
 # jend
-# jfn UserEmailEventHandler__m_removeListener_1__pO 2
+# jfn UserEmailEventHandler__m_removeListener_1__pO__xUserEmailEventListenerInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_remove_1__hO/2}} JAL 4 ¤ J {{f:UserEmailEventHandler__uget_emailVector/1}} ¤ JL 2
+  ◌ J {{f:jm_remove_1__hO__xUserEmailEventListenerInterface/2}} JAL 4 ¤ J {{f:UserEmailEventHandler__uget_emailVector/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -157,7 +157,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_onEmailSendRequest_1__hO/2}} JAL 3 ¤ JL 7
+        ◌ J {{f:jm_onEmailSendRequest_1__hO__xEmailEvent/2}} JAL 3 ¤ JL 7
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

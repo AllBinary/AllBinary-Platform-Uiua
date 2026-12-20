@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn CanvasTrimUtil__m_process_6__pOIIIIO 7
+# jfn CanvasTrimUtil__m_process_6__pOIIIIO__xImageProcessorInput_int_int_int_int_ImageProcessedVisitor 7
 (|2.2
   JLocals 21
   JS 9 JL 3

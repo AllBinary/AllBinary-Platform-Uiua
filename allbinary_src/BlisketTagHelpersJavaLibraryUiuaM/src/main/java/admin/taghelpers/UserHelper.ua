@@ -190,7 +190,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_insert_1__hO/2}} JAL 5 ¤ J {{f:UserEntityFactory__s_getInstance_0/0}} []
+      ◌ J {{f:jm_insert_1__hO__xBasicArrayList/2}} JAL 5 ¤ J {{f:UserEntityFactory__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -249,7 +249,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_update_2__hSO/3}} JAL 4 ⊂⊙(J {{f:jm_getUserName_0/1}} ¤ JL 3) ¤ J {{f:UserEntityFactory__s_getInstance_0/0}} []
+      ◌ J {{f:jm_update_2__hSO__xString_HashMap/3}} JAL 4 ⊂⊙(J {{f:jm_getUserName_0/1}} ¤ JL 3) ¤ J {{f:UserEntityFactory__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

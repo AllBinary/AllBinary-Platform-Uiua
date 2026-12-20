@@ -50,11 +50,11 @@
   ⨬(Jkeep|
     ◌ J {{f:MotionRectangles__initFields/1}} ¤ JL 2
     ◌ J {{f:MotionRectangles__uset_name/2}} JAL 5 ¤ JL 2
-    ◌ J {{f:jm_setImageComparisonResult_1__hO/2}} JAL 6 ¤ JL 2
+    ◌ J {{f:jm_setImageComparisonResult_1__hO__xImageComparisonResult/2}} JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setVector_1__hO/2}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) ¤ JL 2
+    ◌ J {{f:jm_setVector_1__hO__xBasicArrayListD/2}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -86,7 +86,7 @@
   Jret
 )
 # jend
-# jfn MotionRectangles__m_setVector_1__pO 2
+# jfn MotionRectangles__m_setVector_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -115,7 +115,7 @@
   Jret
 )
 # jend
-# jfn MotionRectangles__m_setImageComparisonResult_1__pO 2
+# jfn MotionRectangles__m_setImageComparisonResult_1__pO__xImageComparisonResult 2
 (|2.2
   JLocals 5
   JS 4 JL 3

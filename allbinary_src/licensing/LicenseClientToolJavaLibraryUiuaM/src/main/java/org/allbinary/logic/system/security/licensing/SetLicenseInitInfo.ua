@@ -119,7 +119,7 @@
   Jret
 )
 # jend
-# jfn SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO 2
+# jfn SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO__xBasicArrayList 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -164,7 +164,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_write_1__hO/2}} JAL 5 ¤ J {{f:LicenseInitInfoUtil__s_getInstance_0/0}} []
+      ◌ J {{f:jm_write_1__hO__xLicenseInitInfo/2}} JAL 5 ¤ J {{f:LicenseInitInfoUtil__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -206,7 +206,7 @@
   JS 4 J {{f:SetLicenseInitInfo__new_1/1}} ¤ JL 3
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_createNewLicenseInitInfo_1__hO/2}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) ¤ JL 4
+    ◌ J {{f:jm_createNewLicenseInitInfo_1__hO__xBasicArrayListD/2}} ⊂⊙(J {{f:BasicArrayListD__new_0/0}} []) ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|

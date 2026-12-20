@@ -113,12 +113,12 @@
   Jret
 )
 # jend
-# jfn ImageFactory__m_createImageFromInputStream_2__pOO 3
+# jfn ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream 3
 (|2.2
   JLocals 8
   JS 5 JL 3
   JS 6 JL 4
-  JS 7 J {{f:jm_createImageFromInputStream_1__hO/2}} JAL 6 ¤ J {{f:MIDPUtil__s_getInstance_0/0}} []
+  JS 7 J {{f:jm_createImageFromInputStream_1__hO__xInputStream/2}} JAL 6 ¤ J {{f:MIDPUtil__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
     JR JL 7
@@ -129,11 +129,11 @@
   Jret
 )
 # jend
-# jfn ImageFactory__m_createImageFromInputStream_1__pO 2
+# jfn ImageFactory__m_createImageFromInputStream_1__pO__xInputStream 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:jm_createImageFromInputStream_1__hO/2}} JAL 4 ¤ J {{f:MIDPUtil__s_getInstance_0/0}} []
+  JR J {{f:jm_createImageFromInputStream_1__hO__xInputStream/2}} JAL 4 ¤ J {{f:MIDPUtil__s_getInstance_0/0}} []
   ⨬(Jkeep|
     JR 0
   ) JZ

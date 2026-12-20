@@ -70,11 +70,11 @@
   Jret
 )
 # jend
-# jfn GameCanvasPaintHelper__m_paint_1__pO 2
+# jfn GameCanvasPaintHelper__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_draw_1__hO/2}} JAL 4 ¤ J {{f:GameCanvasPaintHelper__uget_gameCanvas/1}} ¤ JL 2
+  ◌ J {{f:jm_draw_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:GameCanvasPaintHelper__uget_gameCanvas/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

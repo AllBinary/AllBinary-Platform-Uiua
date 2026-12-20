@@ -115,11 +115,11 @@
   Jret
 )
 # jend
-# jfn HtmlForm__m_addInput_1__pO 2
+# jfn HtmlForm__m_addInput_1__pO__xHtmlInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:HtmlForm__uget_inputs/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xHtmlInput/2}} JAL 4 ¤ J {{f:HtmlForm__uget_inputs/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -127,11 +127,11 @@
   Jret
 )
 # jend
-# jfn HtmlForm__m_addTable_1__pO 2
+# jfn HtmlForm__m_addTable_1__pO__xHtmlTable 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:HtmlForm__uget_inputs/1}} ¤ JL 2
+  ◌ J {{f:jm_add_1__hO__xHtmlTable/2}} JAL 4 ¤ J {{f:HtmlForm__uget_inputs/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

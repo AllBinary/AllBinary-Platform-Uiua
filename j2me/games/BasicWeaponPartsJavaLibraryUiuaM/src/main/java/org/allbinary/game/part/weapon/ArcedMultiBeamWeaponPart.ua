@@ -74,7 +74,7 @@
   Jret
 )
 # jend
-# jfn ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO 6
+# jfn ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface 6
 (|2.2
   JLocals 19
   JS 8 JL 3

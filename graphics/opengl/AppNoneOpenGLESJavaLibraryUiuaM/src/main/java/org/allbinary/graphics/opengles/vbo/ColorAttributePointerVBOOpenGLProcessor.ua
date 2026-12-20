@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn ColorAttributePointerVBOOpenGLProcessor__m_process_2__pOO 3
+# jfn ColorAttributePointerVBOOpenGLProcessor__m_process_2__pOO__xGL10_Any 3
 (|2.2
   JLocals 7
   JS 5 JL 3

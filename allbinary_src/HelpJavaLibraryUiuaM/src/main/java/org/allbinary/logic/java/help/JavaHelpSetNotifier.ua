@@ -126,7 +126,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_add_1__hO/2}} JAL 5 ¤ J {{f:JavaHelpSetNotifier__sget_vector/0}} []
+    ◌ J {{f:jm_add_1__hO__xURL/2}} JAL 5 ¤ J {{f:JavaHelpSetNotifier__sget_vector/0}} []
     JX
   ) JZ
   ⨬(Jkeep|

@@ -78,11 +78,11 @@
   Jret
 )
 # jend
-# jfn CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO 2
+# jfn CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2
 (|2.2
   JLocals 10
   JS 4 JL 3
-  ◌ J {{f:RTSFormInput__m_setAllBinaryGameLayerManager_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 5 JL 4
@@ -98,7 +98,7 @@
       JS 9 0
       ⨬(Jkeep|JBK) ¬ < JLa 7 JL 8
       ⨬(Jkeep|
-        ◌ J {{f:jm_setAllBinaryGameLayerManager_1__hO/2}} JAL 4 ¤ J {{f:jr_aget/2}} JAL 8 ¤ J {{f:CompositeRTSFormInput__uget_rtsFormInputArray/1}} ¤ JL 2
+        ◌ J {{f:jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager/2}} JAL 4 ¤ J {{f:jr_aget/2}} JAL 8 ¤ J {{f:CompositeRTSFormInput__uget_rtsFormInputArray/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ
@@ -112,7 +112,7 @@
   Jret
 )
 # jend
-# jfn CompositeRTSFormInput__m_processAtPoint_4__pOOOO 5
+# jfn CompositeRTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint 5
 (|2.2
   JLocals 13
   JS 7 JL 3
@@ -122,7 +122,7 @@
   JS 11 J {{f:jm_getCurrentScrollSelectionForm_0/1}} ¤ JL 8
   JX
   ⨬(Jkeep|
-    JS 12 J {{f:jm_getSelectedIndexForPoint_1__hO/2}} JAL 10 ¤ JL 11
+    JS 12 J {{f:jm_getSelectedIndexForPoint_1__hO__xGPoint/2}} JAL 10 ¤ JL 11
     JX
   ) JZ
   ⨬(Jkeep|
@@ -130,14 +130,14 @@
       ⨬(
         Jkeep
       |
-        ◌ J {{f:jm_processAtPoint_4__hOOOO/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:jr_aget/2}} ˜⊂1 ¤ J {{f:CompositeRTSFormInput__uget_rtsFormInputArray/1}} ¤ JL 2
+        ◌ J {{f:jm_processAtPoint_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:jr_aget/2}} ˜⊂1 ¤ J {{f:CompositeRTSFormInput__uget_rtsFormInputArray/1}} ¤ JL 2
         JX
       ) < ⊙(J {{f:jr_aget/2}} ˜⊂0 ¤ J {{f:CompositeRTSFormInput__uget_itemIndex/1}} ¤ JL 2) JL 12
     |
       ⨬(
         Jkeep
       |
-        ◌ J {{f:jm_processAtPoint_4__hOOOO/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:jr_aget/2}} ˜⊂0 ¤ J {{f:CompositeRTSFormInput__uget_rtsFormInputArray/1}} ¤ JL 2
+        ◌ J {{f:jm_processAtPoint_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:jr_aget/2}} ˜⊂0 ¤ J {{f:CompositeRTSFormInput__uget_rtsFormInputArray/1}} ¤ JL 2
         JX
       ) ≥ ⊙(J {{f:jr_aget/2}} ˜⊂0 ¤ J {{f:CompositeRTSFormInput__uget_itemIndex/1}} ¤ JL 2) J {{f:jm_getSelectedStickyItemIndex_0/1}} ¤ JL 2
     ) ⨬(Jno|˜= ⊙(J {{f:CollidableDestroyableDamageableLayer__s_getNullInstance_0/0}} []) JL 7) ≠0 J {{f:jm_isStickyItemSelected_0/1}} ¤ JL 2
@@ -148,7 +148,7 @@
   Jret
 )
 # jend
-# jfn CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI 6
+# jfn CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int 6
 (|2.2
   JLocals 14
   JS 8 JL 3
@@ -167,14 +167,14 @@
       ⨬(
         Jkeep
       |
-        ◌ J {{f:jm_processGameSpecific_5__hOOOOI/6}} JAL 12 JAL 11 JAL 10 JAL 9 JAL 8 ¤ J {{f:jr_aget/2}} ˜⊂1 ¤ J {{f:CompositeRTSFormInput__uget_rtsFormInputArray/1}} ¤ JL 2
+        ◌ J {{f:jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int/6}} JAL 12 JAL 11 JAL 10 JAL 9 JAL 8 ¤ J {{f:jr_aget/2}} ˜⊂1 ¤ J {{f:CompositeRTSFormInput__uget_rtsFormInputArray/1}} ¤ JL 2
         JX
       ) < ⊙(J {{f:jr_aget/2}} ˜⊂0 ¤ J {{f:CompositeRTSFormInput__uget_itemIndex/1}} ¤ JL 2) JL 12
     |
       ⨬(
         Jkeep
       |
-        ◌ J {{f:jm_processGameSpecific_5__hOOOOI/6}} JAL 12 JAL 11 JAL 10 JAL 9 JAL 8 ¤ J {{f:jr_aget/2}} ˜⊂0 ¤ J {{f:CompositeRTSFormInput__uget_rtsFormInputArray/1}} ¤ JL 2
+        ◌ J {{f:jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int/6}} JAL 12 JAL 11 JAL 10 JAL 9 JAL 8 ¤ J {{f:jr_aget/2}} ˜⊂0 ¤ J {{f:CompositeRTSFormInput__uget_rtsFormInputArray/1}} ¤ JL 2
         JX
       ) ≥ ⊙(J {{f:jr_aget/2}} ˜⊂0 ¤ J {{f:CompositeRTSFormInput__uget_itemIndex/1}} ¤ JL 2) J {{f:jm_getSelectedStickyItemIndex_0/1}} ¤ JL 2
     ) ⨬(Jno|˜= ⊙(J {{f:CollidableDestroyableDamageableLayer__s_getNullInstance_0/0}} []) JL 8) ≠0 J {{f:jm_isStickyItemSelected_0/1}} ¤ JL 2
@@ -185,21 +185,21 @@
   Jret
 )
 # jend
-# jfn CompositeRTSFormInput__m_processSticky_4__pOOOO 5
+# jfn CompositeRTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint 5
 (|2.2
   JLocals 11
   JS 7 JL 3
   JS 8 JL 4
   JS 9 JL 5
   JS 10 JL 6
-  JR J {{f:jm_processSticky_4__hOOOO/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:jr_aget/2}} ˜⊂0 ¤ J {{f:CompositeRTSFormInput__uget_rtsFormInputArray/1}} ¤ JL 2
+  JR J {{f:jm_processSticky_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint/5}} JAL 10 JAL 9 JAL 8 JAL 7 ¤ J {{f:jr_aget/2}} ˜⊂0 ¤ J {{f:CompositeRTSFormInput__uget_rtsFormInputArray/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
   Jret
 )
 # jend
-# jfn CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI 6
+# jfn CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int 6
 (|2.2
   JLocals 13
   JS 8 JL 3
@@ -207,7 +207,7 @@
   JS 10 JL 5
   JS 11 JL 6
   JS 12 JL 7
-  ◌ J {{f:jm_processStickyGameSpecific_5__hOOOOI/6}} JAL 12 JAL 11 JAL 10 JAL 9 JAL 8 ¤ J {{f:jr_aget/2}} ˜⊂0 ¤ J {{f:CompositeRTSFormInput__uget_rtsFormInputArray/1}} ¤ JL 2
+  ◌ J {{f:jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int/6}} JAL 12 JAL 11 JAL 10 JAL 9 JAL 8 ¤ J {{f:jr_aget/2}} ˜⊂0 ¤ J {{f:CompositeRTSFormInput__uget_rtsFormInputArray/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -257,11 +257,11 @@
   Jret
 )
 # jend
-# jfn CompositeRTSFormInput__m_setSelectedStickyItem_1__pO 2
+# jfn CompositeRTSFormInput__m_setSelectedStickyItem_1__pO__xABCustomItem 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_setSelectedStickyItem_1__hO/2}} JAL 4 ¤ J {{f:jr_aget/2}} ˜⊂0 ¤ J {{f:CompositeRTSFormInput__uget_rtsFormInputArray/1}} ¤ JL 2
+  ◌ J {{f:jm_setSelectedStickyItem_1__hO__xABCustomItem/2}} JAL 4 ¤ J {{f:jr_aget/2}} ˜⊂0 ¤ J {{f:CompositeRTSFormInput__uget_rtsFormInputArray/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

@@ -48,7 +48,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:ColorFillBasePaintable__initFields/1}} ¤ JL 2
-    ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 4 ¤ JL 2
+    ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -70,7 +70,7 @@
   Jret
 )
 # jend
-# jfn ColorFillBasePaintable__m_setBasicColorP_1__pO 2
+# jfn ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -112,7 +112,7 @@
   Jret
 )
 # jend
-# jfn ColorFillBasePaintable__m_paint_1__pO 2
+# jfn ColorFillBasePaintable__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3

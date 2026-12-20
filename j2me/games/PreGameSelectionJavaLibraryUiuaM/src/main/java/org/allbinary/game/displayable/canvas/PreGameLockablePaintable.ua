@@ -68,7 +68,7 @@
   Jret
 )
 # jend
-# jfn PreGameLockablePaintable__m_paint_4__pOIII 5
+# jfn PreGameLockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -78,7 +78,7 @@
   ⨬(
     Jkeep
   |
-    ◌ J {{f:jm_paintXY_3__hOII/4}} ⊂⊙(Ji + 34 J {{f:jm_getDy_0/1}} ¤ J {{f:jm_getPaintableForm_0/1}} ¤ JL 2) ⊂⊙(Ji ˜- ⊙(J {{f:PreGameLockablePaintable__uget_halfWidth/1}} ¤ JL 2) J {{f:jm_getDx_0/1}} ¤ J {{f:jm_getPaintableForm_0/1}} ¤ JL 2) JAL 7 ¤ J {{f:jm_getAnimation_0/1}} ¤ JL 2
+    ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} ⊂⊙(Ji + 34 J {{f:jm_getDy_0/1}} ¤ J {{f:jm_getPaintableForm_0/1}} ¤ JL 2) ⊂⊙(Ji ˜- ⊙(J {{f:PreGameLockablePaintable__uget_halfWidth/1}} ¤ JL 2) J {{f:jm_getDx_0/1}} ¤ J {{f:jm_getPaintableForm_0/1}} ¤ JL 2) JAL 7 ¤ J {{f:jm_getAnimation_0/1}} ¤ JL 2
     JX
   ) ⨬(Jno|≤ ⊙(J {{f:jm_getLockedIndex_0/1}} ¤ JL 2) J {{f:jm_getSelectedIndex_0/1}} ¤ J {{f:jm_getPaintableForm_0/1}} ¤ JL 2) ≠0 J {{f:jm_isLocked_0/1}} ¤ J {{f:LockedUtil__s_getInstance_0/0}} []
   ⨬(Jkeep|

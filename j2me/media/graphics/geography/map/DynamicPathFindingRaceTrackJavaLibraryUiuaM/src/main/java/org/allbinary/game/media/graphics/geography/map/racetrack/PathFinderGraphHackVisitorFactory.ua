@@ -67,7 +67,7 @@
   Jret
 )
 # jend
-# jfn PathFinderGraphHackVisitorFactory__m_getInstance_1__pO 2
+# jfn PathFinderGraphHackVisitorFactory__m_getInstance_1__pO__xBasicGeographicMap 2
 (|2.2
   JLocals 5
   JS 4 JL 3

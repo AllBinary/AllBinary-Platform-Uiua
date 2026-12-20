@@ -90,7 +90,7 @@
   Jret
 )
 # jend
-# jfn ImagePersistanceUtil__m_saveWithBatik_2__pOO 3
+# jfn ImagePersistanceUtil__m_saveWithBatik_2__pOO__xAbFile_BufferedImage 3
 (|2.2
   JLocals 10
   JS 5 JL 3
@@ -98,12 +98,12 @@
   JS 7 J {{f:PNGImageWriter__new_0/0}} []
   JX
   ⨬(Jkeep|
-    JS 8 J {{f:AbFileOutputStream__s_createFromAbFile_1__hO/1}} ¤ JL 5
+    JS 8 J {{f:AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile/1}} ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
     ⍢(
-      ◌ J {{f:jm_writeImage_2__hOO/3}} JAL 8 JAL 6 ¤ JL 7
+      ◌ J {{f:jm_writeImage_2__hOO__xBufferedImage_AbFileOutputStream/3}} JAL 8 JAL 6 ¤ JL 7
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
         JBK
@@ -117,7 +117,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_close_1__hO/2}} JAL 8 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
+    ◌ J {{f:jm_close_1__hO__xAbFileOutputStream/2}} JAL 8 ¤ J {{f:StreamUtil__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -134,12 +134,12 @@
   Jret
 )
 # jend
-# jfn ImagePersistanceUtil__m_saveWithImageIO_2__pSO 3
+# jfn ImagePersistanceUtil__m_saveWithImageIO_2__pSO__xString_BufferedImage 3
 (|2.2
   JLocals 7
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:jm_saveWithImageIO_2__hOO/3}} JAL 6 ⊂⊙(J {{f:File__new_1/1}} ¤ JL 5) ¤ JL 2
+  ◌ J {{f:jm_saveWithImageIO_2__hOO__xFile_BufferedImage/3}} JAL 6 ⊂⊙(J {{f:File__new_1/1}} ¤ JL 5) ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -147,7 +147,7 @@
   Jret
 )
 # jend
-# jfn ImagePersistanceUtil__m_saveWithImageIO_2__pOO 3
+# jfn ImagePersistanceUtil__m_saveWithImageIO_2__pOO__xFile_BufferedImage 3
 (|2.2
   JLocals 14
   JS 5 JL 3
@@ -173,11 +173,11 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 8 J {{f:ImageIO__s_createImageOutputStream_1__hO/1}} ¤ JL 5
+      JS 8 J {{f:ImageIO__s_createImageOutputStream_1__hO__xFile/1}} ¤ JL 5
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_setOutput_1__hO/2}} JAL 8 ¤ JL 7
+      ◌ J {{f:jm_setOutput_1__hO__xImageOutputStream/2}} JAL 8 ¤ JL 7
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -230,7 +230,7 @@
             ⨬(
               Jkeep
             |
-              ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:jgetf_CLOSE/1}} ¤ J {{f:ImagePersistanceUtil__uget_commonStrings/1}} ¤ JL 2) JAL 8 ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 8) ¤ J {{f:ImagePersistanceUtil__uget_logUtil/1}} ¤ JL 2
+              ◌ J {{f:jm_putF_3__hSOS__xString_ImageOutputStream_String/4}} ⊂⊙(J {{f:jgetf_CLOSE/1}} ¤ J {{f:ImagePersistanceUtil__uget_commonStrings/1}} ¤ JL 2) JAL 8 ⊂⊙(J {{f:jm_toString_0/1}} ¤ JL 8) ¤ J {{f:ImagePersistanceUtil__uget_logUtil/1}} ¤ JL 2
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ⨬(Jkeep|
                 ◌ J {{f:jm_close_0/1}} ¤ JL 8

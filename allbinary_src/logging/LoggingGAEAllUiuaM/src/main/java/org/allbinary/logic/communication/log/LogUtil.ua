@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn LogUtil__m_putL_1__pO 2
+# jfn LogUtil__m_putL_1__pO__xLog 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -118,7 +118,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_put_4__hSOSO/5}} JAL 8 JAL 7 JAL 6 JAL 5 ¤ JL 2
+    ◌ J {{f:jm_put_4__hSOSO__xString_Any_String_Any/5}} JAL 8 JAL 7 JAL 6 JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -127,7 +127,7 @@
   Jret
 )
 # jend
-# jfn LogUtil__m_putF_3__pSOS 4
+# jfn LogUtil__m_putF_3__pSOS__xString_Any_String 4
 (|2.2
   JLocals 9
   JS 6 JL 3
@@ -155,7 +155,7 @@
   Jret
 )
 # jend
-# jfn LogUtil__m_put_4__pSOSO 5
+# jfn LogUtil__m_put_4__pSOSO__xString_Any_String_Any 5
 (|2.2
   JLocals 15
   JS 7 JL 3
@@ -209,7 +209,7 @@
   Jret
 )
 # jend
-# jfn LogUtil__m_putS_4__pSSSO 5
+# jfn LogUtil__m_putS_4__pSSSO__xString_String_String_Any 5
 (|2.2
   JLocals 13
   JS 7 JL 3

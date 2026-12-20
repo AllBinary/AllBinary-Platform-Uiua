@@ -126,7 +126,7 @@
         JX
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_init_1__hA/2}} JAL 5 ¤ JL 4
+        ◌ J {{f:jm_init_1__hA__xImageA/2}} JAL 5 ¤ JL 4
         JX
       ) JZ
     ) ≠0 J {{f:jm_isDefault_1__hU/2}} ⊂⊙(J {{f:jgetf_OPENGL/1}} ¤ J {{f:OpenGLFeatureFactory__s_getInstance_0/0}} []) ¤ JL 3
@@ -137,7 +137,7 @@
   Jret
 )
 # jend
-# jfn ChoiceGroupImageUtil__m_update_1__pO 2
+# jfn ChoiceGroupImageUtil__m_update_1__pO__xGL 2
 (|2.2
   JLocals 12
   JS 4 JL 3
@@ -177,7 +177,7 @@
     ) ≠0 J {{f:jm_isDefault_1__hU/2}} ⊂⊙(J {{f:jgetf_OPENGL/1}} ¤ J {{f:OpenGLFeatureFactory__s_getInstance_0/0}} []) ¤ JL 5
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_init_1__hA/2}} JAL 7 ¤ JL 6
+    ◌ J {{f:jm_init_1__hA__xImageA/2}} JAL 7 ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
@@ -186,7 +186,7 @@
   Jret
 )
 # jend
-# jfn ChoiceGroupImageUtil__m_update_1__pO 2
+# jfn ChoiceGroupImageUtil__m_update_1__pO__xGraphics 2
 (|2.2
   JLocals 12
   JS 4 JL 3
@@ -226,7 +226,7 @@
     ) ≠0 J {{f:jm_isDefault_1__hU/2}} ⊂⊙(J {{f:jgetf_OPENGL/1}} ¤ J {{f:OpenGLFeatureFactory__s_getInstance_0/0}} []) ¤ JL 5
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_init_1__hA/2}} JAL 7 ¤ JL 6
+    ◌ J {{f:jm_init_1__hA__xImageA/2}} JAL 7 ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|

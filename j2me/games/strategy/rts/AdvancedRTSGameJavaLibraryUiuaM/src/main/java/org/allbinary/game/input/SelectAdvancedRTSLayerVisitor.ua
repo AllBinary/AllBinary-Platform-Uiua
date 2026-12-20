@@ -63,7 +63,7 @@
   Jret
 )
 # jend
-# jfn SelectAdvancedRTSLayerVisitor__m_visit_1__pO 2
+# jfn SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny 2
 (|2.2
   JLocals 13
   JS 4 JL 3
@@ -96,10 +96,10 @@
             Jkeep
           |
             JS 10 JL 9
-            ◌ J {{f:jm_setParentLayer_1__hO/2}} JAL 6 ¤ JL 10
+            ◌ J {{f:jm_setParentLayer_1__hO__xAdvancedRTSGameLayer/2}} JAL 6 ¤ JL 10
             ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ⨬(Jkeep|
-              ◌ J {{f:jm_set_2__hOO/3}} JAL 6 JAL 10 ¤ JL 7
+              ◌ J {{f:jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer/3}} JAL 6 JAL 10 ¤ JL 7
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
           ) ˜= ⊙(J {{f:UnitLayer__s_getStaticType_0/0}} []) J {{f:jm_getType_0/1}} ¤ JL 9

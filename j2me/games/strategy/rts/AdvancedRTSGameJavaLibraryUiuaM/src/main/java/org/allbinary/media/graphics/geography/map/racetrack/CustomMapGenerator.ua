@@ -154,7 +154,7 @@
     ⨬(
       Jkeep
     |
-      JS 12 J {{f:jm_getLayerInterface_1__hO/2}} JAL 11 ¤ J {{f:CustomMapGenerator__uget_dropCellPositionHistory/1}} ¤ JL 2
+      JS 12 J {{f:jm_getLayerInterface_1__hO__xCellPosition/2}} JAL 11 ¤ J {{f:CustomMapGenerator__uget_dropCellPositionHistory/1}} ¤ JL 2
       JX
       ⨬(Jkeep|
         ⨬(Jkeep|JR JL 9) ˜= ⊙(J {{f:AllBinaryLayer__sget_NULL_ALLBINARY_LAYER/0}} []) JL 12
@@ -163,7 +163,7 @@
         JS 13 JL 12
         ⨬(Jkeep|JR JL 9) ˜=0 ˜= ⊙(J {{f:WaypointLayer__s_getStaticType_0/0}} []) J {{f:jm_getType_0/1}} ¤ JL 13
       ) JZ
-    ) ≠0 J {{f:jm_isCellPositionWithDrop_1__hO/2}} JAL 11 ¤ J {{f:CustomMapGenerator__uget_dropCellPositionHistory/1}} ¤ JL 2
+    ) ≠0 J {{f:jm_isCellPositionWithDrop_1__hO__xCellPosition/2}} JAL 11 ¤ J {{f:CustomMapGenerator__uget_dropCellPositionHistory/1}} ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR JL 8

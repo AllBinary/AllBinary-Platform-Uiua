@@ -47,7 +47,7 @@
   ⨬(Jkeep|
     ◌ J {{f:MotionRectanglesResultsEvent__initFields/1}} ¤ JL 2
     ◌ J {{f:MotionRectanglesResultsEvent__uset_frame/2}} JAL 7 ¤ JL 2
-    ◌ J {{f:jm_setMotionRectangles_1__hO/2}} JAL 8 ¤ JL 2
+    ◌ J {{f:jm_setMotionRectangles_1__hO__xMotionRectangles/2}} JAL 8 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -79,7 +79,7 @@
   Jret
 )
 # jend
-# jfn MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO 2
+# jfn MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO__xMotionRectangles 2
 (|2.2
   JLocals 5
   JS 4 JL 3

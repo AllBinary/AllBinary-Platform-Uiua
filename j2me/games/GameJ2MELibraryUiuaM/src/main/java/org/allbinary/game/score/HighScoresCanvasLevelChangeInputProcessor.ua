@@ -82,7 +82,7 @@
   Jret
 )
 # jend
-# jfn HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO 2
+# jfn HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -145,7 +145,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 8 J {{f:GameKeyEventUtil__s_getKey_1__hO/1}} ¤ JL 7
+        JS 8 J {{f:GameKeyEventUtil__s_getKey_1__hO__xAny/1}} ¤ JL 7
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -180,11 +180,11 @@
   Jret
 )
 # jend
-# jfn HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO 2
+# jfn HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 7
   JS 4 JL 3
-  ◌ J {{f:jm_process_1__hO/2}} JAL 4 ¤ J {{f:HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor/1}} ¤ JL 2
+  ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 5 J {{f:jm_getLastWidth_0/1}} ¤ J {{f:HighScoresCanvasLevelChangeInputProcessor__uget_displayInfoSingleton/1}} ¤ JL 2

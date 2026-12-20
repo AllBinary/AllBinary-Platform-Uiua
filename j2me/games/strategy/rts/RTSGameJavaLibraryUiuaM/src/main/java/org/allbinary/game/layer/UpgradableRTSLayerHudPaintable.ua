@@ -103,11 +103,11 @@
   Jret
 )
 # jend
-# jfn UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO 2
+# jfn UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 6
   JS 4 JL 3
-  ◌ J {{f:SelectionHudPaintable__m_updateMeasurement_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 5 J {{f:jm_getFont_0/1}} ¤ JL 4
@@ -118,7 +118,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:UpgradableRTSLayerHudPaintable__uset_charWidth/2}} ⊂⊙(J {{f:MyFontProcessor__s_defaultCharWidth_1__hO/1}} ¤ JL 5) ¤ JL 2
+    ◌ J {{f:UpgradableRTSLayerHudPaintable__uset_charWidth/2}} ⊂⊙(J {{f:MyFontProcessor__s_defaultCharWidth_1__hO__xFont/1}} ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -164,7 +164,7 @@
   JS 3 J {{f:jm_getRtsLayer_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_update_1__hO/2}} JAL 3 ¤ J {{f:UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit/1}} ¤ JL 2
+    ◌ J {{f:jm_update_1__hO__xRTSLayer/2}} JAL 3 ¤ J {{f:UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -205,14 +205,14 @@
   Jret
 )
 # jend
-# jfn UpgradableRTSLayerHudPaintable__m_paint_1__pO 2
+# jfn UpgradableRTSLayerHudPaintable__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:SelectionHudPaintable__m_paint_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:SelectionHudPaintable__m_paint_1__hO__xGraphics/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -233,7 +233,7 @@
   Jret
 )
 # jend
-# jfn UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO 2
+# jfn UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3

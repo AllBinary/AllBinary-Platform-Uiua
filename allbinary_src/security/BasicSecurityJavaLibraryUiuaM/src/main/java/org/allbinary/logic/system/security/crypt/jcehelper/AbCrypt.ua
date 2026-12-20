@@ -80,7 +80,7 @@
   ⨬(Jkeep|
     ⍢(
       ⍢(
-        ◌ J {{f:Security__s_addProvider_1__hO/1}} ¤ J {{f:BouncyCastleProvider__new_0/0}} []
+        ◌ J {{f:Security__s_addProvider_1__hO__xBouncyCastleProvider/1}} ¤ J {{f:BouncyCastleProvider__new_0/0}} []
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ⨬(Jkeep|
           JBK
@@ -104,7 +104,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 8 J {{f:jm_getInstance_2__hSA/3}} JAL 7 ⊂⊙(J {{f:AbCrypt__uget_algorithm/1}} ¤ JL 2) ¤ J {{f:KeySpecFactory__s_getInstance_0/0}} []
+        JS 8 J {{f:jm_getInstance_2__hSA__xString_byteA/3}} JAL 7 ⊂⊙(J {{f:AbCrypt__uget_algorithm/1}} ¤ JL 2) ¤ J {{f:KeySpecFactory__s_getInstance_0/0}} []
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -112,7 +112,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        JS 10 J {{f:jm_generateSecret_1__hO/2}} JAL 8 ¤ JL 9
+        JS 10 J {{f:jm_generateSecret_1__hO__xKeySpec/2}} JAL 8 ¤ JL 9
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -147,12 +147,12 @@
   Jret
 )
 # jend
-# jfn AbCrypt__m_encrypt_1__pA 2
+# jfn AbCrypt__m_encrypt_1__pA__xbyteA 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   ⍢(
-    JR J {{f:jm_encrypt_1__hA/2}} JAL 4 ¤ J {{f:AbCrypt__uget_secretComposite/1}} ¤ JL 2
+    JR J {{f:jm_encrypt_1__hA__xbyteA/2}} JAL 4 ¤ J {{f:AbCrypt__uget_secretComposite/1}} ¤ JL 2
     ⨬(Jkeep|
       JBK
     ) JZ
@@ -181,12 +181,12 @@
   Jret
 )
 # jend
-# jfn AbCrypt__m_decrypt_1__pA 2
+# jfn AbCrypt__m_decrypt_1__pA__xbyteA 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   ⍢(
-    JR J {{f:jm_decrypt_1__hA/2}} JAL 4 ¤ J {{f:AbCrypt__uget_secretComposite/1}} ¤ JL 2
+    JR J {{f:jm_decrypt_1__hA__xbyteA/2}} JAL 4 ¤ J {{f:AbCrypt__uget_secretComposite/1}} ¤ JL 2
     ⨬(Jkeep|
       JBK
     ) JZ

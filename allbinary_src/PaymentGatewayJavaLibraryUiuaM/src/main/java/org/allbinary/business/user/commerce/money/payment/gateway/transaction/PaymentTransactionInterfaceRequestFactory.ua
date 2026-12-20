@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO 2
+# jfn PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO__xTransformInfoInterface 2
 (|2.2
   JLocals 19
   JS 4 JL 3
@@ -156,7 +156,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_setPaymentInfo_1__hO/2}} JAL 16 ¤ JL 15
+          ◌ J {{f:jm_setPaymentInfo_1__hO__xPayment/2}} JAL 16 ¤ JL 15
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -168,14 +168,14 @@
           ) ≠0 J {{f:jm_contains_1__hU/2}} ⊂⊙(J {{f:jgetf_PAYMENT/1}} ¤ J {{f:LogConfigTypeFactory__s_getInstance_0/0}} []) ¤ J {{f:LogConfigTypes__sget_LOGGING/0}} []
         ) JZ
         ⨬(Jkeep|
-          JS 17 J {{f:jm_getInstance_1__hO/2}} JAL 15 ¤ J {{f:PaymentTransactionInterfaceFactory__s_getInstance_0/0}} []
+          JS 17 J {{f:jm_getInstance_1__hO__xOrderHistory/2}} JAL 15 ¤ J {{f:PaymentTransactionInterfaceFactory__s_getInstance_0/0}} []
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
           JR JL 17
         ) JZ
       |
-        JR J {{f:jm_generateFromTestData_1__hO/2}} JAL 4 ¤ JL 2
+        JR J {{f:jm_generateFromTestData_1__hO__xTransformInfoInterface/2}} JAL 4 ¤ JL 2
       ) ⨬(Jno|˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR/0}} []) ¤ JL 8) ≠ 0 JL 8
     ) JZ
     ⨬(Jkeep|
@@ -211,7 +211,7 @@
   Jret
 )
 # jend
-# jfn PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO 2
+# jfn PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO__xTransformInfoInterface 2
 (|2.2
   JLocals 34
   JS 4 JL 3
@@ -411,21 +411,21 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_setTotal_1__hO/2}} ⊂⊙(J {{f:Money__new_1/1}} ¤ JL 31) ¤ JL 15
+          ◌ J {{f:jm_setTotal_1__hO__xMoney/2}} ⊂⊙(J {{f:Money__new_1/1}} ¤ JL 31) ¤ JL 15
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_setBillingAddress_1__hO/2}} JAL 29 ¤ JL 15
+          ◌ J {{f:jm_setBillingAddress_1__hO__xStreetAddress/2}} JAL 29 ¤ JL 15
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
       ) ⨬(˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:jgetf_EMPTY_STRING/1}} ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ JL 16|Jyes) ˜= 0 JL 16
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_setPaymentInfo_1__hO/2}} JAL 14 ¤ JL 15
+      ◌ J {{f:jm_setPaymentInfo_1__hO__xPayment/2}} JAL 14 ¤ JL 15
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 32 J {{f:jm_getInstance_1__hO/2}} JAL 15 ¤ J {{f:PaymentTransactionInterfaceFactory__s_getInstance_0/0}} []
+      JS 32 J {{f:jm_getInstance_1__hO__xOrderHistory/2}} JAL 15 ¤ J {{f:PaymentTransactionInterfaceFactory__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

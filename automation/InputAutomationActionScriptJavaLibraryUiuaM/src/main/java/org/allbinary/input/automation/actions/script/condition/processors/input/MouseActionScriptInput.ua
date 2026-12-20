@@ -105,7 +105,7 @@
                 JS 11 J {{f:DomSearchHelper__s_getNode_2__hSU/2}} ⊂⊙(J {{f:jm_getChildNodes_0/1}} ¤ JL 9) ¤ J {{f:MouseActionScriptInputData__sget_MOVE_X/0}} []
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                 ⨬(Jkeep|
-                  JS 12 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 11
+                  JS 12 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 11
                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                 ) JZ
                 ⨬(Jkeep|
@@ -117,7 +117,7 @@
                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                 ) JZ
                 ⨬(Jkeep|
-                  JS 15 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 14
+                  JS 15 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 14
                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                 ) JZ
                 ⨬(Jkeep|
@@ -129,12 +129,12 @@
                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                 ) JZ
                 ⨬(Jkeep|
-                  ◌ J {{f:jm_setPoint_1__hO/2}} JAL 17 ¤ JL 2
+                  ◌ J {{f:jm_setPoint_1__hO__xPoint/2}} JAL 17 ¤ JL 2
                   ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
                 ) JZ
               ) ˜= 0 J {{f:jm_compareTo_1__hS/2}} ⊂⊙(J {{f:MouseActionScriptInputData__sget_MOVE/0}} []) ¤ J {{f:jm_getNodeName_0/1}} ¤ JL 9
             |
-              JS 10 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 9
+              JS 10 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 9
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ⨬(Jkeep|
                 ◌ J {{f:jm_setButtonClicks_1__hI/2}} ⊂⊙(J {{f:jm_intValue_0/1}} ¤ J {{f:Integer__s_valueOfString_1/1}} ¤ JL 10) ¤ JL 2
@@ -213,7 +213,7 @@
   Jret
 )
 # jend
-# jfn MouseActionScriptInput__m_setPoint_1__pO 2
+# jfn MouseActionScriptInput__m_setPoint_1__pO__xPoint 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -284,18 +284,18 @@
   Jret
 )
 # jend
-# jfn MouseActionScriptInput__m_toXmlNode_1__pO 2
+# jfn MouseActionScriptInput__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 8
   JS 4 JL 3
-  JS 5 J {{f:BasicProfileActionScriptInput__m_toXmlNode_1__hO/2}} JAL 4 ¤ JL 2
+  JS 5 J {{f:BasicProfileActionScriptInput__m_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 6 J {{f:ModDomHelper__s_createNodeWithValueNodes_3__hOSO/3}} ⊂⊙(J {{f:jm_toHashMap_0/1}} ¤ JL 2) ⊂⊙(J {{f:MouseActionScriptInputData__sget_NAME/0}} []) ¤ JL 4
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 6 ¤ JL 5
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 6 ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
@@ -311,7 +311,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNodeWithValueNodes_3__hOSO/3}} JAL 7 ⊂⊙(J {{f:MouseActionScriptInputData__sget_MOVE/0}} []) ¤ JL 4) ¤ JL 6
+    ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap/3}} JAL 7 ⊂⊙(J {{f:MouseActionScriptInputData__sget_MOVE/0}} []) ¤ JL 4) ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
@@ -323,7 +323,7 @@
   Jret
 )
 # jend
-# jfn MouseActionScriptInput__m_process_1__pO 2
+# jfn MouseActionScriptInput__m_process_1__pO__xLong 2
 (|2.2
   JLocals 5
   JS 4 JL 3

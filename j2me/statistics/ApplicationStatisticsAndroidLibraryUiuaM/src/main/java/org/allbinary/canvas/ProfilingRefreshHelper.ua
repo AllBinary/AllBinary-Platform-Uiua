@@ -95,11 +95,11 @@
   Jret
 )
 # jend
-# jfn ProfilingRefreshHelper__m_initView_1__pO 2
+# jfn ProfilingRefreshHelper__m_initView_1__pO__xView 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:AndroidGameStatistics__m_initView_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:AndroidGameStatistics__m_initView_1__hO__xView/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:ProfilingRefreshHelper__uset_frameProcessingTimeElapsed/2}} ⊂⊙(J {{f:jm_getStartTime_0/1}} ¤ J {{f:jm_getTimeDelayHelper_0/1}} ¤ JL 2) ¤ JL 2

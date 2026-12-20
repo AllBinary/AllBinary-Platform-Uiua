@@ -75,7 +75,7 @@
   Jret
 )
 # jend
-# jfn OpenGLUtil__m_addImage_1__pO 2
+# jfn OpenGLUtil__m_addImage_1__pO__xImage 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -93,7 +93,7 @@
   Jret
 )
 # jend
-# jfn OpenGLUtil__m_addRunnable_1__pO 2
+# jfn OpenGLUtil__m_addRunnable_1__pO__xRunnable 2
 (|2.2
   JLocals 5
   JS 4 JL 3

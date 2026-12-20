@@ -193,7 +193,7 @@
   Jret
 )
 # jend
-# jfn XmlDocumentHelper__m_formatWithTransformer_2__pSO 3
+# jfn XmlDocumentHelper__m_formatWithTransformer_2__pSO__xString_Transformer 3
 (|2.2
   JLocals 10
   JS 5 JL 3
@@ -201,7 +201,7 @@
   JS 7 J {{f:InputSource__new_1/1}} ¤ J {{f:StringReader__new_1/1}} ¤ JL 5
   JX
   ⨬(Jkeep|
-    JS 8 J {{f:jm_parse_1__hO/2}} JAL 7 ¤ J {{f:jm_newDocumentBuilder_0/1}} ¤ J {{f:DocumentBuilderFactory__s_newInstance_0/0}} []
+    JS 8 J {{f:jm_parse_1__hO__xInputSource/2}} JAL 7 ¤ J {{f:jm_newDocumentBuilder_0/1}} ¤ J {{f:DocumentBuilderFactory__s_newInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -209,7 +209,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_transform_2__hOO/3}} ⊂⊙(J {{f:StreamResult__new_1/1}} ¤ JL 9) ⊂⊙(J {{f:DOMSource__new_1/1}} ¤ JL 8) ¤ JL 6
+    ◌ J {{f:jm_transform_2__hOO__xDOMSource_StreamResult/3}} ⊂⊙(J {{f:StreamResult__new_1/1}} ¤ JL 9) ⊂⊙(J {{f:DOMSource__new_1/1}} ¤ JL 8) ¤ JL 6
     JX
   ) JZ
   ⨬(Jkeep|
@@ -246,7 +246,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_transform_2__hOO/3}} JAL 6 JAL 4 ¤ JL 8
+      ◌ J {{f:jm_transform_2__hOO__xDOMSource_StreamResult/3}} JAL 6 JAL 4 ¤ JL 8
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

@@ -78,7 +78,7 @@
   Jret
 )
 # jend
-# jfn NullClip__m_open_4__pOAII 5
+# jfn NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3
@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn NullClip__m_open_1__pO 2
+# jfn NullClip__m_open_1__pO__xAudioInputStream 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -312,7 +312,7 @@
   Jret
 )
 # jend
-# jfn NullClip__m_isControlSupported_1__pO 2
+# jfn NullClip__m_isControlSupported_1__pO__xType 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -323,7 +323,7 @@
   Jret
 )
 # jend
-# jfn NullClip__m_getControl_1__pO 2
+# jfn NullClip__m_getControl_1__pO__xType 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -334,7 +334,7 @@
   Jret
 )
 # jend
-# jfn NullClip__m_addLineListener_1__pO 2
+# jfn NullClip__m_addLineListener_1__pO__xLineListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -342,7 +342,7 @@
   Jret
 )
 # jend
-# jfn NullClip__m_removeLineListener_1__pO 2
+# jfn NullClip__m_removeLineListener_1__pO__xLineListener 2
 (|2.2
   JLocals 5
   JS 4 JL 3

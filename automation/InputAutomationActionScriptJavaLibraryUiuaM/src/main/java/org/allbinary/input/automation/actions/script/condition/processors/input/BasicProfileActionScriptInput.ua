@@ -57,7 +57,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 8 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 7
+    JS 8 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 7
     JX
   ) JZ
   ⨬(Jkeep|
@@ -69,7 +69,7 @@
       ◌ J {{f:jm_setTime_1__hI/2}} ˜⊂0 ¤ JL 2
       JX
     |
-      JS 10 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO/1}} ¤ JL 9
+      JS 10 J {{f:DomNodeHelper__s_getTextNodeValue_1__hO__xNode/1}} ¤ JL 9
       JX
       ⨬(Jkeep|
         ◌ J {{f:jm_setTime_1__hI/2}} ⊂⊙(J {{f:jm_intValue_0/1}} ¤ J {{f:Integer__s_valueOfString_1/1}} ¤ JL 10) ¤ JL 2
@@ -128,7 +128,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_setInputRobotInterface_1__hU/2}} ⊂⊙(J {{f:jm_get_1__hO/2}} ⊂⊙(J {{f:jm_next_0/1}} ¤ JL 8) ¤ JL 5) ¤ JL 2
+    ◌ J {{f:jm_setInputRobotInterface_1__hU/2}} ⊂⊙(J {{f:jm_get_1__hO__xString/2}} ⊂⊙(J {{f:jm_next_0/1}} ¤ JL 8) ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -199,7 +199,7 @@
   Jret
 )
 # jend
-# jfn BasicProfileActionScriptInput__m_toXmlNode_1__pO 2
+# jfn BasicProfileActionScriptInput__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -214,7 +214,7 @@
   Jret
 )
 # jend
-# jfn BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO 2
+# jfn BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO__xInputRobotInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3

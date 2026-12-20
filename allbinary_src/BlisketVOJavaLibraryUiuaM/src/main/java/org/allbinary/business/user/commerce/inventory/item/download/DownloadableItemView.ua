@@ -71,7 +71,7 @@
   Jret
 )
 # jend
-# jfn DownloadableItemView__m_toXmlNode_1__pO 2
+# jfn DownloadableItemView__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 29
   JS 4 JL 3
@@ -206,7 +206,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS/3}} JAL 28 JAL 27 ¤ JL 4) ¤ JL 21
+        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String/3}} JAL 28 JAL 27 ¤ JL 4) ¤ JL 21
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

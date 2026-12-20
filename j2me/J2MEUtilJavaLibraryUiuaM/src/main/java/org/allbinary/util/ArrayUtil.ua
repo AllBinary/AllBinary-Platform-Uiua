@@ -80,7 +80,7 @@
   Jret
 )
 # jend
-# jfn ArrayUtil__m_copyOf_2__pAI 3
+# jfn ArrayUtil__m_copyOf_2__pAI__xAnyA_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -92,7 +92,7 @@
   Jret
 )
 # jend
-# jfn ArrayUtil__m_copyOfType_3__pAIO 4
+# jfn ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class 4
 (|2.2
   JLocals 10
   JS 6 JL 3
@@ -113,7 +113,7 @@
   Jret
 )
 # jend
-# jfn ArrayUtil__m_copyOfbyte_2__pAI 3
+# jfn ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -133,7 +133,7 @@
   Jret
 )
 # jend
-# jfn ArrayUtil__m_copyOfshort_2__pAI 3
+# jfn ArrayUtil__m_copyOfshort_2__pAI__xshortA_int 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -153,7 +153,7 @@
   Jret
 )
 # jend
-# jfn ArrayUtil__m_copyOfint_2__pAI 3
+# jfn ArrayUtil__m_copyOfint_2__pAI__xintA_int 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -173,7 +173,7 @@
   Jret
 )
 # jend
-# jfn ArrayUtil__m_copyOflong_2__pAI 3
+# jfn ArrayUtil__m_copyOflong_2__pAI__xlongA_int 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -193,7 +193,7 @@
   Jret
 )
 # jend
-# jfn ArrayUtil__m_copyOfchar_2__pAI 3
+# jfn ArrayUtil__m_copyOfchar_2__pAI__xcharA_int 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -213,7 +213,7 @@
   Jret
 )
 # jend
-# jfn ArrayUtil__m_copyOffloat_2__pAI 3
+# jfn ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -233,7 +233,7 @@
   Jret
 )
 # jend
-# jfn ArrayUtil__m_copyOfdouble_2__pAI 3
+# jfn ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -253,7 +253,7 @@
   Jret
 )
 # jend
-# jfn ArrayUtil__m_copyOfboolean_2__pAI 3
+# jfn ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -273,7 +273,7 @@
   Jret
 )
 # jend
-# jfn ArrayUtil__m_reverse_1__pA 2
+# jfn ArrayUtil__m_reverse_1__pA__xintA 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -308,7 +308,7 @@
   Jret
 )
 # jend
-# jfn ArrayUtil__m_flip_3__pAII 4
+# jfn ArrayUtil__m_flip_3__pAII__xintA_int_int 4
 (|2.2
   JLocals 17
   JS 6 JL 3
@@ -360,7 +360,7 @@
   Jret
 )
 # jend
-# jfn ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA 2
+# jfn ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA 2
 (|2.2
   JLocals 13
   JS 4 JL 3
@@ -428,7 +428,7 @@
   Jret
 )
 # jend
-# jfn ArrayUtil__m_toStringFromObjectArray_1__pA 2
+# jfn ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -467,7 +467,7 @@
   Jret
 )
 # jend
-# jfn ArrayUtil__m_toStringFromByteArray_1__pA 2
+# jfn ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA 2
 (|2.2
   JLocals 9
   JS 4 JL 3

@@ -191,7 +191,7 @@
   Jret
 )
 # jend
-# jfn XmlRpcAbeClient__m_get_1__pO 2
+# jfn XmlRpcAbeClient__m_get_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -206,7 +206,7 @@
   Jret
 )
 # jend
-# jfn XmlRpcAbeClient__m_tryAnother_1__pO 2
+# jfn XmlRpcAbeClient__m_tryAnother_1__pO__xAny 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -222,7 +222,7 @@
       ◌ J {{f:jm_setIsDone_1__hZ/2}} ˜⊂1 ¤ JL 2
       JX
     |
-      JR J {{f:jm_get_1__hO/2}} JAL 4 ¤ JL 2
+      JR J {{f:jm_get_1__hO__xAny/2}} JAL 4 ¤ JL 2
     ) ⨬(Jno|˜=0 J {{f:XmlRpcAbeClient__u_isIsDone_0/1}} ¤ JL 2) ≠ ⊙(J {{f:XmlRpcAbeClient__u_getStart_0/1}} ¤ JL 2) J {{f:XmlRpcAbeClient__u_getServer_0/1}} ¤ JL 2
   ) JZ
   ⨬(Jkeep|
@@ -255,7 +255,7 @@
   Jret
 )
 # jend
-# jfn XmlRpcAbeClient__m_setClient_1__pO 2
+# jfn XmlRpcAbeClient__m_setClient_1__pO__xXmlRpcClient 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -105,11 +105,11 @@
   Jret
 )
 # jend
-# jfn HealthIncludingLifeBar__m_paint_1__pO 2
+# jfn HealthIncludingLifeBar__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_paintXY_3__hOII/4}} ˜⊂0 ˜⊂0 JAL 4 ¤ J {{f:HealthIncludingLifeBar__uget_animationInterface/1}} ¤ JL 2
+  ◌ J {{f:jm_paintXY_3__hOII__xGraphics_int_int/4}} ˜⊂0 ˜⊂0 JAL 4 ¤ J {{f:HealthIncludingLifeBar__uget_animationInterface/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -117,11 +117,11 @@
   Jret
 )
 # jend
-# jfn HealthIncludingLifeBar__m_paintThreed_1__pO 2
+# jfn HealthIncludingLifeBar__m_paintThreed_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_paintThreedXYZ_4__hOIII/5}} ˜⊂0 ˜⊂0 ˜⊂0 JAL 4 ¤ J {{f:HealthIncludingLifeBar__uget_animationInterface/1}} ¤ JL 2
+  ◌ J {{f:jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int/5}} ˜⊂0 ˜⊂0 ˜⊂0 JAL 4 ¤ J {{f:HealthIncludingLifeBar__uget_animationInterface/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0

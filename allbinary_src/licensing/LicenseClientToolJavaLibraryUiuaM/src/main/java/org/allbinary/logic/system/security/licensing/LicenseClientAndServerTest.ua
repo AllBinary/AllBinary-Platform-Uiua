@@ -156,7 +156,7 @@
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
               ⨬(Jkeep|
-                ◌ J {{f:jm_write_1__hO/2}} JAL 13 ¤ J {{f:LicenseInitInfoUtil__s_getInstance_0/0}} []
+                ◌ J {{f:jm_write_1__hO__xLicenseInitInfo/2}} JAL 13 ¤ J {{f:LicenseInitInfoUtil__s_getInstance_0/0}} []
                 ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
               ) JZ
               ⨬(Jkeep|

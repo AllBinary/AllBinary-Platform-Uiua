@@ -98,7 +98,7 @@
   Jret
 )
 # jend
-# jfn DrawStringUtil__m_drawCenterString_6__pOSIIII 7
+# jfn DrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int 7
 (|2.2
   JLocals 17
   JS 9 JL 3
@@ -137,7 +137,7 @@
   Jret
 )
 # jend
-# jfn DrawStringUtil__m_drawCenterStrings_6__pOAIIII 7
+# jfn DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_int 7
 (|2.2
   JLocals 25
   JS 9 JL 3
@@ -191,7 +191,7 @@
               ) JZ
             ) ≠ JLa 24 Ji + JLa 23 JL 22
             ⨬(Jkeep|
-              ◌ J {{f:jm_drawCenterString_6__hOSIIII/7}} ⊂⊙(Ji + ⊙(Ji ˜JrImul JLa 12 Ji + ⊙(JPostIncI 15) JL 16) JL 14) JAL 13 JAL 23 JAL 22 JAL 18 JAL 9 ¤ JL 2
+              ◌ J {{f:jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int/7}} ⊂⊙(Ji + ⊙(Ji ˜JrImul JLa 12 Ji + ⊙(JPostIncI 15) JL 16) JL 14) JAL 13 JAL 23 JAL 22 JAL 18 JAL 9 ¤ JL 2
               ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
             ) JZ
             ⨬(Jkeep|

@@ -114,7 +114,7 @@
   Jret
 )
 # jend
-# jfn ScreenCaptureImagesWorker__m_setThread_1__pO 2
+# jfn ScreenCaptureImagesWorker__m_setThread_1__pO__xThread 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -150,7 +150,7 @@
         ) JZ
         ⨬(Jkeep|
           ◌ J {{f:ScreenCaptureImagesWorker__sset_index/1}} ¤ ˜Jladd 1 J {{f:ScreenCaptureImagesWorker__sget_index/0}} []
-          ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:BufferedImageFrameCacheable__new_2/2}} JAL 5 ¤ JL 4) ¤ J {{f:CapturedBufferedImagesCacheSingleton__s_getInstance_0/0}} []
+          ◌ J {{f:jm_add_1__hO__xBufferedImageFrameCacheable/2}} ⊂⊙(J {{f:BufferedImageFrameCacheable__new_2/2}} JAL 5 ¤ JL 4) ¤ J {{f:CapturedBufferedImagesCacheSingleton__s_getInstance_0/0}} []
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
@@ -158,7 +158,7 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:ScreenCaptureImagesWorker__u_fireEvent_1__hO/2}} JAL 6 ¤ JL 2
+          ◌ J {{f:ScreenCaptureImagesWorker__u_fireEvent_1__hO__xCapturedImageWorkerResultsEvent/2}} JAL 6 ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|

@@ -73,11 +73,11 @@
   Jret
 )
 # jend
-# jfn IIOImageCacheable__m_setBufferedImage_1__pO 2
+# jfn IIOImageCacheable__m_setBufferedImage_1__pO__xBufferedImage 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  ◌ J {{f:jm_setIioImage_1__hO/2}} ⊂⊙(J {{f:IIOImage__new_3/3}} ˜⊂0 ˜⊂0 ¤ JL 4) ¤ JL 2
+  ◌ J {{f:jm_setIioImage_1__hO__xIIOImage/2}} ⊂⊙(J {{f:IIOImage__new_3/3}} ˜⊂0 ˜⊂0 ¤ JL 4) ¤ JL 2
   JX
   ⨬(Jkeep|
     JR 0
@@ -95,7 +95,7 @@
   Jret
 )
 # jend
-# jfn IIOImageCacheable__m_setIioImage_1__pO 2
+# jfn IIOImageCacheable__m_setIioImage_1__pO__xIIOImage 2
 (|2.2
   JLocals 5
   JS 4 JL 3

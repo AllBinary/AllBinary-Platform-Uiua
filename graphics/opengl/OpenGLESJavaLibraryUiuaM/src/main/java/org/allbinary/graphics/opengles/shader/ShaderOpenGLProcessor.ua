@@ -46,7 +46,7 @@
   Jret
 )
 # jend
-# jfn ShaderOpenGLProcessor__m_process0_1__pO 2
+# jfn ShaderOpenGLProcessor__m_process0_1__pO__xGL10 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -54,7 +54,7 @@
   Jret
 )
 # jend
-# jfn ShaderOpenGLProcessor__m_process1_1__pO 2
+# jfn ShaderOpenGLProcessor__m_process1_1__pO__xGL10 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -62,7 +62,7 @@
   Jret
 )
 # jend
-# jfn ShaderOpenGLProcessor__m_process_1__pO 2
+# jfn ShaderOpenGLProcessor__m_process_1__pO__xGL10 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -70,7 +70,7 @@
   Jret
 )
 # jend
-# jfn ShaderOpenGLProcessor__m_process2_1__pO 2
+# jfn ShaderOpenGLProcessor__m_process2_1__pO__xGL10 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -78,7 +78,7 @@
   Jret
 )
 # jend
-# jfn ShaderOpenGLProcessor__m_process3_1__pO 2
+# jfn ShaderOpenGLProcessor__m_process3_1__pO__xGL10 2
 (|2.2
   JLocals 5
   JS 4 JL 3

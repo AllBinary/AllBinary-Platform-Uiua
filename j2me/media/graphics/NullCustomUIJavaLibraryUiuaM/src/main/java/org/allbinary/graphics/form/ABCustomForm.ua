@@ -112,7 +112,7 @@
   Jret
 )
 # jend
-# jfn ABCustomForm__m_append_1__pO 2
+# jfn ABCustomForm__m_append_1__pO__xABCustomItem 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -123,7 +123,7 @@
   Jret
 )
 # jend
-# jfn ABCustomForm__m_insert_2__pIO 3
+# jfn ABCustomForm__m_insert_2__pIO__xint_ABCustomItem 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -132,7 +132,7 @@
   Jret
 )
 # jend
-# jfn ABCustomForm__m_set_2__pIO 3
+# jfn ABCustomForm__m_set_2__pIO__xint_ABCustomItem 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -163,7 +163,7 @@
   Jret
 )
 # jend
-# jfn ABCustomForm__m_paint_1__pO 2
+# jfn ABCustomForm__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3

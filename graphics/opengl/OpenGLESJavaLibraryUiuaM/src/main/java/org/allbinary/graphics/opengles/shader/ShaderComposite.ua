@@ -133,7 +133,7 @@
   Jret
 )
 # jend
-# jfn ShaderComposite__m_init_1__pO 2
+# jfn ShaderComposite__m_init_1__pO__xGL10 2
 (|2.2
   JLocals 5
   JS 4 JL 3

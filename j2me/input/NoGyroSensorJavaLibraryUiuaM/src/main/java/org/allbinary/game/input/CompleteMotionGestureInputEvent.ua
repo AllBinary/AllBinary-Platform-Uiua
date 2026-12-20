@@ -62,7 +62,7 @@
   ) JZ
   ⨬(Jkeep|
     ⍢(
-      ◌ J {{f:jm_setMotionGestureInput_1__hO/2}} JAL 6 ¤ JL 2
+      ◌ J {{f:jm_setMotionGestureInput_1__hO__xMotionGestureInput/2}} JAL 6 ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
         JBK
@@ -124,7 +124,7 @@
   Jret
 )
 # jend
-# jfn CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO 2
+# jfn CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3

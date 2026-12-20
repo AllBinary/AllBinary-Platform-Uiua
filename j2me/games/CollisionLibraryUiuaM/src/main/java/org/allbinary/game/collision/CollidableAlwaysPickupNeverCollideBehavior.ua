@@ -60,7 +60,7 @@
   Jret
 )
 # jend
-# jfn CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO 2
+# jfn CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3

@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII 10
+# jfn OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int 10
 (|2.2
   JLocals 21
   JS 12 JL 3
@@ -105,7 +105,7 @@
   Jret
 )
 # jend
-# jfn OpenGLESImageDraw__m_draw_4__pOIII 5
+# jfn OpenGLESImageDraw__m_draw_4__pOIII__xGL10_int_int_int 5
 (|2.2
   JLocals 11
   JS 7 JL 3

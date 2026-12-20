@@ -51,7 +51,7 @@
   ⨬(Jkeep|
     ◌ J {{f:VectorAnimationInterfaceFactory__initFields/1}} ¤ JL 2
     ◌ J {{f:VectorAnimationInterfaceFactory__uset_currentPoints/2}} JAL 6 ¤ JL 2
-    ◌ J {{f:jm_setBasicColorP_1__hO/2}} JAL 7 ¤ JL 2
+    ◌ J {{f:jm_setBasicColorP_1__hO__xBasicColor/2}} JAL 7 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -85,7 +85,7 @@
   Jret
 )
 # jend
-# jfn VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO 2
+# jfn VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -104,7 +104,7 @@
   Jret
 )
 # jend
-# jfn VectorAnimationInterfaceFactory__m_setInitialScale_1__pO 2
+# jfn VectorAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties 2
 (|2.2
   JLocals 5
   JS 4 JL 3

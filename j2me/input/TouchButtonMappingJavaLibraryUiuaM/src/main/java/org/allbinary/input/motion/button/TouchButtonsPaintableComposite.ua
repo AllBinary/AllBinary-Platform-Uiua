@@ -104,7 +104,7 @@
   Jret
 )
 # jend
-# jfn TouchButtonsPaintableComposite__m_onEvent_1__pO 2
+# jfn TouchButtonsPaintableComposite__m_onEvent_1__pO__xAllBinaryEventObject 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -116,7 +116,7 @@
   Jret
 )
 # jend
-# jfn TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO 2
+# jfn TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent 2
 (|2.2
   JLocals 10
   JS 4 JL 3
@@ -172,11 +172,11 @@
     ) JZ
     ⨬(Jkeep|
       ◌ J {{f:TouchButtonsPaintableComposite__uset_released/2}} ˜⊂0 ¤ JL 2
-      ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:TouchButtonsPaintableComposite__uget_METHOD_NAME/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 8 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_3361ce864a5b6163}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO/2}} JAL 7 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_f0c9f17ade4d3e12}} ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:TouchButtonsPaintableComposite__uget_logUtil/1}} ¤ JL 2
+      ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:TouchButtonsPaintableComposite__uget_METHOD_NAME/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jm_toString_0/1}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xMotionGestureInput/2}} JAL 8 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_3361ce864a5b6163}} ¤ J {{f:jm_append_1__hS/2}} ⊂⊙(J {{f:jm_toString_1__hO__xGameKey/2}} JAL 7 ¤ J {{f:StringUtil__s_getInstance_0/0}} []) ¤ J {{f:jm_append_1__hS/2}} ˜⊂{{l:jls_f0c9f17ade4d3e12}} ¤ J {{f:StringMaker__new_0/0}} []) ¤ J {{f:TouchButtonsPaintableComposite__uget_logUtil/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      ◌ J {{f:jm_processInputMapping_2__hOO/3}} JAL 8 JAL 7 ¤ J {{f:TouchButtonsPaintableComposite__uget_inputMappingInterface/1}} ¤ JL 2
+      ◌ J {{f:jm_processInputMapping_2__hOO__xGameKey_MotionGestureInput/3}} JAL 8 JAL 7 ¤ J {{f:TouchButtonsPaintableComposite__uget_inputMappingInterface/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|

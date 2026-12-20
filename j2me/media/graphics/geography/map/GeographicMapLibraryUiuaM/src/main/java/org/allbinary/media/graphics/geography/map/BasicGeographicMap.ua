@@ -99,7 +99,7 @@
   Jret
 )
 # jend
-# jfn BasicGeographicMap__m_getCellPosition_2__pIO 3
+# jfn BasicGeographicMap__m_getCellPosition_2__pIO__xint_GeographicMapCellPosition 3
 (|2.2
   JLocals 9
   JS 5 JL 3
@@ -140,7 +140,7 @@
   Jret
 )
 # jend
-# jfn BasicGeographicMap__m_getCellPositionNoThrow_2__pIO 3
+# jfn BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosition 3
 (|2.2
   JLocals 9
   JS 5 JL 3
@@ -164,7 +164,7 @@
   Jret
 )
 # jend
-# jfn BasicGeographicMap__m_isOfFourDirections_2__pOO 3
+# jfn BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition 3
 (|2.2
   JLocals 9
   JS 5 JL 3
@@ -176,7 +176,7 @@
     JS 8 0
     ⨬(Jkeep|JBK) ¬ < 4 JL 7
     ⨬(Jkeep|
-      ⨬(Jkeep|JR 1) ˜= ⊙(J {{f:jm_getCellPositionNoThrow_2__hIO/3}} JAL 5 JAL 7 ¤ JL 2) JL 6
+      ⨬(Jkeep|JR 1) ˜= ⊙(J {{f:jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition/3}} JAL 5 JAL 7 ¤ JL 2) JL 6
     ) JZ
   | JZ
   )
@@ -264,7 +264,7 @@
   Jret
 )
 # jend
-# jfn BasicGeographicMap__m_isOnMap_1__pO 2
+# jfn BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 8
   JS 4 JL 3
@@ -287,7 +287,7 @@
   Jret
 )
 # jend
-# jfn BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO 6
+# jfn BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList 6
 (|2.2
   JLocals 22
   JS 8 JL 3
@@ -358,7 +358,7 @@
   Jret
 )
 # jend
-# jfn BasicGeographicMap__m_getCellPositionsAt_3__pOAA 4
+# jfn BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA 4
 (|2.2
   JLocals 20
   JS 6 JL 3
@@ -426,7 +426,7 @@
   JS 7 J {{f:jm_getCellPositionAtXY_2__hII/3}} JAL 6 JAL 5 ¤ JL 2
   JX
   ⨬(Jkeep|
-    JR J {{f:jm_getCellTypeAt_1__hO/2}} JAL 7 ¤ JL 2
+    JR J {{f:jm_getCellTypeAt_1__hO__xGeographicMapCellPosition/2}} JAL 7 ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -516,11 +516,11 @@
   Jret
 )
 # jend
-# jfn BasicGeographicMap__m_getCellTypeAt_1__pO 2
+# jfn BasicGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition 2
 (|2.2
   JLocals 5
   JS 4 JL 3
-  JR J {{f:SimpleGeographicMap__m_getCellTypeAt_1__hO/2}} JAL 4 ¤ JL 2
+  JR J {{f:SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition/2}} JAL 4 ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ

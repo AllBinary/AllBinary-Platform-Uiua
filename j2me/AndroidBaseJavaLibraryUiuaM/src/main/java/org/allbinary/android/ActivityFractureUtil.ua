@@ -59,7 +59,7 @@
   Jret
 )
 # jend
-# jfn ActivityFractureUtil__m_process_1__pO 2
+# jfn ActivityFractureUtil__m_process_1__pO__xActivity 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -67,7 +67,7 @@
   Jret
 )
 # jend
-# jfn ActivityFractureUtil__m_setFullScreen_1__pO 2
+# jfn ActivityFractureUtil__m_setFullScreen_1__pO__xActivity 2
 (|2.2
   JLocals 5
   JS 4 JL 3

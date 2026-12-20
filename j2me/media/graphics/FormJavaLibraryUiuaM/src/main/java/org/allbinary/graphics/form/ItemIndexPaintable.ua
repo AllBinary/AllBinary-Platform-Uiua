@@ -89,7 +89,7 @@
   Jret
 )
 # jend
-# jfn ItemIndexPaintable__m_paint_5__pOIOII 6
+# jfn ItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int 6
 (|2.2
   JLocals 13
   JS 8 JL 3

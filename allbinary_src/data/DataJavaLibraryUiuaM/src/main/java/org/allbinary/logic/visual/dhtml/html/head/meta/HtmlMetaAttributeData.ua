@@ -65,7 +65,7 @@
   Jret
 )
 # jend
-# jfn HtmlMetaAttributeData__m_equals_1__pO 2
+# jfn HtmlMetaAttributeData__m_equals_1__pO__xHtmlMetaAttributeData 2
 (|2.2
   JLocals 5
   JS 4 JL 3

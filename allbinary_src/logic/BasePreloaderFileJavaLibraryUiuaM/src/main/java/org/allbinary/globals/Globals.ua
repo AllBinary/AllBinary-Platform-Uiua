@@ -95,7 +95,7 @@
   Jret
 )
 # jend
-# jfn Globals__m_init_2__pOS 3
+# jfn Globals__m_init_2__pOS__xClassLoader_String 3
 (|2.2
   JLocals 11
   JS 5 JL 3
@@ -111,11 +111,11 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:URLGLOBALS__s_init_1__hO/1}} ¤ JL 8
+    ◌ J {{f:URLGLOBALS__s_init_1__hO__xAppUrlGlobals/1}} ¤ JL 8
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:WebappClassLoaderInfo__s_setLoader_1__hO/1}} ¤ JL 5
+    ◌ J {{f:WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader/1}} ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|

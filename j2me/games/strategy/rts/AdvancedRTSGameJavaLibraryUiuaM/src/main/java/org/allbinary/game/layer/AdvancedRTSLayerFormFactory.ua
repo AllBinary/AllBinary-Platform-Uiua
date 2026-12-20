@@ -57,7 +57,7 @@
       JS 8 J {{f:jm_getItems_0/1}} ¤ JL 6
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
-        JS 7 J {{f:RTSScrollSelectionFormFactory__s_getInstance_2__hSA/2}} JAL 8 ¤ JL 5
+        JS 7 J {{f:RTSScrollSelectionFormFactory__s_getInstance_2__hSA__xString_ABCustomItemA/2}} JAL 8 ¤ JL 5
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -102,7 +102,7 @@
   Jret
 )
 # jend
-# jfn AdvancedRTSLayerFormFactory__m_getInstance_1__pO 2
+# jfn AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer 2
 (|2.2
   JLocals 5
   JS 4 JL 3

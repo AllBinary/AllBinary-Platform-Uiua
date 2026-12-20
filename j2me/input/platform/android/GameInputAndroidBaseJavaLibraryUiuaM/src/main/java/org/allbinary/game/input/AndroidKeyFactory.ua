@@ -529,7 +529,7 @@
   Jret
 )
 # jend
-# jfn AndroidKeyFactory__m_isSubmission_1__pO 2
+# jfn AndroidKeyFactory__m_isSubmission_1__pO__xInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -543,7 +543,7 @@
   Jret
 )
 # jend
-# jfn AndroidKeyFactory__m_isDelete_1__pO 2
+# jfn AndroidKeyFactory__m_isDelete_1__pO__xInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -554,7 +554,7 @@
   Jret
 )
 # jend
-# jfn AndroidKeyFactory__m_isBackSpace_1__pO 2
+# jfn AndroidKeyFactory__m_isBackSpace_1__pO__xInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -568,7 +568,7 @@
   Jret
 )
 # jend
-# jfn AndroidKeyFactory__m_isLeft_1__pO 2
+# jfn AndroidKeyFactory__m_isLeft_1__pO__xInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -582,7 +582,7 @@
   Jret
 )
 # jend
-# jfn AndroidKeyFactory__m_isRight_1__pO 2
+# jfn AndroidKeyFactory__m_isRight_1__pO__xInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -596,7 +596,7 @@
   Jret
 )
 # jend
-# jfn AndroidKeyFactory__m_isUp_1__pO 2
+# jfn AndroidKeyFactory__m_isUp_1__pO__xInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -610,7 +610,7 @@
   Jret
 )
 # jend
-# jfn AndroidKeyFactory__m_isDown_1__pO 2
+# jfn AndroidKeyFactory__m_isDown_1__pO__xInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -624,7 +624,7 @@
   Jret
 )
 # jend
-# jfn AndroidKeyFactory__m_isEnter_1__pO 2
+# jfn AndroidKeyFactory__m_isEnter_1__pO__xInput 2
 (|2.2
   JLocals 5
   JS 4 JL 3

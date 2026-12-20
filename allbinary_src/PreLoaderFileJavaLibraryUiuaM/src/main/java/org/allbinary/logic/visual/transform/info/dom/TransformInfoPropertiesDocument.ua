@@ -52,7 +52,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:TransformInfoPropertiesDocument__uset_document/2}} ⊂⊙(J {{f:DomDocumentFileHelper__s_createDocument_1__hO/1}} ¤ JL 5) ¤ JL 2
+    ◌ J {{f:TransformInfoPropertiesDocument__uset_document/2}} ⊂⊙(J {{f:DomDocumentFileHelper__s_createDocument_1__hO__xAbFile/1}} ¤ JL 5) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -89,7 +89,7 @@
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
-      JS 6 J {{f:DomSearchHelper__s_getAllNodes_2__hSO/2}} JAL 5 ¤ J {{f:jgetf_NAME/1}} ¤ J {{f:TransformInfoData__s_getInstance_0/0}} []
+      JS 6 J {{f:DomSearchHelper__s_getAllNodes_2__hSO__xString_NodeList/2}} JAL 5 ¤ J {{f:jgetf_NAME/1}} ¤ J {{f:TransformInfoData__s_getInstance_0/0}} []
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -118,11 +118,11 @@
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          JS 9 J {{f:jm_getInstance_1__hO/2}} JAL 8 ¤ J {{f:TransformInfoPropertiesFactory__s_getInstance_0/0}} []
+          JS 9 J {{f:jm_getInstance_1__hO__xNode/2}} JAL 8 ¤ J {{f:TransformInfoPropertiesFactory__s_getInstance_0/0}} []
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
         ⨬(Jkeep|
-          ◌ J {{f:jm_put_2__hSO/3}} JAL 9 ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 9) ¤ JL 3
+          ◌ J {{f:jm_put_2__hSO__xString_TransformInfoProperties/3}} JAL 9 ⊂⊙(J {{f:jm_getName_0/1}} ¤ JL 9) ¤ JL 3
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
       | JZ

@@ -103,7 +103,7 @@
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_addListenerInterface_1__hO/2}} JAL 3 ¤ JL 2
+      ◌ J {{f:jm_addListenerInterface_1__hO__xEventListenerInterface/2}} JAL 3 ¤ JL 2
       JX
     ) ≠ ⊙(J {{f:NullEventListener__sget_NULL_EVENT_LISTENER/0}} []) JL 3
   ) JZ
@@ -124,7 +124,7 @@
   Jret
 )
 # jend
-# jfn GameNotificationEventHandler__m_process_2__pOO 3
+# jfn GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface 3
 (|2.2
   JLocals 8
   JS 5 JL 3
@@ -132,7 +132,7 @@
   ⨬(Jkeep|JR 0) ˜=0 J {{f:GameNotificationEventHandler__uget_enabled/1}} ¤ JL 2
   ⨬(Jkeep|
     JS 7 JL 6
-    ◌ J {{f:jm_onGameNotificationEvent_1__hO/2}} JAL 5 ¤ JL 7
+    ◌ J {{f:jm_onGameNotificationEvent_1__hO__xGameNotificationEvent/2}} JAL 5 ¤ JL 7
     JX
   ) JZ
   ⨬(Jkeep|

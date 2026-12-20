@@ -94,7 +94,7 @@
   Jret
 )
 # jend
-# jfn BasicGeographicMapUtil__m_getBorderingRow_2__pIO 3
+# jfn BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition 3
 (|2.2
   JLocals 10
   JS 5 JL 3
@@ -136,7 +136,7 @@
   Jret
 )
 # jend
-# jfn BasicGeographicMapUtil__m_getBorderingColumn_2__pIO 3
+# jfn BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition 3
 (|2.2
   JLocals 10
   JS 5 JL 3
@@ -178,7 +178,7 @@
   Jret
 )
 # jend
-# jfn BasicGeographicMapUtil__m_isSameCellPosition_2__pOO 3
+# jfn BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition 3
 (|2.2
   JLocals 11
   JS 5 JL 3
@@ -206,14 +206,14 @@
   Jret
 )
 # jend
-# jfn BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA 2
+# jfn BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 J {{f:jr_newArray/1}} ¤ J {{f:jr_alen/1}} ¤ JL 4
   JX
   ⨬(Jkeep|
-    JR J {{f:jm_getAllBinaryTiledLayerArray_3__hAAI/4}} ˜⊂0 JAL 5 JAL 4 ¤ JL 2
+    JR J {{f:jm_getAllBinaryTiledLayerArray_3__hAAI__xBasicGeographicMapA_LayerA_int/4}} ˜⊂0 JAL 5 JAL 4 ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -221,7 +221,7 @@
   Jret
 )
 # jend
-# jfn BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI 4
+# jfn BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int 4
 (|2.2
   JLocals 14
   JS 6 JL 3
@@ -256,7 +256,7 @@
   Jret
 )
 # jend
-# jfn BasicGeographicMapUtil__m_move_3__pAII 4
+# jfn BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int 4
 (|2.2
   JLocals 13
   JS 6 JL 3
@@ -287,7 +287,7 @@
   Jret
 )
 # jend
-# jfn BasicGeographicMapUtil__m_setPosition_3__pAII 4
+# jfn BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int 4
 (|2.2
   JLocals 13
   JS 6 JL 3

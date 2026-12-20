@@ -60,7 +60,7 @@
   JS 16 J {{f:MultipleScrollSelectionHorizontalForm__new_6/6}} JAL 15 JAL 14 JAL 13 ⊂⊙(J {{f:ItemPaintableFactory__s_getInstance_0/0}} []) JAL 10 ¤ JL 9
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_init_2__hOO/3}} JAL 12 JAL 11 ¤ JL 16
+    ◌ J {{f:jm_init_2__hOO__xRectangle_FormType/3}} JAL 12 JAL 11 ¤ JL 16
     JX
   ) JZ
   ⨬(Jkeep|
@@ -111,7 +111,7 @@
   Jret
 )
 # jend
-# jfn MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO 2
+# jfn MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -127,12 +127,12 @@
   Jret
 )
 # jend
-# jfn MultipleScrollSelectionHorizontalForm__m_init_2__pOO 3
+# jfn MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType 3
 (|2.2
   JLocals 8
   JS 5 JL 3
   JS 6 JL 4
-  ◌ J {{f:ScrollSelectionForm__m_init_2__hOO/3}} JAL 6 JAL 5 ¤ JL 2
+  ◌ J {{f:ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType/3}} JAL 6 JAL 5 ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 7 J {{f:FormTypeFactory__s_getInstance_0/0}} []
@@ -162,7 +162,7 @@
   Jret
 )
 # jend
-# jfn MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO 2
+# jfn MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics 2
 (|2.2
   JLocals 6
   JS 4 JL 3
@@ -182,7 +182,7 @@
   Jret
 )
 # jend
-# jfn MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII 6
+# jfn MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int 6
 (|2.2
   JLocals 14
   JS 8 JL 3
@@ -190,10 +190,10 @@
   JS 10 JL 5
   JS 11 JL 6
   JS 12 JL 7
-  JS 13 Ji + ⊙(J {{f:MultipleScrollSelectionHorizontalForm__uget_border/1}} ¤ JL 2) J {{f:jm_paintItem_5__hOIOII/6}} JAL 12 JAL 11 JAL 10 JAL 9 JAL 8 ¤ JL 2
+  JS 13 Ji + ⊙(J {{f:MultipleScrollSelectionHorizontalForm__uget_border/1}} ¤ JL 2) J {{f:jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int/6}} JAL 12 JAL 11 JAL 10 JAL 9 JAL 8 ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_4__hOIII/5}} JAL 12 JAL 11 JAL 9 JAL 8 ¤ J {{f:MultipleScrollSelectionHorizontalForm__uget_paintable/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_4__hOIII__xGraphics_int_int_int/5}} JAL 12 JAL 11 JAL 9 JAL 8 ¤ J {{f:MultipleScrollSelectionHorizontalForm__uget_paintable/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -206,7 +206,7 @@
   Jret
 )
 # jend
-# jfn MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII 6
+# jfn MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int 6
 (|2.2
   JLocals 13
   JS 8 JL 3
@@ -214,10 +214,10 @@
   JS 10 JL 5
   JS 11 JL 6
   JS 12 JL 7
-  ◌ J {{f:jm_paintItem_5__hOIOII/6}} JAL 12 JAL 11 JAL 10 JAL 9 JAL 8 ¤ JL 2
+  ◌ J {{f:jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int/6}} JAL 12 JAL 11 JAL 10 JAL 9 JAL 8 ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_paint_4__hOIII/5}} JAL 12 JAL 11 JAL 9 JAL 8 ¤ J {{f:MultipleScrollSelectionHorizontalForm__uget_paintable/1}} ¤ JL 2
+    ◌ J {{f:jm_paint_4__hOIII__xGraphics_int_int_int/5}} JAL 12 JAL 11 JAL 9 JAL 8 ¤ J {{f:MultipleScrollSelectionHorizontalForm__uget_paintable/1}} ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -239,12 +239,12 @@
   Jret
 )
 # jend
-# jfn MultipleScrollSelectionHorizontalForm__m_paint_1__pO 2
+# jfn MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics 2
 (|2.2
   JLocals 13
   JS 4 JL 3
   ⍢(
-    ◌ J {{f:jm_process_1__hO/2}} JAL 4 ¤ J {{f:MultipleScrollSelectionHorizontalForm__uget_myFontProcessor/1}} ¤ JL 2
+    ◌ J {{f:jm_process_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:MultipleScrollSelectionHorizontalForm__uget_myFontProcessor/1}} ¤ JL 2
     ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ⨬(Jkeep|
       JS 5 J {{f:jm_getStartIndex_0/1}} ¤ JL 2
@@ -257,7 +257,7 @@
     ⨬(Jkeep|
       JS 7 J {{f:MultipleScrollSelectionHorizontalForm__uget_x/1}} ¤ JL 2
       JS 8 J {{f:MultipleScrollSelectionHorizontalForm__uget_y/1}} ¤ JL 2
-      ◌ J {{f:jm_paint_1__hO/2}} JAL 4 ¤ J {{f:MultipleScrollSelectionHorizontalForm__uget_rectPaintable/1}} ¤ JL 2
+      ◌ J {{f:jm_paint_1__hO__xGraphics/2}} JAL 4 ¤ J {{f:MultipleScrollSelectionHorizontalForm__uget_rectPaintable/1}} ¤ JL 2
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
     ) JZ
     ⨬(Jkeep|
@@ -290,7 +290,7 @@
           ) ≤ ⊙(J {{f:jm_getMaxX_0/1}} ¤ J {{f:MultipleScrollSelectionHorizontalForm__uget_rectangle/1}} ¤ JL 2) JL 7
         ) JZ
         ⨬(Jkeep|
-          JS 7 J {{f:jm_paint_5__hOIOII/6}} JAL 8 JAL 7 JAL 9 JAL 10 JAL 4 ¤ J {{f:MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable/1}} ¤ JL 2
+          JS 7 J {{f:jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int/6}} JAL 8 JAL 7 JAL 9 JAL 10 JAL 4 ¤ J {{f:MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable/1}} ¤ JL 2
           ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
         ) JZ
       | JZ

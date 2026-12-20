@@ -60,14 +60,14 @@
   Jret
 )
 # jend
-# jfn SingleLayerLayerProcessor__m_process_1__pO 2
+# jfn SingleLayerLayerProcessor__m_process_1__pO__xAllBinaryLayerManager 2
 (|2.2
   JLocals 6
   JS 4 JL 3
   JS 5 J {{f:jm_getLayerManager_0/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_processAt_3__hOOI/4}} ˜⊂0 ⊂⊙(J {{f:jm_getLayerAt_1__hI/2}} ˜⊂0 ¤ JL 5) JAL 4 ¤ JL 2
+    ◌ J {{f:jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int/4}} ˜⊂0 ⊂⊙(J {{f:jm_getLayerAt_1__hI/2}} ˜⊂0 ¤ JL 5) JAL 4 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

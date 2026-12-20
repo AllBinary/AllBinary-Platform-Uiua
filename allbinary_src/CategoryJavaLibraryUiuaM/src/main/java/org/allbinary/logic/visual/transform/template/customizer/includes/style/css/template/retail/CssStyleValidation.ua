@@ -77,7 +77,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:CssStyleValidation__initFields/1}} ¤ JL 2
-    ◌ J {{f:CssStyleValidation__uset_cssStyleElementVector/2}} ⊂⊙(J {{f:jm_getInstance_1__hO/2}} JAL 4 ¤ J {{f:StylesValidationFactory__s_getInstance_0/0}} []) ¤ JL 2
+    ◌ J {{f:CssStyleValidation__uset_cssStyleElementVector/2}} ⊂⊙(J {{f:jm_getInstance_1__hO__xDocument/2}} JAL 4 ¤ J {{f:StylesValidationFactory__s_getInstance_0/0}} []) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -107,7 +107,7 @@
   JX
   ⨬(Jkeep|
     ◌ J {{f:CssStyleValidation__initFields/1}} ¤ JL 2
-    ◌ J {{f:CssStyleValidation__uset_cssStyleElementVector/2}} ⊂⊙(J {{f:StylesValidationFactory__s_getInstance_1__hO/1}} ¤ JL 4) ¤ JL 2
+    ◌ J {{f:CssStyleValidation__uset_cssStyleElementVector/2}} ⊂⊙(J {{f:StylesValidationFactory__s_getInstance_1__hO__xHashMap/1}} ¤ JL 4) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -257,7 +257,7 @@
   Jret
 )
 # jend
-# jfn CssStyleValidation__m_toValidationInfoNode_1__pO 2
+# jfn CssStyleValidation__m_toValidationInfoNode_1__pO__xDocument 2
 (|2.2
   JLocals 5
   JS 4 JL 3
@@ -268,7 +268,7 @@
   Jret
 )
 # jend
-# jfn CssStyleValidation__m_toXmlNode_1__pO 2
+# jfn CssStyleValidation__m_toXmlNode_1__pO__xDocument 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -279,7 +279,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_appendChild_1__hO/2}} JAL 6 ¤ JL 5
+    ◌ J {{f:jm_appendChild_1__hO__xNode/2}} JAL 6 ¤ JL 5
     JX
   ) JZ
   ⨬(Jkeep|
@@ -298,7 +298,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO/2}} JAL 4 ¤ JL 10) ¤ JL 6
+        ◌ J {{f:jm_appendChild_1__hU/2}} ⊂⊙(J {{f:jm_toXmlNode_1__hO__xDocument/2}} JAL 4 ¤ JL 10) ¤ JL 6
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
     | JZ

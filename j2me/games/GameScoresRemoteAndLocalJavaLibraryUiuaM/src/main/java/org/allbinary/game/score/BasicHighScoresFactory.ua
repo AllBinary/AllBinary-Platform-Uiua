@@ -93,7 +93,7 @@
   Jret
 )
 # jend
-# jfn BasicHighScoresFactory__m_fetchHighScores_2__pOO 3
+# jfn BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener 3
 (|2.2
   JLocals 7
   JS 5 JL 3
@@ -101,7 +101,7 @@
   ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:BasicHighScoresFactory__uget_FETCH/1}} ¤ JL 2) JAL 2 ˜⊂{{l:jls_4ee62af9d74c17e0}} ¤ J {{f:BasicHighScoresFactory__uget_logUtil/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
-    ◌ J {{f:jm_fetchHighScoresPreload_3__hOOZ/4}} ˜⊂1 JAL 6 JAL 5 ¤ JL 2
+    ◌ J {{f:jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean/4}} ˜⊂1 JAL 6 JAL 5 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -110,13 +110,13 @@
   Jret
 )
 # jend
-# jfn BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ 4
+# jfn BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_runTask_1__hO/2}} ⊂⊙(J {{f:BasicHighScoresFactory_1__new_4/4}} JAL 7 JAL 8 JAL 6 ¤ JL 2) ¤ J {{f:SecondaryThreadPool__s_getInstance_0/0}} []
+  ◌ J {{f:jm_runTask_1__hO__xARunnable/2}} ⊂⊙(J {{f:BasicHighScoresFactory_1__new_4/4}} JAL 7 JAL 8 JAL 6 ¤ JL 2) ¤ J {{f:SecondaryThreadPool__s_getInstance_0/0}} []
   JX
   ⨬(Jkeep|
     JR 0
@@ -196,7 +196,7 @@
       ◌ J {{f:jm_putF_3__hSOS/4}} ⊂⊙(J {{f:BasicHighScoresFactory_1__uget_FETCH/1}} ¤ JL 2) JAL 2 ⊂⊙(J {{f:jgetf_START/1}} ¤ J {{f:BasicHighScoresFactory_1__uget_commonStrings/1}} ¤ JL 2) ¤ JL 3
       ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ⨬(Jkeep|
-        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:RecordStoreHighScores__s_getInstance_6__hOOSSSO/6}} ⊂⊙(J {{f:ScoreComparator__new_1/1}} ¤ 1) ⊂⊙(J {{f:BasicHighScoresFactory_1__uget_SCORES/1}} ¤ JL 2) ⊂⊙(J {{f:BasicHighScoresFactory_1__uget_PERSONAL_HIGH_SCORES/1}} ¤ JL 2) ⊂⊙(J {{f:BasicHighScoresFactory_1__uget_TOP/1}} ¤ JL 2) ⊂⊙(J {{f:BasicHighScoresFactory_1__uget_c_gameInfo/1}} ¤ JL 2) ¤ J {{f:BasicHighScoresFactory_1__uget_abeClientInformation/1}} ¤ JL 2) ˜⊂0 ¤ J {{f:BasicHighScoresFactory_1__uget_highScoresArray/1}} ¤ JL 2
+        ◌ J {{f:jr_aset/3}} ⊂⊙(J {{f:RecordStoreHighScores__s_getInstance_6__hOOSSSO__xAbeClientInformationInterface_GameInfo_String_String_String_ScoreComparator/6}} ⊂⊙(J {{f:ScoreComparator__new_1/1}} ¤ 1) ⊂⊙(J {{f:BasicHighScoresFactory_1__uget_SCORES/1}} ¤ JL 2) ⊂⊙(J {{f:BasicHighScoresFactory_1__uget_PERSONAL_HIGH_SCORES/1}} ¤ JL 2) ⊂⊙(J {{f:BasicHighScoresFactory_1__uget_TOP/1}} ¤ JL 2) ⊂⊙(J {{f:BasicHighScoresFactory_1__uget_c_gameInfo/1}} ¤ JL 2) ¤ J {{f:BasicHighScoresFactory_1__uget_abeClientInformation/1}} ¤ JL 2) ˜⊂0 ¤ J {{f:BasicHighScoresFactory_1__uget_highScoresArray/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
@@ -234,7 +234,7 @@
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|
-        ◌ J {{f:jm_setHighScoresArray_1__hA/2}} ⊂⊙(J {{f:BasicHighScoresFactory_1__uget_highScoresArray/1}} ¤ JL 2) ¤ J {{f:BasicHighScoresFactory_1__uget_c_highScoresResultsListener/1}} ¤ JL 2
+        ◌ J {{f:jm_setHighScoresArray_1__hA__xHighScoresA/2}} ⊂⊙(J {{f:BasicHighScoresFactory_1__uget_highScoresArray/1}} ¤ JL 2) ¤ J {{f:BasicHighScoresFactory_1__uget_c_highScoresResultsListener/1}} ¤ JL 2
         ⨬(Jkeep|JBK) ≠ 0 JG {{g:jexc}}
       ) JZ
       ⨬(Jkeep|

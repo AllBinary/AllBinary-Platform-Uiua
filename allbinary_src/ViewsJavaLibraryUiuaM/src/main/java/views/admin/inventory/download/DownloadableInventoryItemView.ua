@@ -162,12 +162,12 @@
     ⨬(
       Jkeep
     |
-      ◌ J {{f:jm_add_1__hO/2}} ⊂⊙(J {{f:DownloadableItemView__new_1/1}} ¤ J {{f:DownloadableInventoryItemView__uget_downloadableItem/1}} ¤ JL 2) ¤ JL 3
+      ◌ J {{f:jm_add_1__hO__xDownloadableItemView/2}} ⊂⊙(J {{f:DownloadableItemView__new_1/1}} ¤ J {{f:DownloadableInventoryItemView__uget_downloadableItem/1}} ¤ JL 2) ¤ JL 3
       JX
     ) ≠ 0 J {{f:DownloadableInventoryItemView__uget_downloadableItem/1}} ¤ JL 2
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_addDomNodeInterface_1__hO/2}} ⊂⊙(J {{f:BasicItemView__new_2/2}} JAL 3 ¤ J {{f:DownloadableInventoryItemView__uget_itemInterface/1}} ¤ JL 2) ¤ JL 2
+    ◌ J {{f:jm_addDomNodeInterface_1__hO__xBasicItemView/2}} ⊂⊙(J {{f:BasicItemView__new_2/2}} JAL 3 ¤ J {{f:DownloadableInventoryItemView__uget_itemInterface/1}} ¤ JL 2) ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|
@@ -218,7 +218,7 @@
   Jret
 )
 # jend
-# jfn DownloadableInventoryItemView__m_processFile_1__pO 2
+# jfn DownloadableInventoryItemView__m_processFile_1__pO__xFileItem 2
 (|2.2
   JLocals 11
   JS 4 JL 3
@@ -269,7 +269,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_write_2__hOO/3}} JAL 9 ⊂⊙(J {{f:ByteArrayInputStream__new_1/1}} ¤ JL 10) ¤ J {{f:FileUtil__s_getInstance_0/0}} []
+    ◌ J {{f:jm_write_2__hOO__xByteArrayInputStream_AbFile/3}} JAL 9 ⊂⊙(J {{f:ByteArrayInputStream__new_1/1}} ¤ JL 10) ¤ J {{f:FileUtil__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -278,7 +278,7 @@
   Jret
 )
 # jend
-# jfn DownloadableInventoryItemView__m_unzip_1__pO 2
+# jfn DownloadableInventoryItemView__m_unzip_1__pO__xFileItem 2
 (|2.2
   JLocals 9
   JS 4 JL 3
@@ -313,7 +313,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:jm_unzip_3__hSOS/4}} JAL 5 JAL 8 JAL 6 ¤ J {{f:ZipFileUtil__s_getInstance_0/0}} []
+    ◌ J {{f:jm_unzip_3__hSOS__xString_AbFile_String/4}} JAL 5 JAL 8 JAL 6 ¤ J {{f:ZipFileUtil__s_getInstance_0/0}} []
     JX
   ) JZ
   ⨬(Jkeep|
@@ -376,7 +376,7 @@
   Jret
 )
 # jend
-# jfn DownloadableInventoryItemView__m_setRequestHashMap_1__pO 2
+# jfn DownloadableInventoryItemView__m_setRequestHashMap_1__pO__xHashMap 2
 (|2.2
   JLocals 5
   JS 4 JL 3

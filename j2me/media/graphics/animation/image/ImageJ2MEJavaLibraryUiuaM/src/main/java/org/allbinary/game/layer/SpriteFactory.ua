@@ -94,7 +94,7 @@
   Jret
 )
 # jend
-# jfn SpriteFactory__m_createSprite_3__pOII 4
+# jfn SpriteFactory__m_createSprite_3__pOII__xImage_int_int 4
 (|2.2
   JLocals 9
   JS 6 JL 3

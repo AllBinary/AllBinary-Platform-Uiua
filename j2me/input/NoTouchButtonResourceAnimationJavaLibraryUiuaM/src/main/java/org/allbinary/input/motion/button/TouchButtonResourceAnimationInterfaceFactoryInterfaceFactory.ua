@@ -84,7 +84,7 @@
   Jret
 )
 # jend
-# jfn TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI 3
+# jfn TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int 3
 (|2.2
   JLocals 7
   JS 5 JL 3

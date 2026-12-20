@@ -72,16 +72,16 @@
   Jret
 )
 # jend
-# jfn Advertisements__m_addPage_1__pO 2
+# jfn Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ⨬(
     Jkeep
   |
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:Advertisements__uget_pageList/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xAdvertisementProcessorInterface/2}} JAL 4 ¤ J {{f:Advertisements__uget_pageList/1}} ¤ JL 2
     JX
-  ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:Advertisements__uget_pageList/1}} ¤ JL 2
+  ) ˜=0 J {{f:jm_contains_1__hO__xAdvertisementProcessorInterface/2}} JAL 4 ¤ J {{f:Advertisements__uget_pageList/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ
@@ -172,16 +172,16 @@
   Jret
 )
 # jend
-# jfn Advertisements__m_addBanner_1__pO 2
+# jfn Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface 2
 (|2.2
   JLocals 5
   JS 4 JL 3
   ⨬(
     Jkeep
   |
-    ◌ J {{f:jm_add_1__hO/2}} JAL 4 ¤ J {{f:Advertisements__uget_bannerList/1}} ¤ JL 2
+    ◌ J {{f:jm_add_1__hO__xAdvertisementProcessorInterface/2}} JAL 4 ¤ J {{f:Advertisements__uget_bannerList/1}} ¤ JL 2
     JX
-  ) ˜=0 J {{f:jm_contains_1__hO/2}} JAL 4 ¤ J {{f:Advertisements__uget_bannerList/1}} ¤ JL 2
+  ) ˜=0 J {{f:jm_contains_1__hO__xAdvertisementProcessorInterface/2}} JAL 4 ¤ J {{f:Advertisements__uget_bannerList/1}} ¤ JL 2
   ⨬(Jkeep|
     JR 0
   ) JZ

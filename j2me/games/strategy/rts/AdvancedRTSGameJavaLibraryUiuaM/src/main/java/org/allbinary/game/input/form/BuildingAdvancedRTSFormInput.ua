@@ -74,11 +74,11 @@
   Jret
 )
 # jend
-# jfn BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO 2
+# jfn BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2
 (|2.2
   JLocals 7
   JS 4 JL 3
-  ◌ J {{f:BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO/2}} JAL 4 ¤ JL 2
+  ◌ J {{f:BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager/2}} JAL 4 ¤ JL 2
   JX
   ⨬(Jkeep|
     JS 5 JL 4
@@ -105,7 +105,7 @@
   Jret
 )
 # jend
-# jfn BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO 3
+# jfn BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer 3
 (|2.2
   JLocals 10
   JS 5 JL 3
@@ -137,7 +137,7 @@
     ) ⨬(Jno|< 0 J {{f:jm_indexOf_1__hS/2}} ˜⊂{{l:jls_a98903ce33b8975e}} ¤ J {{f:jm_getName_0/1}} ¤ JL 6) < 1 JL 9
   ) JZ
   ⨬(Jkeep|
-    JR J {{f:BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO/3}} JAL 6 JAL 5 ¤ JL 2
+    JR J {{f:BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer/3}} JAL 6 JAL 5 ¤ JL 2
   ) JZ
   ⨬(Jkeep|
     JR 0
@@ -145,13 +145,13 @@
   Jret
 )
 # jend
-# jfn BuildingAdvancedRTSFormInput__m_add_3__pOOO 4
+# jfn BuildingAdvancedRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer 4
 (|2.2
   JLocals 9
   JS 6 JL 3
   JS 7 JL 4
   JS 8 JL 5
-  ◌ J {{f:jm_setRtsLayer_1__hO/2}} JAL 8 ¤ J {{f:BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT/1}} ¤ JL 2
+  ◌ J {{f:jm_setRtsLayer_1__hO__xRTSLayer/2}} JAL 8 ¤ J {{f:BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT/1}} ¤ JL 2
   JX
   ⨬(Jkeep|
     ◌ J {{f:jm_fireEvent_1__hO/2}} ⊂⊙(J {{f:BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT/1}} ¤ JL 2) ¤ J {{f:BuildingEventHandler__s_getInstance_0/0}} []
@@ -166,7 +166,7 @@
     ) ≠0 J {{f:jm_isLocalPlayer_0/1}} ¤ JL 6
   ) JZ
   ⨬(Jkeep|
-    ◌ J {{f:BuildingRTSFormInput__m_add_3__hOOO/4}} JAL 8 JAL 7 JAL 6 ¤ JL 2
+    ◌ J {{f:BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer/4}} JAL 8 JAL 7 JAL 6 ¤ JL 2
     JX
   ) JZ
   ⨬(Jkeep|

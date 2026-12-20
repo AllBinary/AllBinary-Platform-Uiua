@@ -139,7 +139,7 @@
     JX
   ) JZ
   ⨬(Jkeep|
-    JS 12 J {{f:jm_get_1__hU/2}} ⊂⊙(J {{f:PixelDelta__s_getKey_2__hOO/2}} JAL 11 ¤ JL 10) ¤ J {{f:PixelDeltaFactory__sget_cacheInterface/0}} []
+    JS 12 J {{f:jm_get_1__hU/2}} ⊂⊙(J {{f:PixelDelta__s_getKey_2__hOO__xGPoint_ColorDelta/2}} JAL 11 ¤ JL 10) ¤ J {{f:PixelDeltaFactory__sget_cacheInterface/0}} []
     JX
   ) JZ
   ⨬(Jkeep|

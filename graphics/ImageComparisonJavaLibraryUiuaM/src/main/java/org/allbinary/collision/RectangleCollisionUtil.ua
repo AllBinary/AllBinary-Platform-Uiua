@@ -60,7 +60,7 @@
   Jret
 )
 # jend
-# jfn RectangleCollisionUtil__s_isCollision_2__pOO 2
+# jfn RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_GPoint 2
 (|2.2
   JLocals 6
   ◌ J {{f:RectangleCollisionUtil__clinit/0}} []
@@ -73,7 +73,7 @@
   Jret
 )
 # jend
-# jfn RectangleCollisionUtil__s_isCollision_2__pOO 2
+# jfn RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_Rectangle 2
 (|2.2
   JLocals 6
   ◌ J {{f:RectangleCollisionUtil__clinit/0}} []
